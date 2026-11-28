@@ -6110,7 +6110,7 @@
   "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-": {
    "id": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
    "seit": 1795881489.6268275,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "amongus",
@@ -6118,12 +6118,14 @@
    "views": 30,
    "score": 7.5,
    "erstellt": "2026-11-26T19:52:15Z",
-   "aktualisiert": 1795881543.620511,
+   "aktualisiert": 1795885495.4012525,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-.mp4",
    "dauer": 36.586,
    "layout": "blur",
    "transkript": "Gewinnt dieser Schmarrn. er nicht. Mannheimen. nicht. Beste Mannheimen. Beste Mannheimen. Weißt du, warum, weil du rausgeflogen bist? Die wussten nicht, in der Runde ein rausgeflogen ist. Wegen dir haben wir auch gewonnen. Ah, ein Trick. Das war locker. So, Bastard, eine Palette, eine ... Hush, Hush, Brownies kannst du damit holen. Hush Brownies. Arrak hast du gewonnen. Komm mal rein, fehlen zwei. Ich komm sofort rein. auf Fosen und Stethik. Was hast du für ein Profi Warum bist du Frau drauf?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -6906,6 +6908,13 @@
    "ts": 1795881603.7036264,
    "ok": true,
    "id": "6b0afa794ebef2b6d4e90c96"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
+   "ts": 1795885495.4012377,
+   "ok": true,
+   "id": "6b0b09ad253b566c9ce26f81"
   }
  ],
  "hype": {},
