@@ -6158,7 +6158,7 @@
   "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS": {
    "id": "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
    "seit": 1795881574.0597477,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Der Lehrer wenn die Klasse scheiße macht",
@@ -6166,12 +6166,14 @@
    "views": 31,
    "score": 3.1,
    "erstellt": "2026-11-26T18:21:10Z",
-   "aktualisiert": 1795881591.1245615,
+   "aktualisiert": 1795891531.8353195,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS.mp4",
    "dauer": 9.566667,
    "layout": "blur",
    "transkript": "Digger, ihr Verzicken, Bastarde, ich hoffe ihr brennt alle in der Hülle, Digger. Was eine Schwanz Kenning!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Lehrer wenn die Klasse scheiße macht 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Lehrer wenn die Klasse scheiße macht | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -6933,6 +6935,13 @@
    "ts": 1795889122.4190304,
    "ok": true,
    "id": "6b0b17d71a50ad405056e4b3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
+   "ts": 1795891531.8353043,
+   "ok": true,
+   "id": "6b0b214a64285fb3372ac406"
   }
  ],
  "hype": {},
