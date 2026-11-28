@@ -5966,7 +5966,7 @@
   "TardyTangibleScorpionShadyLulu-fM0p_jUo8kW-jt9Y": {
    "id": "TardyTangibleScorpionShadyLulu-fM0p_jUo8kW-jt9Y",
    "seit": 1795871419.0278296,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "HYPE 19:13",
@@ -5974,12 +5974,14 @@
    "views": 22,
    "score": 4.0,
    "erstellt": "2026-11-26T18:14:03Z",
-   "aktualisiert": 1795871455.2893605,
+   "aktualisiert": 1795875395.4660232,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TardyTangibleScorpionShadyLulu-fM0p_jUo8kW-jt9Y.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "mal gerne wissen. ist mal heiß ich Mali. Oder Mali. Ich bin interessiert. Wie ist es dazu eigentlich gekommen an der Kreuzung? Ich weiß nicht. Vielleicht bist du auch da hineingewohnt. Aber wie ist es dazu gekommen, diese bewusste Entscheidung zu treffen? du hast ja gesehen, ich war ja an Halloween auch auf der Klum. Halloween.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -6699,6 +6701,13 @@
    "ts": 1795872976.0924277,
    "ok": true,
    "id": "6b0ad8c50f9559e0ce16bc38"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TardyTangibleScorpionShadyLulu-fM0p_jUo8kW-jt9Y",
+   "ts": 1795875395.466008,
+   "ok": true,
+   "id": "6b0ae2398e7dd71de795c89f"
   }
  ],
  "hype": {},
