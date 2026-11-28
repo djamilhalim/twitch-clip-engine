@@ -5827,7 +5827,7 @@
   "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ": {
    "id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
    "seit": 1795866318.4027598,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "OPA VERKACKT ÜBERFALL",
@@ -5835,12 +5835,14 @@
    "views": 156,
    "score": 9.176470588235293,
    "erstellt": "2026-11-28T03:12:24Z",
-   "aktualisiert": 1795866351.2885702,
+   "aktualisiert": 1795870075.8577816,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "willst du mich verarschen dass das umkippt? du mich verarschen? ich denke ich hab ein Panzer Fortsättiger",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "OPA VERKACKT ÜBERFALL 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "OPA VERKACKT ÜBERFALL | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -6493,6 +6495,13 @@
    "ts": 1795867658.488232,
    "ok": true,
    "id": "6b0ac4000bd5887b8955db10"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
+   "ts": 1795870075.857767,
+   "ok": true,
+   "id": "6b0acd71c6d7f1e722418470"
   }
  ],
  "hype": {},
