@@ -5988,7 +5988,7 @@
   "MoralEphemeralChoughResidentSleeper-H9tQjV5ape9r_yt2": {
    "id": "MoralEphemeralChoughResidentSleeper-H9tQjV5ape9r_yt2",
    "seit": 1795871516.7659402,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ulne jumpscare",
@@ -5996,12 +5996,14 @@
    "views": 830,
    "score": 41.5,
    "erstellt": "2026-11-28T10:35:18Z",
-   "aktualisiert": 1795871565.4439955,
+   "aktualisiert": 1795872976.092442,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MoralEphemeralChoughResidentSleeper-H9tQjV5ape9r_yt2.mp4",
    "dauer": 25.664,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ulne jumpscare 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ulne jumpscare | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -6690,6 +6692,13 @@
    "ts": 1795871467.0025895,
    "ok": true,
    "id": "6b0ad2e0be536564e42fae92"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoralEphemeralChoughResidentSleeper-H9tQjV5ape9r_yt2",
+   "ts": 1795872976.0924277,
+   "ok": true,
+   "id": "6b0ad8c50f9559e0ce16bc38"
   }
  ],
  "hype": {},
