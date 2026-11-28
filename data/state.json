@@ -6224,7 +6224,7 @@
   "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk": {
    "id": "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk",
    "seit": 1795882946.3310516,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "kinder card",
@@ -6232,12 +6232,14 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-11-26T21:58:59Z",
-   "aktualisiert": 1795882991.756877,
+   "aktualisiert": 1795889122.4190445,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "gute Raffaello ist glaube ich mit die Nummer eins mit schon Wunderbar ist mir auch bisschen so zu Weiß ich nicht du was ich gar nicht abhaben kann? Warte, warte, einer schreibt Kinderkarts. Ich schwöre Kinderkarts, der ist finde das richtig, dass es auch so trocken ist. Das ist so richtig fähig dicker haben das aber verändert, habt ihr schon die Neuversion gegessen, weil sie so viele, also die haben einen Neustraus gebracht, das ist so dünner",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kinder card 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kinder card | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -6924,6 +6926,13 @@
    "ts": 1795887906.7007833,
    "ok": true,
    "id": "6b0b13205e276ead9fbf7cfc"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk",
+   "ts": 1795889122.4190304,
+   "ok": true,
+   "id": "6b0b17d71a50ad405056e4b3"
   }
  ],
  "hype": {},
