@@ -5676,7 +5676,7 @@
   "RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs": {
    "id": "RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs",
    "seit": 1795850229.3484216,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "SHOPPING STREAM BLACK FRIDAY",
@@ -5684,7 +5684,7 @@
    "views": 20,
    "score": 8.0,
    "erstellt": "2026-11-27T14:38:10Z",
-   "aktualisiert": 1795850274.5211391,
+   "aktualisiert": 1795893987.1557798,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -5693,7 +5693,8 @@
    "caption": "SHOPPING STREAM BLACK FRIDAY 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SHOPPING STREAM BLACK FRIDAY | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4",
+   "fehler": "zu alt"
   },
   "FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya": {
    "id": "FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya",
