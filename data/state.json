@@ -5924,7 +5924,7 @@
   "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB": {
    "id": "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
    "seit": 1795871313.2447748,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach verschenkt Rolex",
@@ -5932,12 +5932,14 @@
    "views": 42,
    "score": 4.9411764705882355,
    "erstellt": "2026-11-27T19:35:58Z",
-   "aktualisiert": 1795871372.870642,
+   "aktualisiert": 1795892783.4084396,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "hülle dran dir das hier ist meine hülle dran und wenn ich die aufmacht kann ich nicht mehr hinmachen sonst hätte ich angezogen",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach verschenkt Rolex 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach verschenkt Rolex | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -6942,6 +6944,13 @@
    "ts": 1795891531.8353043,
    "ok": true,
    "id": "6b0b214a64285fb3372ac406"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
+   "ts": 1795892783.4084234,
+   "ok": true,
+   "id": "6b0b262d5d4376bde3cf1986"
   }
  ],
  "hype": {},
