@@ -5723,7 +5723,7 @@
   "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA": {
    "id": "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA",
    "seit": 1795851576.8475575,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "q",
@@ -5731,7 +5731,7 @@
    "views": 23,
    "score": 9.2,
    "erstellt": "2026-11-26T22:09:09Z",
-   "aktualisiert": 1795851613.1525297,
+   "aktualisiert": 1795895286.0494912,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -5740,12 +5740,13 @@
    "caption": "Was macht SidneyEweka da?! 😂 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht SidneyEweka da?! 😂 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA.mp4",
+   "fehler": "zu alt"
   },
   "PeacefulStrongFishHotPokket-uKR2rKJTrLgNk77n": {
    "id": "PeacefulStrongFishHotPokket-uKR2rKJTrLgNk77n",
    "seit": 1795851613.261612,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "halay",
@@ -5753,7 +5754,7 @@
    "views": 34,
    "score": 4.533333333333333,
    "erstellt": "2026-11-27T22:55:06Z",
-   "aktualisiert": 1795851668.4180684,
+   "aktualisiert": 1795895286.0494955,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeacefulStrongFishHotPokket-uKR2rKJTrLgNk77n.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -5762,12 +5763,13 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulStrongFishHotPokket-uKR2rKJTrLgNk77n.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulStrongFishHotPokket-uKR2rKJTrLgNk77n.mp4",
+   "fehler": "zu alt"
   },
   "PatientSuperAdminThunBeast-EQblnuxAwloVBQKH": {
    "id": "PatientSuperAdminThunBeast-EQblnuxAwloVBQKH",
    "seit": 1795851668.42296,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "verschwörung",
@@ -5775,7 +5777,7 @@
    "views": 23,
    "score": 4.181818181818182,
    "erstellt": "2026-11-26T18:37:36Z",
-   "aktualisiert": 1795851734.7773092,
+   "aktualisiert": 1795895286.0494974,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PatientSuperAdminThunBeast-EQblnuxAwloVBQKH.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -5784,12 +5786,13 @@
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PatientSuperAdminThunBeast-EQblnuxAwloVBQKH.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PatientSuperAdminThunBeast-EQblnuxAwloVBQKH.mp4",
+   "fehler": "zu alt"
   },
   "ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk": {
    "id": "ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk",
    "seit": 1795851734.7825074,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Quiz mit Schmobin, Rewi, Ali, Rotpilz, Mia & Asleyia",
@@ -5797,7 +5800,7 @@
    "views": 22,
    "score": 4.0,
    "erstellt": "2026-11-26T18:44:56Z",
-   "aktualisiert": 1795851803.121092,
+   "aktualisiert": 1795895286.0494988,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -5806,7 +5809,8 @@
    "caption": "Quiz mit Schmobin, Rewi, Ali, Rotpilz, Mia & Asleyia 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Quiz mit Schmobin, Rewi, Ali, Rotpilz, Mia & Asleyia | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk.mp4",
+   "fehler": "zu alt"
   },
   "ThirstySpookyCurlewPeanutButterJellyTime-1RIaQBt_fw5XWXYd": {
    "id": "ThirstySpookyCurlewPeanutButterJellyTime-1RIaQBt_fw5XWXYd",
@@ -6271,6 +6275,30 @@
    "yt_titel": "🔥Among US🔥| !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PricklyFuriousSproutOptimizePrime-VKe1I5Jz8Gk0r3B7.mp4"
+  },
+  "CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA": {
+   "id": "CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA",
+   "seit": 1795895190.9843173,
+   "status": "gepostet",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "sidneys schuhe",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA",
+   "views": 19,
+   "score": 6.333333333333333,
+   "erstellt": "2026-11-27T15:03:00Z",
+   "aktualisiert": 1795895297.8807297,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "jeden tag also meine lieblingsschuhe gerade sind die hier seit seit so ein zwei jahren der bro ach man kostet 100 euro und ich meinen scheiß wand an hier weil kursierer schuhe kostet über 1000 euro der hier der brem geführt jeden tag 160 euro dann habe ich den auch noch pink denne noch mal schöner mehr farben habe ich glaube ich gar nicht von habe noch einen ganz beige und dann die seit jahr ja die ganze zeit kannst zu allem anziehen oder",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Sidneys schuhe 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Sidneys schuhe | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA.mp4"
   }
  },
  "posts": [
@@ -6952,6 +6980,13 @@
    "ts": 1795892783.4084234,
    "ok": true,
    "id": "6b0b262d5d4376bde3cf1986"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA",
+   "ts": 1795895297.8807156,
+   "ok": true,
+   "id": "6b0b2ff71a50ad4050612654"
   }
  ],
  "hype": {},
