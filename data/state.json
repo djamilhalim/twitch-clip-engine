@@ -6134,7 +6134,7 @@
   "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB": {
    "id": "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB",
    "seit": 1795881543.6278117,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ulne trollt sich selbst",
@@ -6142,12 +6142,14 @@
    "views": 150,
    "score": 6.666666666666667,
    "erstellt": "2026-11-28T09:41:09Z",
-   "aktualisiert": 1795881574.0524237,
+   "aktualisiert": 1795887906.7007978,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB.mp4",
    "dauer": 22.389033,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ulne trollt sich selbst 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ulne trollt sich selbst | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -6915,6 +6917,13 @@
    "ts": 1795885495.4012377,
    "ok": true,
    "id": "6b0b09ad253b566c9ce26f81"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB",
+   "ts": 1795887906.7007833,
+   "ok": true,
+   "id": "6b0b13205e276ead9fbf7cfc"
   }
  ],
  "hype": {},
