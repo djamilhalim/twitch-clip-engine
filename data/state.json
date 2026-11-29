@@ -7182,7 +7182,7 @@
   "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd": {
    "id": "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd",
    "seit": 1795986736.974231,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "timgioh",
@@ -7190,12 +7190,14 @@
    "views": 11,
    "score": 0.208,
    "erstellt": "2026-11-29T19:35:17Z",
-   "aktualisiert": 1795986802.8240414,
+   "aktualisiert": 1795988011.9174008,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd.mp4",
    "dauer": 60.002,
    "layout": "blur",
    "transkript": "Namen geben. Mit dabei morgen beim Cup sind Mario Kart 20 oder 30 oder so. Gello, Sydney, Willi. Das wir Mal wieder zusammen streamen, das ist sehr lange her. Danny, Reapers, Matze, Yusef, Mehdi, Rohat, Mali, Sofia und Tim Gio. Wir sind 12, also Maximum 6er Teams und ich muss mal gucken wie ich es mache. Ich die Beschissendsten da sind Tim Gio und Das heißt die beiden auf jeden Fall nicht in einen Team. Reapers und Matze, Reapers und Danny dürfen nicht in einen Team und der Rest ist eigentlich immer so ja hier immer da. Es wird geklärt, Schatten. Ich bin scharzt geklärt. Ich sage euch mal was, Schatten. Ich habe mit Ali geredet, mit Mali geredet, mit Rohat geredet. Wir haben so auch über andere Streamer geredet und wir haben dann natürlich auch, ich habe zu gefragt,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -8042,6 +8044,13 @@
    "ts": 1795983088.2361674,
    "ok": true,
    "id": "6b0c86e63e3c740122e1d572"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd",
+   "ts": 1795988011.9173856,
+   "ok": true,
+   "id": "6b0c9a293e3c740122eb0f24"
   }
  ],
  "hype": {},
