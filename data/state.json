@@ -6766,7 +6766,7 @@
   "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU": {
    "id": "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU",
    "seit": 1795946710.2277348,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "27.11 18 uhr",
@@ -6774,12 +6774,14 @@
    "views": 7,
    "score": 2.3333333333333335,
    "erstellt": "2026-11-27T18:50:36Z",
-   "aktualisiert": 1795946772.596095,
+   "aktualisiert": 1795949190.8760731,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU.mp4",
    "dauer": 41.566667,
    "layout": "blur",
    "transkript": "mal was Schönes. Eine Eiken oder? Ist es eine Eiken? ein Sannachswerk Eiken! ZOM? du geil? Bruno? es Bruno Sannachswerk? Ja, Eiken! ist Sack Eiken! Wer ist das? fünfte Eiken, Bruder! Ach man, und Kun Sankan! Magnik! Naah! Magnik! Bruder! Wie anexpected war denn jetzt? man kann keine Eiken bei den Rewards. 3 8 8 packend?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -7514,6 +7516,13 @@
    "ts": 1795943095.8925054,
    "ok": true,
    "id": "6b0beaad16ff01c0e510727a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU",
+   "ts": 1795949190.876058,
+   "ok": true,
+   "id": "6b0c027c6bb6589bea69952a"
   }
  ],
  "hype": {},
