@@ -7010,7 +7010,7 @@
   "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF": {
    "id": "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF",
    "seit": 1795965632.2423875,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "hai",
@@ -7018,12 +7018,14 @@
    "views": 30,
    "score": 12.0,
    "erstellt": "2026-11-28T18:43:56Z",
-   "aktualisiert": 1795965686.885651,
+   "aktualisiert": 1795968211.5996225,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ist so ein Albtraum -Szenario für mich? Ja toll! Ich sterb! Da ist ein riesiger Tiger -High! Oh Mann!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -7829,6 +7831,13 @@
    "ts": 1795963224.2274206,
    "ok": true,
    "id": "6b0c394d3e3c740122bb9c6c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF",
+   "ts": 1795968211.5996048,
+   "ok": true,
+   "id": "6b0c4cc929c771e720b7bef2"
   }
  ],
  "hype": {},
