@@ -6988,7 +6988,7 @@
   "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg": {
    "id": "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
    "seit": 1795961895.404619,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Zuschauerin bricht vater denn Fuß 🤯🤯",
@@ -6996,12 +6996,14 @@
    "views": 41,
    "score": 5.857142857142857,
    "erstellt": "2026-11-28T20:17:33Z",
-   "aktualisiert": 1795961996.3008332,
+   "aktualisiert": 1795974383.9772089,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "mich so schlecht gefühlt. hat im Verderben gestürzt, Bruder, die lacht einmal, Nein, ich schwöre, ich habe mich so schlecht gefühlt, aus, keine Luft mehr kommen, mir zu sehen. Wie ich mich? Ist der sauber geworden? Also ich habe mich mal geschubst, um als er sich so er hoch gezogen hat, er hat mich so richtig schlimm angeschaut. Ich habe noch nie so einen Blick gesehen in meinem Leben. Dann ich sage so mein Gott, es tut mir so leid und so. bin in mein Zimmer gegangen und bin nicht mal rausgekommen für einen Tag.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Zuschauerin bricht vater denn Fuß 🤯🤯 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Zuschauerin bricht vater denn Fuß 🤯🤯 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -7877,6 +7879,13 @@
    "ts": 1795973175.0061147,
    "ok": true,
    "id": "6b0c602cfdca5b4894ea85a5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
+   "ts": 1795974383.977194,
+   "ok": true,
+   "id": "6b0c64ed7409e3e8629a8f18"
   }
  ],
  "hype": {},
