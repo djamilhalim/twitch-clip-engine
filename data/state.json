@@ -7089,7 +7089,7 @@
   "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq": {
    "id": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
    "seit": 1795975588.3918366,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "kevin reagiert auf tiktok",
@@ -7097,12 +7097,14 @@
    "views": 11,
    "score": 0.0595,
    "erstellt": "2026-11-29T16:40:54Z",
-   "aktualisiert": 1795975643.1427896,
+   "aktualisiert": 1795980628.8821335,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq.mp4",
    "dauer": 31.424,
    "layout": "blur",
    "transkript": "wird aber immer sehr, sehr geil. Da freu ich mich sehr drauf. Würdest du sagen, bei ihm läuft es gut? Was ist das? hast du mit mir gemacht? ja, Holy shit. Holy shit, bro. Oder, least der Disney -Long ging gut ab. Bruder, der muss doch, als ob der noch nicht einmal gegangen ist, er immer noch Geld übrig oder was?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kevin reagiert auf tiktok 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kevin reagiert auf tiktok | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -7957,6 +7959,13 @@
    "ts": 1795979420.514827,
    "ok": true,
    "id": "6b0c789a3e3c740122db0050"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
+   "ts": 1795980628.8821192,
+   "ok": true,
+   "id": "6b0c7d52ccd886702822aa86"
   }
  ],
  "hype": {},
