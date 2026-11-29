@@ -6824,7 +6824,7 @@
   "ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co": {
    "id": "ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co",
    "seit": 1795952842.4305406,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "aha Ulne Maske fällt",
@@ -6832,12 +6832,14 @@
    "views": 180,
    "score": 8.571428571428571,
    "erstellt": "2026-11-28T09:04:48Z",
-   "aktualisiert": 1795952925.9265924,
+   "aktualisiert": 1795963224.2274365,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Aha Ulne Maske fällt 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Aha Ulne Maske fällt | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -7776,6 +7778,13 @@
    "ts": 1795962008.1366932,
    "ok": true,
    "id": "6b0c348dfdca5b4894d4d576"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co",
+   "ts": 1795963224.2274206,
+   "ok": true,
+   "id": "6b0c394d3e3c740122bb9c6c"
   }
  ],
  "hype": {},
