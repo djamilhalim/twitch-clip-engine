@@ -7056,7 +7056,7 @@
   "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD": {
    "id": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
    "seit": 1795970619.5684521,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "WTF",
@@ -7064,12 +7064,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-11-28T18:45:40Z",
-   "aktualisiert": 1795971951.449535,
+   "aktualisiert": 1795973175.0061305,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "das geht ab, ich hab keine Ahnung. Maximale Ausdauer, Gesundheit und Fokus erholt. Wo der hin? Hals, Maul, Einfach Alien -Luftunterstützung?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -7868,6 +7870,13 @@
    "ts": 1795971951.4495265,
    "ok": false,
    "info": "Buffer: [{'message': 'The operation was aborted due to timeout', 'path': ['createPost'], 'extensions': {'request': {'method': 'POST', 'body': '{\"query\":\"mutation CreatePost($_createPost_input:CreatePostInput!){createPost(input:$_createPost_input){__typename ...on PostActionSuccess{post{id}}...on Mut"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
+   "ts": 1795973175.0061147,
+   "ok": true,
+   "id": "6b0c602cfdca5b4894ea85a5"
   }
  ],
  "hype": {},
