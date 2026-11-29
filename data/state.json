@@ -6359,7 +6359,7 @@
   "InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV": {
    "id": "InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV",
    "seit": 1795896709.4303868,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "ff",
@@ -6367,7 +6367,7 @@
    "views": 15,
    "score": 6.0,
    "erstellt": "2026-11-28T18:05:12Z",
-   "aktualisiert": 1795896764.6981435,
+   "aktualisiert": 1795940638.1828952,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -6376,12 +6376,13 @@
    "caption": "Was macht marli da?! 😂 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht marli da?! 😂 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV.mp4",
+   "fehler": "zu alt"
   },
   "GoodFlaccidFungusWutFace-hMzV8kd7ArMkzzn-": {
    "id": "GoodFlaccidFungusWutFace-hMzV8kd7ArMkzzn-",
    "seit": 1795896764.7075305,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "hh",
@@ -6389,7 +6390,7 @@
    "views": 9,
    "score": 3.0,
    "erstellt": "2026-11-27T16:20:48Z",
-   "aktualisiert": 1795896813.5768447,
+   "aktualisiert": 1795940638.1828997,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_GoodFlaccidFungusWutFace-hMzV8kd7ArMkzzn-.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -6398,7 +6399,8 @@
    "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GoodFlaccidFungusWutFace-hMzV8kd7ArMkzzn-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GoodFlaccidFungusWutFace-hMzV8kd7ArMkzzn-.mp4",
+   "fehler": "zu alt"
   },
   "ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2": {
    "id": "ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2",
