@@ -6891,7 +6891,7 @@
   "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp": {
    "id": "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
    "seit": 1795954257.819756,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "bn",
@@ -6899,12 +6899,14 @@
    "views": 22,
    "score": 8.8,
    "erstellt": "2026-11-28T18:37:50Z",
-   "aktualisiert": 1795954343.6552432,
+   "aktualisiert": 1795959420.5841405,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp.mp4",
    "dauer": 59.008,
    "layout": "blur",
    "transkript": "denke es wird gleich jemanden hauptet oder so kurz hier ich bin ready oder was du lange nicht mehr gesehen okay ist richtig tot Bruder. Oh nein Bruder, du bist nicht am trappen Bruder Ist krass nein Nein ist gar nicht krass Bruder. Was hast du dafür bezahlt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -7711,6 +7713,13 @@
    "ts": 1795958203.6209197,
    "ok": true,
    "id": "6b0c25b16bb6589bea7ac025"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
+   "ts": 1795959420.5841198,
+   "ok": true,
+   "id": "6b0c2a72ccd8867028f9e020"
   }
  ],
  "hype": {},
