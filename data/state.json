@@ -7064,7 +7064,7 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-11-28T18:45:40Z",
-   "aktualisiert": 1795970715.884916,
+   "aktualisiert": 1795971951.449535,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -7073,7 +7073,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
+   "fehlversuche": 1
   }
  },
  "posts": [
@@ -7860,6 +7861,13 @@
    "ts": 1795968211.5996048,
    "ok": true,
    "id": "6b0c4cc929c771e720b7bef2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
+   "ts": 1795971951.4495265,
+   "ok": false,
+   "info": "Buffer: [{'message': 'The operation was aborted due to timeout', 'path': ['createPost'], 'extensions': {'request': {'method': 'POST', 'body': '{\"query\":\"mutation CreatePost($_createPost_input:CreatePostInput!){createPost(input:$_createPost_input){__typename ...on PostActionSuccess{post{id}}...on Mut"
   }
  ],
  "hype": {},
