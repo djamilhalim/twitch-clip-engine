@@ -6452,7 +6452,7 @@
   "AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW": {
    "id": "AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW",
    "seit": 1795907744.915694,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "maus erschreckt ulne",
@@ -6460,7 +6460,7 @@
    "views": 423,
    "score": 22.864864864864863,
    "erstellt": "2026-11-28T10:14:48Z",
-   "aktualisiert": 1795907776.442879,
+   "aktualisiert": 1795951596.9636123,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW.mp4",
    "dauer": 18.773,
    "layout": "blur",
@@ -6469,12 +6469,13 @@
    "caption": "Maus erschreckt ulne 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Maus erschreckt ulne | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW.mp4",
+   "fehler": "zu alt"
   },
   "StrongKnottyGazelleYee-yi2OvBLtPMcOHs0k": {
    "id": "StrongKnottyGazelleYee-yi2OvBLtPMcOHs0k",
    "seit": 1795907776.4526024,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ULNEEEe",
@@ -6482,7 +6483,7 @@
    "views": 295,
    "score": 15.945945945945946,
    "erstellt": "2026-11-28T00:32:34Z",
-   "aktualisiert": 1795907879.3813586,
+   "aktualisiert": 1795951596.9636173,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_StrongKnottyGazelleYee-yi2OvBLtPMcOHs0k.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -6491,12 +6492,13 @@
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_StrongKnottyGazelleYee-yi2OvBLtPMcOHs0k.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_StrongKnottyGazelleYee-yi2OvBLtPMcOHs0k.mp4",
+   "fehler": "zu alt"
   },
   "RealApatheticCiderYouWHY-kj4EytkuWGL7uU0u": {
    "id": "RealApatheticCiderYouWHY-kj4EytkuWGL7uU0u",
    "seit": 1795907879.390578,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "juled",
@@ -6504,7 +6506,7 @@
    "views": 59,
    "score": 10.727272727272727,
    "erstellt": "2026-11-27T23:33:00Z",
-   "aktualisiert": 1795907977.835948,
+   "aktualisiert": 1795951596.9636202,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_RealApatheticCiderYouWHY-kj4EytkuWGL7uU0u.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -6513,7 +6515,8 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RealApatheticCiderYouWHY-kj4EytkuWGL7uU0u.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RealApatheticCiderYouWHY-kj4EytkuWGL7uU0u.mp4",
+   "fehler": "zu alt"
   },
   "ResilientMiniatureNarwhalJKanStyle-E7UJXDuffLF9dev2": {
    "id": "ResilientMiniatureNarwhalJKanStyle-E7UJXDuffLF9dev2",
