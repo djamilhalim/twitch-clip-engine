@@ -6730,7 +6730,7 @@
   "TenderFineRedpandaFutureMan-T75JXpex5inSh26f": {
    "id": "TenderFineRedpandaFutureMan-T75JXpex5inSh26f",
    "seit": 1795939392.4299936,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sid grüsst",
@@ -6738,7 +6738,7 @@
    "views": 7,
    "score": 2.3333333333333335,
    "erstellt": "2026-11-27T15:35:04Z",
-   "aktualisiert": 1795939434.40357,
+   "aktualisiert": 1795983075.9351156,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -6747,7 +6747,8 @@
    "caption": "Sid grüsst 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sid grüsst | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
+   "fehler": "zu alt"
   },
   "DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET": {
    "id": "DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET",
@@ -7135,7 +7136,7 @@
   "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK": {
    "id": "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
    "seit": 1795981833.3575046,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Reactions & Talks 🔥 |  !iconleague !doku !eligella !gaming !uncut !clips",
@@ -7143,12 +7144,14 @@
    "views": 14,
    "score": 0.202,
    "erstellt": "2026-11-29T17:40:52Z",
-   "aktualisiert": 1795981871.0761912,
+   "aktualisiert": 1795983088.2361825,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Reactions & Talks 🔥 | !iconleague !doku !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reactions & Talks 🔥 | !iconleague !doku !eligella !gaming !uncut !clips | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -7988,6 +7991,13 @@
    "ts": 1795980628.8821192,
    "ok": true,
    "id": "6b0c7d52ccd886702822aa86"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
+   "ts": 1795983088.2361674,
+   "ok": true,
+   "id": "6b0c86e63e3c740122e1d572"
   }
  ],
  "hype": {},
