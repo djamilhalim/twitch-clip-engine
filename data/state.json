@@ -6944,7 +6944,7 @@
   "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy": {
    "id": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
    "seit": 1795954418.2214618,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "bdkekennd",
@@ -6952,12 +6952,14 @@
    "views": 18,
    "score": 7.2,
    "erstellt": "2026-11-28T18:32:17Z",
-   "aktualisiert": 1795954509.9784825,
+   "aktualisiert": 1795978212.1618278,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "ja. Und noch, deutsche Gabbana Jeans. Warte, ich leg die mal auf den Boden. Warte. Kaspar Scheiße, warte. Ja, die sieht gut aus. schön. sieht ordentlich aus. Ih, dein Fuß, Junge! Guck nicht auf meine Fisse, ja? Und hier guck mal, ich war bei so Cliffboch.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -7939,6 +7941,13 @@
    "ts": 1795975752.950145,
    "ok": true,
    "id": "6b0c6a467409e3e8629d6d84"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
+   "ts": 1795978212.1618125,
+   "ok": true,
+   "id": "6b0c73dd3e3c740122d8ab12"
   }
  ],
  "hype": {},
