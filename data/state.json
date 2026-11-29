@@ -7040,7 +7040,7 @@
   "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5": {
    "id": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
    "seit": 1795965686.896335,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "haha",
@@ -7048,12 +7048,14 @@
    "views": 6,
    "score": 2.0,
    "erstellt": "2026-11-27T18:29:36Z",
-   "aktualisiert": 1795965791.5990534,
+   "aktualisiert": 1795979420.5148423,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "ein Begrüßungs -Aplaus. Der Weltrekordler, der Olympia -Sieger. Darf es ein bisschen mehr sein. bin der Übseste. Ich bin der Stärkste. Ich werde auch hier gewinnen. Die Frage ist nur, wie viel Zeit werde ich dafür ist Problem. Spiel der Kamera macht das gerne. Und Sie lieben ihn dafür. Allonset!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -7948,6 +7950,13 @@
    "ts": 1795978212.1618125,
    "ok": true,
    "id": "6b0c73dd3e3c740122d8ab12"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
+   "ts": 1795979420.514827,
+   "ok": true,
+   "id": "6b0c789a3e3c740122db0050"
   }
  ],
  "hype": {},
