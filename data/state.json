@@ -6843,7 +6843,7 @@
   "CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K": {
    "id": "CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K",
    "seit": 1795952925.9351583,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "socken",
@@ -6851,12 +6851,14 @@
    "views": 49,
    "score": 7.0,
    "erstellt": "2026-11-28T06:43:22Z",
-   "aktualisiert": 1795952965.0899436,
+   "aktualisiert": 1795958203.6209352,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Da nicht geprägt die Socke weg, lass die der Hand Wenn jemand die Socke kaufen will da unten, die Socke wurde getragen. 12 Stunden bei Erste Fitness -Stream. Die stinkt als Schwanz. 5000 Euro, melde dich,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -7702,6 +7704,13 @@
    "ts": 1795955738.6983368,
    "ok": true,
    "id": "6b0c1c106bb6589bea76131d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K",
+   "ts": 1795958203.6209197,
+   "ok": true,
+   "id": "6b0c25b16bb6589bea7ac025"
   }
  ],
  "hype": {},
