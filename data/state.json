@@ -6920,7 +6920,7 @@
   "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK": {
    "id": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
    "seit": 1795954343.7335417,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ist das echt?",
@@ -6928,12 +6928,14 @@
    "views": 170,
    "score": 7.555555555555555,
    "erstellt": "2026-11-27T13:48:30Z",
-   "aktualisiert": 1795954418.2136083,
+   "aktualisiert": 1795975752.9501598,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK.mp4",
    "dauer": 53.4534,
    "layout": "blur",
    "transkript": "Das ist nicht echt gerade. Das schmeckt so wie Parfüm. öppne Öppne es! Öppne es! Öppne es! Bruder. Das schmeckt so wie Parfüm. das stinkig? Nein. Willst du das hier? es Fenster riechen. hast Ding? Ja. schmeckt gut. Bist du sicher, Nein.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ist das echt? 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ist das echt? | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -7079,6 +7081,50 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
    "fehlversuche": 1
+  },
+  "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq": {
+   "id": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
+   "seit": 1795975588.3918366,
+   "status": "warteschlange",
+   "streamer": "papaplatte",
+   "quelle": "community",
+   "titel": "kevin reagiert auf tiktok",
+   "url": "https://www.twitch.tv/papaplatte/clip/AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
+   "views": 11,
+   "score": 0.0595,
+   "erstellt": "2026-11-29T16:40:54Z",
+   "aktualisiert": 1795975643.1427896,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq.mp4",
+   "dauer": 31.424,
+   "layout": "blur",
+   "transkript": "wird aber immer sehr, sehr geil. Da freu ich mich sehr drauf. Würdest du sagen, bei ihm läuft es gut? Was ist das? hast du mit mir gemacht? ja, Holy shit. Holy shit, bro. Oder, least der Disney -Long ging gut ab. Bruder, der muss doch, als ob der noch nicht einmal gegangen ist, er immer noch Geld übrig oder was?",
+   "gepostet_auf": [],
+   "caption": "Kevin reagiert auf tiktok 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Kevin reagiert auf tiktok | Papaplatte #shorts",
+   "broadcaster_name": "Papaplatte",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq.mp4"
+  },
+  "BusyScaryPigWow-7EOeM0O3yT_js4UR": {
+   "id": "BusyScaryPigWow-7EOeM0O3yT_js4UR",
+   "seit": 1795975643.152893,
+   "status": "warteschlange",
+   "streamer": "papaplatte",
+   "quelle": "community",
+   "titel": "1",
+   "url": "https://www.twitch.tv/papaplatte/clip/BusyScaryPigWow-7EOeM0O3yT_js4UR",
+   "views": 10,
+   "score": 0.048,
+   "erstellt": "2026-11-29T16:30:06Z",
+   "aktualisiert": 1795975749.1678727,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BusyScaryPigWow-7EOeM0O3yT_js4UR.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "sag ich mal Freunde, die letzten Tage da hab ich eventuell die Oberschere heben müssen, wie man so gut auf Deutsch sagt. Ich hab einfach wirklich die dünste Jacke Deutschlands eingepackt. Also talk wenn ich das dritte Mal in einem von einem Monat krank werde nächste Woche, Bro is on me. Okay, is on me Digger. What the fuck, Digger. Nicht mal der Axt mir helfen. Ja, ich war nicht in Kriegs Wursthausen tatsächlich. Bro, zum Glück nicht wirklich.",
+   "gepostet_auf": [],
+   "caption": "Papaplatte kann nicht mehr 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Papaplatte kann nicht mehr | Papaplatte #shorts",
+   "broadcaster_name": "Papaplatte",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BusyScaryPigWow-7EOeM0O3yT_js4UR.mp4"
   }
  },
  "posts": [
@@ -7886,6 +7932,13 @@
    "ts": 1795974383.977194,
    "ok": true,
    "id": "6b0c64ed7409e3e8629a8f18"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
+   "ts": 1795975752.950145,
+   "ok": true,
+   "id": "6b0c6a467409e3e8629d6d84"
   }
  ],
  "hype": {},
