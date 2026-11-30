@@ -7161,7 +7161,7 @@
   "ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH": {
    "id": "ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH",
    "seit": 1795984292.7811477,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Clash Royale mit Bigspin🔥 |  !iconleague !doku !eligella !gaming !uncut !clips | werbung",
@@ -7169,7 +7169,7 @@
    "views": 11,
    "score": 0.144,
    "erstellt": "2026-11-29T18:09:44Z",
-   "aktualisiert": 1795984327.979888,
+   "aktualisiert": 1796027533.9201534,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -7178,7 +7178,8 @@
    "caption": "Clash Royale mit Bigspin🔥 | !iconleague !doku !eligella !gaming !uncut !clips | werbung 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Clash Royale mit Bigspin🔥 | !iconleague !doku !eligella !gaming !uncut !clips… | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH.mp4",
+   "fehler": "zu alt"
   },
   "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd": {
    "id": "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd",
