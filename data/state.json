@@ -7808,7 +7808,7 @@
   "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5": {
    "id": "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
    "seit": 1796040206.2880607,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "gyte",
@@ -7816,12 +7816,14 @@
    "views": 24,
    "score": 4.0,
    "erstellt": "2026-11-29T16:29:53Z",
-   "aktualisiert": 1796040267.4289122,
+   "aktualisiert": 1796050095.673404,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5.mp4",
    "dauer": 35.008,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -8815,6 +8817,13 @@
    "ts": 1796047674.4162805,
    "ok": true,
    "id": "6b0d8330f36df5fff1d23cdf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
+   "ts": 1796050095.67339,
+   "ok": true,
+   "id": "6b0d8ca55a1b3028cd750e49"
   }
  ],
  "hype": {},
