@@ -7362,7 +7362,7 @@
   "CrazyDarlingGrassArgieB8-wBZONp9stip4TWbD": {
    "id": "CrazyDarlingGrassArgieB8-wBZONp9stip4TWbD",
    "seit": 1795994338.3695896,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "geschockt",
@@ -7370,12 +7370,14 @@
    "views": 114,
    "score": 6.909090909090909,
    "erstellt": "2026-11-29T18:01:17Z",
-   "aktualisiert": 1795994370.7941785,
+   "aktualisiert": 1796018811.6198285,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CrazyDarlingGrassArgieB8-wBZONp9stip4TWbD.mp4",
    "dauer": 28.144783,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -8368,6 +8370,13 @@
    "ts": 1795994472.7569637,
    "ok": true,
    "id": "6b0cb35eccd88670283cb45e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrazyDarlingGrassArgieB8-wBZONp9stip4TWbD",
+   "ts": 1796018811.6198134,
+   "ok": true,
+   "id": "6b0d1271fdca5b48943b1f37"
   }
  ],
  "hype": {},
