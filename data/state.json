@@ -7417,7 +7417,7 @@
   "IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx": {
    "id": "IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx",
    "seit": 1795994438.115441,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "iffff",
@@ -7425,7 +7425,7 @@
    "views": 25,
    "score": 5.555555555555555,
    "erstellt": "2026-11-29T21:20:06Z",
-   "aktualisiert": 1795994460.6922114,
+   "aktualisiert": 1796038913.438774,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx.mp4",
    "dauer": 19.562,
    "layout": "blur",
@@ -7434,12 +7434,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx.mp4",
+   "fehler": "zu alt"
   },
   "ArtsyEnchantingJellyfishRickroll-z_nGjR1r9LLlnpbV": {
    "id": "ArtsyEnchantingJellyfishRickroll-z_nGjR1r9LLlnpbV",
    "seit": 1795995677.963111,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -7447,7 +7448,7 @@
    "views": 18,
    "score": 6.0,
    "erstellt": "2026-11-28T18:02:09Z",
-   "aktualisiert": 1795995728.9105072,
+   "aktualisiert": 1796038913.4387698,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ArtsyEnchantingJellyfishRickroll-z_nGjR1r9LLlnpbV.mp4",
    "dauer": 42.325,
    "layout": "blur",
@@ -7456,7 +7457,8 @@
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ArtsyEnchantingJellyfishRickroll-z_nGjR1r9LLlnpbV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ArtsyEnchantingJellyfishRickroll-z_nGjR1r9LLlnpbV.mp4",
+   "fehler": "zu alt"
   },
   "ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK": {
    "id": "ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK",
@@ -7749,6 +7751,28 @@
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL.mp4"
+  },
+  "ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF": {
+   "id": "ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF",
+   "seit": 1796038822.2920232,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "rimova",
+   "url": "https://www.twitch.tv/marli/clip/ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF",
+   "views": 15,
+   "score": 5.0,
+   "erstellt": "2026-11-28T17:56:11Z",
+   "aktualisiert": 1796038913.4234111,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "übermorgen einfach bei morgen bin ich nicht habe wirklich kein Bock auf euch zwei tage hintereinander aber ja ihr könnt auf jeden fall bestellen und mit ein bisschen glück kriegt ihr eine von diesen vier koffern koffern jedes jedes jedes item was ihr euch holt ist ein einlos verschissen ich bring euch die fik auch persönlich vorbei sei denn ihr kommt",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF.mp4"
   }
  },
  "posts": [
