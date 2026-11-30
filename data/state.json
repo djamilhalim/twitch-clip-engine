@@ -7231,7 +7231,7 @@
   "TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK": {
    "id": "TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK",
    "seit": 1795990451.3367002,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "HAHAHA",
@@ -7239,7 +7239,7 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-11-29T19:20:29Z",
-   "aktualisiert": 1795990531.4496312,
+   "aktualisiert": 1796033817.3721526,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -7248,12 +7248,13 @@
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK.mp4",
+   "fehler": "zu alt"
   },
   "CogentSilkyJamOSsloth-4KuiK7D3lIqXyB-u": {
    "id": "CogentSilkyJamOSsloth-4KuiK7D3lIqXyB-u",
    "seit": 1795990531.4559078,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hahahaha",
@@ -7261,7 +7262,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-11-29T19:32:04Z",
-   "aktualisiert": 1795990595.2739575,
+   "aktualisiert": 1796033817.3721564,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CogentSilkyJamOSsloth-4KuiK7D3lIqXyB-u.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -7270,12 +7271,13 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CogentSilkyJamOSsloth-4KuiK7D3lIqXyB-u.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CogentSilkyJamOSsloth-4KuiK7D3lIqXyB-u.mp4",
+   "fehler": "zu alt"
   },
   "PolishedAttractiveHamsterWTRuck-G3RC32VhAEVLQbxX": {
    "id": "PolishedAttractiveHamsterWTRuck-G3RC32VhAEVLQbxX",
    "seit": 1795990595.280081,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Sub 26",
@@ -7283,7 +7285,7 @@
    "views": 10,
    "score": 0.108,
    "erstellt": "2026-11-29T19:24:35Z",
-   "aktualisiert": 1795990626.2849872,
+   "aktualisiert": 1796033817.3721585,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PolishedAttractiveHamsterWTRuck-G3RC32VhAEVLQbxX.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -7292,7 +7294,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #GrandTheftAutoVI #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PolishedAttractiveHamsterWTRuck-G3RC32VhAEVLQbxX.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PolishedAttractiveHamsterWTRuck-G3RC32VhAEVLQbxX.mp4",
+   "fehler": "zu alt"
   },
   "JollySolidStorkSquadGoals-KbxOSnB6w0eBEV6z": {
    "id": "JollySolidStorkSquadGoals-KbxOSnB6w0eBEV6z",
