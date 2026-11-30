@@ -7566,7 +7566,7 @@
   "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs": {
    "id": "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs",
    "seit": 1796020142.3974352,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "hat",
@@ -7574,12 +7574,14 @@
    "views": 20,
    "score": 5.0,
    "erstellt": "2026-11-29T20:55:50Z",
-   "aktualisiert": 1796020222.0870686,
+   "aktualisiert": 1796029952.8893714,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ich verkaufe ihn den -Bröder, den ich gekauft habe, für 110 und unter Zeitdruck. Was ist das denn, Omid Schenkt? Warte mal kurz. Ich muss sofort Omid Koft ich sag dir, man kriegt Geld geschenkt da, Leute. Digger, hey?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat mertabimula nicht gerechnet 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat mertabimula nicht gerechnet | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -8476,6 +8478,13 @@
    "ts": 1796023922.3321717,
    "ok": true,
    "id": "6b0d2668f3fb620256ab8abc"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs",
+   "ts": 1796029952.8893569,
+   "ok": true,
+   "id": "6b0d3df65f81e331a9947a13"
   }
  ],
  "hype": {},
