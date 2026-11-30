@@ -7519,7 +7519,7 @@
   "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1": {
    "id": "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
    "seit": 1796020016.255528,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "gg",
@@ -7527,12 +7527,14 @@
    "views": 164,
    "score": 11.310344827586206,
    "erstellt": "2026-11-29T05:43:56Z",
-   "aktualisiert": 1796020101.3844004,
+   "aktualisiert": 1796023922.3321872,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ich muss wirklich sagen, das ist eine richtig Kack -Story. Ich sage nicht mal mit, ich sage nicht mal in Ordnung. Ich hab noch nie GTA Story gespielt, ne? Noch nie mein Leben. Ich hab noch nie GTA 4 Story gespielt. Ich hab noch nie GTA Also, ich hab gar keine Story gespielt. Das geht deine Map -Künsten. ich hab mich darauf eingelassen. Ich da diesmal rein, Bruder, ich putz Ich muss eine Stunde mit Menschen im Café reden. raus da, sage, mit deinen Freunden. Ich sterbe. Ich muss Sachen machen. Ich muss Treppe heil machen. Ich muss was ist das? Das hat mir auch ... das wollen die Menschen. ja, du kannst dir Sims ... Dann kauft euch Sims. Ihr könnt Sims spielen. Ich hab Sims gespielt. Nein, wirklich, wer wirklich sagt, die Story, das wirklich nur die Story, abgesehen vom Gameplay, ist geil krank. Oh mein Gott, heftig. ist einfach so selber.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -8466,6 +8468,13 @@
    "ts": 1796018811.6198134,
    "ok": true,
    "id": "6b0d1271fdca5b48943b1f37"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
+   "ts": 1796023922.3321717,
+   "ok": true,
+   "id": "6b0d2668f3fb620256ab8abc"
   }
  ],
  "hype": {},
