@@ -7958,7 +7958,7 @@
   "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck": {
    "id": "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck",
    "seit": 1796064767.5161567,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "z",
@@ -7966,12 +7966,14 @@
    "views": 34,
    "score": 7.555555555555555,
    "erstellt": "2026-11-29T14:39:24Z",
-   "aktualisiert": 1796064808.3793433,
+   "aktualisiert": 1796066016.1872566,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -8937,6 +8939,13 @@
    "ts": 1796063478.5434318,
    "ok": true,
    "id": "6b0dc0ec0ed57c27225d617f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck",
+   "ts": 1796066016.1872416,
+   "ok": true,
+   "id": "6b0dcadec6757e84a18fb88b"
   }
  ],
  "hype": {},
