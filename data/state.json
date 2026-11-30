@@ -7323,7 +7323,7 @@
   "SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH": {
    "id": "SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH",
    "seit": 1795993059.3642032,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Outift des jahres",
@@ -7331,7 +7331,7 @@
    "views": 5,
    "score": 1.1111111111111112,
    "erstellt": "2026-11-29T19:52:51Z",
-   "aktualisiert": 1795993093.370554,
+   "aktualisiert": 1796036360.6441753,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -7340,7 +7340,8 @@
    "caption": "Outift des jahres 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Outift des jahres | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH.mp4",
+   "fehler": "zu alt"
   },
   "FrailPluckyRadishHotPokket-sZOPhwn7a_S00w9F": {
    "id": "FrailPluckyRadishHotPokket-sZOPhwn7a_S00w9F",
