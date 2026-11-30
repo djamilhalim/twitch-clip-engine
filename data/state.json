@@ -7208,7 +7208,7 @@
   "PopularUninterestedTurnipBabyRage-7uSCGFjQbLuEey5m": {
    "id": "PopularUninterestedTurnipBabyRage-7uSCGFjQbLuEey5m",
    "seit": 1795989216.3253405,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali macht ansage",
@@ -7216,7 +7216,7 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-11-29T18:25:31Z",
-   "aktualisiert": 1795989247.1519501,
+   "aktualisiert": 1796032613.5826683,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PopularUninterestedTurnipBabyRage-7uSCGFjQbLuEey5m.mp4",
    "dauer": 24.283333,
    "layout": "blur",
@@ -7225,7 +7225,8 @@
    "caption": "Ali macht ansage 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali macht ansage | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PopularUninterestedTurnipBabyRage-7uSCGFjQbLuEey5m.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PopularUninterestedTurnipBabyRage-7uSCGFjQbLuEey5m.mp4",
+   "fehler": "zu alt"
   },
   "TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK": {
    "id": "TemperedRoughGoshawkGingerPower-R6RUetCDUPsB90aK",
