@@ -7826,7 +7826,7 @@
   "DepressedAbnegateJalapenoWholeWheat-ahvkSYsRGUm0V-Jt": {
    "id": "DepressedAbnegateJalapenoWholeWheat-ahvkSYsRGUm0V-Jt",
    "seit": 1796041491.4017608,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "arda hat timgios tasse",
@@ -7834,12 +7834,14 @@
    "views": 101,
    "score": 8.08,
    "erstellt": "2026-11-29T18:06:56Z",
-   "aktualisiert": 1796041536.5570667,
+   "aktualisiert": 1796044036.8395064,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_DepressedAbnegateJalapenoWholeWheat-ahvkSYsRGUm0V-Jt.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Stimmt du hast kein TikTok Bruder. Nein ich habe kein TikTok Bruder. Ich vergesst das immer. Wallah er hat kein TikTok. Ich habe das durch Abos Video gesehen. hast Abos Video gesehen und ist nix. Er hat so eine bekannte Tasse. Er hat so eine Tasse Bruder. Kennst du das? was ist das? Dein Kaffee? Von ihm oder was? Hat er selber Nein Bruder kennst du nicht Tim Tasse? Er hat mir diese gescheint.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Arda hat timgios tasse 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Arda hat timgios tasse | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -8788,6 +8790,13 @@
    "ts": 1796042817.0664265,
    "ok": true,
    "id": "6b0d7036dd175526b44565b4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DepressedAbnegateJalapenoWholeWheat-ahvkSYsRGUm0V-Jt",
+   "ts": 1796044036.839489,
+   "ok": true,
+   "id": "6b0d74fad64d6216bfda6cf0"
   }
  ],
  "hype": {},
