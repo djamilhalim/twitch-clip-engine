@@ -7672,7 +7672,7 @@
   "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T": {
    "id": "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T",
    "seit": 1796031284.6640763,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "okh",
@@ -7680,12 +7680,14 @@
    "views": 20,
    "score": 3.6363636363636362,
    "erstellt": "2026-11-29T21:32:01Z",
-   "aktualisiert": 1796031366.4533923,
+   "aktualisiert": 1796058588.276937,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Passt, passt, passt, passt. Ich glaub, die Beffen, passt. Jetzt weg, okay, das weg. Soll ich nochmal zeigen für YouTube? Soll ich nochmal ein Tor zeigen für YouTube? Nee, ist alles gut. Wir machen mal kurz für die Leute, die neu eingeschaltet haben. Leila, du bist das Thema gewesen, vom Tag 1. Du bist vom Islam zum Christentum konvertiert. Wir kennen uns schon sehr lange. Deswegen hab ich hier überhaupt mit dir ein Podcast gemacht. Was ja erstmal plausibles, ja? Was mich doch erstmal beruhigt, sie keine Muslime ist. Obwohl darf man das auch scheiße, was ich das gesagt habe. Nein, das ist scheiße. Wegen dem Bild, was sie verkörpert, meine ich jetzt. Scheiße, ich jetzt erste Satz, hab ich Mutter gefickt. Scheiße. Nee, das war auch Islam, ich glaube, ich gut, was ich das gesagt habe. was? Natürlich Bruder, hat der Stirn Tattoo? Wie lange hab ich mich nicht reingezogen, Bruder?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -8833,6 +8835,13 @@
    "ts": 1796053719.232487,
    "ok": true,
    "id": "6b0d9acce2c26961e19ac697"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T",
+   "ts": 1796058588.2769206,
+   "ok": true,
+   "id": "6b0dadd142dcfbc4029ff10a"
   }
  ],
  "hype": {},
