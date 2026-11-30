@@ -7463,7 +7463,7 @@
   "ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK": {
    "id": "ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK",
    "seit": 1795995728.9168146,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "petite streamerin reagiert auf eure LPUs",
@@ -7471,7 +7471,7 @@
    "views": 17,
    "score": 5.666666666666667,
    "erstellt": "2026-11-28T18:37:09Z",
-   "aktualisiert": 1795995764.5208216,
+   "aktualisiert": 1796040267.4380322,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -7480,12 +7480,13 @@
    "caption": "Petite streamerin reagiert auf eure LPUs 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Petite streamerin reagiert auf eure LPUs | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ShakingTentativeMelonThisIsSparta-fe1rW_73dFqv59yK.mp4",
+   "fehler": "zu alt"
   },
   "LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD": {
    "id": "LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD",
    "seit": 1795995764.527161,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "20k",
@@ -7493,7 +7494,7 @@
    "views": 92,
    "score": 5.411764705882353,
    "erstellt": "2026-11-29T21:21:16Z",
-   "aktualisiert": 1795995809.3227072,
+   "aktualisiert": 1796040267.4380352,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD.mp4",
    "dauer": 43.977267,
    "layout": "blur",
@@ -7502,12 +7503,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LivelyAgitatedPartridgeYouDontSay-2osuXSW2RxJRmJeD.mp4",
+   "fehler": "zu alt"
   },
   "HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ": {
    "id": "HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ",
    "seit": 1795995809.3291917,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "project bunker coach",
@@ -7515,7 +7517,7 @@
    "views": 22,
    "score": 4.888888888888889,
    "erstellt": "2026-11-29T21:04:25Z",
-   "aktualisiert": 1795995859.6887522,
+   "aktualisiert": 1796040267.4380372,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ.mp4",
    "dauer": 50.154,
    "layout": "blur",
@@ -7524,7 +7526,8 @@
    "caption": "Project bunker coach 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Project bunker coach | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ.mp4",
+   "fehler": "zu alt"
   },
   "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1": {
    "id": "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
@@ -7711,7 +7714,7 @@
   "ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze": {
    "id": "ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze",
    "seit": 1796035023.2366157,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "paul bisshen og",
@@ -7719,12 +7722,14 @@
    "views": 38,
    "score": 3.8,
    "erstellt": "2026-11-29T19:38:39Z",
-   "aktualisiert": 1796035077.4728122,
+   "aktualisiert": 1796040281.195474,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze.mp4",
    "dauer": 27.5,
    "layout": "blur",
    "transkript": "Paul, digga! Paul bisschen... Paul ein bisschen Ouji, digga! ich gekackt. chill, chill, chill, chill, digga! Ich seh erst, ja. Paul hat wieder mit rechts gemalt, digga. ist wieder auf der rechten Seite. Message. Alles klar. angekommen. Checks angekommen. habe gekackt. Hier in der Unternehmung. tatsächlich. Sitznachbarn ist es angekommen. Ja, wir verstehen es hier.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Paul bisshen og 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Paul bisshen og | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -7773,6 +7778,50 @@
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF.mp4"
+  },
+  "MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5": {
+   "id": "MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5",
+   "seit": 1796040117.7938838,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "gl",
+   "url": "https://www.twitch.tv/marli/clip/MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5",
+   "views": 15,
+   "score": 4.285714285714286,
+   "erstellt": "2026-11-28T18:12:12Z",
+   "aktualisiert": 1796040206.2792518,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "lügst du? wir sind voll die Echt liebe Batman Girls. Ich hab gerade Niche Reference gepullt, by the way. Und niemand hat es gecheckt. dem Logo. her back there, it's not real. Ich hab diesen Clip es lustig. Ach du Scheiße, wie schön das alles aussieht. für zeig mal deine Bildschirma Pässe Ich weiß nicht, Bruder, was Bruder. Ich weiß nicht, Bruder, was du hast, Bruder.",
+   "gepostet_auf": [],
+   "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "marli kann nicht mehr | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5.mp4"
+  },
+  "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5": {
+   "id": "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
+   "seit": 1796040206.2880607,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "gyte",
+   "url": "https://www.twitch.tv/coachlim/clip/PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
+   "views": 24,
+   "score": 4.0,
+   "erstellt": "2026-11-29T16:29:53Z",
+   "aktualisiert": 1796040267.4289122,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5.mp4",
+   "dauer": 35.008,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5.mp4"
   }
  },
  "posts": [
@@ -8657,6 +8706,13 @@
    "ts": 1796035156.5374436,
    "ok": true,
    "id": "6b0d524ab03893a75eaaae9f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze",
+   "ts": 1796040281.195459,
+   "ok": true,
+   "id": "6b0d664d60a182a6eb83cd32"
   }
  ],
  "hype": {},
