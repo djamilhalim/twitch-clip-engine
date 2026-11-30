@@ -7936,7 +7936,7 @@
   "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc": {
    "id": "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc",
    "seit": 1796064683.6684346,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Arda X Token",
@@ -7944,12 +7944,14 @@
    "views": 102,
    "score": 7.555555555555555,
    "erstellt": "2026-11-29T20:29:03Z",
-   "aktualisiert": 1796064767.5072787,
+   "aktualisiert": 1796067224.7797074,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "kriegst du richtig viele Sachen und umsonst. Und es gibt richtig viele Leute, die jagen jetzt in den Lobbies die Kisten. Und haben Leute so Edits mit dir gemacht. Die haben so gesagt, bist er diese Token findet. Wir hören nicht auf, wir hören nicht auf zu schlafen, bis wir diese Token haben. Deswegen hab ich gefragt. Chat, können Sie mir mal die Stelle kurz sagen im Block von ich will das einmal sehen. Ich zeig die gleich, zeig die gleich. Hast du die gesehen, die Stelle? ja. wenn wir jetzt hier noch was umstehen, kippen wir Nein, gebt mir mal mein Handy ganz kurz.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Arda X Token 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Arda X Token | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -8946,6 +8948,13 @@
    "ts": 1796066016.1872416,
    "ok": true,
    "id": "6b0dcadec6757e84a18fb88b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc",
+   "ts": 1796067224.7796915,
+   "ok": true,
+   "id": "6b0dcf9694bdb4cca7a26086"
   }
  ],
  "hype": {},
