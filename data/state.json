@@ -7698,7 +7698,7 @@
   "TemperedAthleticKleeBatChest-PpU3Zs18lGPf2sTH": {
    "id": "TemperedAthleticKleeBatChest-PpU3Zs18lGPf2sTH",
    "seit": 1796031366.4620059,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "shirin david",
@@ -7706,7 +7706,7 @@
    "views": 19,
    "score": 3.4545454545454546,
    "erstellt": "2026-11-29T19:32:32Z",
-   "aktualisiert": 1796031409.2386067,
+   "aktualisiert": 1796074746.196376,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TemperedAthleticKleeBatChest-PpU3Zs18lGPf2sTH.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -7715,7 +7715,8 @@
    "caption": "Shirin david 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Shirin david | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TemperedAthleticKleeBatChest-PpU3Zs18lGPf2sTH.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TemperedAthleticKleeBatChest-PpU3Zs18lGPf2sTH.mp4",
+   "fehler": "zu alt"
   },
   "ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze": {
    "id": "ImpossibleCutePrariedogSuperVinlin-xSsjJnrLHpwrMWze",
@@ -8052,7 +8053,7 @@
   "SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI": {
    "id": "SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI",
    "seit": 1796073407.136163,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Arnautovic",
@@ -8060,16 +8061,40 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-11-30T14:49:16Z",
-   "aktualisiert": 1796073484.0891201,
+   "aktualisiert": 1796074749.9302435,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI.mp4",
    "dauer": 59.001995,
    "layout": "blur",
    "transkript": "Ja, ich bin ein Berater. Komm, ich mach dir das fix. Ich mach dir das fix. Hey, Marco, spiel nicht mit dem Herzen von diesem Mann. Wenn du willst, du schießt die Bundesliga. Das sich leider nicht so eng an. Nicht so ernst an, Ich hab dran geglaubt. Freund ist sauer, dass er nicht eingeladen wurde zu Mario Kart. geklärt. Schade. spielen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka kann nicht mehr 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka kann nicht mehr | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI.mp4"
+  },
+  "FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo": {
+   "id": "FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo",
+   "seit": 1796074688.5150867,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "community",
+   "titel": "Eli ruft Melina mit Megaphone",
+   "url": "https://www.twitch.tv/eliasn97/clip/FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo",
+   "views": 10,
+   "score": 0.116,
+   "erstellt": "2026-11-30T19:07:56Z",
+   "aktualisiert": 1796074746.187085,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo.mp4",
+   "dauer": 45.013,
+   "layout": "blur",
+   "transkript": "Benina! Benina!",
+   "gepostet_auf": [],
+   "caption": "Eli ruft Melina mit Megaphone 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #MarioKart8Deluxe #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Eli ruft Melina mit Megaphone | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo.mp4"
   }
  },
  "posts": [
@@ -9052,6 +9077,13 @@
    "ts": 1796069792.5241487,
    "ok": true,
    "id": "6b0dd99609dd927e08b853ee"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI",
+   "ts": 1796074749.9302292,
+   "ok": true,
+   "id": "6b0decfba1eb8812cc6a90e0"
   }
  ],
  "hype": {},
