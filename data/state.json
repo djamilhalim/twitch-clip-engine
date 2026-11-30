@@ -7884,7 +7884,7 @@
   "CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd": {
    "id": "CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd",
    "seit": 1796041579.2422905,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "was sagt der da",
@@ -7892,12 +7892,14 @@
    "views": 9,
    "score": 2.5714285714285716,
    "erstellt": "2026-11-29T20:31:57Z",
-   "aktualisiert": 1796041598.6821175,
+   "aktualisiert": 1796061008.7363157,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd.mp4",
    "dauer": 10.901,
    "layout": "blur",
    "transkript": "er so kleinere, süße, niedliche, deswegen ist mein Typ aus dem ich nicht mag mag so kleine süße niedliche und du bist so ein, du bist so ein Monster ich geh über das Pissenchat",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was sagt der da 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was sagt der da | marli #shorts",
    "broadcaster_name": "marli",
@@ -8842,6 +8844,13 @@
    "ts": 1796058588.2769206,
    "ok": true,
    "id": "6b0dadd142dcfbc4029ff10a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd",
+   "ts": 1796061008.736301,
+   "ok": true,
+   "id": "6b0db746f55214e3a444124c"
   }
  ],
  "hype": {},
