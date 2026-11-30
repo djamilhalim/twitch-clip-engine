@@ -7784,7 +7784,7 @@
   "MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5": {
    "id": "MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5",
    "seit": 1796040117.7938838,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "gl",
@@ -7792,12 +7792,14 @@
    "views": 15,
    "score": 4.285714285714286,
    "erstellt": "2026-11-28T18:12:12Z",
-   "aktualisiert": 1796040206.2792518,
+   "aktualisiert": 1796047674.416294,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "lügst du? wir sind voll die Echt liebe Batman Girls. Ich hab gerade Niche Reference gepullt, by the way. Und niemand hat es gecheckt. dem Logo. her back there, it's not real. Ich hab diesen Clip es lustig. Ach du Scheiße, wie schön das alles aussieht. für zeig mal deine Bildschirma Pässe Ich weiß nicht, Bruder, was Bruder. Ich weiß nicht, Bruder, was du hast, Bruder.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -8806,6 +8808,13 @@
    "ts": 1796046457.3649282,
    "ok": true,
    "id": "6b0d7e6f39379667937ba9b7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistYummyMonitorKippa-AXmuIvUZxsS3HBR5",
+   "ts": 1796047674.4162805,
+   "ok": true,
+   "id": "6b0d8330f36df5fff1d23cdf"
   }
  ],
  "hype": {},
