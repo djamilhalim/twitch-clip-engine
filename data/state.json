@@ -7760,7 +7760,7 @@
   "ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF": {
    "id": "ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF",
    "seit": 1796038822.2920232,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "rimova",
@@ -7768,12 +7768,14 @@
    "views": 15,
    "score": 5.0,
    "erstellt": "2026-11-28T17:56:11Z",
-   "aktualisiert": 1796038913.4234111,
+   "aktualisiert": 1796046457.3649447,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "übermorgen einfach bei morgen bin ich nicht habe wirklich kein Bock auf euch zwei tage hintereinander aber ja ihr könnt auf jeden fall bestellen und mit ein bisschen glück kriegt ihr eine von diesen vier koffern koffern jedes jedes jedes item was ihr euch holt ist ein einlos verschissen ich bring euch die fik auch persönlich vorbei sei denn ihr kommt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -8797,6 +8799,13 @@
    "ts": 1796044036.839489,
    "ok": true,
    "id": "6b0d74fad64d6216bfda6cf0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ImpartialEasyCaribouOhMyDog-SrZIOFtjDjUP7JBF",
+   "ts": 1796046457.3649282,
+   "ok": true,
+   "id": "6b0d7e6f39379667937ba9b7"
   }
  ],
  "hype": {},
