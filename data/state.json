@@ -7848,7 +7848,7 @@
   "ImpartialSpicyRadishDoubleRainbow-io9wkOM8tUu9XI1-": {
    "id": "ImpartialSpicyRadishDoubleRainbow-io9wkOM8tUu9XI1-",
    "seit": 1796041536.566146,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "srh",
@@ -7856,12 +7856,14 @@
    "views": 34,
    "score": 5.666666666666667,
    "erstellt": "2026-11-29T00:04:03Z",
-   "aktualisiert": 1796041579.2332082,
+   "aktualisiert": 1796042817.0664415,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ImpartialSpicyRadishDoubleRainbow-io9wkOM8tUu9XI1-.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -8779,6 +8781,13 @@
    "ts": 1796040281.195459,
    "ok": true,
    "id": "6b0d664d60a182a6eb83cd32"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ImpartialSpicyRadishDoubleRainbow-io9wkOM8tUu9XI1-",
+   "ts": 1796042817.0664265,
+   "ok": true,
+   "id": "6b0d7036dd175526b44565b4"
   }
  ],
  "hype": {},
