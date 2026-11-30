@@ -7394,7 +7394,7 @@
   "CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O": {
    "id": "CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O",
    "seit": 1795994370.8005085,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "v",
@@ -7402,7 +7402,7 @@
    "views": 19,
    "score": 6.333333333333333,
    "erstellt": "2026-11-28T18:30:13Z",
-   "aktualisiert": 1795994438.1091542,
+   "aktualisiert": 1796037618.0160468,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O.mp4",
    "dauer": 57.898,
    "layout": "blur",
@@ -7411,7 +7411,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O.mp4",
+   "fehler": "zu alt"
   },
   "IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx": {
    "id": "IntelligentDignifiedNoodleYouWHY-lyo2DdQs6Xg7ywbx",
