@@ -7648,7 +7648,7 @@
   "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp": {
    "id": "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
    "seit": 1796031241.232586,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "masha träumt von basti?",
@@ -7656,12 +7656,14 @@
    "views": 38,
    "score": 3.8,
    "erstellt": "2026-11-29T17:19:09Z",
-   "aktualisiert": 1796031284.655454,
+   "aktualisiert": 1796053719.2325008,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Masha träumt von basti? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Masha träumt von basti? | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -8824,6 +8826,13 @@
    "ts": 1796050095.67339,
    "ok": true,
    "id": "6b0d8ca55a1b3028cd750e49"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
+   "ts": 1796053719.232487,
+   "ok": true,
+   "id": "6b0d9acce2c26961e19ac697"
   }
  ],
  "hype": {},
