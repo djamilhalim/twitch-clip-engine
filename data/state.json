@@ -8002,6 +8002,52 @@
    "yt_titel": "Onkel Abi Hat geredet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SlipperyNiceSoybeanPicoMause-bimMhCn-chNSNnrA.mp4"
+  },
+  "SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H": {
+   "id": "SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H",
+   "seit": 1796069698.1017485,
+   "status": "gepostet",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "jj",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H",
+   "views": 5,
+   "score": 2.0,
+   "erstellt": "2026-11-30T19:38:41Z",
+   "aktualisiert": 1796069792.5241632,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "kann ja sein, dass wir den hier in den Chat posten, Mann! Ja, aber ich hab' doch eben auch geschickt! Ich bin vergessen dich nicht, Bruder, wir lieben dich! Wir müssen besser kommunizieren! Bruder, du hast nicht zu! Das ist kein Kommunikationsproblem, es ist ein Zuhörproblem! Ich weiß ja nicht! würde ich jetzt nicht sagen, ich finde, da schon recht, da hat er schon Punkt! Du lässt dir das schon ein bisschen außen das ist mir aufgefallen! Ja...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H.mp4"
+  },
+  "PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp": {
+   "id": "PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp",
+   "seit": 1796069742.1767738,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "f",
+   "url": "https://www.twitch.tv/alibumayetv/clip/PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp",
+   "views": 5,
+   "score": 1.1111111111111112,
+   "erstellt": "2026-11-29T20:35:42Z",
+   "aktualisiert": 1796069780.4322162,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp.mp4",
+   "dauer": 28.133333,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "AliBumayeTV kann nicht mehr 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "AliBumayeTV kann nicht mehr | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp.mp4"
   }
  },
  "posts": [
@@ -8977,6 +9023,13 @@
    "ts": 1796067224.7796915,
    "ok": true,
    "id": "6b0dcf9694bdb4cca7a26086"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpeedySpineyWormTebowing-zc3AweZOsSyVDV5H",
+   "ts": 1796069792.5241487,
+   "ok": true,
+   "id": "6b0dd99609dd927e08b853ee"
   }
  ],
  "hype": {},
