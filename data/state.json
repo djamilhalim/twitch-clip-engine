@@ -7904,6 +7904,30 @@
    "yt_titel": "Was sagt der da | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd.mp4"
+  },
+  "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH": {
+   "id": "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
+   "seit": 1796062213.1836925,
+   "status": "gepostet",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "Ali",
+   "url": "https://www.twitch.tv/alibumayetv/clip/ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
+   "views": 5,
+   "score": 0.4166666666666667,
+   "erstellt": "2026-11-29T18:25:29Z",
+   "aktualisiert": 1796062260.9899948,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "Es tut mir leid. Aber so schlecht muss man jetzt aber auch nicht... Ich rede ja nicht schlecht über Dortmund. Ich sage ja nur, dass sie einfach nicht konkurrenzfähig sind. Gegensatz... Loflecht, ich heiße Ali, nicht mal Ali. Du gehst mir auf den Herzen mit diesen Ali. Ach, Bundesliga tot, man ja. Aber so schnell... Ja. Aber Hertha. Hertha ist gut. Hertha heute oder gestern, viel Null wiedergewonnen. Ich sage euch ehrlich...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH.mp4"
   }
  },
  "posts": [
@@ -8851,6 +8875,13 @@
    "ts": 1796061008.736301,
    "ok": true,
    "id": "6b0db746f55214e3a444124c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
+   "ts": 1796062260.9899802,
+   "ok": true,
+   "id": "6b0dbc321905b1dabbc9f874"
   }
  ],
  "hype": {},
