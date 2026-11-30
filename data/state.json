@@ -7556,7 +7556,7 @@
   "PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4": {
    "id": "PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4",
    "seit": 1796020101.3929772,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "hh",
@@ -7564,7 +7564,7 @@
    "views": 74,
    "score": 5.103448275862069,
    "erstellt": "2026-11-29T18:00:25Z",
-   "aktualisiert": 1796020142.388863,
+   "aktualisiert": 1796063466.405826,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4.mp4",
    "dauer": 29.013,
    "layout": "blur",
@@ -7573,7 +7573,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4.mp4",
+   "fehler": "zu alt"
   },
   "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs": {
    "id": "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs",
@@ -7602,7 +7603,7 @@
   "AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN": {
    "id": "AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN",
    "seit": 1796020222.0957263,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "pa",
@@ -7610,7 +7611,7 @@
    "views": 24,
    "score": 4.363636363636363,
    "erstellt": "2026-11-29T14:55:41Z",
-   "aktualisiert": 1796020301.220717,
+   "aktualisiert": 1796063466.405832,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN.mp4",
    "dauer": 58.241517,
    "layout": "blur",
@@ -7619,7 +7620,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN.mp4",
+   "fehler": "zu alt"
   },
   "BrightSillyCamelNinjaGrumpy-AZNFAVbYUQNhTJS7": {
    "id": "BrightSillyCamelNinjaGrumpy-AZNFAVbYUQNhTJS7",
@@ -7742,7 +7744,7 @@
   "SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL": {
    "id": "SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL",
    "seit": 1796035077.481435,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "ikh",
@@ -7750,12 +7752,14 @@
    "views": 17,
    "score": 2.8333333333333335,
    "erstellt": "2026-11-29T21:48:11Z",
-   "aktualisiert": 1796035144.3913875,
+   "aktualisiert": 1796063478.5434453,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL.mp4",
    "dauer": 51.349,
    "layout": "blur",
    "transkript": "Frage an Sie ist jetzt gerade, Sie sitzt jetzt hier als Muslima, aber jetzt sagt sie, Sie glaubt nicht an das eine, dann... Und Sie erwähnt Zeit, dass Sie ja nicht an das glaubt. Warum ist sie so cool, Bruder? Sie ist so uns. Oh mein Gott. Eicher mit Brille am Was ist jetzt? Ich verstehe es nicht, was sie ist.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -8882,6 +8886,13 @@
    "ts": 1796062260.9899802,
    "ok": true,
    "id": "6b0dbc321905b1dabbc9f874"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL",
+   "ts": 1796063478.5434318,
+   "ok": true,
+   "id": "6b0dc0ec0ed57c27225d617f"
   }
  ],
  "hype": {},
