@@ -8875,6 +8875,52 @@
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EntertainingAstuteWebKevinTurtle-xmoldl1kXAttQXRO.mp4"
+  },
+  "KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4": {
+   "id": "KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4",
+   "seit": 1796133515.8142958,
+   "status": "gepostet",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "REACTIONS ! 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
+   "url": "https://www.twitch.tv/mertabimula/clip/KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4",
+   "views": 14,
+   "score": 2.0,
+   "erstellt": "2026-11-29T20:22:34Z",
+   "aktualisiert": 1796133687.337332,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": ".000 hast du schon mal. Ich gönn' ihm unnummer Gott. Ich kotze, aber ich gönn' ihm das. Wallachstag, erdehnt sich 1 .000 Euro, ihr Bastarde. Ich muss... Ich muss zwei Kisten... Ich muss zwei Tonnen... zwei LKWs Wein dafür verkaufen. Was war das denn gerade? Aber warte mal, kann der nicht sterbendiger? .K .Raf. knuppt sogar runter. Ich glaub, das ist Gewinner, der",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "REACTIONS ! 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "REACTIONS ! 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4.mp4"
+  },
+  "TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL": {
+   "id": "TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL",
+   "seit": 1796133604.4861612,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "2",
+   "url": "https://www.twitch.tv/alibumayetv/clip/TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL",
+   "views": 6,
+   "score": 1.3333333333333333,
+   "erstellt": "2026-11-30T20:27:53Z",
+   "aktualisiert": 1796133674.7415123,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL.mp4",
+   "dauer": 52.666667,
+   "layout": "blur",
+   "transkript": "Oder sollte ich eher sagen Mali Gio? Also fünf Punkte als mit Spieler. Malon, gerade hier? Mali schaut ja Marco gerade zu. ich habe Sport mit bekommen, bitte hören. Ja, gerne hören. Schöne Grüße, Marco. Nein, buddha.",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL.mp4"
   }
  },
  "posts": [
@@ -9927,6 +9973,13 @@
    "ts": 1796132312.2413735,
    "ok": true,
    "id": "6b0ecdcd365055b85e9b5541"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4",
+   "ts": 1796133687.3373191,
+   "ok": true,
+   "id": "6b0ed32c0cb50d1fb7058a36"
   }
  ],
  "hype": {},
