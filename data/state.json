@@ -8167,7 +8167,7 @@
   "FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1": {
    "id": "FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1",
    "seit": 1796079795.8969953,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "willy",
@@ -8175,12 +8175,14 @@
    "views": 469,
    "score": 46.9,
    "erstellt": "2026-11-30T17:32:24Z",
-   "aktualisiert": 1796079841.1338232,
+   "aktualisiert": 1796105689.2602062,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1.mp4",
    "dauer": 27.392,
    "layout": "blur",
    "transkript": "von meiner Seite, danke, dass ich hier sein durfte. Und ich hoffe, dass ich... Die Kamera hat schon ab aufgegeben. Ein Beispiel, dass man der Schule aufpassen soll. Ja, macht Schule. Danke. Schöne. das bin ich echt. Das bin ich echt. bin echt. Äh. na. Danke, Sidney, dass du dabei warst. Das war wirklich wieder mal mega geil. Na, na.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -9401,6 +9403,13 @@
    "ts": 1796079975.4397037,
    "ok": true,
    "id": "6b0e016672c127ea56fa7577"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FrigidQuaintChickenPJSalt-bZ8FZKPvVQpybdT1",
+   "ts": 1796105689.2601912,
+   "ok": true,
+   "id": "6b0e65cfea667602cb925f64"
   }
  ],
  "hype": {},
