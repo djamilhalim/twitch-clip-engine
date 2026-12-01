@@ -8079,7 +8079,7 @@
   "FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo": {
    "id": "FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo",
    "seit": 1796074688.5150867,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Eli ruft Melina mit Megaphone",
@@ -8087,7 +8087,7 @@
    "views": 10,
    "score": 0.116,
    "erstellt": "2026-11-30T19:07:56Z",
-   "aktualisiert": 1796074746.187085,
+   "aktualisiert": 1796118127.9539032,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo.mp4",
    "dauer": 45.013,
    "layout": "blur",
@@ -8096,7 +8096,8 @@
    "caption": "Eli ruft Melina mit Megaphone 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #MarioKart8Deluxe #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli ruft Melina mit Megaphone | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FinePeacefulTofuDatBoi-pNgx8vfifhMwtxAo.mp4",
+   "fehler": "zu alt"
   },
   "EnergeticPopularDonutDendiFace-UlrKeWaGi8RWnFUi": {
    "id": "EnergeticPopularDonutDendiFace-UlrKeWaGi8RWnFUi",
