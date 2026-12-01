@@ -8705,7 +8705,7 @@
   "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm": {
    "id": "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm",
    "seit": 1796125798.6329947,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "pov",
@@ -8713,12 +8713,14 @@
    "views": 39,
    "score": 7.8,
    "erstellt": "2026-11-30T18:19:06Z",
-   "aktualisiert": 1796125860.9379067,
+   "aktualisiert": 1796144827.0965378,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm.mp4",
    "dauer": 40.96,
    "layout": "blur",
    "transkript": "es ist auch so dieses war auch selbst so Kleinigkeiten, Bruder Yussef hat eine Sauna gebaut das war so geil, guck sind so Kleinigkeiten, der kann wenn jeder so was überlegt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -9998,6 +10000,13 @@
    "ts": 1796139999.6375413,
    "ok": true,
    "id": "6b0eebd50d7293102dbbd6eb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm",
+   "ts": 1796144827.0965216,
+   "ok": true,
+   "id": "6b0efeb0bf370b31fc40f1fd"
   }
  ],
  "hype": {},
