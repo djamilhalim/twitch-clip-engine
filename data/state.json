@@ -8545,7 +8545,7 @@
   "TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ": {
    "id": "TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ",
    "seit": 1796119386.2702043,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Du kannst nicht gut sein",
@@ -8553,12 +8553,14 @@
    "views": 21,
    "score": 8.4,
    "erstellt": "2026-11-30T15:33:42Z",
-   "aktualisiert": 1796119442.4574285,
+   "aktualisiert": 1796139999.637558,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ.mp4",
    "dauer": 41.366667,
    "layout": "blur",
    "transkript": "so mit Unterzieh -Shorts, diese Legend, kurze Hose, schon mal viel stylischer. Dann Grip -Socken, Schuhe ganz klar. Die Schuhe sehen aus wie größte 47.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Du kannst nicht gut sein 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Du kannst nicht gut sein | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -9989,6 +9991,13 @@
    "ts": 1796136105.1176016,
    "ok": true,
    "id": "6b0edc9ecfd049ab072ca198"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ",
+   "ts": 1796139999.6375413,
+   "ok": true,
+   "id": "6b0eebd50d7293102dbbd6eb"
   }
  ],
  "hype": {},
