@@ -8819,7 +8819,7 @@
   "CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe": {
    "id": "CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe",
    "seit": 1796127295.3624635,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "wad",
@@ -8827,12 +8827,14 @@
    "views": 60,
    "score": 3.75,
    "erstellt": "2026-11-30T15:44:48Z",
-   "aktualisiert": 1796127334.526111,
+   "aktualisiert": 1796148463.609747,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "habe ich für jeden Szenz dieser Praxis gescannt oder habe ich jetzt noch mal 1 Euro gespendet? Bruder, ich küsse Rottzwaller 574K, 5K nochmal von G -Tasty, ich glaube Tasty hat insgesamt 35K oder so in diesem Stream schon gespendet. hoffe das kommt auch, du kümmerst dich dass das auch wirklich da ankommt überall.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -10016,6 +10018,13 @@
    "ts": 1796147246.7255154,
    "ok": true,
    "id": "6b0f08249c02625c885075a9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe",
+   "ts": 1796148463.609731,
+   "ok": true,
+   "id": "6b0f0ce450976ccd507e2c2d"
   }
  ],
  "hype": {},
