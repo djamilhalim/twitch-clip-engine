@@ -8685,7 +8685,7 @@
   "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr": {
    "id": "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
    "seit": 1796124512.250388,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "ddd",
@@ -8693,12 +8693,14 @@
    "views": 20,
    "score": 2.857142857142857,
    "erstellt": "2026-11-29T23:10:07Z",
-   "aktualisiert": 1796124594.5282254,
+   "aktualisiert": 1796154497.4451249,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "hab Maus Schuhe angezogen. macht Fenster auf, er guckt Ponys. Wenn ich Fenster aufmache, drache kommt mir, gegen drache. sagt drache. Mutter, hier draußen. Plan wird sein, dass wir hier eine Launch, die auch abdeckbar ist. gucken uns hier, mal hier, das Fliegen geht dazu. Sonst haben wir hier alles gleich drin. Das ist auch Fliegen getragen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -10043,6 +10045,13 @@
    "ts": 1796152085.3289824,
    "ok": true,
    "id": "6b0f1b12dfc081cb31392edf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
+   "ts": 1796154497.4451098,
+   "ok": true,
+   "id": "6b0f247f786142508d671df9"
   }
  ],
  "hype": {},
