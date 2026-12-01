@@ -8451,7 +8451,7 @@
   "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7": {
    "id": "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
    "seit": 1796111816.6739507,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "1",
@@ -8459,12 +8459,14 @@
    "views": 120,
    "score": 21.818181818181817,
    "erstellt": "2026-11-30T19:35:47Z",
-   "aktualisiert": 1796111898.9368212,
+   "aktualisiert": 1796128680.1379817,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7.mp4",
    "dauer": 49.6496,
    "layout": "blur",
    "transkript": "Gewinnspiel mitmachen meine besten könnt ihr eine Rolex gewinnen immer noch nebenbei Stücke immer noch da ist immer noch parat aber unbedingt mitmachen egal ihr habt keine Ausrede und die fitgarn ist auch immer noch krass im Angebot könnt ihr kaufen als Wichtel geschenk oder weihnachtsgeschenk für euren vater für euren onkel egal für wen aber bestellt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -9900,6 +9902,13 @@
    "ts": 1796127464.2087278,
    "ok": true,
    "id": "6b0ebadd94f1326fb5a0c3a2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
+   "ts": 1796128680.1379669,
+   "ok": true,
+   "id": "6b0ebf9dae63d4b0f7cf5580"
   }
  ],
  "hype": {},
