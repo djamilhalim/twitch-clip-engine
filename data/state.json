@@ -8032,7 +8032,7 @@
   "PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp": {
    "id": "PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp",
    "seit": 1796069742.1767738,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "f",
@@ -8040,7 +8040,7 @@
    "views": 5,
    "score": 1.1111111111111112,
    "erstellt": "2026-11-29T20:35:42Z",
-   "aktualisiert": 1796069780.4322162,
+   "aktualisiert": 1796113260.0418258,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp.mp4",
    "dauer": 28.133333,
    "layout": "blur",
@@ -8049,7 +8049,8 @@
    "caption": "AliBumayeTV kann nicht mehr 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV kann nicht mehr | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PrettyElatedOctopusPraiseIt-RYnWq-_-MjrXgmyp.mp4",
+   "fehler": "zu alt"
   },
   "SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI": {
    "id": "SmokyAgitatedSnailDoubleRainbow-EEfzXU6dSjIhhryI",
