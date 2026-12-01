@@ -8197,7 +8197,7 @@
   "BeautifulWildSparrowYee-iYNx75DzJGsluw3t": {
    "id": "BeautifulWildSparrowYee-iYNx75DzJGsluw3t",
    "seit": 1796079841.1454253,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Mario Kart WwWord",
@@ -8205,7 +8205,7 @@
    "views": 49,
    "score": 19.6,
    "erstellt": "2026-11-30T19:09:41Z",
-   "aktualisiert": 1796079885.970674,
+   "aktualisiert": 1796123181.3260496,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BeautifulWildSparrowYee-iYNx75DzJGsluw3t.mp4",
    "dauer": 23.552,
    "layout": "blur",
@@ -8214,12 +8214,13 @@
    "caption": "Mario Kart WwWord 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mario Kart WwWord | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BeautifulWildSparrowYee-iYNx75DzJGsluw3t.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BeautifulWildSparrowYee-iYNx75DzJGsluw3t.mp4",
+   "fehler": "zu alt"
   },
   "DarkFineChipmunkSuperVinlin-q7H0EpVBJgnjo5xs": {
    "id": "DarkFineChipmunkSuperVinlin-q7H0EpVBJgnjo5xs",
    "seit": 1796079885.9822109,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "B2B pfiff mit yuyu impression",
@@ -8227,7 +8228,7 @@
    "views": 35,
    "score": 14.0,
    "erstellt": "2026-11-30T20:35:00Z",
-   "aktualisiert": 1796079971.9976685,
+   "aktualisiert": 1796123181.3260534,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DarkFineChipmunkSuperVinlin-q7H0EpVBJgnjo5xs.mp4",
    "dauer": 47.85,
    "layout": "blur",
@@ -8236,7 +8237,8 @@
    "caption": "B2B pfiff mit yuyu impression 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "B2B pfiff mit yuyu impression | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DarkFineChipmunkSuperVinlin-q7H0EpVBJgnjo5xs.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DarkFineChipmunkSuperVinlin-q7H0EpVBJgnjo5xs.mp4",
+   "fehler": "zu alt"
   },
   "WiseAffluentShrewSMOrc-B_tSX7e0S7BKGDx8": {
    "id": "WiseAffluentShrewSMOrc-B_tSX7e0S7BKGDx8",
