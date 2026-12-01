@@ -69,7 +69,7 @@ jobs:
             git pull -q --rebase origin main || true
             git push -q || true
             echo "::endgroup::"
-            [ "$i" -lt "$DURCHLAEUFE" ] && sleep "$PAUSE_S"
+            if [ "$i" -lt "$DURCHLAEUFE" ]; then sleep "$PAUSE_S"; fi
           done
 
       - name: Nächsten Dauerlauf starten
