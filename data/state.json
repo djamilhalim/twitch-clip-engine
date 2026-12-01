@@ -8507,7 +8507,7 @@
   "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg": {
    "id": "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
    "seit": 1796119332.4401352,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Einzeltraining",
@@ -8515,12 +8515,14 @@
    "views": 36,
    "score": 14.4,
    "erstellt": "2026-11-30T15:25:02Z",
-   "aktualisiert": 1796119386.2607183,
+   "aktualisiert": 1796121978.1362488,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg.mp4",
    "dauer": 38.381995,
    "layout": "blur",
    "transkript": "Bruder, ich habe dafür meinen, wie viel habe ich da verdient? 16 .000 oder so, dass ich einmal am Tag kurz dahingehe. Und danach habe ich gestreamt. So, ich dachte, dich, Digger. Wozu?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -9608,6 +9610,13 @@
    "ts": 1796115681.322808,
    "ok": true,
    "id": "6b0e8cd6007dac407a8502c3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
+   "ts": 1796121978.1362357,
+   "ok": true,
+   "id": "6b0ea56f206a1ab07afdeb0f"
   }
  ],
  "hype": {},
