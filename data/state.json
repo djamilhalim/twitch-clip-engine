@@ -8937,6 +8937,30 @@
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL.mp4"
+  },
+  "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm": {
+   "id": "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
+   "seit": 1796155702.26633,
+   "status": "gepostet",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": ".",
+   "url": "https://www.twitch.tv/trymacs/clip/MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
+   "views": 31,
+   "score": 12.4,
+   "erstellt": "2026-12-01T08:44:29Z",
+   "aktualisiert": 1796155787.4934537,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm.mp4",
+   "dauer": 47.274,
+   "layout": "blur",
+   "transkript": "was bei mir jetzt ick ist? nein, nein, was nicht so... Doch, was bei ihr ick ist. Was ist nicht so Ideales? Vielleicht bist du manchmal... verstehst du nicht... Also, du bist slow einfach! Was ist dein Red Du bist slow! Du bist verdammt aber slow! Wir haben das doch hier geregelt! er hat... Du hast ein Ping! 'ne, wer ist dein Celebrity -Cush? Pausen sind der Wahnsinn! Das ist aber wirklich eine absolut fantastische Gegenbewegung zu dieses unendlich schnelle Doom -Scrollen und kleine Aufmerksamkeits -Spanne. Sie macht vor jedem Satz 20 Sekunden Pause. Das ist unglaublich! Ähm, Udo Lindenberg! Der Schärfe verstand jetzt die schärfste Waffe.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm.mp4"
   }
  },
  "posts": [
@@ -10052,6 +10076,13 @@
    "ts": 1796154497.4451098,
    "ok": true,
    "id": "6b0f247f786142508d671df9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
+   "ts": 1796155787.4934394,
+   "ok": true,
+   "id": "6b0f2989d8d608a754f11fc3"
   }
  ],
  "hype": {},
