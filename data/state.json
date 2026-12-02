@@ -9890,7 +9890,7 @@
   "StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI": {
    "id": "StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI",
    "seit": 1796226129.0614338,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali mit eli",
@@ -9898,12 +9898,14 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-02T14:43:05Z",
-   "aktualisiert": 1796226189.8301198,
+   "aktualisiert": 1796227405.9291656,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali mit eli 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali mit eli | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -11114,6 +11116,13 @@
    "ts": 1796222403.1362128,
    "ok": true,
    "id": "6b102db8f8ea775100fc87da"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI",
+   "ts": 1796227405.9291453,
+   "ok": true,
+   "id": "6b104143f76f7f8c83468e60"
   }
  ],
  "hype": {},
