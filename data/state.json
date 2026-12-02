@@ -10010,6 +10010,52 @@
    "yt_titel": "Tim hört es | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4"
+  },
+  "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX": {
+   "id": "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX",
+   "seit": 1796239821.4968402,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "was passiert da in den zimmern",
+   "url": "https://www.twitch.tv/trymacs/clip/OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX",
+   "views": 30,
+   "score": 12.0,
+   "erstellt": "2026-11-30T20:30:50Z",
+   "aktualisiert": 1796239886.876691,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "Price, and I'll pay it! Scott of Price, yeah, just there! Hi! Hi! Oh! Oh! Oh! Oh!",
+   "gepostet_auf": [],
+   "caption": "Was passiert da in den zimmern 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Was passiert da in den zimmern | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX.mp4"
+  },
+  "NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC": {
+   "id": "NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC",
+   "seit": 1796239886.887964,
+   "status": "gepostet",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "1",
+   "url": "https://www.twitch.tv/mertabimula/clip/NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC",
+   "views": 10,
+   "score": 4.0,
+   "erstellt": "2026-12-02T17:17:55Z",
+   "aktualisiert": 1796239954.594253,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC.mp4",
+   "dauer": 47.914,
+   "layout": "blur",
+   "transkript": "ich schwöre es dir, ich hätt Kondome nicht mal so deep wie Wodka Gorbatschow irgendwie ne? Weil das ist so, keine Ahnung. Aber Wodka Gorbatschow? Hä? Das gibt's wirklich, ich dachte das ist, das ist so ein, äh, ein Witz? Ja, ich trinke Wodka, Wodka Gorbatschow.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Damit hat mertabimula nicht gerechnet 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat mertabimula nicht gerechnet | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC.mp4"
   }
  },
  "posts": [
@@ -11258,6 +11304,13 @@
    "ts": 1796238617.0600684,
    "ok": true,
    "id": "6b106d1609c74135c0552e66"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC",
+   "ts": 1796239954.5942395,
+   "ok": true,
+   "id": "6b1072515ead1a8ff739f3f3"
   }
  ],
  "hype": {},
