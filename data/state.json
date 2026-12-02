@@ -9262,7 +9262,7 @@
   "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa": {
    "id": "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
    "seit": 1796170996.0527978,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "200 geknackt",
@@ -9270,12 +9270,14 @@
    "views": 51,
    "score": 8.5,
    "erstellt": "2026-11-30T19:13:11Z",
-   "aktualisiert": 1796171049.3310592,
+   "aktualisiert": 1796191710.7286668,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa.mp4",
    "dauer": 38.421717,
    "layout": "blur",
    "transkript": "wir haben es, glaub ich. Ist 200 .000 Euro, wallah! Das ist wallah! 200 .000 Euro. Das ist krank, wallah! Das ist krank. 200 .000 Euro ist heftig. Danke an alle 4 .830 Menschen, die eine Spende hier rausgehauen haben. Danke an jeden Einzelnen, der auch nur geguckt hat.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -10482,6 +10484,13 @@
    "ts": 1796167381.533039,
    "ok": true,
    "id": "6b0f56d3f77e1a4f4a900a28"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
+   "ts": 1796191710.7286534,
+   "ok": true,
+   "id": "6b0fb5dca547c92df848e4e9"
   }
  ],
  "hype": {},
