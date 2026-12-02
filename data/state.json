@@ -8760,7 +8760,7 @@
   "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa": {
    "id": "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa",
    "seit": 1796125961.142282,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "2x",
@@ -8768,7 +8768,7 @@
    "views": 66,
    "score": 3.8823529411764706,
    "erstellt": "2026-11-30T22:47:17Z",
-   "aktualisiert": 1796125991.508912,
+   "aktualisiert": 1796169790.5582662,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa.mp4",
    "dauer": 17.86785,
    "layout": "blur",
@@ -8777,12 +8777,13 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa.mp4",
+   "fehler": "zu alt"
   },
   "SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT": {
    "id": "SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT",
    "seit": 1796125991.5187385,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "603",
@@ -8790,7 +8791,7 @@
    "views": 16,
    "score": 2.2857142857142856,
    "erstellt": "2026-11-29T20:30:13Z",
-   "aktualisiert": 1796126072.3272219,
+   "aktualisiert": 1796169790.5582707,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -8799,7 +8800,8 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT.mp4",
+   "fehler": "zu alt"
   },
   "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66": {
    "id": "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66",
