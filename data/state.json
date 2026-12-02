@@ -9964,6 +9964,52 @@
    "yt_titel": "Eier trymacs | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC.mp4"
+  },
+  "CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH": {
+   "id": "CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH",
+   "seit": 1796238501.515657,
+   "status": "gepostet",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "Reactions & Talks 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips",
+   "url": "https://www.twitch.tv/eliasn97/clip/CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH",
+   "views": 73,
+   "score": 8.588235294117647,
+   "erstellt": "2026-12-01T18:17:03Z",
+   "aktualisiert": 1796238617.060083,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "nennt man das. Sie ist meine Sugar -Mummy. So wie es ist. Also wirklich schlimm. Also krass. Es läuft besser als Elevator. Wirklich Wahnsinn. Könnte Liora alleine überleben? Nee, ich glaube aktuell noch nicht. Noch nicht. Deswegen ist der Firmenwert auch etwas weiter runter. Da hast du recht hervig. Schöner Call. Aber es gibt so viele, die Liora jetzt einfach schon bestellen. Es geht gar nicht, dass sie nur über unsere Reichweite kommen. Also es muss viel Mundpropaganda auch sein. Mund, Weiterentfehlungen, selbst",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Reactions & Talks 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Reactions & Talks 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH.mp4"
+  },
+  "EagerObservantQuailYouWHY-mVc8BBwVECrNm9em": {
+   "id": "EagerObservantQuailYouWHY-mVc8BBwVECrNm9em",
+   "seit": 1796238589.2824936,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "Tim hört es",
+   "url": "https://www.twitch.tv/marli/clip/EagerObservantQuailYouWHY-mVc8BBwVECrNm9em",
+   "views": 22,
+   "score": 4.888888888888889,
+   "erstellt": "2026-12-01T18:16:52Z",
+   "aktualisiert": 1796238612.6859848,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4",
+   "dauer": 13.653,
+   "layout": "blur",
+   "transkript": "bin das Die Erika auch, die Bohr steht. ich wegse und so ein Scheiß. So so wie heißt Twitch? Geht es gut Mali? Nein! Das geht anders Mali. Lieber mal, hon.",
+   "gepostet_auf": [],
+   "caption": "Tim hört es 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Tim hört es | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4"
   }
  },
  "posts": [
@@ -11205,6 +11251,13 @@
    "ts": 1796237297.1453588,
    "ok": true,
    "id": "6b1067e6eb7b49cc6db61095"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH",
+   "ts": 1796238617.0600684,
+   "ok": true,
+   "id": "6b106d1609c74135c0552e66"
   }
  ],
  "hype": {},
