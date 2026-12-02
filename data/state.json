@@ -9204,7 +9204,7 @@
   "LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU": {
    "id": "LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU",
    "seit": 1796167192.1702082,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "rewi",
@@ -9212,7 +9212,7 @@
    "views": 202,
    "score": 20.2,
    "erstellt": "2026-12-01T20:14:49Z",
-   "aktualisiert": 1796167217.6108098,
+   "aktualisiert": 1796210742.268378,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU.mp4",
    "dauer": 16.81,
    "layout": "blur",
@@ -9221,12 +9221,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LitigiousShakingBeeWTRuck-m2pmqgCzfvgOgjGU.mp4",
+   "fehler": "zu alt"
   },
   "BlueDeterminedSmoothieHassaanChop-VT1DYilz3d6rdIkB": {
    "id": "BlueDeterminedSmoothieHassaanChop-VT1DYilz3d6rdIkB",
    "seit": 1796167217.6211784,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "timrage",
@@ -9234,7 +9235,7 @@
    "views": 52,
    "score": 8.666666666666666,
    "erstellt": "2026-11-30T20:03:13Z",
-   "aktualisiert": 1796167313.2583327,
+   "aktualisiert": 1796210742.2683825,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlueDeterminedSmoothieHassaanChop-VT1DYilz3d6rdIkB.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -9243,12 +9244,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlueDeterminedSmoothieHassaanChop-VT1DYilz3d6rdIkB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlueDeterminedSmoothieHassaanChop-VT1DYilz3d6rdIkB.mp4",
+   "fehler": "zu alt"
   },
   "ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d": {
    "id": "ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d",
    "seit": 1796167313.2685044,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dwawd",
@@ -9256,7 +9258,7 @@
    "views": 53,
    "score": 8.153846153846153,
    "erstellt": "2026-11-30T16:13:23Z",
-   "aktualisiert": 1796167377.6377056,
+   "aktualisiert": 1796210742.268385,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d.mp4",
    "dauer": 48.0,
    "layout": "blur",
@@ -9265,7 +9267,8 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d.mp4",
+   "fehler": "zu alt"
   },
   "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa": {
    "id": "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
