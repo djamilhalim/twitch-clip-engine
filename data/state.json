@@ -9660,7 +9660,7 @@
   "CheerfulTenuousGoblinTooSpicy-HHGsjhojW0RsRV1v": {
    "id": "CheerfulTenuousGoblinTooSpicy-HHGsjhojW0RsRV1v",
    "seit": 1796212013.16008,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Tim",
@@ -9668,12 +9668,14 @@
    "views": 39,
    "score": 7.8,
    "erstellt": "2026-11-30T16:42:57Z",
-   "aktualisiert": 1796212063.727807,
+   "aktualisiert": 1796234805.1138604,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CheerfulTenuousGoblinTooSpicy-HHGsjhojW0RsRV1v.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "deinem Stream? Nee, ich bin bei denen in Stream. In deinem Stream, in deinem Stream. Guck's bei Hugo gerade zu, oder? Ja, genau. Ja, liebe Grüße an dein Chat. Das ist das, was, ich wenn wir beide was geboten gerade reden, ne? Das sind die Leute, die das retten müssen, ne? an und weine. schön. Güter, ich hier crash out. Ich geh hier crash out, will ich nur gesagt haben, ja? Okay, ne? Viel lieber an deinem Chat. Wir sehen uns. Sehr schön gesagt, sehr schön gesagt, Tim Ciao ciao.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -11185,6 +11187,13 @@
    "ts": 1796233588.9193597,
    "ok": true,
    "id": "6b10596a0ee7ae8d0560754d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CheerfulTenuousGoblinTooSpicy-HHGsjhojW0RsRV1v",
+   "ts": 1796234805.1138434,
+   "ok": true,
+   "id": "6b105e2abf816da507075f05"
   }
  ],
  "hype": {},
