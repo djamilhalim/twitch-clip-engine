@@ -9378,7 +9378,7 @@
   "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd": {
    "id": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
    "seit": 1796192987.0548513,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "psychogella in seiner reinsten form",
@@ -9386,12 +9386,14 @@
    "views": 133,
    "score": 16.625,
    "erstellt": "2026-12-01T22:26:59Z",
-   "aktualisiert": 1796193083.7138112,
+   "aktualisiert": 1796202903.1965387,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Boah, Alter! Oh nein, schrei. Etwas in mir sagt mir Mama. solls passieren? So fühlt sich das also an. Ja, das ist gut, Mama. Ich bin doch Keine Angst.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Psychogella in seiner reinsten form 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Psychogella in seiner reinsten form | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -10590,6 +10592,13 @@
    "ts": 1796196877.6964061,
    "ok": true,
    "id": "6b0fca03c25c1952e83dc1e7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
+   "ts": 1796202903.196522,
+   "ok": true,
+   "id": "6b0fe18cec574953dbafa422"
   }
  ],
  "hype": {},
