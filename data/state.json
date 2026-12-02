@@ -9728,7 +9728,7 @@
   "CourteousEvilHippoWTRuck-FK4OiiJwM83dJavc": {
    "id": "CourteousEvilHippoWTRuck-FK4OiiJwM83dJavc",
    "seit": 1796215793.2527103,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Kochstream taaastyy",
@@ -9736,12 +9736,14 @@
    "views": 37,
    "score": 7.4,
    "erstellt": "2026-11-30T16:20:13Z",
-   "aktualisiert": 1796215870.9375477,
+   "aktualisiert": 1796218768.028882,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CourteousEvilHippoWTRuck-FK4OiiJwM83dJavc.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kochstream taaastyy 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kochstream taaastyy | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -9814,6 +9816,50 @@
    "yt_titel": "Der Chat ist tot 💀 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf.mp4"
+  },
+  "TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc": {
+   "id": "TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc",
+   "seit": 1796218612.853028,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "HYPE 20:20",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc",
+   "views": 8,
+   "score": 2.2857142857142856,
+   "erstellt": "2026-11-30T19:20:45Z",
+   "aktualisiert": 1796218675.9185011,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "-Bro, auch zwischendurch. glaube, gleich so, ne? Also, ich schon Bock jetzt eigentlich reinzugehen. Ich glaube, ich mache gerade Ankündigung. Man ist ja so geil, wenn es richtig lange wäre. Und halt, halt. Sitt nicht morgens mit deiner alte Dame, Richtig, und deine Bayern auch, he?",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc.mp4"
+  },
+  "AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp": {
+   "id": "AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp",
+   "seit": 1796218675.9328196,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "Ali ruft die 110. Liebe.",
+   "url": "https://www.twitch.tv/alibumayetv/clip/AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp",
+   "views": 5,
+   "score": 2.0,
+   "erstellt": "2026-12-01T20:10:06Z",
+   "aktualisiert": 1796218755.89236,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp.mp4",
+   "dauer": 45.418,
+   "layout": "blur",
+   "transkript": "Bruder, stellt euch mal vor es gibt keine Was glaubst du, was dann hier los wäre, Jetzt ohne, jetzt ohne Spaß. Und die ganzen kleinen die auf cool machen, wenn die mal auf die Fresse kriegen, wo der Problem haben. Was glaubst du, wen die anrufen? Ihren Vater? Nee. 110. Wenn um dein Arsch geht, ruft sie übeln. Jeder von uns. Und der Bulle sagt nicht am Telefon, du warte mal.",
+   "gepostet_auf": [],
+   "caption": "Ali ruft die 110. Liebe. 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Ali ruft die 110. Liebe. | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp.mp4"
   }
  },
  "posts": [
@@ -10999,6 +11045,13 @@
    "ts": 1796217407.1736875,
    "ok": true,
    "id": "6b101a3425f3f2f3dc97e4f0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CourteousEvilHippoWTRuck-FK4OiiJwM83dJavc",
+   "ts": 1796218768.028864,
+   "ok": true,
+   "id": "6b101f8528af864e7cf26b57"
   }
  ],
  "hype": {},
