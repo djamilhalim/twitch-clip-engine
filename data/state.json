@@ -9938,7 +9938,7 @@
   "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC": {
    "id": "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC",
    "seit": 1796232292.4665325,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Eier trymacs",
@@ -9946,12 +9946,14 @@
    "views": 30,
    "score": 12.0,
    "erstellt": "2026-12-01T19:43:15Z",
-   "aktualisiert": 1796232373.0598078,
+   "aktualisiert": 1796233588.9193757,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC.mp4",
    "dauer": 39.833333,
    "layout": "blur",
    "transkript": "bist das, er sagt leg meine Eiertrimax, sagte. Du bist das, der das einstellt. Na ich stell das nicht ein. Der hat Voice Lines. Leg meine Eiertrimax, das ist Voice Line. Das ist Voice Line. Das ist eine offizielle Voice Line von Devs. Das ist eine offizielle Voice Lines. Leg meine Eiertrimax, das ist eine offizielle Voice Line. eine Scheiße, Ich kann Ziegel tragen. sagt das auch so, und zu einfach. muss ihn gar nicht ausfeitschen. Warum sagt er das denn?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Eier trymacs 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eier trymacs | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -11176,6 +11178,13 @@
    "ts": 1796231087.7637386,
    "ok": true,
    "id": "6b104fa58ed48685f844d56d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC",
+   "ts": 1796233588.9193597,
+   "ok": true,
+   "id": "6b10596a0ee7ae8d0560754d"
   }
  ],
  "hype": {},
