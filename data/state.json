@@ -9352,7 +9352,7 @@
   "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf": {
    "id": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
    "seit": 1796192915.5982308,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "mert mit fakten",
@@ -9360,12 +9360,14 @@
    "views": 158,
    "score": 19.75,
    "erstellt": "2026-12-01T19:34:38Z",
-   "aktualisiert": 1796192987.0414784,
+   "aktualisiert": 1796196877.6964223,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf.mp4",
    "dauer": 44.01,
    "layout": "blur",
    "transkript": "hast Das stimmt tatsächlich. Na, das stimmt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert mit fakten 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert mit fakten | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -10579,6 +10581,13 @@
    "ts": 1796191710.7286534,
    "ok": true,
    "id": "6b0fb5dca547c92df848e4e9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
+   "ts": 1796196877.6964061,
+   "ok": true,
+   "id": "6b0fca03c25c1952e83dc1e7"
   }
  ],
  "hype": {},
