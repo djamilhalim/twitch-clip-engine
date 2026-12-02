@@ -9414,7 +9414,7 @@
   "StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2": {
    "id": "StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2",
    "seit": 1796193083.7268763,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Nächstes großes Event",
@@ -9422,7 +9422,7 @@
    "views": 64,
    "score": 8.0,
    "erstellt": "2026-12-01T18:07:33Z",
-   "aktualisiert": 1796193118.8266869,
+   "aktualisiert": 1796237284.7841697,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2.mp4",
    "dauer": 20.566667,
    "layout": "blur",
@@ -9431,12 +9431,13 @@
    "caption": "Nächstes großes Event 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Nächstes großes Event | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2.mp4",
+   "fehler": "zu alt"
   },
   "EntertainingResilientDoveDuDudu-klceFGMIRv02OHBT": {
    "id": "EntertainingResilientDoveDuDudu-klceFGMIRv02OHBT",
    "seit": 1796193118.8400366,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli geht crashout weil timgio nicht zuhört",
@@ -9444,7 +9445,7 @@
    "views": 43,
    "score": 7.166666666666667,
    "erstellt": "2026-11-30T19:43:34Z",
-   "aktualisiert": 1796193213.772752,
+   "aktualisiert": 1796237284.7841737,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_EntertainingResilientDoveDuDudu-klceFGMIRv02OHBT.mp4",
    "dauer": 52.202,
    "layout": "blur",
@@ -9453,7 +9454,8 @@
    "caption": "Marli geht crashout weil timgio nicht zuhört 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli geht crashout weil timgio nicht zuhört | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EntertainingResilientDoveDuDudu-klceFGMIRv02OHBT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EntertainingResilientDoveDuDudu-klceFGMIRv02OHBT.mp4",
+   "fehler": "zu alt"
   },
   "CrypticGrossPineappleBCWarrior-wiUasJz4pe9nptva": {
    "id": "CrypticGrossPineappleBCWarrior-wiUasJz4pe9nptva",
@@ -9592,7 +9594,7 @@
   "ArtsyComfortableRutabagaPraiseIt-8Idlf7xZf9zTXZ7F": {
    "id": "ArtsyComfortableRutabagaPraiseIt-8Idlf7xZf9zTXZ7F",
    "seit": 1796205720.9968853,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "tim bash",
@@ -9600,12 +9602,14 @@
    "views": 38,
    "score": 6.333333333333333,
    "erstellt": "2026-11-30T19:35:21Z",
-   "aktualisiert": 1796205824.4367714,
+   "aktualisiert": 1796237297.1453726,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ArtsyComfortableRutabagaPraiseIt-8Idlf7xZf9zTXZ7F.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Dein Team Regen geberfen, oder? Doch, mit Grün und so. Die Roten suchen sich Weg zu Engelten, aber mit Grün und so musst du aufpassen. doch. Grün können wir die Team jetzt auch abfeuern. Ja, genau. Okay, verstehe. Aber das Wichtigste für dich, Tim, und für so, so, wirklich die Doppelgeschenke nehmen, ja? Die alten, die alten, bis wegwarten. Wie wir, kann ich zum ersten Mal lieber. Tim, bitte, du bist Mal gefahren wie die größte Clownsnase. Willkommen, bitte. Tim war gut. Er einmal Tim, du bist letzte Mal gefahren wie der größte Achusschauer Mutter. online saustrecht. die zum Team mit Ich bin online saustrecht. Das weiß ich selber mal lieber. und ich bin ja jetzt ja online Tim, deswegen... ist ich mich noch ansiede, Bruder Timmer. passiert, passiert. wo kommt die Camp bei Marokka? bin da absoluter gefickt, dicker. Linke Seite, linke Seite, unter Mitte so bisschen. Okay. war aber gut. Also einfach die Doppel -Items das ist wichtig. Ich sage euch eine Sache, Tim ist besser als Youself und",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Tim bash 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tim bash | marli #shorts",
    "broadcaster_name": "marli",
@@ -11194,6 +11198,13 @@
    "ts": 1796234805.1138434,
    "ok": true,
    "id": "6b105e2abf816da507075f05"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArtsyComfortableRutabagaPraiseIt-8Idlf7xZf9zTXZ7F",
+   "ts": 1796237297.1453588,
+   "ok": true,
+   "id": "6b1067e6eb7b49cc6db61095"
   }
  ],
  "hype": {},
