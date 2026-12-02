@@ -9530,7 +9530,7 @@
   "TentativeDreamyBatTheRinger-bj-ynBhs0tvFhzBC": {
    "id": "TentativeDreamyBatTheRinger-bj-ynBhs0tvFhzBC",
    "seit": 1796204317.4930294,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli geht überkrass",
@@ -9538,7 +9538,7 @@
    "views": 41,
    "score": 6.833333333333333,
    "erstellt": "2026-11-30T18:59:46Z",
-   "aktualisiert": 1796204406.8122478,
+   "aktualisiert": 1796248726.1036158,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TentativeDreamyBatTheRinger-bj-ynBhs0tvFhzBC.mp4",
    "dauer": 53.013,
    "layout": "blur",
@@ -9547,7 +9547,8 @@
    "caption": "Marli geht überkrass 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli geht überkrass | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TentativeDreamyBatTheRinger-bj-ynBhs0tvFhzBC.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TentativeDreamyBatTheRinger-bj-ynBhs0tvFhzBC.mp4",
+   "fehler": "zu alt"
   },
   "TsundereSpicyAnacondaPrimeMe-bXmXc9bOI-gp6MiN": {
    "id": "TsundereSpicyAnacondaPrimeMe-bXmXc9bOI-gp6MiN",
@@ -10150,6 +10151,28 @@
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX.mp4"
+  },
+  "WealthyFunBeeKreygasm-63TES89PcAvOwUdK": {
+   "id": "WealthyFunBeeKreygasm-63TES89PcAvOwUdK",
+   "seit": 1796248689.0247326,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "vlip",
+   "url": "https://www.twitch.tv/coachlim/clip/WealthyFunBeeKreygasm-63TES89PcAvOwUdK",
+   "views": 16,
+   "score": 6.4,
+   "erstellt": "2026-12-01T10:54:07Z",
+   "aktualisiert": 1796248726.0922642,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_WealthyFunBeeKreygasm-63TES89PcAvOwUdK.mp4",
+   "dauer": 24.981,
+   "layout": "blur",
+   "transkript": "leise seiner feste du hast mir bis jetzt keine Backshots hab ich bekommen von dir",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_WealthyFunBeeKreygasm-63TES89PcAvOwUdK.mp4"
   }
  },
  "posts": [
