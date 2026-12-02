@@ -9297,7 +9297,7 @@
   "FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba": {
    "id": "FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba",
    "seit": 1796171049.3414156,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Facebook",
@@ -9305,7 +9305,7 @@
    "views": 25,
    "score": 8.333333333333334,
    "erstellt": "2026-11-30T19:14:49Z",
-   "aktualisiert": 1796171092.0542805,
+   "aktualisiert": 1796214588.5782201,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -9314,12 +9314,13 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba.mp4",
+   "fehler": "zu alt"
   },
   "MoralThirstyWrenDxAbomb-MQjR-sGnqgbL3JnE": {
    "id": "MoralThirstyWrenDxAbomb-MQjR-sGnqgbL3JnE",
    "seit": 1796171092.0646794,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hahahha",
@@ -9327,7 +9328,7 @@
    "views": 25,
    "score": 8.333333333333334,
    "erstellt": "2026-11-30T17:30:39Z",
-   "aktualisiert": 1796171171.2726536,
+   "aktualisiert": 1796214588.5782247,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_MoralThirstyWrenDxAbomb-MQjR-sGnqgbL3JnE.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -9336,12 +9337,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MoralThirstyWrenDxAbomb-MQjR-sGnqgbL3JnE.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MoralThirstyWrenDxAbomb-MQjR-sGnqgbL3JnE.mp4",
+   "fehler": "zu alt"
   },
   "HotShortGuanacoYee-De44pBQ6EjS_7JjM": {
    "id": "HotShortGuanacoYee-De44pBQ6EjS_7JjM",
    "seit": 1796171171.2830153,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "gibt aufrufw",
@@ -9349,7 +9351,7 @@
    "views": 48,
    "score": 8.0,
    "erstellt": "2026-11-30T10:42:58Z",
-   "aktualisiert": 1796171211.724379,
+   "aktualisiert": 1796214588.5782273,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HotShortGuanacoYee-De44pBQ6EjS_7JjM.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -9358,7 +9360,8 @@
    "caption": "Gibt aufrufw 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Gibt aufrufw | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HotShortGuanacoYee-De44pBQ6EjS_7JjM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HotShortGuanacoYee-De44pBQ6EjS_7JjM.mp4",
+   "fehler": "zu alt"
   },
   "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf": {
    "id": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
