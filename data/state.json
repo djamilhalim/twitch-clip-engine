@@ -9752,7 +9752,7 @@
   "KnottyGeniusMoonDxCat-g-1usQqMCaOwA2Tf": {
    "id": "KnottyGeniusMoonDxCat-g-1usQqMCaOwA2Tf",
    "seit": 1796215870.9503162,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "abschied",
@@ -9760,12 +9760,14 @@
    "views": 20,
    "score": 6.666666666666667,
    "erstellt": "2026-11-30T23:00:41Z",
-   "aktualisiert": 1796215915.7035882,
+   "aktualisiert": 1796221186.2103047,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_KnottyGeniusMoonDxCat-g-1usQqMCaOwA2Tf.mp4",
    "dauer": 31.125,
    "layout": "blur",
    "transkript": "Ich liebe euch alle meine Piraten. Ich wünsche euch nur das Beste. Wir sehen uns spätestens Samstag. Danke für die Liebe. Danke für alles. Danke, dass ihr da seid. Danke, dass ich da sein darf. Und bis Samstag ihr Fischerland.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -11052,6 +11054,13 @@
    "ts": 1796218768.028864,
    "ok": true,
    "id": "6b101f8528af864e7cf26b57"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "KnottyGeniusMoonDxCat-g-1usQqMCaOwA2Tf",
+   "ts": 1796221186.2102885,
+   "ok": true,
+   "id": "6b1028f7b0432699913ca3bc"
   }
  ],
  "hype": {},
