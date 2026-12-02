@@ -10014,7 +10014,7 @@
   "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX": {
    "id": "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX",
    "seit": 1796239821.4968402,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "was passiert da in den zimmern",
@@ -10022,12 +10022,14 @@
    "views": 30,
    "score": 12.0,
    "erstellt": "2026-11-30T20:30:50Z",
-   "aktualisiert": 1796239886.876691,
+   "aktualisiert": 1796242447.159476,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Price, and I'll pay it! Scott of Price, yeah, just there! Hi! Hi! Oh! Oh! Oh! Oh!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was passiert da in den zimmern 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was passiert da in den zimmern | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -10056,6 +10058,28 @@
    "yt_titel": "Damit hat mertabimula nicht gerechnet | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_NiceImpartialCoffeeSuperVinlin--fgjGxbjNwU3EKVC.mp4"
+  },
+  "LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz": {
+   "id": "LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz",
+   "seit": 1796242361.3674843,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "Brand",
+   "url": "https://www.twitch.tv/mertabimula/clip/LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz",
+   "views": 10,
+   "score": 4.0,
+   "erstellt": "2026-12-02T17:41:25Z",
+   "aktualisiert": 1796242443.4270673,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz.mp4",
+   "dauer": 57.429,
+   "layout": "blur",
+   "transkript": "preisfreis frage sehr kann wenn du dieses mathematische rätsel löst ja dann hast du wirklich wie schafft man es brandlöcher kuckuck da rein zu kriegen also ich habe gefragt eins sagt sie nein ich du machst die türen auf was zigaretten macht so beim einsteigen gesagt nein option zwei man fährt auto und macht so",
+   "gepostet_auf": [],
+   "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz.mp4"
   }
  },
  "posts": [
@@ -11311,6 +11335,13 @@
    "ts": 1796239954.5942395,
    "ok": true,
    "id": "6b1072515ead1a8ff739f3f3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX",
+   "ts": 1796242447.1594617,
+   "ok": true,
+   "id": "6b107c0d47f2388f2640e2f1"
   }
  ],
  "hype": {},
