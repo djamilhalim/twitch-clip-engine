@@ -9633,7 +9633,7 @@
   "WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ": {
    "id": "WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ",
    "seit": 1796211946.7090623,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "bodenloses timing",
@@ -9641,12 +9641,14 @@
    "views": 592,
    "score": 59.2,
    "erstellt": "2026-12-01T17:57:17Z",
-   "aktualisiert": 1796212013.1470566,
+   "aktualisiert": 1796213383.9222546,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ.mp4",
    "dauer": 42.416667,
    "layout": "blur",
    "transkript": "funktioniert leider nicht mehr, da meine Mama Krebs hat. Oh, muss mich nicht mehr unterschaffen mich nicht mehr unterschaffen können. ich niemanden Haare, der sonst auf meine Kinder aufpassen. Bro, das ist nicht das Timing -Digger für die mehr folgen kostenlos -Einblendung. Jungs, da müsst ihr noch mal ran. Das ist nicht das perfekte Timing, Bro, für mehr folgen kostenlos.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Bodenloses timing 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Bodenloses timing | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -10881,6 +10883,13 @@
    "ts": 1796208336.5892768,
    "ok": true,
    "id": "6b0ff6c67f1c4095fc947bed"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WiseHilariousDolphinTheThing-cFTSakEAeUluOdQZ",
+   "ts": 1796213383.9222379,
+   "ok": true,
+   "id": "6b100a7dac2425ed993d3dfc"
   }
  ],
  "hype": {},
