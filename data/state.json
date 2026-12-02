@@ -9682,7 +9682,7 @@
   "ElegantProudNoodleRaccAttack-77Yr7JFsu9XJX_BA": {
    "id": "ElegantProudNoodleRaccAttack-77Yr7JFsu9XJX_BA",
    "seit": 1796212063.7405694,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli platzt auftin",
@@ -9690,12 +9690,14 @@
    "views": 35,
    "score": 6.363636363636363,
    "erstellt": "2026-11-30T19:37:55Z",
-   "aktualisiert": 1796212116.167291,
+   "aktualisiert": 1796217407.1737049,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ElegantProudNoodleRaccAttack-77Yr7JFsu9XJX_BA.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "hat was Schicksal für euch, den Code finde Interessierung. Code ist drin. mal mal, ich bin lich. Okay, stark. Ich schicke ihn dir, Tim! Chill nochmal! Es kann ja sein, dass du den hier den Chat postest, Mann! Ja, aber ich hab ihn dir doch eben auch geschickt. Wir vergesst dich nicht, Bruder. Wir lieben dich. Wir müssen besser kommunizieren. Bruder, du hörst mich zu.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli platzt auftin 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli platzt auftin | marli #shorts",
    "broadcaster_name": "marli",
@@ -10990,6 +10992,13 @@
    "ts": 1796216136.381557,
    "ok": true,
    "id": "6b10153e4cd6aedb6f2d73fb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ElegantProudNoodleRaccAttack-77Yr7JFsu9XJX_BA",
+   "ts": 1796217407.1736875,
+   "ok": true,
+   "id": "6b101a3425f3f2f3dc97e4f0"
   }
  ],
  "hype": {},
