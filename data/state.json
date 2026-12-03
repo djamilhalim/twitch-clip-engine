@@ -10002,7 +10002,7 @@
   "EagerObservantQuailYouWHY-mVc8BBwVECrNm9em": {
    "id": "EagerObservantQuailYouWHY-mVc8BBwVECrNm9em",
    "seit": 1796238589.2824936,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Tim hört es",
@@ -10010,7 +10010,7 @@
    "views": 22,
    "score": 4.888888888888889,
    "erstellt": "2026-12-01T18:16:52Z",
-   "aktualisiert": 1796238612.6859848,
+   "aktualisiert": 1796281992.9219992,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4",
    "dauer": 13.653,
    "layout": "blur",
@@ -10019,7 +10019,8 @@
    "caption": "Tim hört es 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tim hört es | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EagerObservantQuailYouWHY-mVc8BBwVECrNm9em.mp4",
+   "fehler": "zu alt"
   },
   "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX": {
    "id": "OilyDrabPlumberAMPEnergy-LYDb1-xsbT4-IMNX",
