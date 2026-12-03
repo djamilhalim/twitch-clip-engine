@@ -10608,7 +10608,7 @@
   "CuriousHumbleLlamaBCouch-BF4vxbA-ebSSpo9z": {
    "id": "CuriousHumbleLlamaBCouch-BF4vxbA-ebSSpo9z",
    "seit": 1796292061.7145474,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "a",
@@ -10616,7 +10616,7 @@
    "views": 14,
    "score": 5.6,
    "erstellt": "2026-12-02T10:48:58Z",
-   "aktualisiert": 1796292117.2519238,
+   "aktualisiert": 1796336430.8750515,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CuriousHumbleLlamaBCouch-BF4vxbA-ebSSpo9z.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -10625,12 +10625,13 @@
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CuriousHumbleLlamaBCouch-BF4vxbA-ebSSpo9z.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CuriousHumbleLlamaBCouch-BF4vxbA-ebSSpo9z.mp4",
+   "fehler": "zu alt"
   },
   "AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ": {
    "id": "AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ",
    "seit": 1796292117.2671332,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -10638,7 +10639,7 @@
    "views": 13,
    "score": 5.2,
    "erstellt": "2026-12-02T19:09:07Z",
-   "aktualisiert": 1796292182.6929004,
+   "aktualisiert": 1796336430.8750544,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ.mp4",
    "dauer": 32.64,
    "layout": "blur",
@@ -10647,7 +10648,8 @@
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ.mp4",
+   "fehler": "zu alt"
   },
   "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5": {
    "id": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
@@ -11184,6 +11186,28 @@
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR.mp4"
+  },
+  "InventiveRefinedKimchiKeepo-mW7iRyguS6QVQCDp": {
+   "id": "InventiveRefinedKimchiKeepo-mW7iRyguS6QVQCDp",
+   "seit": 1796336383.7271817,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "mert/sophia",
+   "url": "https://www.twitch.tv/eliasn97/clip/InventiveRefinedKimchiKeepo-mW7iRyguS6QVQCDp",
+   "views": 42,
+   "score": 6.0,
+   "erstellt": "2026-12-03T20:05:26Z",
+   "aktualisiert": 1796336430.8637104,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_InventiveRefinedKimchiKeepo-mW7iRyguS6QVQCDp.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Mert/sophia 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Mert/sophia | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_InventiveRefinedKimchiKeepo-mW7iRyguS6QVQCDp.mp4"
   }
  },
  "posts": [
