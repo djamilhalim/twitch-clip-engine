@@ -10690,7 +10690,7 @@
   "CuriousDifficultCurlewCopyThis-_u2ZRAX2S0duLHl5": {
    "id": "CuriousDifficultCurlewCopyThis-_u2ZRAX2S0duLHl5",
    "seit": 1796296004.2540262,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "mert",
@@ -10698,12 +10698,14 @@
    "views": 11,
    "score": 4.4,
    "erstellt": "2026-12-01T18:44:13Z",
-   "aktualisiert": 1796296110.5669243,
+   "aktualisiert": 1796301384.741589,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CuriousDifficultCurlewCopyThis-_u2ZRAX2S0duLHl5.mp4",
    "dauer": 58.474,
    "layout": "blur",
    "transkript": "Kommen wir hier zu der Wohnwand. Auch hier der gleiche Stil natürlich, wie draußen im Flur. Und ich sage dir, das sieht doch toll aus. Auch mit den beleuchteten. Dass die Ferme zack, dann kannst du es heller dunkler machen. Wenn du jetzt zum Beispiel eine Konsole hier anschließt, oder sowas. Wie machst du es? Da hinten gibt es einen kleinen Kanal, ein Loch. Und die Kabel direkt hinter die Wand, da reingefüllt. heißt, machst du auf, hier kannst du die Konsole reinmachen. Ist noch nichts da, aber kein Kabelgewirr. Und das finde ich richtig, richtig toll. Komm mal her, jetzt habe ich mal eine richtige Frage. Wie ist jetzt mit dem Boden? Vermisst du einen Teppichboden? Wie schön es ist. Weil mein Sohn noch meiner ist, der liebt Teppichboden. Dann sprekt der nackt drauf. Ah, so weich. Ich dir, sage dir, es ist perfekt, dass wir das so gemacht haben. Siehst du? Ich finde aber auch trotzdem ist es, du weißt es doch selber. Mach doch mal mit deinem Socken auch so. Das ist doch geil. Aber würde",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -12131,6 +12133,13 @@
    "ts": 1796300167.7577121,
    "ok": true,
    "id": "6b115d7d2981d89f6ce648d2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuriousDifficultCurlewCopyThis-_u2ZRAX2S0duLHl5",
+   "ts": 1796301384.7415743,
+   "ok": true,
+   "id": "6b11623e2cb063da83e40b31"
   }
  ],
  "hype": {},
