@@ -11159,6 +11159,30 @@
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC.mp4"
+  },
+  "PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR": {
+   "id": "PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR",
+   "seit": 1796333896.8210995,
+   "status": "gepostet",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "openint",
+   "url": "https://www.twitch.tv/trymacs/clip/PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR",
+   "views": 30,
+   "score": 12.0,
+   "erstellt": "2026-12-02T23:14:15Z",
+   "aktualisiert": 1796333975.5380192,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR.mp4",
+   "dauer": 54.016,
+   "layout": "blur",
+   "transkript": "werden wir dann ist noch mal auch wieder was cooles und am 12. Da hinten ist eine diese vier 25 jähriges über Super Premium Boxen. Da kostet eine 1000 Euro von. sind vier Stück. Die öffnen wir am 12. Also Opening 6., 10., 12. Alles drei geile Special Cool.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR.mp4"
   }
  },
  "posts": [
@@ -12561,6 +12585,13 @@
    "ts": 1796329082.1501498,
    "ok": true,
    "id": "6b11ce7811e26b238c3f6fd8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR",
+   "ts": 1796333975.537999,
+   "ok": true,
+   "id": "6b11e18dc42a27d9c337d9f9"
   }
  ],
  "hype": {},
