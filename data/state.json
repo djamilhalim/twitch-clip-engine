@@ -9860,7 +9860,7 @@
   "AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp": {
    "id": "AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp",
    "seit": 1796218675.9328196,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali ruft die 110. Liebe.",
@@ -9868,7 +9868,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-01T20:10:06Z",
-   "aktualisiert": 1796218755.89236,
+   "aktualisiert": 1796262706.6904225,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp.mp4",
    "dauer": 45.418,
    "layout": "blur",
@@ -9877,7 +9877,8 @@
    "caption": "Ali ruft die 110. Liebe. 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali ruft die 110. Liebe. | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AltruisticTrustworthyPieAMPTropPunch-rM1YaKxUDnj3fJrp.mp4",
+   "fehler": "zu alt"
   },
   "AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG": {
    "id": "AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG",
