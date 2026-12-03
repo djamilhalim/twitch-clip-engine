@@ -11039,7 +11039,7 @@
   "VainMuddyPterodactylBudBlast-dZWdr5MIrHq5m889": {
    "id": "VainMuddyPterodactylBudBlast-dZWdr5MIrHq5m889",
    "seit": 1796314251.6810694,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sidney trollt tim",
@@ -11047,12 +11047,14 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-03T04:25:39Z",
-   "aktualisiert": 1796314324.4055183,
+   "aktualisiert": 1796319219.1930332,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_VainMuddyPterodactylBudBlast-dZWdr5MIrHq5m889.mp4",
    "dauer": 44.001995,
    "layout": "blur",
    "transkript": "kommen die nicht rein? ausgeflohen. schwöre du hast nicht zu! schwöre Punkte. echt hier drinne? Es geht los ne? ist Tim? bin rausgeflogen. Wo? bin bei der übertragung. müssen wir uns Bescheid sagen. hab ich doch gerade. ein Kommunikationswundensatz? nicht seriös gut genut, Mann. Ich hab Gesachtspieler über der Ich bin rausgefügt. doch ein Joke? Okay.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sidney trollt tim 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney trollt tim | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -12417,6 +12419,13 @@
    "ts": 1796318002.9389515,
    "ok": true,
    "id": "6b11a3280d0c71d80678f8b2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VainMuddyPterodactylBudBlast-dZWdr5MIrHq5m889",
+   "ts": 1796319219.1930158,
+   "ok": true,
+   "id": "6b11a7e8c3d57107e1f36ad0"
   }
  ],
  "hype": {},
