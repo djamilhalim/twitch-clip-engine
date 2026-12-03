@@ -10454,7 +10454,7 @@
   "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY": {
    "id": "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY",
    "seit": 1796283197.335047,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größtes Opening aller Zeiten! !ESN !Nobomi !Prepmymeal !Loco",
@@ -10462,12 +10462,14 @@
    "views": 33,
    "score": 11.0,
    "erstellt": "2026-12-02T17:59:30Z",
-   "aktualisiert": 1796283254.9322236,
+   "aktualisiert": 1796289491.8711572,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "42 wenn ich das ding gravier gibt das 90 und wenn er das graviert gibt es 42 hast du zu früh weggenommen das kam aus die sklaven können nicht pusten und die sklaven können nicht gravieren dann packen die siebschale Das kann er ja nicht verknacken hat der gold splitter oder nicht? Kann ich das ganze ding dich daran setzen irgendwo?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größtes Opening aller Zeiten! !ESN !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größt… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -11830,6 +11832,13 @@
    "ts": 1796283467.386009,
    "ok": true,
    "id": "6b111c415b599d9ceabce3e5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY",
+   "ts": 1796289491.871141,
+   "ok": true,
+   "id": "6b1133c9030186430d866543"
   }
  ],
  "hype": {},
