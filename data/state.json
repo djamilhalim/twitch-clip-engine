@@ -10120,7 +10120,7 @@
   "RoundGiantBulgogiKappaClaus-7jqQEyjUz9Q-DtqM": {
    "id": "RoundGiantBulgogiKappaClaus-7jqQEyjUz9Q-DtqM",
    "seit": 1796247350.3230898,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "ihj",
@@ -10128,7 +10128,7 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-02T17:17:42Z",
-   "aktualisiert": 1796247405.916523,
+   "aktualisiert": 1796290694.8687203,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RoundGiantBulgogiKappaClaus-7jqQEyjUz9Q-DtqM.mp4",
    "dauer": 37.802,
    "layout": "blur",
@@ -10137,12 +10137,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RoundGiantBulgogiKappaClaus-7jqQEyjUz9Q-DtqM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RoundGiantBulgogiKappaClaus-7jqQEyjUz9Q-DtqM.mp4",
+   "fehler": "zu alt"
   },
   "VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX": {
    "id": "VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX",
    "seit": 1796247405.9278595,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "osps",
@@ -10150,7 +10151,7 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-02T16:54:36Z",
-   "aktualisiert": 1796247472.8070421,
+   "aktualisiert": 1796290694.868727,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX.mp4",
    "dauer": 49.408,
    "layout": "blur",
@@ -10159,7 +10160,8 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_VictoriousSilkyWatercressCoolStoryBob-3YgnKI3ncR21-jqX.mp4",
+   "fehler": "zu alt"
   },
   "WealthyFunBeeKreygasm-63TES89PcAvOwUdK": {
    "id": "WealthyFunBeeKreygasm-63TES89PcAvOwUdK",
