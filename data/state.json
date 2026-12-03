@@ -10734,7 +10734,7 @@
   "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY": {
    "id": "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY",
    "seit": 1796296288.270686,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": ".",
@@ -10742,12 +10742,14 @@
    "views": 358,
    "score": 25.571428571428573,
    "erstellt": "2026-12-02T22:28:36Z",
-   "aktualisiert": 1796296339.5672448,
+   "aktualisiert": 1796300167.757727,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY.mp4",
    "dauer": 30.013,
    "layout": "blur",
    "transkript": "kommen wir zu Tobias! Meinem guten Freund und Helfer, wo ist Kevin? Hier? Bin ich hier? Soll ich das hier sein? Das ist so auffällig, man sieht das direkt da. haben wir hier rechts? Lustige Meme Gifts. Digger, Bro hat sich für mich gar keine Mühe gemacht. Bro hat einfach lustige Meme Gifts.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat Papaplatte nicht gerechnet 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat Papaplatte nicht gerechnet | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -12122,6 +12124,13 @@
    "ts": 1796294593.252347,
    "ok": true,
    "id": "6b1147bffef4679ca10322c8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY",
+   "ts": 1796300167.7577121,
+   "ok": true,
+   "id": "6b115d7d2981d89f6ce648d2"
   }
  ],
  "hype": {},
