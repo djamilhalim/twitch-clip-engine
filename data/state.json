@@ -10073,7 +10073,7 @@
   "LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz": {
    "id": "LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz",
    "seit": 1796242361.3674843,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Brand",
@@ -10081,7 +10081,7 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-02T17:41:25Z",
-   "aktualisiert": 1796242443.4270673,
+   "aktualisiert": 1796285872.5640745,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz.mp4",
    "dauer": 57.429,
    "layout": "blur",
@@ -10090,7 +10090,8 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_LightStrongCroissantSpicyBoy-cki-9EuTlKWfppWz.mp4",
+   "fehler": "zu alt"
   },
   "BoredStormyAlfalfaOSkomodo-GiVd4zsvtwianLgr": {
    "id": "BoredStormyAlfalfaOSkomodo-GiVd4zsvtwianLgr",
