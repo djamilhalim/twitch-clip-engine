@@ -10362,7 +10362,7 @@
   "SassyCleverRabbitTinyFace-uykI-9KZSwAbh_Dr": {
    "id": "SassyCleverRabbitTinyFace-uykI-9KZSwAbh_Dr",
    "seit": 1796261308.4258919,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "rage !!",
@@ -10370,12 +10370,14 @@
    "views": 99,
    "score": 39.6,
    "erstellt": "2026-12-02T16:00:56Z",
-   "aktualisiert": 1796261341.3089392,
+   "aktualisiert": 1796278384.93062,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SassyCleverRabbitTinyFace-uykI-9KZSwAbh_Dr.mp4",
    "dauer": 28.01,
    "layout": "blur",
    "transkript": "wo eigentlich das Notfall back up, haben wir jetzt vier Jahre nicht gebraucht. Das klappt immer wunderbar bei Riverside, Aufnahmeprogramm. Braucht ihr nicht mehr machen. Braucht ihr nicht mehr. Zwei Folgen später technische Probleme von Riverside. Floß, Audiospuhr ist weg. Gesamter Podcast unbrauchbar. Ultrageile Folge mit geilen Format, geile Themen. Eine Stunde 25. Ultrageile Folge weg.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -11722,6 +11724,13 @@
    "ts": 1796252847.6488364,
    "ok": true,
    "id": "6b10a4ad37ad1221ca0dadeb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SassyCleverRabbitTinyFace-uykI-9KZSwAbh_Dr",
+   "ts": 1796278384.9306042,
+   "ok": true,
+   "id": "6b11086ed3dcc50e951e6004"
   }
  ],
  "hype": {},
