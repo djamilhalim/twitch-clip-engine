@@ -11089,7 +11089,7 @@
   "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2": {
    "id": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
    "seit": 1796324140.1221135,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert)",
@@ -11097,12 +11097,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-03T10:22:46Z",
-   "aktualisiert": 1796324158.2828486,
+   "aktualisiert": 1796325374.5676217,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2.mp4",
    "dauer": 10.005,
    "layout": "blur",
    "transkript": "bin fast schon am maximalen Speed. Wo steht das maximal? Ah, Höchsttempo. 11 ,3 11 ,3ms ist das Maximum.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert) 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert) | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -12488,6 +12490,13 @@
    "ts": 1796322935.6866422,
    "ok": true,
    "id": "6b11b66d4689bb56a2cbf6f5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
+   "ts": 1796325374.5676038,
+   "ok": true,
+   "id": "6b11bff3430632ecb8112da4"
   }
  ],
  "hype": {},
