@@ -9813,7 +9813,7 @@
   "ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf": {
    "id": "ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf",
    "seit": 1796216005.351263,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "dwad",
@@ -9821,7 +9821,7 @@
    "views": 8,
    "score": 2.2857142857142856,
    "erstellt": "2026-12-01T03:20:28Z",
-   "aktualisiert": 1796216124.3519678,
+   "aktualisiert": 1796260104.0437915,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf.mp4",
    "dauer": 49.782993,
    "layout": "blur",
@@ -9830,7 +9830,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf.mp4",
+   "fehler": "zu alt"
   },
   "TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc": {
    "id": "TameCuteLampChocolateRain-tbX4hCNCoQIrHhwc",
