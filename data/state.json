@@ -11117,7 +11117,7 @@
   "JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q": {
    "id": "JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q",
    "seit": 1796327786.8178012,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "monte",
@@ -11125,12 +11125,14 @@
    "views": 58,
    "score": 8.285714285714286,
    "erstellt": "2026-12-02T21:09:16Z",
-   "aktualisiert": 1796327818.269457,
+   "aktualisiert": 1796329082.150166,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q.mp4",
    "dauer": 23.683333,
    "layout": "blur",
    "transkript": "mit bürgerlichen Namen. Aber Dinger Fressen ich weiß nicht, dinger habe! Du denkst, er heißt Monte. Ja! Bruder! ist ein bürgerlicher Name. In seinem Aufwärtsschiff Monte. ist Bruder. Er hat wieder Egal, weiter, weiter, komm wir, wie viele Bundesländer aus Deutschland.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -12552,6 +12554,13 @@
    "ts": 1796326582.3442037,
    "ok": true,
    "id": "6b11c4b4a00cc1d0fe0d1af9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q",
+   "ts": 1796329082.1501498,
+   "ok": true,
+   "id": "6b11ce7811e26b238c3f6fd8"
   }
  ],
  "hype": {},
