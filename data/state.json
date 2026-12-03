@@ -10398,7 +10398,7 @@
   "FunnyClearPeachOSsloth-pDUXolcmXnxdWnMP": {
    "id": "FunnyClearPeachOSsloth-pDUXolcmXnxdWnMP",
    "seit": 1796261341.3176672,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "erster goldener ziegel",
@@ -10406,7 +10406,7 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-02T16:49:29Z",
-   "aktualisiert": 1796261389.9023368,
+   "aktualisiert": 1796305416.3028657,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FunnyClearPeachOSsloth-pDUXolcmXnxdWnMP.mp4",
    "dauer": 41.749,
    "layout": "blur",
@@ -10415,12 +10415,13 @@
    "caption": "Erster goldener ziegel 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Erster goldener ziegel | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FunnyClearPeachOSsloth-pDUXolcmXnxdWnMP.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FunnyClearPeachOSsloth-pDUXolcmXnxdWnMP.mp4",
+   "fehler": "zu alt"
   },
   "CautiousSpinelessGrassDoubleRainbow-x13Dp8CiAPdQrJEV": {
    "id": "CautiousSpinelessGrassDoubleRainbow-x13Dp8CiAPdQrJEV",
    "seit": 1796261389.9108362,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "papaplatte reaguert auf goat gambo",
@@ -10428,7 +10429,7 @@
    "views": 99,
    "score": 8.25,
    "erstellt": "2026-12-02T17:45:15Z",
-   "aktualisiert": 1796261437.9885547,
+   "aktualisiert": 1796305416.3028705,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_CautiousSpinelessGrassDoubleRainbow-x13Dp8CiAPdQrJEV.mp4",
    "dauer": 45.013,
    "layout": "blur",
@@ -10437,12 +10438,13 @@
    "caption": "Papaplatte reaguert auf goat gambo 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte reaguert auf goat gambo | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CautiousSpinelessGrassDoubleRainbow-x13Dp8CiAPdQrJEV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CautiousSpinelessGrassDoubleRainbow-x13Dp8CiAPdQrJEV.mp4",
+   "fehler": "zu alt"
   },
   "MotionlessBusyCroquetteBrokeBack-WpczVyWT7OThxgx-": {
    "id": "MotionlessBusyCroquetteBrokeBack-WpczVyWT7OThxgx-",
    "seit": 1796261437.9971583,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali",
@@ -10450,7 +10452,7 @@
    "views": 24,
    "score": 8.0,
    "erstellt": "2026-12-02T14:03:57Z",
-   "aktualisiert": 1796261503.5534878,
+   "aktualisiert": 1796305416.302873,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_MotionlessBusyCroquetteBrokeBack-WpczVyWT7OThxgx-.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -10459,7 +10461,8 @@
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MotionlessBusyCroquetteBrokeBack-WpczVyWT7OThxgx-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MotionlessBusyCroquetteBrokeBack-WpczVyWT7OThxgx-.mp4",
+   "fehler": "zu alt"
   },
   "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY": {
    "id": "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY",
@@ -10872,7 +10875,7 @@
   "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC": {
    "id": "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC",
    "seit": 1796302780.9425747,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sidney pov soso",
@@ -10880,12 +10883,14 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-02T11:50:58Z",
-   "aktualisiert": 1796302922.0438032,
+   "aktualisiert": 1796305428.1899192,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "ja, okay, unsere Schuld. so, jetzt doppelte Item. Das ist ganz wichtig. Okay. Weil du hinten bist. Denn je weiter du hinten bist und das doppelte kann er halt Blitz schmeißen. Also. Gut gespielt so. Jetzt bauen wir die Erika! Ich sag 5 -5 -5. Blitz kann aussehen, ich hab noch nicht einen Blitz kassiert. sonst... Neue Stadt würde nichts ändern.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sidney pov soso 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney pov soso | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -12237,6 +12242,13 @@
    "ts": 1796303009.977588,
    "ok": true,
    "id": "6b1168970486f6e453f03a18"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC",
+   "ts": 1796305428.1899047,
+   "ok": true,
+   "id": "6b1172090486f6e453f51a68"
   }
  ],
  "hype": {},
