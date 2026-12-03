@@ -11063,7 +11063,7 @@
   "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426": {
    "id": "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426",
    "seit": 1796320423.5247834,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "pro",
@@ -11071,12 +11071,14 @@
    "views": 6,
    "score": 2.4,
    "erstellt": "2026-12-03T15:24:12Z",
-   "aktualisiert": 1796320502.3022761,
+   "aktualisiert": 1796321718.766062,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Ich wollte einfach bei Starken bleiben, mit meinen Freunden spielen. Und ich hatte Angst, meinem Trainer zu gehen und ihnen zu sagen, wie sieht's aus. war so geil bei Starken. Wir haben alles gewonnen. Hertha waren immer unsere Erzriere. Ich war aber trotzdem Hertha -Fan, aber trotzdem das halt unsere Gegner, gegen die wir mal gewinnen mussten. Und dann sind wir die besten aus Berlin und wir haben gewonnen. Und danach wollte Hertha mich haben. ich mich nicht getraut, meiner Mannschaft zu sagen, Hertha, ich hab' Angehungspiel Ich muss wechseln oder ich wechsel jetzt oder so. Deswegen...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka eskaliert komplett 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka eskaliert komplett | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -12448,6 +12450,13 @@
    "ts": 1796319219.1930158,
    "ok": true,
    "id": "6b11a7e8c3d57107e1f36ad0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426",
+   "ts": 1796321718.7660441,
+   "ok": true,
+   "id": "6b11b1acf69a69d0e200ee71"
   }
  ],
  "hype": {},
