@@ -10785,7 +10785,7 @@
   "ClearColdbloodedSageMikeHogu-vD5BEhMNjSvhepr2": {
    "id": "ClearColdbloodedSageMikeHogu-vD5BEhMNjSvhepr2",
    "seit": 1796296438.60751,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "kleiner Bruch",
@@ -10793,12 +10793,14 @@
    "views": 53,
    "score": 6.625,
    "erstellt": "2026-12-03T00:04:10Z",
-   "aktualisiert": 1796296474.2158604,
+   "aktualisiert": 1796312988.9845831,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ClearColdbloodedSageMikeHogu-vD5BEhMNjSvhepr2.mp4",
    "dauer": 19.456,
    "layout": "blur",
    "transkript": "bitte nicht jetzt enemy fallen jetzt muss noch irgendwas kommen oh mein god es ist wirklich war ein verkrägter das bricht mich",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kleiner Bruch 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kleiner Bruch | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -12355,6 +12357,13 @@
    "ts": 1796309367.5648203,
    "ok": true,
    "id": "6b11816d0486f6e453fe6bc1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ClearColdbloodedSageMikeHogu-vD5BEhMNjSvhepr2",
+   "ts": 1796312988.9845674,
+   "ok": true,
+   "id": "6b118f9210aa201aea4e52b0"
   }
  ],
  "hype": {},
