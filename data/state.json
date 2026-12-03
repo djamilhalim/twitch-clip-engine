@@ -11015,7 +11015,7 @@
   "TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp": {
    "id": "TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp",
    "seit": 1796314193.56393,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "a",
@@ -11023,12 +11023,14 @@
    "views": 12,
    "score": 4.8,
    "erstellt": "2026-12-02T15:08:02Z",
-   "aktualisiert": 1796314251.6654696,
+   "aktualisiert": 1796318002.938969,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp.mp4",
    "dauer": 27.961267,
    "layout": "blur",
    "transkript": "ich keinen anderen Ausblick habe, dann will ich es machen. ich zu sagen, Achrobruder. Ich habe zu sagen, aber nicht hier in die Kamera. Und du mir noch keine andere Chance, meine Eltern zu helfen. Natürlich hast du immer eine andere Chance. Ich habe doch gesagt, wenn ich keinen anderen Ausblick habe, dann ich das schon eine Achrobruder. Das war schon eine Achrobruder Gesicht. Casino, die annehmen oder Wolf machen. Casino. Hoffentlich würde ich. ich hoffe, ich würde dich sagen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -12408,6 +12410,13 @@
    "ts": 1796312988.9845674,
    "ok": true,
    "id": "6b118f9210aa201aea4e52b0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp",
+   "ts": 1796318002.9389515,
+   "ok": true,
+   "id": "6b11a3280d0c71d80678f8b2"
   }
  ],
  "hype": {},
