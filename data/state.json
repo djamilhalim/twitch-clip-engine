@@ -10649,7 +10649,7 @@
   "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5": {
    "id": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
    "seit": 1796295797.6823053,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
@@ -10657,12 +10657,14 @@
    "views": 15,
    "score": 6.0,
    "erstellt": "2026-12-02T16:55:09Z",
-   "aktualisiert": 1796295916.380869,
+   "aktualisiert": 1796322935.6866593,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Aber jetzt zum Beispiel ein Auto, 60 .000 km ist. Ist es besser oder schlechter als dein Auto? Weißschnee. überlegen. Weißschnee. mal. Besser. Besser. 200 .000. Genau. wir müssen diese Folge genießen, Leute. Es kommen nicht immer solche Patienten zu Ommit. ich meine das ernst. Wie viele langweilige Folgen hatten wir bei Ommit? Das war mir alles zu...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -12457,6 +12459,13 @@
    "ts": 1796321718.7660441,
    "ok": true,
    "id": "6b11b1acf69a69d0e200ee71"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
+   "ts": 1796322935.6866422,
+   "ok": true,
+   "id": "6b11b66d4689bb56a2cbf6f5"
   }
  ],
  "hype": {},
