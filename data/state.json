@@ -9883,7 +9883,7 @@
   "AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG": {
    "id": "AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG",
    "seit": 1796224811.164317,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "🍴 eat & speak 🤤mit @eliasn97 🔥 | !dc !spotify !youtube !shirt",
@@ -9891,7 +9891,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-02T14:47:39Z",
-   "aktualisiert": 1796224924.9014218,
+   "aktualisiert": 1796268718.5009873,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -9900,7 +9900,8 @@
    "caption": "🍴 eat & speak 🤤mit @eliasn97 🔥 | !dc !spotify !youtube !shirt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "🍴 eat & speak 🤤mit @eliasn97 🔥 | !dc !spotify !youtube !shirt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG.mp4",
+   "fehler": "zu alt"
   },
   "StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI": {
    "id": "StupidSuperDragonflyHassanChop-JwS4wyjzBUcHF1fI",
