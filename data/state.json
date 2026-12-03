@@ -10236,7 +10236,7 @@
   "ExcitedEvilDelicataCorgiDerp--i-f-sS-kvj0jzUG": {
    "id": "ExcitedEvilDelicataCorgiDerp--i-f-sS-kvj0jzUG",
    "seit": 1796251234.8523686,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "n",
@@ -10244,7 +10244,7 @@
    "views": 13,
    "score": 5.2,
    "erstellt": "2026-12-01T20:50:24Z",
-   "aktualisiert": 1796251318.7064598,
+   "aktualisiert": 1796294589.3014078,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ExcitedEvilDelicataCorgiDerp--i-f-sS-kvj0jzUG.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -10253,12 +10253,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ExcitedEvilDelicataCorgiDerp--i-f-sS-kvj0jzUG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ExcitedEvilDelicataCorgiDerp--i-f-sS-kvj0jzUG.mp4",
+   "fehler": "zu alt"
   },
   "WonderfulSparklyGarlicBCouch-ukRjeNY3C3_8XVmm": {
    "id": "WonderfulSparklyGarlicBCouch-ukRjeNY3C3_8XVmm",
    "seit": 1796251318.7183278,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "jaaaa",
@@ -10266,7 +10267,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-11-30T22:58:54Z",
-   "aktualisiert": 1796251364.3752344,
+   "aktualisiert": 1796294589.3014119,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_WonderfulSparklyGarlicBCouch-ukRjeNY3C3_8XVmm.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -10275,7 +10276,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_WonderfulSparklyGarlicBCouch-ukRjeNY3C3_8XVmm.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_WonderfulSparklyGarlicBCouch-ukRjeNY3C3_8XVmm.mp4",
+   "fehler": "zu alt"
   },
   "OilyGoldenSproutSeemsGood-MERyGVcSzvm3nyzQ": {
    "id": "OilyGoldenSproutSeemsGood-MERyGVcSzvm3nyzQ",
@@ -10572,7 +10574,7 @@
   "ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww": {
    "id": "ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww",
    "seit": 1796291990.2205598,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "o",
@@ -10580,12 +10582,14 @@
    "views": 19,
    "score": 7.6,
    "erstellt": "2026-12-02T19:06:37Z",
-   "aktualisiert": 1796292061.698686,
+   "aktualisiert": 1796294593.2523625,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww.mp4",
    "dauer": 42.88,
    "layout": "blur",
    "transkript": "Funken überall! ist ein tolles Flugzeug für dich. schauen uns uns das jetzt mal an. kann mir vorstellen, dass die Bastarde vom Casino sogar sowas simulieren diese Kranken. Dass das irgendwie Promo ist. Stell mal vor, die haben einfach einen verfickten Flugzeugabsturz simuliert, damit neue Promo für Casino landen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -11931,6 +11935,13 @@
    "ts": 1796289491.871141,
    "ok": true,
    "id": "6b1133c9030186430d866543"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww",
+   "ts": 1796294593.252347,
+   "ok": true,
+   "id": "6b1147bffef4679ca10322c8"
   }
  ],
  "hype": {},
