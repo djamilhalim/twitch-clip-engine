@@ -10561,7 +10561,7 @@
   "FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL": {
    "id": "FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL",
    "seit": 1796291899.0909913,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Eli hat persönliches problem mit Elquaria hahaha",
@@ -10569,7 +10569,7 @@
    "views": 64,
    "score": 8.0,
    "erstellt": "2026-12-02T19:52:54Z",
-   "aktualisiert": 1796291990.2052238,
+   "aktualisiert": 1796335179.5608394,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL.mp4",
    "dauer": 49.984,
    "layout": "blur",
@@ -10578,7 +10578,8 @@
    "caption": "Eli hat persönliches problem mit Elquaria hahaha 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli hat persönliches problem mit Elquaria hahaha | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL.mp4",
+   "fehler": "zu alt"
   },
   "ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww": {
    "id": "ArborealDiligentThymeKreygasm-_mnDUB0Nc0fsUvww",
