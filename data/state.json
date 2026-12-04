@@ -11597,7 +11597,7 @@
   "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX": {
    "id": "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX",
    "seit": 1796365635.994699,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größtes Opening aller Zeiten! !ESN !Nobomi !Wolt !Prepmymeal !Loco",
@@ -11605,12 +11605,14 @@
    "views": 42,
    "score": 16.8,
    "erstellt": "2026-12-03T18:57:32Z",
-   "aktualisiert": 1796365700.6938803,
+   "aktualisiert": 1796370523.647347,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ich könnte über meinen Zwischenlager bauen Sonntag Da ist er ist bei 61 % Wir zocken schon wieder 2 Stunden, das Game ist ja dumm Das kommt mir vor vor 15 Minuten angefangen, ne? Das ist richtig sind aber alle diese Typen von Game",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größtes Opening aller Zeiten! !ESN !Nobomi !Wolt !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "XXL RiesenPyramide bauen aus purem Gold für Weltrangliste Platz1! Sonntag Größt… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -13038,6 +13040,13 @@
    "ts": 1796364314.2078643,
    "ok": true,
    "id": "6b1258177081b199b50b0e21"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX",
+   "ts": 1796370523.6473324,
+   "ok": true,
+   "id": "6b1270518bc82fb2c6162c03"
   }
  ],
  "hype": {},
