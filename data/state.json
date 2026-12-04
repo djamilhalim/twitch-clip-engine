@@ -11287,7 +11287,7 @@
   "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf": {
    "id": "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf",
    "seit": 1796339748.439448,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "REZON WIRD VON MERT GELEITET",
@@ -11295,12 +11295,14 @@
    "views": 114,
    "score": 25.333333333333332,
    "erstellt": "2026-12-03T22:13:29Z",
-   "aktualisiert": 1796339781.134535,
+   "aktualisiert": 1796364314.2078784,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Mach einfach die Rechnung. Ey was, was darf mich Lenni eigentlich von hinten Ich muss mich hier konzentrieren. Haste ich so was? Warte, ist so Nein, jetzt ist der Zeitpunkt. Du hast recht. Was? Du hast recht. Mit was? mit ihm. Halt doch mal die Fresse jetzt Okay, Risen tut mir leid.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "REZON WIRD VON MERT GELEITET 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "REZON WIRD VON MERT GELEITET | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -12941,6 +12943,13 @@
    "ts": 1796339883.0972183,
    "ok": true,
    "id": "6b11f8a87afdbbee147ae52f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf",
+   "ts": 1796364314.2078643,
+   "ok": true,
+   "id": "6b1258177081b199b50b0e21"
   }
  ],
  "hype": {},
