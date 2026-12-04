@@ -11939,7 +11939,7 @@
   "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA": {
    "id": "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA",
    "seit": 1796388394.484496,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "playlist 2",
@@ -11947,12 +11947,14 @@
    "views": 32,
    "score": 7.111111111111111,
    "erstellt": "2026-12-03T18:07:53Z",
-   "aktualisiert": 1796388437.5238547,
+   "aktualisiert": 1796405604.997454,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA.mp4",
    "dauer": 25.366667,
    "layout": "blur",
    "transkript": "agin von ja ja und loser auch richtig krass also kummer nicht blind by ena top 20 every single song is a banger von hier im blind auch course of course",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -13525,6 +13527,13 @@
    "ts": 1796404388.2690928,
    "ok": true,
    "id": "6b12f4999220c29b36e0cc93"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA",
+   "ts": 1796405604.9974382,
+   "ok": true,
+   "id": "6b12f95ad8e0a5f40b9e530d"
   }
  ],
  "hype": {},
