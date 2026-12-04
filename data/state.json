@@ -11532,7 +11532,7 @@
   "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0": {
    "id": "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0",
    "seit": 1796365518.9193826,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Eiweißbrot",
@@ -11540,12 +11540,14 @@
    "views": 79,
    "score": 31.6,
    "erstellt": "2026-12-03T16:53:11Z",
-   "aktualisiert": 1796365551.367375,
+   "aktualisiert": 1796375339.3083022,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0.mp4",
    "dauer": 24.636009,
    "layout": "blur",
    "transkript": "was ich esse, Eiweißbrot, 10 Gramm Eiweiß, 10 Gramm Eiweiß, 10 Gramm Eiweiß, mehrrettig und mit Räuschalax. Heißt ungefähr 40, 50 Gramm Eiweiß und super lecker. Super lecker. Ich liebe mehrrettig. ist halt gewöhnungsbedürftig. Aber gute Kombi kann ich euch empfehlen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht SidneyEweka da?! 😂 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht SidneyEweka da?! 😂 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -13048,6 +13050,13 @@
    "ts": 1796370523.6473324,
    "ok": true,
    "id": "6b1270518bc82fb2c6162c03"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0",
+   "ts": 1796375339.3082862,
+   "ok": true,
+   "id": "6b128329881f644bb5cc4940"
   }
  ],
  "hype": {},
