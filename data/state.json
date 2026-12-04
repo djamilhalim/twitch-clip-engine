@@ -11821,7 +11821,7 @@
   "DaintyCrazyFungusMVGame-kWU_vIwLlhe69DYk": {
    "id": "DaintyCrazyFungusMVGame-kWU_vIwLlhe69DYk",
    "seit": 1796386871.8757598,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "hahahah",
@@ -11829,12 +11829,14 @@
    "views": 42,
    "score": 7.636363636363637,
    "erstellt": "2026-12-03T20:05:39Z",
-   "aktualisiert": 1796386924.437282,
+   "aktualisiert": 1796393442.9354413,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DaintyCrazyFungusMVGame-kWU_vIwLlhe69DYk.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -13467,6 +13469,13 @@
    "ts": 1796391022.5121074,
    "ok": true,
    "id": "6b12c063b8335b08b4037f58"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DaintyCrazyFungusMVGame-kWU_vIwLlhe69DYk",
+   "ts": 1796393442.935421,
+   "ok": true,
+   "id": "6b12c9d8b4aacbb22062065c"
   }
  ],
  "hype": {},
