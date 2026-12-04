@@ -11909,7 +11909,7 @@
   "SpookyAntediluvianPartridgeAMPEnergy-iaB4A8-tSa3syIt-": {
    "id": "SpookyAntediluvianPartridgeAMPEnergy-iaB4A8-tSa3syIt-",
    "seit": 1796388339.60154,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "holy unc",
@@ -11917,12 +11917,14 @@
    "views": 39,
    "score": 8.666666666666666,
    "erstellt": "2026-12-03T18:14:58Z",
-   "aktualisiert": 1796388394.4671316,
+   "aktualisiert": 1796391022.512124,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SpookyAntediluvianPartridgeAMPEnergy-iaB4A8-tSa3syIt-.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Ich bin einfach das. Nein, ich bin das. Scheiße, Scheiße Leute, ich bin das. Twinsam Club überlebt? Noch nicht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Holy unc 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Holy unc | marli #shorts",
    "broadcaster_name": "marli",
@@ -13458,6 +13460,13 @@
    "ts": 1796389805.7569823,
    "ok": true,
    "id": "6b12bba352f78f3bb220954b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpookyAntediluvianPartridgeAMPEnergy-iaB4A8-tSa3syIt-",
+   "ts": 1796391022.5121074,
+   "ok": true,
+   "id": "6b12c063b8335b08b4037f58"
   }
  ],
  "hype": {},
