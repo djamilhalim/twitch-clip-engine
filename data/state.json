@@ -11711,7 +11711,7 @@
   "GoldenCoySwanWutFace-dI2swfmazcbpv8xo": {
    "id": "GoldenCoySwanWutFace-dI2swfmazcbpv8xo",
    "seit": 1796381665.0729856,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Opa wird überfahren",
@@ -11719,7 +11719,7 @@
    "views": 42,
    "score": 7.636363636363637,
    "erstellt": "2026-12-04T00:50:45Z",
-   "aktualisiert": 1796381718.5910127,
+   "aktualisiert": 1796425123.5785089,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_GoldenCoySwanWutFace-dI2swfmazcbpv8xo.mp4",
    "dauer": 33.408,
    "layout": "blur",
@@ -11728,7 +11728,8 @@
    "caption": "Opa wird überfahren 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Opa wird überfahren | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_GoldenCoySwanWutFace-dI2swfmazcbpv8xo.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_GoldenCoySwanWutFace-dI2swfmazcbpv8xo.mp4",
+   "fehler": "zu alt"
   },
   "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh": {
    "id": "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
