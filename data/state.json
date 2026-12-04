@@ -12061,7 +12061,7 @@
   "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46": {
    "id": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
    "seit": 1796410482.7413788,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "69k auf Gaming Account",
@@ -12069,12 +12069,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-03T15:57:28Z",
-   "aktualisiert": 1796410512.495132,
+   "aktualisiert": 1796412947.2035728,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46.mp4",
    "dauer": 25.797007,
    "layout": "blur",
    "transkript": "Aber er ist auch fleißig. ich bin halt wie am Zon. FIFA und so was kommt er immer. 69 .000 Euro hat er gemacht. Jetzt in ein Jahr oder so. Und es war auch einfach so die Idee, der hat ein bisschen Karten gelernt. Er hat von mir den Gaming Account, er hat von Willi Gaming Account, er hat von Rose ein Gaming Account.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "69k auf Gaming Account 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "69k auf Gaming Account | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -13607,6 +13609,13 @@
    "ts": 1796411728.5748932,
    "ok": true,
    "id": "6b1311466a4ff8487faa1d69"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
+   "ts": 1796412947.203558,
+   "ok": true,
+   "id": "6b131608e6d8f4e4b9a1ff68"
   }
  ],
  "hype": {},
