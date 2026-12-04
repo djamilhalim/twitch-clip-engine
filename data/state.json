@@ -11687,7 +11687,7 @@
   "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA": {
    "id": "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA",
    "seit": 1796381563.6171627,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "hahahah",
@@ -11695,12 +11695,14 @@
    "views": 37,
    "score": 8.222222222222221,
    "erstellt": "2026-12-03T18:01:36Z",
-   "aktualisiert": 1796381665.0563273,
+   "aktualisiert": 1796420270.9551408,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "das ist aber das ist nicht ihr könnt nicht einfach irgendein dicken klatschkopf dahin machen und sagen dass es schelo ich es gar nicht gecheckt fein ja sie an du alles erreicht hast",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -13647,6 +13649,13 @@
    "ts": 1796415382.9610996,
    "ok": true,
    "id": "6b131f948375ebce2d7d8d9c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA",
+   "ts": 1796420270.9551253,
+   "ok": true,
+   "id": "6b1332acd295acd338424ea1"
   }
  ],
  "hype": {},
