@@ -11729,7 +11729,7 @@
   "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh": {
    "id": "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
    "seit": 1796385339.7859008,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "theorie",
@@ -11737,12 +11737,14 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-03T10:25:08Z",
-   "aktualisiert": 1796385410.2067587,
+   "aktualisiert": 1796394659.371473,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "saugt unsere schuptis schuptis das ist die verschwörungstheorie dass die aliens gekommen sind und sich alles genommen haben ist die menschen haben die pyramiden gebaut haben aliens alles geklaut ist die theoretik von vielen leuten ich sag wir haben es ist ja fast nicht möglich mehr gelb zu haben als wir oder es geht ja fast nicht",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -13476,6 +13478,13 @@
    "ts": 1796393442.935421,
    "ok": true,
    "id": "6b12c9d8b4aacbb22062065c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
+   "ts": 1796394659.371457,
+   "ok": true,
+   "id": "6b12ce9822b303247919216a"
   }
  ],
  "hype": {},
