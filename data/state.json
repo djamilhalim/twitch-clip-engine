@@ -10842,7 +10842,7 @@
   "ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-": {
    "id": "ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-",
    "seit": 1796302590.0369956,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "m",
@@ -10850,7 +10850,7 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-02T13:54:39Z",
-   "aktualisiert": 1796302656.3398151,
+   "aktualisiert": 1796346230.1232831,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-.mp4",
    "dauer": 38.89,
    "layout": "blur",
@@ -10859,7 +10859,8 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-.mp4",
+   "fehler": "zu alt"
   },
   "CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI": {
    "id": "CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI",
@@ -10912,7 +10913,7 @@
   "PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt": {
    "id": "PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt",
    "seit": 1796302922.0590606,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "tim lande",
@@ -10920,7 +10921,7 @@
    "views": 11,
    "score": 2.4444444444444446,
    "erstellt": "2026-12-02T21:00:12Z",
-   "aktualisiert": 1796302997.9588442,
+   "aktualisiert": 1796346230.123286,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt.mp4",
    "dauer": 36.117,
    "layout": "blur",
@@ -10929,7 +10930,8 @@
    "caption": "Tim lande 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tim lande | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt.mp4",
+   "fehler": "zu alt"
   },
   "StylishBoldFriesCmonBruh-gmoyfED51J8DUW4I": {
    "id": "StylishBoldFriesCmonBruh-gmoyfED51J8DUW4I",
