@@ -11569,7 +11569,7 @@
   "TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_": {
    "id": "TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_",
    "seit": 1796365551.3795307,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "junior training",
@@ -11577,7 +11577,7 @@
    "views": 51,
    "score": 20.4,
    "erstellt": "2026-12-03T18:45:13Z",
-   "aktualisiert": 1796365599.6704743,
+   "aktualisiert": 1796409229.4745243,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_.mp4",
    "dauer": 41.099002,
    "layout": "blur",
@@ -11586,12 +11586,13 @@
    "caption": "Junior training 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Junior training | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_.mp4",
+   "fehler": "zu alt"
   },
   "GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX": {
    "id": "GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX",
    "seit": 1796365599.6798935,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "jumpscare",
@@ -11599,7 +11600,7 @@
    "views": 47,
    "score": 18.8,
    "erstellt": "2026-12-03T19:46:08Z",
-   "aktualisiert": 1796365635.9852576,
+   "aktualisiert": 1796409229.4745286,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -11608,7 +11609,8 @@
    "caption": "Was macht SidneyEweka da?! 😂 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht SidneyEweka da?! 😂 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GracefulModernPineappleDogFace-0MRUCiOl0f8dI7jX.mp4",
+   "fehler": "zu alt"
   },
   "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX": {
    "id": "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX",
@@ -11849,7 +11851,7 @@
   "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut": {
    "id": "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut",
    "seit": 1796386924.4544632,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1.3",
@@ -11857,12 +11859,14 @@
    "views": 39,
    "score": 7.090909090909091,
    "erstellt": "2026-12-03T21:17:47Z",
-   "aktualisiert": 1796387033.4894369,
+   "aktualisiert": 1796409241.6126595,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut.mp4",
    "dauer": 59.989,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -13543,6 +13547,13 @@
    "ts": 1796408025.8397532,
    "ok": true,
    "id": "6b1302cfd8e0a5f40ba41db4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut",
+   "ts": 1796409241.6126468,
+   "ok": true,
+   "id": "6b13078feeb274c85cf8dba6"
   }
  ],
  "hype": {},
