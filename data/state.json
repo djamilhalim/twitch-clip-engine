@@ -11315,7 +11315,7 @@
   "SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-": {
    "id": "SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-",
    "seit": 1796339781.1439588,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "eli basen",
@@ -11323,7 +11323,7 @@
    "views": 184,
    "score": 24.533333333333335,
    "erstellt": "2026-12-03T22:43:35Z",
-   "aktualisiert": 1796339840.7941422,
+   "aktualisiert": 1796384135.5296884,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -11332,12 +11332,13 @@
    "caption": "Eli basen 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli basen | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-.mp4",
+   "fehler": "zu alt"
   },
   "NaiveLitigiousSowUnSane-1xo0qgnMpKylZIVL": {
    "id": "NaiveLitigiousSowUnSane-1xo0qgnMpKylZIVL",
    "seit": 1796339840.8032372,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "playlist",
@@ -11345,7 +11346,7 @@
    "views": 66,
    "score": 14.666666666666666,
    "erstellt": "2026-12-03T18:06:00Z",
-   "aktualisiert": 1796339879.2587874,
+   "aktualisiert": 1796384135.529696,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_NaiveLitigiousSowUnSane-1xo0qgnMpKylZIVL.mp4",
    "dauer": 32.896,
    "layout": "blur",
@@ -11354,7 +11355,8 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_NaiveLitigiousSowUnSane-1xo0qgnMpKylZIVL.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_NaiveLitigiousSowUnSane-1xo0qgnMpKylZIVL.mp4",
+   "fehler": "zu alt"
   },
   "WrongInnocentDunlinPartyTime-8k4GQDgHLPRb04uB": {
    "id": "WrongInnocentDunlinPartyTime-8k4GQDgHLPRb04uB",
