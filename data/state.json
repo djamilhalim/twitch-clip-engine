@@ -11869,7 +11869,7 @@
   "CautiousTrappedRavenOSfrog-zcoI_P4KdJ0mMtPN": {
    "id": "CautiousTrappedRavenOSfrog-zcoI_P4KdJ0mMtPN",
    "seit": 1796387033.5066564,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Techniksupport für Nooreax",
@@ -11877,12 +11877,14 @@
    "views": 37,
    "score": 3.0833333333333335,
    "erstellt": "2026-12-02T19:33:06Z",
-   "aktualisiert": 1796387087.0787446,
+   "aktualisiert": 1796404388.2691095,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_CautiousTrappedRavenOSfrog-zcoI_P4KdJ0mMtPN.mp4",
    "dauer": 30.57,
    "layout": "blur",
    "transkript": "Also, Chad, ich muss das einmal wieder sagen, es ist wirklich verrückt, dass wir alle hier wirklich Geld damit verdienen. Es schockiert mich wirklich jedes Mal wieder. Also, und es passiert wirklich einmal pro Woche, dass ich wirklich schockiert bin, dass wir hier mit Geld verdienen. Und mit meine ich nicht mich selber, sondern diese Leute wie NoReactsBro, die wirklich nicht checken, wie man eine fucking Switch einrichtet, Bro. Das finde ich verrückt. wie ich meine, macht in einem Monat so viel Geld, dass er das ganze Jahr Eier chillen wird.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Techniksupport für Nooreax 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Techniksupport für Nooreax | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -13516,6 +13518,13 @@
    "ts": 1796399561.5844984,
    "ok": true,
    "id": "6b12e1bf41f94409ba0df9bf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CautiousTrappedRavenOSfrog-zcoI_P4KdJ0mMtPN",
+   "ts": 1796404388.2690928,
+   "ok": true,
+   "id": "6b12f4999220c29b36e0cc93"
   }
  ],
  "hype": {},
