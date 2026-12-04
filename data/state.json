@@ -11008,7 +11008,7 @@
   "HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n": {
    "id": "HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n",
    "seit": 1796306849.1158721,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sleepy voice",
@@ -11016,7 +11016,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-03T03:53:34Z",
-   "aktualisiert": 1796306936.310401,
+   "aktualisiert": 1796351041.1284475,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
    "dauer": 36.872993,
    "layout": "blur",
@@ -11025,7 +11025,8 @@
    "caption": "Sleepy voice 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sleepy voice | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
+   "fehler": "zu alt"
   },
   "TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp": {
    "id": "TacitGenerousDurianStoneLightning-GttIBLTc-pOpirwp",
