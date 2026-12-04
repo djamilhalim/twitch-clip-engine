@@ -11661,7 +11661,7 @@
   "KawaiiCreativeSoymilkMcaT-GCUuHnCYHbaVtoXw": {
    "id": "KawaiiCreativeSoymilkMcaT-GCUuHnCYHbaVtoXw",
    "seit": 1796381465.000051,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "XXL RiesenPyramide bauen nur aus Gold (Weltrangliste Platz1?) Sonntag Größtes Opening aller Zeiten! - !Dolly !Wolt !ESN !Nobomi !PrepMyMeal",
@@ -11669,12 +11669,14 @@
    "views": 41,
    "score": 16.4,
    "erstellt": "2026-12-03T20:16:15Z",
-   "aktualisiert": 1796381563.6005785,
+   "aktualisiert": 1796389805.7570286,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_KawaiiCreativeSoymilkMcaT-GCUuHnCYHbaVtoXw.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "guckt mal die 1500 fürs servieren Belagerungstechnik tauben post fahr aus eile oi",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "XXL RiesenPyramide bauen nur aus Gold (Weltrangliste Platz1?) Sonntag Größtes Opening aller Zeiten! - !Dolly !Wolt !ESN !Nobomi !PrepMyMeal 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "XXL RiesenPyramide bauen nur aus Gold (Weltrangliste Platz1?) Sonntag Größtes O… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -13449,6 +13451,13 @@
    "ts": 1796388591.0374265,
    "ok": true,
    "id": "6b12b6e4d48fee4936396d98"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "KawaiiCreativeSoymilkMcaT-GCUuHnCYHbaVtoXw",
+   "ts": 1796389805.7569823,
+   "ok": true,
+   "id": "6b12bba352f78f3bb220954b"
   }
  ],
  "hype": {},
