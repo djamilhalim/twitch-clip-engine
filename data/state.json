@@ -11151,7 +11151,7 @@
   "PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC": {
    "id": "PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC",
    "seit": 1796327818.280076,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "flugzeigabsturz",
@@ -11159,7 +11159,7 @@
    "views": 56,
    "score": 8.0,
    "erstellt": "2026-12-02T19:10:53Z",
-   "aktualisiert": 1796327875.0997188,
+   "aktualisiert": 1796371726.6668816,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC.mp4",
    "dauer": 47.253,
    "layout": "blur",
@@ -11168,7 +11168,8 @@
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC.mp4",
+   "fehler": "zu alt"
   },
   "PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR": {
    "id": "PoisedAstuteVelociraptorDatBoi-Kn0GWbnB-EeacgYR",
