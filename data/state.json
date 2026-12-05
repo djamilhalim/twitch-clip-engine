@@ -12813,7 +12813,7 @@
   "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U": {
    "id": "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U",
    "seit": 1796476178.0422032,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Pop the Ballon Reaction mit @Inscope21tv",
@@ -12821,12 +12821,14 @@
    "views": 34,
    "score": 3.4,
    "erstellt": "2026-12-04T19:43:26Z",
-   "aktualisiert": 1796476217.806488,
+   "aktualisiert": 1796492274.6813917,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Wollen wir in prank Ja und was wollen wir dann machen mache schon ich mache schon ich mache mal den guten prank Aufgelegt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Pop the Ballon Reaction mit @Inscope21tv 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Pop the Ballon Reaction mit @Inscope21tv | marli #shorts",
    "broadcaster_name": "marli",
@@ -14627,6 +14629,13 @@
    "ts": 1796491058.5314324,
    "ok": true,
    "id": "6b1447286f7991d6c5c580ff"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U",
+   "ts": 1796492274.6813772,
+   "ok": true,
+   "id": "6b144be88f3fff7d72716f5f"
   }
  ],
  "hype": {},
