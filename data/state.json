@@ -12993,6 +12993,30 @@
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GlutenFreeDifferentHamsterVoteYea-txjqsMmEx55-qW1c.mp4"
+  },
+  "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs": {
+   "id": "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
+   "seit": 1796497160.6615572,
+   "status": "gepostet",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "s",
+   "url": "https://www.twitch.tv/coachlim/clip/TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
+   "views": 10,
+   "score": 4.0,
+   "erstellt": "2026-12-04T20:47:31Z",
+   "aktualisiert": 1796497229.1929147,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs.mp4",
+   "dauer": 31.402,
+   "layout": "blur",
+   "transkript": "Was passiert hier? Was passiert hier? Was passiert hier? passiert hier? Wann ich schaue zu während mein Backshot skipt? ist das denn? Was ist das, Bruder? Was ist das, Bruder? Was ist das, Bruder? Was das, Bruder? ja, Nunus. Ich sag, Nino. Boah, er wurde sogar noch mit Lichterketten eingehauen. Aber geil, passt sogar zur Wand und so. Sieht gut aus. ist...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs.mp4"
   }
  },
  "posts": [
@@ -14654,6 +14678,13 @@
    "ts": 1796495910.8296893,
    "ok": true,
    "id": "6b145a1c917a597feb48c8f3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
+   "ts": 1796497229.1928766,
+   "ok": true,
+   "id": "6b145f42b4760ec00e07c83d"
   }
  ],
  "hype": {},
