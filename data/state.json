@@ -12877,7 +12877,7 @@
   "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN": {
    "id": "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
    "seit": 1796476322.768408,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund",
@@ -12885,12 +12885,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-03T23:19:13Z",
-   "aktualisiert": 1796476395.056035,
+   "aktualisiert": 1796486072.02184,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN.mp4",
    "dauer": 58.005,
    "layout": "blur",
    "transkript": "Lass die ruhig auf Kamera. woah, woah, woah. Aber wenn die auch Polizei! Alle auf dem Boden! Alle auf dem Boden! Alle an die Hände hoch. Wir wollen niemanden verletzen. Polizei! So, der Herr mit dem weißen Tupeda. Kennen, einmal kurz rauskommen. Einmal rauskommen jetzt. Ich dir angegriffen. Kommt sie raus. Sag mal, wer hat mir hier die Maske vom Kappes geschlagen?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14521,6 +14523,13 @@
    "ts": 1796481247.2042296,
    "ok": true,
    "id": "6b1420d4ad82c0e4502494f4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
+   "ts": 1796486072.0218225,
+   "ok": true,
+   "id": "6b1433ad13cbf22499018f6b"
   }
  ],
  "hype": {},
