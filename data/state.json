@@ -12542,7 +12542,7 @@
   "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd": {
    "id": "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd",
    "seit": 1796456207.5519843,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach über Wuppertal",
@@ -12550,12 +12550,14 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-04T00:55:19Z",
-   "aktualisiert": 1796456254.7333941,
+   "aktualisiert": 1796467179.0642438,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd.mp4",
    "dauer": 33.685,
    "layout": "blur",
    "transkript": "Wuppertal ist idyllisch da... Wuppertal ist höchstens idyllisch Gras, was du da kaufst das Koks rück redest du? Sag doch gleich, komm Rämscheid, du Schwanz Sag doch gleich, komm Rämscheid, Urlaub machen Hast du mich gefickt, Bruder? Sag dein Wuppertal Er hat aus Wuppertal Ding gemacht Wien Sylt Fick ich Wuppertal, Bruder Da gibt's nix außer Gras und Drogen",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach über Wuppertal 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach über Wuppertal | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14159,6 +14161,13 @@
    "ts": 1796462361.9095023,
    "ok": true,
    "id": "6b13d70feaa13026b6590663"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd",
+   "ts": 1796467179.0642097,
+   "ok": true,
+   "id": "6b13e9e8ef6176db34eaef7e"
   }
  ],
  "hype": {},
