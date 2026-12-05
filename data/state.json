@@ -12273,7 +12273,7 @@
   "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY": {
    "id": "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
    "seit": 1796427800.9491184,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "soso",
@@ -12281,12 +12281,14 @@
    "views": 36,
    "score": 7.2,
    "erstellt": "2026-12-03T20:02:57Z",
-   "aktualisiert": 1796427838.1581707,
+   "aktualisiert": 1796456068.4203794,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "schön. Blond und gesund jetzt. beides. Wow. Du warst noch immer blond. Ja, aber ich bin jetzt blond, blond. Ich bin jetzt nicht mehr so blond, sondern ich bin jetzt blond, blond. Ist das jetzt gut oder schlecht für diese Ammungers Runde? Dass du blonder geworden bist. Ich sagen, sehr gut. Wir sind gefickert, sie ist blonder geworden. wer liebt es da? Ja. Schauen wir mal Chef Stubbel Stream.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14052,6 +14054,13 @@
    "ts": 1796451251.9708872,
    "ok": true,
    "id": "6b13abb1791eaf0af2590c58"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
+   "ts": 1796456068.420365,
+   "ok": true,
+   "id": "6b13be82a9e9f3efc0111ff5"
   }
  ],
  "hype": {},
