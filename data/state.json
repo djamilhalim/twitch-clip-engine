@@ -13093,7 +13093,7 @@
   "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y": {
    "id": "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y",
    "seit": 1796503504.2063572,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Mert Crashout",
@@ -13101,12 +13101,14 @@
    "views": 119,
    "score": 47.6,
    "erstellt": "2026-12-03T21:15:01Z",
-   "aktualisiert": 1796503607.6930752,
+   "aktualisiert": 1796507222.9239733,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Krieger hat das wir hoffen, dass wir Schuld Aufwand gewinnen können. wenn jeder so denkt, wenn jeder so denkt, lass mal nicht arbeiten, lass mal nicht arbeiten, dann passiert genau diese Krise, die wir gerade haben, blond! Leo, Calvin Fünfer Schenken, Soys, TTV, El tschö, immer Oh, wichtig, wichtig, wichtig, wichtig. Richtig, wichtig.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert Crashout 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert Crashout | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14793,6 +14795,13 @@
    "ts": 1796501094.6185694,
    "ok": true,
    "id": "6b146e5c1835e1e9e9e0393d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y",
+   "ts": 1796507222.9239576,
+   "ok": true,
+   "id": "6b1486546f7991d6c5e6d051"
   }
  ],
  "hype": {},
