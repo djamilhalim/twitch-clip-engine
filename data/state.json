@@ -12671,7 +12671,7 @@
   "DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK": {
    "id": "DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK",
    "seit": 1796473389.3282707,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "NPC BEEF MIT MERT",
@@ -12679,12 +12679,14 @@
    "views": 56,
    "score": 6.588235294117647,
    "erstellt": "2026-12-05T01:29:47Z",
-   "aktualisiert": 1796473423.4347036,
+   "aktualisiert": 1796480030.438978,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK.mp4",
    "dauer": 20.394,
    "layout": "blur",
    "transkript": "Ja, ja, lächerlich, lächerlich. So eine scheiß Verarsche.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "NPC BEEF MIT MERT 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "NPC BEEF MIT MERT | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14503,6 +14505,13 @@
    "ts": 1796477611.1390398,
    "ok": true,
    "id": "6b1412a0b72dcf877c358fa8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DreamyFantasticUdonOpieOP-bcyATQ_csu60aMPK",
+   "ts": 1796480030.4389358,
+   "ok": true,
+   "id": "6b141c142a341611cd636e03"
   }
  ],
  "hype": {},
