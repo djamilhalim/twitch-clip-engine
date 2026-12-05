@@ -12741,7 +12741,7 @@
   "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi": {
    "id": "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi",
    "seit": 1796474752.3749657,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Opa fährt gegen die Wand",
@@ -12749,12 +12749,14 @@
    "views": 51,
    "score": 6.0,
    "erstellt": "2026-12-05T01:13:53Z",
-   "aktualisiert": 1796474801.4451928,
+   "aktualisiert": 1796491058.5314467,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Opa fährt gegen die Wand 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Opa fährt gegen die Wand | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14618,6 +14620,13 @@
    "ts": 1796486072.0218225,
    "ok": true,
    "id": "6b1433ad13cbf22499018f6b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi",
+   "ts": 1796491058.5314324,
+   "ok": true,
+   "id": "6b1447286f7991d6c5c580ff"
   }
  ],
  "hype": {},
