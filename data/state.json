@@ -12417,7 +12417,7 @@
   "CrowdedEnticingBorkWOOP-afQp_GFriH6L3h4r": {
    "id": "CrowdedEnticingBorkWOOP-afQp_GFriH6L3h4r",
    "seit": 1796431717.8362424,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "✌️",
@@ -12425,7 +12425,7 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-03T18:49:01Z",
-   "aktualisiert": 1796431789.5246816,
+   "aktualisiert": 1796476115.7393003,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CrowdedEnticingBorkWOOP-afQp_GFriH6L3h4r.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -12434,12 +12434,13 @@
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CrowdedEnticingBorkWOOP-afQp_GFriH6L3h4r.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CrowdedEnticingBorkWOOP-afQp_GFriH6L3h4r.mp4",
+   "fehler": "zu alt"
   },
   "TriangularKathishOrcaBibleThump-HPMYCdH6aWng931l": {
    "id": "TriangularKathishOrcaBibleThump-HPMYCdH6aWng931l",
    "seit": 1796431789.5362165,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "dwa",
@@ -12447,7 +12448,7 @@
    "views": 27,
    "score": 3.375,
    "erstellt": "2026-12-04T19:25:57Z",
-   "aktualisiert": 1796431841.8399522,
+   "aktualisiert": 1796476115.7393053,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TriangularKathishOrcaBibleThump-HPMYCdH6aWng931l.mp4",
    "dauer": 44.885,
    "layout": "blur",
@@ -12456,12 +12457,13 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TriangularKathishOrcaBibleThump-HPMYCdH6aWng931l.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TriangularKathishOrcaBibleThump-HPMYCdH6aWng931l.mp4",
+   "fehler": "zu alt"
   },
   "ColdbloodedWanderingCiderOpieOP-MdFNcDXO16jKsorA": {
    "id": "ColdbloodedWanderingCiderOpieOP-MdFNcDXO16jKsorA",
    "seit": 1796431841.851491,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "WeDidThat",
@@ -12469,7 +12471,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-04T20:00:04Z",
-   "aktualisiert": 1796431930.494442,
+   "aktualisiert": 1796476115.7393074,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ColdbloodedWanderingCiderOpieOP-MdFNcDXO16jKsorA.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -12478,12 +12480,13 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ColdbloodedWanderingCiderOpieOP-MdFNcDXO16jKsorA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ColdbloodedWanderingCiderOpieOP-MdFNcDXO16jKsorA.mp4",
+   "fehler": "zu alt"
   },
   "TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu": {
    "id": "TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu",
    "seit": 1796431930.5057883,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "kiss you",
@@ -12491,7 +12494,7 @@
    "views": 24,
    "score": 3.0,
    "erstellt": "2026-12-04T18:45:52Z",
-   "aktualisiert": 1796431969.2170546,
+   "aktualisiert": 1796476115.739309,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu.mp4",
    "dauer": 31.146,
    "layout": "blur",
@@ -12500,7 +12503,8 @@
    "caption": "Kiss you 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kiss you | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu.mp4",
+   "fehler": "zu alt"
   },
   "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a": {
    "id": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
@@ -12777,7 +12781,7 @@
   "SucculentBadThymeHassanChop-q2rh9yxZy1CGYLIP": {
    "id": "SucculentBadThymeHassanChop-q2rh9yxZy1CGYLIP",
    "seit": 1796474846.9309516,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali streiter sich",
@@ -12785,12 +12789,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-04T14:57:04Z",
-   "aktualisiert": 1796474909.131016,
+   "aktualisiert": 1796476127.7723486,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SucculentBadThymeHassanChop-q2rh9yxZy1CGYLIP.mp4",
    "dauer": 44.959,
    "layout": "blur",
    "transkript": "hundertmal hundertmal fiffiger als Jungs, was schreiben angeht, dass du als Mädchen so schreibst, ohne dass du nochmal rüber guckst und sie denkt, hm, denn was will du mich heiraten? Wenn du mich heiraten willst, kannst du so nicht schreiben. ja, also, der Liebe, Leyen. du zu jung bist, eine Sache, dass du nicht mal schreiben kannst. Ziko hier, dann verfatst dich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali streiter sich 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali streiter sich | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14393,6 +14399,13 @@
    "ts": 1796474911.644998,
    "ok": true,
    "id": "6b14081e24addd1d94a1d67d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SucculentBadThymeHassanChop-q2rh9yxZy1CGYLIP",
+   "ts": 1796476127.772334,
+   "ok": true,
+   "id": "6b140cd5b72dcf877c325110"
   }
  ],
  "hype": {},
