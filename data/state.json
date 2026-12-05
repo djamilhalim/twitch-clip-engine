@@ -12495,7 +12495,7 @@
   "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a": {
    "id": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
    "seit": 1796456117.840844,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "jjgf",
@@ -12503,12 +12503,14 @@
    "views": 29,
    "score": 3.411764705882353,
    "erstellt": "2026-12-04T18:47:15Z",
-   "aktualisiert": 1796456167.6620643,
+   "aktualisiert": 1796462361.9095209,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FaintTardyWeaselSoBayed-aixUvs658b2Twb_a.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "okay. Lass uns, lass uns kurz, kurz diese Debatte anschneiden. Okay, ich habe wirklich eine Frage an alle hier, ja? Prime, oder jetzt gerade Alda Güller? Wen machst du in dein Team? Ich mach Agagüge rein, any day of the week. Any day of the week, Agagüge.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
@@ -14149,6 +14151,13 @@
    "ts": 1796456068.420365,
    "ok": true,
    "id": "6b13be82a9e9f3efc0111ff5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
+   "ts": 1796462361.9095023,
+   "ok": true,
+   "id": "6b13d70feaa13026b6590663"
   }
  ],
  "hype": {},
