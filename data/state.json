@@ -12951,7 +12951,7 @@
   "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe": {
    "id": "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe",
    "seit": 1796489776.927595,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "asdasd",
@@ -12959,12 +12959,14 @@
    "views": 13,
    "score": 0.456,
    "erstellt": "2026-12-05T15:57:38Z",
-   "aktualisiert": 1796489822.7348008,
+   "aktualisiert": 1796495910.8297045,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe.mp4",
    "dauer": 45.011633,
    "layout": "blur",
    "transkript": "Ob ihr es mitbekommen habt? Aber die NSA hat eine Bedrohung ausgesprochen. Daraufhin... Daraufhin... Seht ihr ja, was passiert ist hier, Schuff. Es... Es... Es... Es... Es... Am 2. Ja, 2. Dezember war das. Guck mal. Ich sage euch eine Sache. Falls es zustande kommen sollte, dass es einen funktionellen Quantencomputer gibt, der durch KI irgendwie gemacht wurde, oder so sonstiges, dann haben wir ganz andere Probleme als Bitcoin.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #Fortnite #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14645,6 +14647,13 @@
    "ts": 1796494694.503054,
    "ok": true,
    "id": "6b14555b6f7991d6c5cd6b08"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe",
+   "ts": 1796495910.8296893,
+   "ok": true,
+   "id": "6b145a1c917a597feb48c8f3"
   }
  ],
  "hype": {},
