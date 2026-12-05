@@ -12232,7 +12232,7 @@
   "SullenOutstandingDuckWow-03N6q0CN0h_Dihkd": {
    "id": "SullenOutstandingDuckWow-03N6q0CN0h_Dihkd",
    "seit": 1796427691.198637,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "2k nur durch clips",
@@ -12240,7 +12240,7 @@
    "views": 25,
    "score": 8.333333333333334,
    "erstellt": "2026-12-03T15:46:15Z",
-   "aktualisiert": 1796427727.0425594,
+   "aktualisiert": 1796472173.0664868,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SullenOutstandingDuckWow-03N6q0CN0h_Dihkd.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -12249,12 +12249,13 @@
    "caption": "2k nur durch clips 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "2k nur durch clips | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SullenOutstandingDuckWow-03N6q0CN0h_Dihkd.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SullenOutstandingDuckWow-03N6q0CN0h_Dihkd.mp4",
+   "fehler": "zu alt"
   },
   "AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X": {
    "id": "AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X",
    "seit": 1796427727.0540426,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sidney",
@@ -12262,7 +12263,7 @@
    "views": 24,
    "score": 8.0,
    "erstellt": "2026-12-03T15:59:18Z",
-   "aktualisiert": 1796427800.9378598,
+   "aktualisiert": 1796472173.0664897,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X.mp4",
    "dauer": 60.009002,
    "layout": "blur",
@@ -12271,7 +12272,8 @@
    "caption": "Was macht SidneyEweka da?! 😂 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht SidneyEweka da?! 😂 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X.mp4",
+   "fehler": "zu alt"
   },
   "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY": {
    "id": "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
@@ -12300,7 +12302,7 @@
   "MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu": {
    "id": "MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu",
    "seit": 1796427838.1693358,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -12308,7 +12310,7 @@
    "views": 26,
    "score": 5.2,
    "erstellt": "2026-12-03T21:12:36Z",
-   "aktualisiert": 1796427919.6732144,
+   "aktualisiert": 1796472173.066491,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -12317,7 +12319,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu.mp4",
+   "fehler": "zu alt"
   },
   "PowerfulSuspiciousPuppyBloodTrail-wKt9IGmFz8JtfiN6": {
    "id": "PowerfulSuspiciousPuppyBloodTrail-wKt9IGmFz8JtfiN6",
@@ -12586,6 +12589,74 @@
    "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U.mp4"
+  },
+  "EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk": {
+   "id": "EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk",
+   "seit": 1796471992.2509217,
+   "status": "gepostet",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "Mert verliert letzte sekunde",
+   "url": "https://www.twitch.tv/mertabimula/clip/EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk",
+   "views": 116,
+   "score": 14.5,
+   "erstellt": "2026-12-05T00:10:59Z",
+   "aktualisiert": 1796472185.0016103,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Mert verliert letzte sekunde 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Mert verliert letzte sekunde | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk.mp4"
+  },
+  "InexpensivePluckyEndiveBlargNaut-RVt3dw4AjjaBk2Dc": {
+   "id": "InexpensivePluckyEndiveBlargNaut-RVt3dw4AjjaBk2Dc",
+   "seit": 1796472051.9303672,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "Spotify Wrapped bewerten",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/InexpensivePluckyEndiveBlargNaut-RVt3dw4AjjaBk2Dc",
+   "views": 23,
+   "score": 9.2,
+   "erstellt": "2026-12-03T16:21:22Z",
+   "aktualisiert": 1796472130.3218513,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_InexpensivePluckyEndiveBlargNaut-RVt3dw4AjjaBk2Dc.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "Justin Bieber, Don Toliva, Loon, Rihanna, Bedroom, Flatline, Heartbreaker, Sterne, Kiss It Better, Kiss It, Kiss It Better, Baby. Hey, du kleine, zäste Mausticker, was ist das denn? Wer hört dein Rihanna dieses Jahr? Also, jetzt müssen Lieder rauskommen, dass das da drin ist. schön verrückt. Du kleine, zäste Maus, kriegst ne ,5 von 10.",
+   "gepostet_auf": [],
+   "caption": "Spotify Wrapped bewerten 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Spotify Wrapped bewerten | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_InexpensivePluckyEndiveBlargNaut-RVt3dw4AjjaBk2Dc.mp4"
+  },
+  "BetterSillySangSaltBae-4olVjAUpnFtWdukr": {
+   "id": "BetterSillySangSaltBae-4olVjAUpnFtWdukr",
+   "seit": 1796472130.3364203,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "s",
+   "url": "https://www.twitch.tv/coachlim/clip/BetterSillySangSaltBae-4olVjAUpnFtWdukr",
+   "views": 10,
+   "score": 2.857142857142857,
+   "erstellt": "2026-12-04T19:17:55Z",
+   "aktualisiert": 1796472173.0529711,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BetterSillySangSaltBae-4olVjAUpnFtWdukr.mp4",
+   "dauer": 31.68165,
+   "layout": "blur",
+   "transkript": "lebt er in den Slums? Leer, der ist... war vorgelübt als... Er war vorgelübt umgebaut als Kleiderschrank, weil er hat mich geficklern. Was ist das? passiert hier am Modell -Kimmel? kommt dieser? Er war vorgelübt und umgebaut. Ich höre, habe mich noch nie gesehen. Frankis Leer, der ist scheiße. Ähm... wir haben... Nächste, nächste, nächste,",
+   "gepostet_auf": [],
+   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BetterSillySangSaltBae-4olVjAUpnFtWdukr.mp4"
   }
  },
  "posts": [
@@ -14170,6 +14241,13 @@
    "ts": 1796467179.0642097,
    "ok": true,
    "id": "6b13e9e8ef6176db34eaef7e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk",
+   "ts": 1796472185.0015972,
+   "ok": true,
+   "id": "6b13fd6ec85efce53b05152a"
   }
  ],
  "hype": {},
