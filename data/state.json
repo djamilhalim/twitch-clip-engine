@@ -12533,7 +12533,7 @@
   "CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E": {
    "id": "CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E",
    "seit": 1796456167.6758144,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "15cm 😂",
@@ -12541,7 +12541,7 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-04T07:49:54Z",
-   "aktualisiert": 1796456207.538279,
+   "aktualisiert": 1796499739.4845643,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -12550,7 +12550,8 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E.mp4",
+   "fehler": "zu alt"
   },
   "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd": {
    "id": "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd",
@@ -12579,7 +12580,7 @@
   "RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U": {
    "id": "RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U",
    "seit": 1796456254.7470016,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "🤣",
@@ -12587,7 +12588,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-03T20:41:00Z",
-   "aktualisiert": 1796456335.9332914,
+   "aktualisiert": 1796499739.484568,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -12596,7 +12597,8 @@
    "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U.mp4",
+   "fehler": "zu alt"
   },
   "EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk": {
    "id": "EntertainingSuperMeatloafDancingBanana-xW-kKZj0JGaGcDEk",
@@ -13017,6 +13019,30 @@
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs.mp4"
+  },
+  "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk": {
+   "id": "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk",
+   "seit": 1796499638.0528817,
+   "status": "gepostet",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "Among Us mit dem Squad 🤬🔥 | !iconleague !lyora !eligella !gaming !uncut !clips",
+   "url": "https://www.twitch.tv/eliasn97/clip/GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk",
+   "views": 188,
+   "score": 41.77777777777778,
+   "erstellt": "2026-12-03T20:04:10Z",
+   "aktualisiert": 1796499751.37978,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk.mp4",
+   "dauer": 57.002,
+   "layout": "blur",
+   "transkript": "Mecky, Mecky, Mecky, Mecky nein, Mecky auch. Mecky, hör auf. du mir hier tust mit diesen Squad -Degas. Normalerweise sollten hier sofort richtig anfangen, die Firma die Wand zu zappen. Und Schreide am -Degas. schwärst du dich eigentlich? Von allen Leuten schwärst du dich eigentlich. ist so Bauer. Von allen Leuten, warum schwärst du dich eigentlich? Mecky, Mecky, Wasserdrehen. Schön, Wasserdrehen. warte mal kurz, Sophia, du spielst jetzt bei",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Among Us mit dem Squad 🤬🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Among Us mit dem Squad 🤬🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk.mp4"
   }
  },
  "posts": [
@@ -14685,6 +14711,13 @@
    "ts": 1796497229.1928766,
    "ok": true,
    "id": "6b145f42b4760ec00e07c83d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk",
+   "ts": 1796499751.3797665,
+   "ok": true,
+   "id": "6b14691d1c202fc1dc195d1b"
   }
  ],
  "hype": {},
