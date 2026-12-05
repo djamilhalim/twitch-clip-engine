@@ -12161,7 +12161,7 @@
   "FaintPhilanthropicKiwiRiPepperonis-2VCCB_kEaTahv43O": {
    "id": "FaintPhilanthropicKiwiRiPepperonis-2VCCB_kEaTahv43O",
    "seit": 1796426365.4935956,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "eier trymacs v.2.",
@@ -12169,12 +12169,14 @@
    "views": 36,
    "score": 14.4,
    "erstellt": "2026-12-03T18:50:05Z",
-   "aktualisiert": 1796426394.2551575,
+   "aktualisiert": 1796451251.9709015,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FaintPhilanthropicKiwiRiPepperonis-2VCCB_kEaTahv43O.mp4",
    "dauer": 22.016,
    "layout": "blur",
    "transkript": "Peitsche in der Hand. Was sagt die die auspeitscht? Die sagen, meine Eier Es sind viele Goldschabdies, die tragen mich und wenn ich sie auspeitsche, sagen sie, weg meine Eier schweimäcks. Wie schnell sind die? Spring mal. Die sind voll lahm. klein. Das ist krass, ey.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Eier trymacs v.2. 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eier trymacs v.2. | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14043,6 +14045,13 @@
    "ts": 1796426486.4664237,
    "ok": true,
    "id": "6b134aeceaa13026b61cac5f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FaintPhilanthropicKiwiRiPepperonis-2VCCB_kEaTahv43O",
+   "ts": 1796451251.9708872,
+   "ok": true,
+   "id": "6b13abb1791eaf0af2590c58"
   }
  ],
  "hype": {},
