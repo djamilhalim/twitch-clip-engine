@@ -12695,7 +12695,7 @@
   "BreakableNimbleCheetahKappaWealth-koiFkA-uHye8q7wg": {
    "id": "BreakableNimbleCheetahKappaWealth-koiFkA-uHye8q7wg",
    "seit": 1796473423.4483542,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sydney fühlt es",
@@ -12703,12 +12703,14 @@
    "views": 18,
    "score": 6.0,
    "erstellt": "2026-12-03T19:40:59Z",
-   "aktualisiert": 1796473506.8327906,
+   "aktualisiert": 1796481247.2042444,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_BreakableNimbleCheetahKappaWealth-koiFkA-uHye8q7wg.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Wie weit ist das noch? schießt die ganze gegen die Wand. oh oh oh. Der ab. baby! you! Danke. da? langt doch mal jetzt an? Oh!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sydney fühlt es 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sydney fühlt es | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14512,6 +14514,13 @@
    "ts": 1796480030.4389358,
    "ok": true,
    "id": "6b141c142a341611cd636e03"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BreakableNimbleCheetahKappaWealth-koiFkA-uHye8q7wg",
+   "ts": 1796481247.2042296,
+   "ok": true,
+   "id": "6b1420d4ad82c0e4502494f4"
   }
  ],
  "hype": {},
