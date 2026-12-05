@@ -12115,7 +12115,7 @@
   "GiantGlamorousAirGuitarNerfRedBlaster-cxtrmw_v484zkRZn": {
    "id": "GiantGlamorousAirGuitarNerfRedBlaster-cxtrmw_v484zkRZn",
    "seit": 1796421474.4882092,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "lo",
@@ -12123,7 +12123,7 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-03T22:21:35Z",
-   "aktualisiert": 1796421514.828341,
+   "aktualisiert": 1796464768.0388007,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_GiantGlamorousAirGuitarNerfRedBlaster-cxtrmw_v484zkRZn.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -12132,7 +12132,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_GiantGlamorousAirGuitarNerfRedBlaster-cxtrmw_v484zkRZn.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_GiantGlamorousAirGuitarNerfRedBlaster-cxtrmw_v484zkRZn.mp4",
+   "fehler": "zu alt"
   },
   "EasyKindPotBudStar-5eTngu_Kp9HDhbt3": {
    "id": "EasyKindPotBudStar-5eTngu_Kp9HDhbt3",
