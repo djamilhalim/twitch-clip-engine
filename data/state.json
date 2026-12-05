@@ -12186,7 +12186,7 @@
   "SleepyGleamingFennelAMPEnergy-tdcLer_toYtWJb0H": {
    "id": "SleepyGleamingFennelAMPEnergy-tdcLer_toYtWJb0H",
    "seit": 1796426394.2661276,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "wrapped",
@@ -12194,7 +12194,7 @@
    "views": 28,
    "score": 11.2,
    "erstellt": "2026-12-03T15:01:23Z",
-   "aktualisiert": 1796426429.969871,
+   "aktualisiert": 1796470787.861775,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SleepyGleamingFennelAMPEnergy-tdcLer_toYtWJb0H.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -12203,12 +12203,13 @@
    "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SleepyGleamingFennelAMPEnergy-tdcLer_toYtWJb0H.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SleepyGleamingFennelAMPEnergy-tdcLer_toYtWJb0H.mp4",
+   "fehler": "zu alt"
   },
   "OriginalSourSeahorseBleedPurple-E_xDiBVClB-I-I5i": {
    "id": "OriginalSourSeahorseBleedPurple-E_xDiBVClB-I-I5i",
    "seit": 1796426429.9808676,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Marli übernimmt stream von Mert",
@@ -12216,7 +12217,7 @@
    "views": 36,
    "score": 7.2,
    "erstellt": "2026-12-04T22:37:02Z",
-   "aktualisiert": 1796426474.649848,
+   "aktualisiert": 1796470787.861779,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_OriginalSourSeahorseBleedPurple-E_xDiBVClB-I-I5i.mp4",
    "dauer": 36.55,
    "layout": "blur",
@@ -12225,7 +12226,8 @@
    "caption": "Marli übernimmt stream von Mert 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli übernimmt stream von Mert | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_OriginalSourSeahorseBleedPurple-E_xDiBVClB-I-I5i.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_OriginalSourSeahorseBleedPurple-E_xDiBVClB-I-I5i.mp4",
+   "fehler": "zu alt"
   },
   "SullenOutstandingDuckWow-03N6q0CN0h_Dihkd": {
    "id": "SullenOutstandingDuckWow-03N6q0CN0h_Dihkd",
