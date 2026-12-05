@@ -12759,7 +12759,7 @@
   "ProductiveBetterDiscBrainSlug-R4M-MXdCq6aovZcr": {
    "id": "ProductiveBetterDiscBrainSlug-R4M-MXdCq6aovZcr",
    "seit": 1796474801.4589021,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Es ist Pink",
@@ -12767,12 +12767,14 @@
    "views": 44,
    "score": 5.176470588235294,
    "erstellt": "2026-12-04T18:48:04Z",
-   "aktualisiert": 1796474846.9171095,
+   "aktualisiert": 1796477611.1390567,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ProductiveBetterDiscBrainSlug-R4M-MXdCq6aovZcr.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Der ist echt hideous. Komm mal bitte wie er hideous geschrieben hat. Deuss. Man denkt griechischer Unterwelt. Chef. Junge, das war Spaß. Ich glaub dir keinen wort Minuten. Ich hab dir keinen einzigen Satz aus deinem Schand. Maule.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Es ist Pink 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Es ist Pink | marli #shorts",
    "broadcaster_name": "marli",
@@ -14494,6 +14496,13 @@
    "ts": 1796476127.772334,
    "ok": true,
    "id": "6b140cd5b72dcf877c325110"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProductiveBetterDiscBrainSlug-R4M-MXdCq6aovZcr",
+   "ts": 1796477611.1390398,
+   "ok": true,
+   "id": "6b1412a0b72dcf877c358fa8"
   }
  ],
  "hype": {},
