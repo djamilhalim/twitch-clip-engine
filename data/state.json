@@ -13542,7 +13542,7 @@
   "YummyBumblingClipsmomDeIlluminati-7mp4a2uZzKvNWd3v": {
    "id": "YummyBumblingClipsmomDeIlluminati-7mp4a2uZzKvNWd3v",
    "seit": 1796545884.075031,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hinten",
@@ -13550,7 +13550,7 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-05T23:29:57Z",
-   "aktualisiert": 1796545926.9301298,
+   "aktualisiert": 1796589929.9408026,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_YummyBumblingClipsmomDeIlluminati-7mp4a2uZzKvNWd3v.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -13559,12 +13559,13 @@
    "caption": "AliBumayeTV kann nicht mehr 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV kann nicht mehr | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_YummyBumblingClipsmomDeIlluminati-7mp4a2uZzKvNWd3v.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_YummyBumblingClipsmomDeIlluminati-7mp4a2uZzKvNWd3v.mp4",
+   "fehler": "zu alt"
   },
   "SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k": {
    "id": "SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k",
    "seit": 1796545926.9507272,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hahaha",
@@ -13572,7 +13573,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-05T22:49:08Z",
-   "aktualisiert": 1796546006.4452395,
+   "aktualisiert": 1796589929.9408069,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -13581,7 +13582,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k.mp4",
+   "fehler": "zu alt"
   },
   "DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP": {
    "id": "DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP",
