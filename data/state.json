@@ -13435,7 +13435,7 @@
   "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_": {
    "id": "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_",
    "seit": 1796533573.6718798,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mach",
@@ -13443,12 +13443,14 @@
    "views": 66,
    "score": 5.076923076923077,
    "erstellt": "2026-12-06T00:29:13Z",
-   "aktualisiert": 1796533633.5384262,
+   "aktualisiert": 1796542226.6251318,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "okay. das war's mit der Reaction Hoffe es hat euch gefallen. Merth kommt Anfang Januar wieder zurück. Er wird euch alles erklären, was passiert ist. die Gerichte stimmen oder nicht müsst ihr in den Kommentaren entscheiden. Ja wir gehen in die nächste Reaction rein. GIG. So, fertig. Cut. So Was machen wir jetzt? Was machen wir jetzt?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -15200,6 +15202,13 @@
    "ts": 1796537406.9618852,
    "ok": true,
    "id": "6b14fc34b4760ec00e4ef06d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_",
+   "ts": 1796542226.6251178,
+   "ok": true,
+   "id": "6b150f0c917a597feb9b3617"
   }
  ],
  "hype": {},
