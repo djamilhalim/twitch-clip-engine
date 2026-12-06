@@ -13472,7 +13472,7 @@
   "DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO": {
    "id": "DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO",
    "seit": 1796533633.548296,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "n",
@@ -13480,7 +13480,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-05T23:31:05Z",
-   "aktualisiert": 1796533657.104712,
+   "aktualisiert": 1796577435.9427013,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO.mp4",
    "dauer": 21.013,
    "layout": "blur",
@@ -13489,12 +13489,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO.mp4",
+   "fehler": "zu alt"
   },
   "ColdbloodedPoliteWasabiResidentSleeper-bBV-RYCOpBJdNX5c": {
    "id": "ColdbloodedPoliteWasabiResidentSleeper-bBV-RYCOpBJdNX5c",
    "seit": 1796533657.1148252,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "bin vergeben",
@@ -13502,7 +13503,7 @@
    "views": 40,
    "score": 3.076923076923077,
    "erstellt": "2026-12-04T21:16:12Z",
-   "aktualisiert": 1796533739.2328873,
+   "aktualisiert": 1796577435.942706,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ColdbloodedPoliteWasabiResidentSleeper-bBV-RYCOpBJdNX5c.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13511,7 +13512,8 @@
    "caption": "Bin vergeben 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Bin vergeben | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ColdbloodedPoliteWasabiResidentSleeper-bBV-RYCOpBJdNX5c.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ColdbloodedPoliteWasabiResidentSleeper-bBV-RYCOpBJdNX5c.mp4",
+   "fehler": "zu alt"
   },
   "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq": {
    "id": "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq",
@@ -13862,7 +13864,7 @@
   "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je": {
    "id": "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je",
    "seit": 1796563666.9141045,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Fluchtling kackt in garage",
@@ -13870,12 +13872,14 @@
    "views": 27,
    "score": 6.0,
    "erstellt": "2026-12-05T18:45:27Z",
-   "aktualisiert": 1796563737.630281,
+   "aktualisiert": 1796577448.1310203,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Gestank immer näher. Der macht sein Werkzeugkasten auf, einfach der Flüschling hat in sein Werkzeugkasten gekackt. Flüschling hat in sein Werkzeugkasten gekackt. komm und erklär das jetzt jemanden. Was ist da denn passiert, Bruder? Erklär mir was da passiert ist. Du brichst in eine Garage ein von jemandem, du machst Werkzeugkasten auf und du kackst rein. Für was?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Fluchtling kackt in garage 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Fluchtling kackt in garage | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15787,6 +15791,13 @@
    "ts": 1796572340.7717323,
    "ok": true,
    "id": "6b1584aad2f760b7337cdc6b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je",
+   "ts": 1796577448.1310043,
+   "ok": true,
+   "id": "6b15989d53f3e69d92d29c35"
   }
  ],
  "hype": {},
