@@ -14090,6 +14090,30 @@
    "yt_titel": "Das war knapp… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi.mp4"
+  },
+  "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU": {
+   "id": "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
+   "seit": 1796583724.74943,
+   "status": "gepostet",
+   "streamer": "trymacs",
+   "quelle": "community",
+   "titel": "Gengar für Chef",
+   "url": "https://www.twitch.tv/trymacs/clip/InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
+   "views": 11,
+   "score": 1.002,
+   "erstellt": "2026-12-06T18:41:57Z",
+   "aktualisiert": 1796583772.3646443,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU.mp4",
+   "dauer": 19.033333,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Gengar für Chef 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Gengar für Chef | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU.mp4"
   }
  },
  "posts": [
@@ -15891,6 +15915,13 @@
    "ts": 1796582520.9240754,
    "ok": true,
    "id": "6b15ac6e0b3f568c37cdc69c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
+   "ts": 1796583772.364628,
+   "ok": true,
+   "id": "6b15b151584d9bf481ed6532"
   }
  ],
  "hype": {},
