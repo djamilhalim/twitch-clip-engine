@@ -14018,6 +14018,52 @@
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8.mp4"
+  },
+  "TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8": {
+   "id": "TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8",
+   "seit": 1796578652.0545454,
+   "status": "gepostet",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "alles gef",
+   "url": "https://www.twitch.tv/mertabimula/clip/TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8",
+   "views": 57,
+   "score": 4.071428571428571,
+   "erstellt": "2026-12-06T00:39:29Z",
+   "aktualisiert": 1796578837.0632594,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Alles gef 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Alles gef | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8.mp4"
+  },
+  "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS": {
+   "id": "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
+   "seit": 1796578777.2088583,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "hermanos betritt",
+   "url": "https://www.twitch.tv/alibumayetv/clip/GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
+   "views": 9,
+   "score": 3.6,
+   "erstellt": "2026-12-05T23:15:16Z",
+   "aktualisiert": 1796578825.2485847,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "wer wir sind, was wir machen, das würde ich, da später noch gerne erfahren. See? Aber was ich weiß, ist, dass ich meine Heimat vermisse. See? Ich vermisse meine Leute, meine Menschen um mich herum. See? Woher stammt denn deine Heimat? Aus Bolivia. See? Du bist aus Bolivia, aus Brasilia. See, claro, si.",
+   "gepostet_auf": [],
+   "caption": "Hermanos betritt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Hermanos betritt | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4"
   }
  },
  "posts": [
@@ -15798,6 +15844,13 @@
    "ts": 1796577448.1310043,
    "ok": true,
    "id": "6b15989d53f3e69d92d29c35"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8",
+   "ts": 1796578837.063244,
+   "ok": true,
+   "id": "6b159e0ab623788d98c29ded"
   }
  ],
  "hype": {},
