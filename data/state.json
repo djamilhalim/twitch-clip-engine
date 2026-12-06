@@ -14046,7 +14046,7 @@
   "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS": {
    "id": "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
    "seit": 1796578777.2088583,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hermanos betritt",
@@ -14054,12 +14054,14 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-05T23:15:16Z",
-   "aktualisiert": 1796578825.2485847,
+   "aktualisiert": 1796580061.4908168,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "wer wir sind, was wir machen, das würde ich, da später noch gerne erfahren. See? Aber was ich weiß, ist, dass ich meine Heimat vermisse. See? Ich vermisse meine Leute, meine Menschen um mich herum. See? Woher stammt denn deine Heimat? Aus Bolivia. See? Du bist aus Bolivia, aus Brasilia. See, claro, si.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Hermanos betritt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hermanos betritt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15851,6 +15853,13 @@
    "ts": 1796578837.063244,
    "ok": true,
    "id": "6b159e0ab623788d98c29ded"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
+   "ts": 1796580061.4908009,
+   "ok": true,
+   "id": "6b15a2d00b3f568c37c7ac58"
   }
  ],
  "hype": {},
