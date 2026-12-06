@@ -13882,7 +13882,7 @@
   "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C": {
    "id": "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C",
    "seit": 1796563737.6428463,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach",
@@ -13890,12 +13890,14 @@
    "views": 27,
    "score": 6.0,
    "erstellt": "2026-12-05T18:58:36Z",
-   "aktualisiert": 1796563795.8849835,
+   "aktualisiert": 1796567517.295411,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C.mp4",
    "dauer": 53.376,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15681,6 +15683,13 @@
    "ts": 1796566301.9039395,
    "ok": true,
    "id": "6b156d136f7991d6c5531d17"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C",
+   "ts": 1796567517.2953956,
+   "ok": true,
+   "id": "6b1571d31c202fc1dc96f13d"
   }
  ],
  "hype": {},
