@@ -13504,7 +13504,7 @@
   "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq": {
    "id": "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq",
    "seit": 1796545836.348139,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "balon date",
@@ -13512,12 +13512,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-05T21:00:00Z",
-   "aktualisiert": 1796545884.0605714,
+   "aktualisiert": 1796548458.0796406,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "Entfernung ist halt zu weit. Wo kommt's her? Kommt Hamburg. Das ist zu weit. Das andere Ende von Deutschland. Aber sonst ganz ehrlich, alles ist top. Also bleibst du wie du bist auf jeden Fall. Und dann alle Frauen da draußen, bleibst du wie er seid, macht keine Schönheitsangriffe, keine OP's, das habt ihr gar nicht nötig. Ihr seid so schön wie er seid. Das ist so unnötig, ganz ehrlich. Lass euch nicht verarschen von den ganzen Medien und so weiter. ist echt ein Ehrenmann irgendwie. Wie heißt der Wie heißt der nochmal? Eilib ist echt ein Ehrenmann irgendwie.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Balon date 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Balon date | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15298,6 +15300,13 @@
    "ts": 1796542226.6251178,
    "ok": true,
    "id": "6b150f0c917a597feb9b3617"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq",
+   "ts": 1796548458.0796251,
+   "ok": true,
+   "id": "6b1527671c202fc1dc6fcfb1"
   }
  ],
  "hype": {},
