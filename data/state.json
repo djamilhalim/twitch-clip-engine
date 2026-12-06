@@ -12842,7 +12842,7 @@
   "TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2": {
    "id": "TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2",
    "seit": 1796476217.860464,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "bsbsbsns",
@@ -12850,7 +12850,7 @@
    "views": 33,
    "score": 3.3,
    "erstellt": "2026-12-04T19:29:19Z",
-   "aktualisiert": 1796476285.5935833,
+   "aktualisiert": 1796520269.1150723,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -12859,12 +12859,13 @@
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2.mp4",
+   "fehler": "zu alt"
   },
   "MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO": {
    "id": "MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO",
    "seit": 1796476285.6045892,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "HYPE 22:21",
@@ -12872,7 +12873,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-04T21:21:28Z",
-   "aktualisiert": 1796476322.7577925,
+   "aktualisiert": 1796520269.1150756,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -12881,7 +12882,8 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO.mp4",
+   "fehler": "zu alt"
   },
   "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN": {
    "id": "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
