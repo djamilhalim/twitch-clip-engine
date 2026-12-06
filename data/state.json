@@ -13698,7 +13698,7 @@
   "HappyVainRuffYee-zSz4Cw-L9CuNlpqC": {
    "id": "HappyVainRuffYee-zSz4Cw-L9CuNlpqC",
    "seit": 1796558411.1726546,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "xsjej",
@@ -13706,12 +13706,14 @@
    "views": 53,
    "score": 9.636363636363637,
    "erstellt": "2026-12-05T15:43:26Z",
-   "aktualisiert": 1796558480.9175367,
+   "aktualisiert": 1796566301.9039557,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HappyVainRuffYee-zSz4Cw-L9CuNlpqC.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "In Sonne gehen nur nackt. Überall nackt. Ich dachte mir po. Wie handel ich das jetzt? Weil Bruder, da war auch so Schild. Mit Handyverbot. Aber jeder Schwanz da drin hat ein Handy. Und ich wusste okay, ich kann da auf jeden Fall. Sowieso, ich würde das nicht machen. Aber niemals lauf ich da nackt rum.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15672,6 +15674,13 @@
    "ts": 1796563884.153168,
    "ok": true,
    "id": "6b1563a1b4760ec00e827e71"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HappyVainRuffYee-zSz4Cw-L9CuNlpqC",
+   "ts": 1796566301.9039395,
+   "ok": true,
+   "id": "6b156d136f7991d6c5531d17"
   }
  ],
  "hype": {},
