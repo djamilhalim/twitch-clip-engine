@@ -12912,7 +12912,7 @@
   "LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq": {
    "id": "LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq",
    "seit": 1796488479.7076595,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "dwad",
@@ -12920,7 +12920,7 @@
    "views": 10,
    "score": 0.476,
    "erstellt": "2026-12-05T15:51:01Z",
-   "aktualisiert": 1796488513.7283046,
+   "aktualisiert": 1796532294.715075,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -12929,12 +12929,13 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #Fortnite #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq.mp4",
+   "fehler": "zu alt"
   },
   "PoorVivaciousCucumberDBstyle-HuvygYGM2Jvosn58": {
    "id": "PoorVivaciousCucumberDBstyle-HuvygYGM2Jvosn58",
    "seit": 1796488513.7381165,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "dwad",
@@ -12942,7 +12943,7 @@
    "views": 11,
    "score": 0.414,
    "erstellt": "2026-12-05T15:39:35Z",
-   "aktualisiert": 1796488572.5952632,
+   "aktualisiert": 1796532294.715078,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PoorVivaciousCucumberDBstyle-HuvygYGM2Jvosn58.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -12951,7 +12952,8 @@
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #Fortnite #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PoorVivaciousCucumberDBstyle-HuvygYGM2Jvosn58.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PoorVivaciousCucumberDBstyle-HuvygYGM2Jvosn58.mp4",
+   "fehler": "zu alt"
   },
   "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe": {
    "id": "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe",
