@@ -13604,7 +13604,7 @@
   "HelplessFaithfulBobaPJSalt-klpLdy5AFdQPIbWe": {
    "id": "HelplessFaithfulBobaPJSalt-klpLdy5AFdQPIbWe",
    "seit": 1796555756.613243,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "DANKE FÜR ALLES | !wolt !revolut !inzone !supercell !scuf",
@@ -13612,12 +13612,14 @@
    "views": 64,
    "score": 11.636363636363637,
    "erstellt": "2026-12-05T15:35:43Z",
-   "aktualisiert": 1796555825.7852826,
+   "aktualisiert": 1796561115.5691373,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HelplessFaithfulBobaPJSalt-klpLdy5AFdQPIbWe.mp4",
    "dauer": 59.993,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "DANKE FÜR ALLES | !wolt !revolut !inzone !supercell !scuf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "DANKE FÜR ALLES | !wolt !revolut !inzone !supercell !scuf | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15509,6 +15511,13 @@
    "ts": 1796558707.1414561,
    "ok": true,
    "id": "6b154f681c202fc1dc839490"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HelplessFaithfulBobaPJSalt-klpLdy5AFdQPIbWe",
+   "ts": 1796561115.569123,
+   "ok": true,
+   "id": "6b1558da8f3fff7d72f1ecdf"
   }
  ],
  "hype": {},
