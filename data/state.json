@@ -14190,7 +14190,7 @@
   "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt": {
    "id": "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt",
    "seit": 1796591238.6915183,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "🤣",
@@ -14198,12 +14198,14 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-05T23:39:44Z",
-   "aktualisiert": 1796591334.8783164,
+   "aktualisiert": 1796593752.3676763,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "tun habe oben ein sehr entspanntes zimmer und gepustet wird oder was mit dir alles angerichtet oder alles gesagt was sich wünscht ich verspricht es wird eine sehr sehr lange nacht mit dir gerwinn aber erregt ihr sehr sehr gut aber her die abloh her die abloh hören sie doch wir sind doch freunde mit erweiden wir kennen uns ja schon länger bis hin okay dann sollte aber ein pass kennen ja aber",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16030,6 +16032,13 @@
    "ts": 1796587524.0527236,
    "ok": true,
    "id": "6b15bff91c3199c0f2cb5606"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt",
+   "ts": 1796593752.367659,
+   "ok": true,
+   "id": "6b15d84e5a62e4e01af2d0d0"
   }
  ],
  "hype": {},
