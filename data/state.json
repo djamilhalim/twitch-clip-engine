@@ -12723,7 +12723,7 @@
   "FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh": {
    "id": "FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh",
    "seit": 1796473506.8465967,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Chilliger start ins Wochenende kommt ran",
@@ -12731,7 +12731,7 @@
    "views": 10,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-04T16:19:09Z",
-   "aktualisiert": 1796473548.1661646,
+   "aktualisiert": 1796517639.4465716,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -12740,7 +12740,8 @@
    "caption": "Chilliger start ins Wochenende kommt ran 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Chilliger start ins Wochenende kommt ran | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh.mp4",
+   "fehler": "zu alt"
   },
   "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi": {
    "id": "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi",
