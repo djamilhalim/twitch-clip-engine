@@ -13634,7 +13634,7 @@
   "SarcasticPhilanthropicAlmondRiPepperonis-w73Mi7aIb8o1aRRa": {
    "id": "SarcasticPhilanthropicAlmondRiPepperonis-w73Mi7aIb8o1aRRa",
    "seit": 1796555825.798245,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "itzbbvfds",
@@ -13642,12 +13642,14 @@
    "views": 26,
    "score": 7.428571428571429,
    "erstellt": "2026-12-04T16:30:15Z",
-   "aktualisiert": 1796555890.6540132,
+   "aktualisiert": 1796582520.9240904,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SarcasticPhilanthropicAlmondRiPepperonis-w73Mi7aIb8o1aRRa.mp4",
    "dauer": 35.733,
    "layout": "blur",
    "transkript": "Mega irgendwie. Ich war letztens meinem Fahrrad irgendwie und dann war das so ein Typ mit seinem Verbrennermotor und an der Ampel habe ich dann halt so am Fenster geklopft und meinte irgendwie so du Arschloch, mach dir den Mutter aus wenn du an der Ampel schießt und er hat mir gesagt ich bin Wurnsohn und auch Schammutter. Heißt ein -Mutter irgendwie. weiß nicht so ein neues Gebäcker oder so, aber ich feier das irgendwie. Also ab jetzt meine Freunde mich alle Acha -Mutter nennen irgendwie. Ich irgendwie so davon Nein, nein, nein. Weißt du auch irgendwie bist...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -14066,6 +14068,28 @@
    "yt_titel": "Hermanos betritt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4"
+  },
+  "HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi": {
+   "id": "HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi",
+   "seit": 1796582468.0986528,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "community",
+   "titel": "perma",
+   "url": "https://www.twitch.tv/trymacs/clip/HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi",
+   "views": 12,
+   "score": 0.134,
+   "erstellt": "2026-12-06T15:55:11Z",
+   "aktualisiert": 1796582509.0052547,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi.mp4",
+   "dauer": 24.17,
+   "layout": "blur",
+   "transkript": "bei den anderen saß einer dran mit einer nicht geguckt um sich nicht spoilern zu lassen digga ich auch gerade gesagt beide videos haben 1 ,4 million aufrufe nach einer woche wie sagst du dann die videos haben kein geguckt also was ist das bist du bescheuert das eine geile perma bahn das diskutiere ich ja eigentlich raus geht aus erst",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi.mp4"
   }
  },
  "posts": [
@@ -15860,6 +15884,13 @@
    "ts": 1796580061.4908009,
    "ok": true,
    "id": "6b15a2d00b3f568c37c7ac58"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SarcasticPhilanthropicAlmondRiPepperonis-w73Mi7aIb8o1aRRa",
+   "ts": 1796582520.9240754,
+   "ok": true,
+   "id": "6b15ac6e0b3f568c37cdc69c"
   }
  ],
  "hype": {},
