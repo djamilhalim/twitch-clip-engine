@@ -13332,7 +13332,7 @@
   "ClumsyChillyRuffDxCat-UaYDaxvYl4bhcDvb": {
    "id": "ClumsyChillyRuffDxCat-UaYDaxvYl4bhcDvb",
    "seit": 1796518844.2002552,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "ma",
@@ -13340,7 +13340,7 @@
    "views": 29,
    "score": 8.285714285714286,
    "erstellt": "2026-12-04T22:22:05Z",
-   "aktualisiert": 1796518916.1347551,
+   "aktualisiert": 1796562397.483704,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ClumsyChillyRuffDxCat-UaYDaxvYl4bhcDvb.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13349,12 +13349,13 @@
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ClumsyChillyRuffDxCat-UaYDaxvYl4bhcDvb.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ClumsyChillyRuffDxCat-UaYDaxvYl4bhcDvb.mp4",
+   "fehler": "zu alt"
   },
   "MushyPrettiestLobsterRuleFive-HtqyzdQgiOxeBG31": {
    "id": "MushyPrettiestLobsterRuleFive-HtqyzdQgiOxeBG31",
    "seit": 1796518916.1455972,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "alles",
@@ -13362,7 +13363,7 @@
    "views": 29,
    "score": 7.25,
    "erstellt": "2026-12-05T18:26:50Z",
-   "aktualisiert": 1796518971.4930313,
+   "aktualisiert": 1796562397.4837077,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_MushyPrettiestLobsterRuleFive-HtqyzdQgiOxeBG31.mp4",
    "dauer": 54.838117,
    "layout": "blur",
@@ -13371,12 +13372,13 @@
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MushyPrettiestLobsterRuleFive-HtqyzdQgiOxeBG31.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MushyPrettiestLobsterRuleFive-HtqyzdQgiOxeBG31.mp4",
+   "fehler": "zu alt"
   },
   "BoredSneakyToadTinyFace-w95TGnIzFNfmJyaf": {
    "id": "BoredSneakyToadTinyFace-w95TGnIzFNfmJyaf",
    "seit": 1796518971.50599,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "herr reff",
@@ -13384,7 +13386,7 @@
    "views": 21,
    "score": 5.25,
    "erstellt": "2026-12-05T19:20:38Z",
-   "aktualisiert": 1796519012.5499525,
+   "aktualisiert": 1796562397.4837093,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BoredSneakyToadTinyFace-w95TGnIzFNfmJyaf.mp4",
    "dauer": 39.957,
    "layout": "blur",
@@ -13393,12 +13395,13 @@
    "caption": "Herr reff 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Herr reff | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BoredSneakyToadTinyFace-w95TGnIzFNfmJyaf.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BoredSneakyToadTinyFace-w95TGnIzFNfmJyaf.mp4",
+   "fehler": "zu alt"
   },
   "PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ": {
    "id": "PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ",
    "seit": 1796519012.5607085,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hi",
@@ -13406,7 +13409,7 @@
    "views": 20,
    "score": 5.0,
    "erstellt": "2026-12-05T20:35:29Z",
-   "aktualisiert": 1796519065.5777621,
+   "aktualisiert": 1796562397.4837112,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ.mp4",
    "dauer": 52.97,
    "layout": "blur",
@@ -13415,7 +13418,8 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ.mp4",
+   "fehler": "zu alt"
   },
   "WealthyPowerfulGalagoTheTarFu-buGR79viLTsPISNt": {
    "id": "WealthyPowerfulGalagoTheTarFu-buGR79viLTsPISNt",
@@ -13762,7 +13766,7 @@
   "FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl": {
    "id": "FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl",
    "seit": 1796558619.7197368,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "jan m",
@@ -13770,16 +13774,62 @@
    "views": 23,
    "score": 6.571428571428571,
    "erstellt": "2026-12-04T19:45:22Z",
-   "aktualisiert": 1796558694.8817475,
+   "aktualisiert": 1796562400.3345213,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "worauf er Bock hat, was er gerne machen möchte. Und das habe ich sehr, sehr gefeiert, dass er da einfach in seinem Segment ist. Weißt du, ich meine? Wollen wir ihn prank -callen? Ja, und was wollen wir dann machen? Nein, ich mache schon. Ich mache schon. Ich mache unnamell den guten prank. Hilfe! Hilfe, die Wohnung brennt! Ich weiß nicht, was ich soll! Papa, was soll ich machen? Ich habe aufgelegt. geil. wird so geprankt, der dumm Kopf. Bruder, wenn er sich jetzt Sorgen macht? Ja, das ist ja der ganze Er ruft an, ich gehe nicht ran. kannst nicht machen. Ja, okay, wollen wir Pop -Ballon gucken?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl.mp4"
+  },
+  "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU": {
+   "id": "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
+   "seit": 1796562319.3606524,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "fufu essen",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
+   "views": 6,
+   "score": 1.5,
+   "erstellt": "2026-12-04T17:42:17Z",
+   "aktualisiert": 1796562366.719935,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4",
+   "dauer": 38.753991,
+   "layout": "blur",
+   "transkript": "So, jetzt nehme ich ein bisschen Fuffu, eine Banane, zack, zack ich daran, rein in die Sauce mit ein bisschen Fleisch, ah boh, wie heiß, ich habe jetzt kein Bock so alles ersten Mal die ganze Zeit. Ich müsste es essen nicht für ich fühle mich wieder ober auf Benin.",
+   "gepostet_auf": [],
+   "caption": "Fufu essen 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Fufu essen | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4"
+  },
+  "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b": {
+   "id": "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
+   "seit": 1796562366.7324786,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "fufu",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
+   "views": 6,
+   "score": 1.5,
+   "erstellt": "2026-12-04T17:36:47Z",
+   "aktualisiert": 1796562397.4709532,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b.mp4",
+   "dauer": 24.15,
+   "layout": "blur",
+   "transkript": "ist unser Stuhl, Fleisch, Tomatenlose, Huchroh und Plantäne. So geil, dass ich das kann, ich das ist ein Life -Achievement -Chat. Das ist ein Life -Achievement.",
+   "gepostet_auf": [],
+   "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b.mp4"
   }
  },
  "posts": [
@@ -15518,6 +15568,13 @@
    "ts": 1796561115.569123,
    "ok": true,
    "id": "6b1558da8f3fff7d72f1ecdf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl",
+   "ts": 1796562400.3345056,
+   "ok": true,
+   "id": "6b155dde1c202fc1dc8b7ab6"
   }
  ],
  "hype": {},
