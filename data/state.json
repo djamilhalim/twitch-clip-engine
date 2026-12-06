@@ -13124,7 +13124,7 @@
   "RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss": {
    "id": "RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss",
    "seit": 1796509630.9184504,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Random Deck Challenge mit BigSpin, Morten, DOoOM und Sam! | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -13132,7 +13132,7 @@
    "views": 37,
    "score": 14.8,
    "erstellt": "2026-12-05T17:11:37Z",
-   "aktualisiert": 1796509704.6135066,
+   "aktualisiert": 1796553268.0815043,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -13141,7 +13141,8 @@
    "caption": "Random Deck Challenge mit BigSpin, Morten, DOoOM und Sam! | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Random Deck Challenge mit BigSpin, Morten, DOoOM und Sam! | !ESN !Wolt !Nobomi… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss.mp4",
+   "fehler": "zu alt"
   },
   "SnappyClumsyEelPrimeMe-TVZswXqi94z7GNrP": {
    "id": "SnappyClumsyEelPrimeMe-TVZswXqi94z7GNrP",
@@ -13572,7 +13573,7 @@
   "DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP": {
    "id": "DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP",
    "seit": 1796546006.4596884,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "FUFU KOCHSTREAM",
@@ -13580,12 +13581,14 @@
    "views": 8,
    "score": 2.0,
    "erstellt": "2026-12-04T17:44:58Z",
-   "aktualisiert": 1796546048.4708385,
+   "aktualisiert": 1796553279.56879,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "FUFU KOCHSTREAM 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "FUFU KOCHSTREAM | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15307,6 +15310,13 @@
    "ts": 1796548458.0796251,
    "ok": true,
    "id": "6b1527671c202fc1dc6fcfb1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DistinctJazzyRabbitPanicVis-j2M_N9Pq6WxcJ8pP",
+   "ts": 1796553279.5687745,
+   "ok": true,
+   "id": "6b153a35917a597febaffbaa"
   }
  ],
  "hype": {},
