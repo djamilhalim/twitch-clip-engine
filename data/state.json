@@ -13822,7 +13822,7 @@
   "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b": {
    "id": "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
    "seit": 1796562366.7324786,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "fufu",
@@ -13830,12 +13830,14 @@
    "views": 6,
    "score": 1.5,
    "erstellt": "2026-12-04T17:36:47Z",
-   "aktualisiert": 1796562397.4709532,
+   "aktualisiert": 1796587524.0527408,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b.mp4",
    "dauer": 24.15,
    "layout": "blur",
    "transkript": "ist unser Stuhl, Fleisch, Tomatenlose, Huchroh und Plantäne. So geil, dass ich das kann, ich das ist ein Life -Achievement -Chat. Das ist ein Life -Achievement.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15975,6 +15977,13 @@
    "ts": 1796586308.2335138,
    "ok": true,
    "id": "6b15bb3953f3e69d92e6b096"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
+   "ts": 1796587524.0527236,
+   "ok": true,
+   "id": "6b15bff91c3199c0f2cb5606"
   }
  ],
  "hype": {},
