@@ -13171,7 +13171,7 @@
   "ComfortableNeighborlyBarracudaDAESuppy-bUJpdrKmp3rA1D5L": {
    "id": "ComfortableNeighborlyBarracudaDAESuppy-bUJpdrKmp3rA1D5L",
    "seit": 1796512206.7318292,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "aushdoahdahsdja",
@@ -13179,7 +13179,7 @@
    "views": 85,
    "score": 17.0,
    "erstellt": "2026-12-05T18:56:12Z",
-   "aktualisiert": 1796512237.6798599,
+   "aktualisiert": 1796555686.2795336,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ComfortableNeighborlyBarracudaDAESuppy-bUJpdrKmp3rA1D5L.mp4",
    "dauer": 17.684333,
    "layout": "blur",
@@ -13188,12 +13188,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ComfortableNeighborlyBarracudaDAESuppy-bUJpdrKmp3rA1D5L.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ComfortableNeighborlyBarracudaDAESuppy-bUJpdrKmp3rA1D5L.mp4",
+   "fehler": "zu alt"
   },
   "FunnySweetPancakeDxAbomb-bfhfLXWeqm1hPOEF": {
    "id": "FunnySweetPancakeDxAbomb-bfhfLXWeqm1hPOEF",
    "seit": 1796512237.6988654,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "65 redet rückwärts",
@@ -13201,7 +13202,7 @@
    "views": 45,
    "score": 11.25,
    "erstellt": "2026-12-05T09:20:26Z",
-   "aktualisiert": 1796512317.7439675,
+   "aktualisiert": 1796555686.2795382,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_FunnySweetPancakeDxAbomb-bfhfLXWeqm1hPOEF.mp4",
    "dauer": 28.072993,
    "layout": "blur",
@@ -13210,12 +13211,13 @@
    "caption": "65 redet rückwärts 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "65 redet rückwärts | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FunnySweetPancakeDxAbomb-bfhfLXWeqm1hPOEF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FunnySweetPancakeDxAbomb-bfhfLXWeqm1hPOEF.mp4",
+   "fehler": "zu alt"
   },
   "SteamyTubularPeanutBloodTrail-lT9vROChXS0q5wI8": {
    "id": "SteamyTubularPeanutBloodTrail-lT9vROChXS0q5wI8",
    "seit": 1796512317.7616093,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "realitä",
@@ -13223,7 +13225,7 @@
    "views": 38,
    "score": 10.857142857142858,
    "erstellt": "2026-12-04T22:24:31Z",
-   "aktualisiert": 1796512425.1820562,
+   "aktualisiert": 1796555686.2795405,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SteamyTubularPeanutBloodTrail-lT9vROChXS0q5wI8.mp4",
    "dauer": 58.176,
    "layout": "blur",
@@ -13232,7 +13234,8 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SteamyTubularPeanutBloodTrail-lT9vROChXS0q5wI8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SteamyTubularPeanutBloodTrail-lT9vROChXS0q5wI8.mp4",
+   "fehler": "zu alt"
   },
   "BetterMoldyAlligatorNotATK-MGbMzMGTirvhrowb": {
    "id": "BetterMoldyAlligatorNotATK-MGbMzMGTirvhrowb",
