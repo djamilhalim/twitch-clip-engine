@@ -13722,7 +13722,7 @@
   "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_": {
    "id": "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
    "seit": 1796558480.9302025,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "leise",
@@ -13730,12 +13730,14 @@
    "views": 51,
    "score": 9.272727272727273,
    "erstellt": "2026-12-05T16:09:15Z",
-   "aktualisiert": 1796558564.4348037,
+   "aktualisiert": 1796572340.7717483,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "richtige Männer tragen teile händen habe ich auch gesagt bin tot beleidigt dafür ja ja ich muss ein bisschen leiser machen aber ich fühle das weil ohne spaß händi mit händi hülle fühlt sich ganz komisch an es fühlt sich so weiß ich nicht als wenn man so eingesperrt und mein händi fällt auch nicht runter bevor die leute jetzt sagen ja du bist reich händi fällt runter",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15690,6 +15692,13 @@
    "ts": 1796567517.2953956,
    "ok": true,
    "id": "6b1571d31c202fc1dc96f13d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
+   "ts": 1796572340.7717323,
+   "ok": true,
+   "id": "6b1584aad2f760b7337cdc6b"
   }
  ],
  "hype": {},
