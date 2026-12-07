@@ -14828,7 +14828,7 @@
   "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l": {
    "id": "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l",
    "seit": 1796645034.2978928,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "was hat sie gesagt",
@@ -14836,12 +14836,14 @@
    "views": 45,
    "score": 6.923076923076923,
    "erstellt": "2026-12-06T17:14:53Z",
-   "aktualisiert": 1796645112.0516932,
+   "aktualisiert": 1796673773.4703383,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "letztes beim Finale gewesen. Er auch viel zu tun. Er hat mittlerweile größter Influencer Deutschland. Sportgesicht. Influencer ist untertrieben. das Sportgesicht. Einmal auch Applaus für dass der Mann hierher kommt. Für Motivation. Maschine. Mann. Aber Besiktasch. Besiktasch. man mal sagen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was hat sie gesagt 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was hat sie gesagt | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -17171,6 +17173,13 @@
    "ts": 1796672555.8803804,
    "ok": true,
    "id": "6b170c21ecfdc19052eb2329"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l",
+   "ts": 1796673773.4703243,
+   "ok": true,
+   "id": "6b1710e2fc17b7cf80cb0cbf"
   }
  ],
  "hype": {},
