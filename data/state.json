@@ -14434,7 +14434,7 @@
   "RichTangibleSashimiDancingBaby-s7RQ6940FJyiMnZE": {
    "id": "RichTangibleSashimiDancingBaby-s7RQ6940FJyiMnZE",
    "seit": 1796618429.4415493,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "kkkk",
@@ -14442,7 +14442,7 @@
    "views": 41,
    "score": 9.11111111111111,
    "erstellt": "2026-12-06T21:56:32Z",
-   "aktualisiert": 1796618479.495095,
+   "aktualisiert": 1796662414.5147288,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RichTangibleSashimiDancingBaby-s7RQ6940FJyiMnZE.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14451,12 +14451,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RichTangibleSashimiDancingBaby-s7RQ6940FJyiMnZE.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RichTangibleSashimiDancingBaby-s7RQ6940FJyiMnZE.mp4",
+   "fehler": "zu alt"
   },
   "CoyVainGarageCoolCat-MhmWuPrMktwJALRh": {
    "id": "CoyVainGarageCoolCat-MhmWuPrMktwJALRh",
    "seit": 1796618479.5145037,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -14464,7 +14465,7 @@
    "views": 49,
    "score": 8.909090909090908,
    "erstellt": "2026-12-06T19:16:44Z",
-   "aktualisiert": 1796618567.207669,
+   "aktualisiert": 1796662414.5147328,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CoyVainGarageCoolCat-MhmWuPrMktwJALRh.mp4",
    "dauer": 48.298,
    "layout": "blur",
@@ -14473,12 +14474,13 @@
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CoyVainGarageCoolCat-MhmWuPrMktwJALRh.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CoyVainGarageCoolCat-MhmWuPrMktwJALRh.mp4",
+   "fehler": "zu alt"
   },
   "ZanyLongMochaBudBlast-k1s7pXhTZN4oFCeT": {
    "id": "ZanyLongMochaBudBlast-k1s7pXhTZN4oFCeT",
    "seit": 1796618567.2268612,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ICON LEAGUE WATCHPARTY | danach RP mit gleggmire | !dc !spotify !youtube !shirt",
@@ -14486,7 +14488,7 @@
    "views": 17,
    "score": 6.8,
    "erstellt": "2026-12-06T20:26:13Z",
-   "aktualisiert": 1796618668.0295286,
+   "aktualisiert": 1796662414.5147352,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ZanyLongMochaBudBlast-k1s7pXhTZN4oFCeT.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14495,7 +14497,8 @@
    "caption": "ICON LEAGUE WATCHPARTY | danach RP mit gleggmire | !dc !spotify !youtube !shirt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "ICON LEAGUE WATCHPARTY | danach RP mit gleggmire | !dc !spotify !youtube !s… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ZanyLongMochaBudBlast-k1s7pXhTZN4oFCeT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ZanyLongMochaBudBlast-k1s7pXhTZN4oFCeT.mp4",
+   "fehler": "zu alt"
   },
   "BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ": {
    "id": "BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ",
