@@ -14644,7 +14644,7 @@
   "HealthyPrettiestCocoaNotLikeThis-O04yPs2nOYdEXqEJ": {
    "id": "HealthyPrettiestCocoaNotLikeThis-O04yPs2nOYdEXqEJ",
    "seit": 1796631234.4691362,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "el",
@@ -14652,7 +14652,7 @@
    "views": 22,
    "score": 4.888888888888889,
    "erstellt": "2026-12-05T18:58:21Z",
-   "aktualisiert": 1796631319.4126003,
+   "aktualisiert": 1796674977.6537893,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HealthyPrettiestCocoaNotLikeThis-O04yPs2nOYdEXqEJ.mp4",
    "dauer": 53.866,
    "layout": "blur",
@@ -14661,12 +14661,13 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HealthyPrettiestCocoaNotLikeThis-O04yPs2nOYdEXqEJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HealthyPrettiestCocoaNotLikeThis-O04yPs2nOYdEXqEJ.mp4",
+   "fehler": "zu alt"
   },
   "HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP": {
    "id": "HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP",
    "seit": 1796631319.4324274,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "farid",
@@ -14674,7 +14675,7 @@
    "views": 33,
    "score": 2.0,
    "erstellt": "2026-12-07T00:07:50Z",
-   "aktualisiert": 1796631373.3416903,
+   "aktualisiert": 1796674977.6537936,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP.mp4",
    "dauer": 34.538,
    "layout": "blur",
@@ -14683,7 +14684,8 @@
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP.mp4",
+   "fehler": "zu alt"
   },
   "DreamyPatientVelociraptorPeteZarollTie-I8UPfwKab5XnqNdf": {
    "id": "DreamyPatientVelociraptorPeteZarollTie-I8UPfwKab5XnqNdf",
