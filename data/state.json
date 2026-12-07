@@ -14844,7 +14844,7 @@
   "ObedientSpotlessBaboonJKanStyle-Gom9Ntl3GXTEycvS": {
    "id": "ObedientSpotlessBaboonJKanStyle-Gom9Ntl3GXTEycvS",
    "seit": 1796645112.064931,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "55",
@@ -14852,12 +14852,14 @@
    "views": 45,
    "score": 6.923076923076923,
    "erstellt": "2026-12-06T16:03:16Z",
-   "aktualisiert": 1796645152.7131097,
+   "aktualisiert": 1796653874.483454,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ObedientSpotlessBaboonJKanStyle-Gom9Ntl3GXTEycvS.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ich hoffe natürlich, dass ihr heute hier Spaß haben werdet und ich freue mich auf den Tag. Wir haben uns wieder einiges überlegt, dass ein oder andere Highlight ist auf jeden Fall mit dabei, auch abseits des rollenden Balls, ohne jetzt schon zu tief reinzugehen. Glaubst du, wir werden heute einen Newbie -Champion sehen oder mit Football und DNA hätten ja auch zwei Teams zum ersten Mal die Chancen -Titel zum zweiten Mal zu holen? ich glaube, wir werden heute einen neuen Champion sehen. Aber die Teams sind auch alle echt nervös hinten.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16851,6 +16853,13 @@
    "ts": 1796652658.5577428,
    "ok": true,
    "id": "6b16be68d18794c597c0846c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ObedientSpotlessBaboonJKanStyle-Gom9Ntl3GXTEycvS",
+   "ts": 1796653874.4834366,
+   "ok": true,
+   "id": "6b16c327d4e0b52ed98d4b5d"
   }
  ],
  "hype": {},
