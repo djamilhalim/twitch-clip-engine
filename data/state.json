@@ -13803,7 +13803,7 @@
   "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU": {
    "id": "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
    "seit": 1796562319.3606524,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "fufu essen",
@@ -13811,7 +13811,7 @@
    "views": 6,
    "score": 1.5,
    "erstellt": "2026-12-04T17:42:17Z",
-   "aktualisiert": 1796562366.719935,
+   "aktualisiert": 1796606263.9974654,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4",
    "dauer": 38.753991,
    "layout": "blur",
@@ -13820,7 +13820,8 @@
    "caption": "Fufu essen 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Fufu essen | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4",
+   "fehler": "zu alt"
   },
   "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b": {
    "id": "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
