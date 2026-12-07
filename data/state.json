@@ -15031,7 +15031,7 @@
   "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7": {
    "id": "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7",
    "seit": 1796663643.9705095,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "shns",
@@ -15039,12 +15039,14 @@
    "views": 76,
    "score": 7.238095238095238,
    "erstellt": "2026-12-06T22:13:25Z",
-   "aktualisiert": 1796663684.1347926,
+   "aktualisiert": 1796665003.523296,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7.mp4",
    "dauer": 26.922,
    "layout": "blur",
    "transkript": "passt es? Ja, das passt. Du hättest mich fast wegen der Menge von Bildern. Ich hab noch mehr. Also ich hab noch mehr Bilder. auf gar keinen Fall lachen. Ich könnte diese 50 Euro nicht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
@@ -17013,6 +17015,13 @@
    "ts": 1796663786.463125,
    "ok": true,
    "id": "6b16e9e0d2b93f464cee874c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7",
+   "ts": 1796665003.5232809,
+   "ok": true,
+   "id": "6b16eea1d2b93f464cf1a1e0"
   }
  ],
  "hype": {},
