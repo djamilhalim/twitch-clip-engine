@@ -14954,6 +14954,30 @@
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TameCleanCookieBibleThump-1WoM707mS9X6i89x.mp4"
+  },
+  "IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF": {
+   "id": "IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF",
+   "seit": 1796658735.8742096,
+   "status": "gepostet",
+   "streamer": "xrohat",
+   "quelle": "fokus",
+   "titel": "rohat",
+   "url": "https://www.twitch.tv/xrohat/clip/IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF",
+   "views": 39,
+   "score": 7.090909090909091,
+   "erstellt": "2026-12-05T16:03:28Z",
+   "aktualisiert": 1796658776.7790167,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF.mp4",
+   "dauer": 17.834483,
+   "layout": "blur",
+   "transkript": "FKK -Term. Und ich gehe in diese Terme um Kleidekabinen direkt zu Schuhe, erkennt mich. Er fragt, spielst du noch GTA? In FKK -Term, voilà. Er fragt mich, spielst du noch GTA?",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF.mp4"
   }
  },
  "posts": [
@@ -16860,6 +16884,13 @@
    "ts": 1796653874.4834366,
    "ok": true,
    "id": "6b16c327d4e0b52ed98d4b5d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF",
+   "ts": 1796658776.7790024,
+   "ok": true,
+   "id": "6b16d64ec3f06892294cf62d"
   }
  ],
  "hype": {},
