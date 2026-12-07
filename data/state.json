@@ -14607,7 +14607,7 @@
   "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz": {
    "id": "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz",
    "seit": 1796631152.0823042,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "mert",
@@ -14615,12 +14615,14 @@
    "views": 23,
    "score": 5.111111111111111,
    "erstellt": "2026-12-05T20:20:34Z",
-   "aktualisiert": 1796631234.4496453,
+   "aktualisiert": 1796639892.6720536,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz.mp4",
    "dauer": 31.48145,
    "layout": "blur",
    "transkript": "wird nie wieder vorkommen bei Julia. Julia? Julia, geht nicht. jetzt sage ich. Also, ich wollte mich entschuldigen bei TimGio. Es wird nie wieder vorkommen bei Julia. Er sagt bei Julia auch. Okay Julia auch, Julia. Julia, bei dir will ich mich auch entschuldigen, TimGio. Ich werde euch ab jetzt nie wieder Maske euch machen. Ich entschuldige mich bei euch. Es wird nie wieder vorkommen. Ich habe dir gesagt, ich fasse auf dich. dir gesagt, ich fasse auf dich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16526,6 +16528,13 @@
    "ts": 1796634984.78711,
    "ok": true,
    "id": "6b167966540dacba0d764fbd"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz",
+   "ts": 1796639892.672042,
+   "ok": true,
+   "id": "6b168c8ac2a31e4259a131cf"
   }
  ],
  "hype": {},
