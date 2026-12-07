@@ -14399,7 +14399,7 @@
   "PlausibleMotionlessDunlinTBTacoLeft-Fu5IetIfPoEYDc8s": {
    "id": "PlausibleMotionlessDunlinTBTacoLeft-Fu5IetIfPoEYDc8s",
    "seit": 1796618341.4133434,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Bruch",
@@ -14407,12 +14407,14 @@
    "views": 72,
    "score": 16.0,
    "erstellt": "2026-12-06T19:37:36Z",
-   "aktualisiert": 1796618429.4221008,
+   "aktualisiert": 1796623483.899127,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PlausibleMotionlessDunlinTBTacoLeft-Fu5IetIfPoEYDc8s.mp4",
    "dauer": 49.301,
    "layout": "blur",
    "transkript": "das ist hier eine heftige Verarsche. Krass. Labras, fantastisch. Super.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16319,6 +16321,13 @@
    "ts": 1796598777.7053523,
    "ok": true,
    "id": "6b15ebf868318216fab4c17e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlausibleMotionlessDunlinTBTacoLeft-Fu5IetIfPoEYDc8s",
+   "ts": 1796623483.89911,
+   "ok": true,
+   "id": "6b164c7885735df2139a8c4f"
   }
  ],
  "hype": {},
