@@ -14772,7 +14772,7 @@
   "BlueTardyOwlBCouch-82ZCuYN283jcN8fd": {
    "id": "BlueTardyOwlBCouch-82ZCuYN283jcN8fd",
    "seit": 1796644918.0573838,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "fame einsam",
@@ -14780,12 +14780,14 @@
    "views": 73,
    "score": 9.125,
    "erstellt": "2026-12-06T11:10:00Z",
-   "aktualisiert": 1796644991.6754725,
+   "aktualisiert": 1796647578.3988183,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlueTardyOwlBCouch-82ZCuYN283jcN8fd.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Kennt ihr dieses Gefühl, wenn ihr so echt lange nicht auf euer Handy geguckt habt, so bestimmt zwei, drei Stunden und ihr denkt euch so, boah, jetzt mein Handy wird bestimmt richtig so voll sein und dann das nicht eine Nachricht. Das so eine Benachrichtigung, das gerade, mehr Abi auch Twitch Live gegangen ist, aber kein Zeichen von irgendeinem sozialen Kontakt auf WhatsApp ist echt Davon. Kann man mich von Submonaten her OG nennen? Ja, Bruder, tschüch, 20 Monate Coach. So lange bist du hier schon? Das schon...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Fame einsam 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Fame einsam | marli #shorts",
    "broadcaster_name": "marli",
@@ -16727,6 +16729,13 @@
    "ts": 1796645165.5883167,
    "ok": true,
    "id": "6b16a1224d9e3a0d21859f5f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlueTardyOwlBCouch-82ZCuYN283jcN8fd",
+   "ts": 1796647578.3988082,
+   "ok": true,
+   "id": "6b16aa98bdbc5be186d00a36"
   }
  ],
  "hype": {},
