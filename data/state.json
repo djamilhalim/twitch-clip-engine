@@ -14132,7 +14132,7 @@
   "PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul": {
    "id": "PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul",
    "seit": 1796584976.6643183,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "first person",
@@ -14140,7 +14140,7 @@
    "views": 10,
    "score": 0.124,
    "erstellt": "2026-12-06T16:54:04Z",
-   "aktualisiert": 1796585031.4440908,
+   "aktualisiert": 1796628636.6192539,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14149,7 +14149,8 @@
    "caption": "First person 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "First person | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul.mp4",
+   "fehler": "zu alt"
   },
   "ElatedWimpyLouseSuperVinlin-SFy78V3T0cWwCt3i": {
    "id": "ElatedWimpyLouseSuperVinlin-SFy78V3T0cWwCt3i",
@@ -14490,7 +14491,7 @@
   "BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ": {
    "id": "BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ",
    "seit": 1796624688.348602,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "c-c-c-c craaash out out",
@@ -14498,12 +14499,14 @@
    "views": 87,
    "score": 19.333333333333332,
    "erstellt": "2026-12-06T02:12:07Z",
-   "aktualisiert": 1796624785.270671,
+   "aktualisiert": 1796628648.6338995,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ.mp4",
    "dauer": 59.008,
    "layout": "blur",
    "transkript": "nicht mehr zwei folgen später technische probleme von riverside flos audiospurs weg gesamter podcast unbrauchbar ultrageile folge mit geilen format geile themen eine stunde 25 ultrageile folge weg das das fakt geistes kranker ich würde ich würde lieber eine",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "C-c-c-c craaash out out 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "C-c-c-c craaash out out | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16417,6 +16420,13 @@
    "ts": 1796623483.89911,
    "ok": true,
    "id": "6b164c7885735df2139a8c4f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BovineGracefulLionPJSalt-ADdcpE9wlDf6HtwZ",
+   "ts": 1796628648.633858,
+   "ok": true,
+   "id": "6b16609d66486dea50b09b92"
   }
  ],
  "hype": {},
