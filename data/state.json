@@ -15009,7 +15009,7 @@
   "RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X": {
    "id": "RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X",
    "seit": 1796663619.5892856,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Er benutzt dein wortschatz",
@@ -15017,12 +15017,14 @@
    "views": 43,
    "score": 7.818181818181818,
    "erstellt": "2026-12-06T17:16:44Z",
-   "aktualisiert": 1796663643.954462,
+   "aktualisiert": 1796667481.061132,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X.mp4",
    "dauer": 12.586,
    "layout": "blur",
    "transkript": "Ich hab Angst. Lass auf, lass sie auf.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Er benutzt dein wortschatz 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Er benutzt dein wortschatz | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15095,6 +15097,28 @@
    "yt_titel": "Sorry Bösse | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3.mp4"
+  },
+  "AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl": {
+   "id": "AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl",
+   "seit": 1796667411.0634382,
+   "status": "warteschlange",
+   "streamer": "xrohat",
+   "quelle": "community",
+   "titel": "ggwhw",
+   "url": "https://www.twitch.tv/xrohat/clip/AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl",
+   "views": 10,
+   "score": 0.45,
+   "erstellt": "2026-12-07T17:31:38Z",
+   "aktualisiert": 1796667468.7418787,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl.mp4",
+   "dauer": 29.996633,
+   "layout": "blur",
+   "transkript": "Arsch bitte Ach du Scheiße Ach du Warte mal Bruder Das habe ich gar nicht gesehen Guck mal bitte seinen Blick Der Psychopath Junge Junge Junge Er schockt",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl.mp4"
   }
  },
  "posts": [
@@ -17022,6 +17046,13 @@
    "ts": 1796665003.5232809,
    "ok": true,
    "id": "6b16eea1d2b93f464cf1a1e0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X",
+   "ts": 1796667481.0611181,
+   "ok": true,
+   "id": "6b16f84eef482d194dc5bf11"
   }
  ],
  "hype": {},
