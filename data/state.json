@@ -15152,7 +15152,7 @@
   "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7": {
    "id": "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7",
    "seit": 1796670009.4290051,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "a",
@@ -15160,12 +15160,14 @@
    "views": 20,
    "score": 6.666666666666667,
    "erstellt": "2026-12-05T20:46:16Z",
-   "aktualisiert": 1796670047.403181,
+   "aktualisiert": 1796672555.8803947,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7.mp4",
    "dauer": 27.010317,
    "layout": "blur",
    "transkript": "Das war meine erste Liebe. Wir kannten uns seit der Kita -Zeit und seitdem konnten wir uns auch nicht mal loslassen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17162,6 +17164,13 @@
    "ts": 1796670133.9688666,
    "ok": true,
    "id": "6b1702aa9c330c6ae0198b33"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7",
+   "ts": 1796672555.8803804,
+   "ok": true,
+   "id": "6b170c21ecfdc19052eb2329"
   }
  ],
  "hype": {},
