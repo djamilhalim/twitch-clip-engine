@@ -13922,7 +13922,7 @@
   "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF": {
    "id": "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF",
    "seit": 1796563795.8976731,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "WLAH ICH VBUN KURZ DAVOR",
@@ -13930,7 +13930,7 @@
    "views": 7,
    "score": 2.0,
    "erstellt": "2026-12-06T10:01:56Z",
-   "aktualisiert": 1796563871.8965926,
+   "aktualisiert": 1796607468.1416726,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13939,7 +13939,8 @@
    "caption": "WLAH ICH VBUN KURZ DAVOR 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "WLAH ICH VBUN KURZ DAVOR | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF.mp4",
+   "fehler": "zu alt"
   },
   "CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO": {
    "id": "CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO",
