@@ -13991,7 +13991,7 @@
   "CarelessPoisedCockroachPanicBasket-HoGDIpZTduglxSI3": {
    "id": "CarelessPoisedCockroachPanicBasket-HoGDIpZTduglxSI3",
    "seit": 1796576036.161721,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "coach schleim",
@@ -13999,7 +13999,7 @@
    "views": 12,
    "score": 0.23,
    "erstellt": "2026-12-06T15:25:10Z",
-   "aktualisiert": 1796576115.5100338,
+   "aktualisiert": 1796619871.2689633,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CarelessPoisedCockroachPanicBasket-HoGDIpZTduglxSI3.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14008,12 +14008,13 @@
    "caption": "Coach schleim 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #SpecialEvents #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach schleim | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CarelessPoisedCockroachPanicBasket-HoGDIpZTduglxSI3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CarelessPoisedCockroachPanicBasket-HoGDIpZTduglxSI3.mp4",
+   "fehler": "zu alt"
   },
   "HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8": {
    "id": "HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8",
    "seit": 1796576115.522718,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Top",
@@ -14021,7 +14022,7 @@
    "views": 10,
    "score": 0.122,
    "erstellt": "2026-12-06T14:35:51Z",
-   "aktualisiert": 1796576194.404881,
+   "aktualisiert": 1796619871.2689688,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14030,7 +14031,8 @@
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #SpecialEvents #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8.mp4",
+   "fehler": "zu alt"
   },
   "TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8": {
    "id": "TrappedBombasticBeanFeelsBadMan-KnrwNW6Z38aFERS8",
