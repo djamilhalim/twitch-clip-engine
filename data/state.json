@@ -14798,7 +14798,7 @@
   "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO": {
    "id": "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO",
    "seit": 1796644991.688823,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trymacs gewinnt ausversehen",
@@ -14806,12 +14806,14 @@
    "views": 45,
    "score": 9.0,
    "erstellt": "2026-12-06T16:44:40Z",
-   "aktualisiert": 1796645034.2841253,
+   "aktualisiert": 1796652658.5577576,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs gewinnt ausversehen 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs gewinnt ausversehen | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16842,6 +16844,13 @@
    "ts": 1796650240.5170548,
    "ok": true,
    "id": "6b16b4fd67b5bdf1353818c9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO",
+   "ts": 1796652658.5577428,
+   "ok": true,
+   "id": "6b16be68d18794c597c0846c"
   }
  ],
  "hype": {},
