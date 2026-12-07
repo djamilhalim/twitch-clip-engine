@@ -13945,7 +13945,7 @@
   "CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO": {
    "id": "CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO",
    "seit": 1796573544.5181425,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "..",
@@ -13953,7 +13953,7 @@
    "views": 11,
    "score": 0.256,
    "erstellt": "2026-12-06T14:58:18Z",
-   "aktualisiert": 1796573586.6424909,
+   "aktualisiert": 1796617136.948769,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -13962,7 +13962,8 @@
    "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #SpecialEvents #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CourageousSmoothMangoKeyboardCat-0iljDrFNY0TUBfhO.mp4",
+   "fehler": "zu alt"
   },
   "TubularToughBunnyANELE-rwxB6qpsHTAuHbV9": {
    "id": "TubularToughBunnyANELE-rwxB6qpsHTAuHbV9",
