@@ -14706,7 +14706,7 @@
   "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1": {
    "id": "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
    "seit": 1796643533.7740536,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "eliasn1Schere",
@@ -14714,12 +14714,14 @@
    "views": 57,
    "score": 8.76923076923077,
    "erstellt": "2026-12-06T16:25:43Z",
-   "aktualisiert": 1796643611.7611325,
+   "aktualisiert": 1796650240.5170703,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "schon immer ein südländisches Team. Eintracht Spandau. Wobei Jogga Bonito eigentlich nicht so ihr Ding ist. Sie stehen für Mentalität. Muss unbedingt ausschließen. Frappierende Ähnlichkeiten zum Kollegen Erneuen. Gibt es kein Ton oder was ist hier los? wird, wird. Wir haben immer Trolli. etwas Problemes, muss ich hier wieder auskassen. Muss ich schon wieder streiken. Den wird schon geben. Priméo Junior.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Eliasn1Schere 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eliasn1Schere | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16833,6 +16835,13 @@
    "ts": 1796649031.9348207,
    "ok": true,
    "id": "6b16b04623bc2c64ee9a7cfd"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
+   "ts": 1796650240.5170548,
+   "ok": true,
+   "id": "6b16b4fd67b5bdf1353818c9"
   }
  ],
  "hype": {},
