@@ -14527,7 +14527,7 @@
   "ArbitraryImpartialWerewolfMoreCowbell-ekyPbAVNjVSkxNdc": {
    "id": "ArbitraryImpartialWerewolfMoreCowbell-ekyPbAVNjVSkxNdc",
    "seit": 1796624785.2903738,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "gute",
@@ -14535,7 +14535,7 @@
    "views": 26,
    "score": 5.777777777777778,
    "erstellt": "2026-12-05T18:19:52Z",
-   "aktualisiert": 1796624873.8758578,
+   "aktualisiert": 1796668685.1914117,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ArbitraryImpartialWerewolfMoreCowbell-ekyPbAVNjVSkxNdc.mp4",
    "dauer": 52.669283,
    "layout": "blur",
@@ -14544,12 +14544,13 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ArbitraryImpartialWerewolfMoreCowbell-ekyPbAVNjVSkxNdc.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ArbitraryImpartialWerewolfMoreCowbell-ekyPbAVNjVSkxNdc.mp4",
+   "fehler": "zu alt"
   },
   "OilyProudLouseChocolateRain-IY8XaWCmy_Gn9YJV": {
    "id": "OilyProudLouseChocolateRain-IY8XaWCmy_Gn9YJV",
    "seit": 1796624873.8957975,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "yy",
@@ -14557,7 +14558,7 @@
    "views": 43,
    "score": 5.375,
    "erstellt": "2026-12-05T20:46:12Z",
-   "aktualisiert": 1796624968.8772485,
+   "aktualisiert": 1796668685.1914163,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_OilyProudLouseChocolateRain-IY8XaWCmy_Gn9YJV.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14566,12 +14567,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_OilyProudLouseChocolateRain-IY8XaWCmy_Gn9YJV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_OilyProudLouseChocolateRain-IY8XaWCmy_Gn9YJV.mp4",
+   "fehler": "zu alt"
   },
   "TenderScaryGrassRaccAttack-b5XCDGEu0J3decql": {
    "id": "TenderScaryGrassRaccAttack-b5XCDGEu0J3decql",
    "seit": 1796624968.8965833,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach",
@@ -14579,7 +14581,7 @@
    "views": 23,
    "score": 5.111111111111111,
    "erstellt": "2026-12-06T00:43:51Z",
-   "aktualisiert": 1796625028.079055,
+   "aktualisiert": 1796668685.1914186,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TenderScaryGrassRaccAttack-b5XCDGEu0J3decql.mp4",
    "dauer": 38.933,
    "layout": "blur",
@@ -14588,7 +14590,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TenderScaryGrassRaccAttack-b5XCDGEu0J3decql.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TenderScaryGrassRaccAttack-b5XCDGEu0J3decql.mp4",
+   "fehler": "zu alt"
   },
   "RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY": {
    "id": "RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY",
@@ -15057,7 +15060,7 @@
   "TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9": {
    "id": "TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9",
    "seit": 1796663684.1508875,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali spielt gta6",
@@ -15065,12 +15068,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-05T23:10:34Z",
-   "aktualisiert": 1796663728.4033499,
+   "aktualisiert": 1796668697.1641324,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali spielt gta6 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali spielt gta6 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17053,6 +17058,13 @@
    "ts": 1796667481.0611181,
    "ok": true,
    "id": "6b16f84eef482d194dc5bf11"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9",
+   "ts": 1796668697.1641173,
+   "ok": true,
+   "id": "6b16fd0ed834a62956e5628d"
   }
  ],
  "hype": {},
