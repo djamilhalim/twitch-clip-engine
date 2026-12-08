@@ -72,30 +72,6 @@
    "broadcaster_name": "BauPenner",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/baupenner_HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73.mp4"
   },
-  "UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG": {
-   "id": "UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG",
-   "seit": 1795511715.0433116,
-   "status": "gepostet",
-   "streamer": "baupenner",
-   "quelle": "spiel",
-   "titel": "Crash Power 🤣",
-   "url": "https://www.twitch.tv/baupenner/clip/UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG",
-   "views": 1918,
-   "score": 19.18,
-   "erstellt": "2026-11-22T16:45:43Z",
-   "aktualisiert": 1795518894.2616277,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/baupenner_UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG.mp4",
-   "dauer": 19.5,
-   "layout": "blur",
-   "transkript": "machst Stress, das ist... Fuck, denn Dreh? du Penner! Ach du Scheiße! Penner, boah! In den Arsch, Alter! Junge, was ist das denn, ey?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Crash Power 🤣 😂\n🎥 BauPenner live auf twitch.tv/baupenner\n#BauPenner #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Crash Power 🤣 | BauPenner #shorts",
-   "broadcaster_name": "BauPenner",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/baupenner_UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG.mp4"
-  },
   "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO": {
    "id": "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
    "seit": 1795511742.584969,
@@ -14886,7 +14862,7 @@
   "CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6": {
    "id": "CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6",
    "seit": 1796685054.9614131,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Es hat sich gelohnt",
@@ -14894,7 +14870,7 @@
    "views": 212,
    "score": 23.555555555555557,
    "erstellt": "2026-12-07T18:25:26Z",
-   "aktualisiert": 1796685096.2283084,
+   "aktualisiert": 1796729452.6781344,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6.mp4",
    "dauer": 30.144,
    "layout": "blur",
@@ -14903,12 +14879,13 @@
    "caption": "Es hat sich gelohnt 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Es hat sich gelohnt | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6.mp4",
+   "fehler": "zu alt"
   },
   "HelpfulRacySaladTheRinger-714YNbp0NOS4nMiU": {
    "id": "HelpfulRacySaladTheRinger-714YNbp0NOS4nMiU",
    "seit": 1796685096.2448747,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "genetik haha",
@@ -14916,7 +14893,7 @@
    "views": 37,
    "score": 14.8,
    "erstellt": "2026-12-07T18:03:13Z",
-   "aktualisiert": 1796685139.1298797,
+   "aktualisiert": 1796729452.6781402,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_HelpfulRacySaladTheRinger-714YNbp0NOS4nMiU.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14925,12 +14902,13 @@
    "caption": "Genetik haha 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Genetik haha | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_HelpfulRacySaladTheRinger-714YNbp0NOS4nMiU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_HelpfulRacySaladTheRinger-714YNbp0NOS4nMiU.mp4",
+   "fehler": "zu alt"
   },
   "AntsyWealthyTofuVoHiYo-tWVzu5BLBDTfjLSf": {
    "id": "AntsyWealthyTofuVoHiYo-tWVzu5BLBDTfjLSf",
    "seit": 1796685139.1461766,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "shuf",
@@ -14938,7 +14916,7 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-07T17:07:52Z",
-   "aktualisiert": 1796685179.1199348,
+   "aktualisiert": 1796729452.6781435,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AntsyWealthyTofuVoHiYo-tWVzu5BLBDTfjLSf.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14947,7 +14925,8 @@
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AntsyWealthyTofuVoHiYo-tWVzu5BLBDTfjLSf.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AntsyWealthyTofuVoHiYo-tWVzu5BLBDTfjLSf.mp4",
+   "fehler": "zu alt"
   },
   "GenerousBillowingClintPermaSmug-uIZ3TOQTSS0-8Llg": {
    "id": "GenerousBillowingClintPermaSmug-uIZ3TOQTSS0-8Llg",
@@ -15311,13 +15290,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG",
-   "ts": 1795518894.2616138,
-   "ok": true,
-   "id": "6b0571a449ee45d047a32844"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ThankfulAliveBorkCeilingCat-kfzi9o1uv2WzXeRX",
