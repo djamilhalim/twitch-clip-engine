@@ -14908,7 +14908,7 @@
   "TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3": {
    "id": "TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3",
    "seit": 1796663728.4195406,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "Sorry Bösse",
@@ -14916,7 +14916,7 @@
    "views": 11,
    "score": 0.2425,
    "erstellt": "2026-12-07T16:52:46Z",
-   "aktualisiert": 1796663774.0562973,
+   "aktualisiert": 1796707280.5386727,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3.mp4",
    "dauer": 31.266667,
    "layout": "blur",
@@ -14925,7 +14925,8 @@
    "caption": "Sorry Bösse 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sorry Bösse | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TriumphantDoubtfulAsteriskPrimeMe-VJkZjoYvo_zx2eE3.mp4",
+   "fehler": "zu alt"
   },
   "AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl": {
    "id": "AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl",
