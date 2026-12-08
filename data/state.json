@@ -1,28 +1,5 @@
 {
  "clips": {
-  "InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm": {
-   "id": "InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm",
-   "seit": 1795513119.5875354,
-   "status": "verworfen",
-   "streamer": "trymacs",
-   "quelle": "spiel",
-   "titel": "sber dann bin kch ein Psycho",
-   "url": "https://www.twitch.tv/trymacs/clip/InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm",
-   "views": 577,
-   "score": 5.77,
-   "erstellt": "2026-11-23T20:25:32Z",
-   "aktualisiert": 1795556351.2335556,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Guck mal, den würde ich jetzt töten, aber da bin ich Psycho. Aber bin ich nicht ein Psycho, weil ich den Typen leben lasse?",
-   "gepostet_auf": [],
-   "caption": "Sber dann bin kch ein Psycho 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sber dann bin kch ein Psycho | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm.mp4",
-   "fehler": "zu alt"
-  },
   "VenomousMoralFriesBigBrother-m4CxtfAHtMUhrABT": {
    "id": "VenomousMoralFriesBigBrother-m4CxtfAHtMUhrABT",
    "seit": 1795513159.2450945,
@@ -14583,7 +14560,7 @@
   "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj": {
    "id": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
    "seit": 1796761452.3677232,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "melina Drohung an stream",
@@ -14591,12 +14568,14 @@
    "views": 129,
    "score": 17.2,
    "erstellt": "2026-12-07T18:18:04Z",
-   "aktualisiert": 1796761511.4769337,
+   "aktualisiert": 1796766393.7047386,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ist Danke, dass du mich beschützt. Er geht eh nicht. Sonst kriegt ihr es mit mir zu tun. Ich sehe vielleicht nicht aus, aber das ist meine Masche. Ich kann nicht auf. Melina, ich hab irgendwie meine Holyflasche ist mal wieder weg. Nee, ich hatte ja eine, die war ja hier benutzt, so eine weiße. Ich find sie nicht. Ich glaub, Melek hatte sie irgendwie. Ich weiß nicht, wo sie ist. Das ist mal. Das ist siebter.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Melina Drohung an stream 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Melina Drohung an stream | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16614,6 +16593,13 @@
    "ts": 1796760247.203055,
    "ok": true,
    "id": "6b1862ace80204c959eecf3e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
+   "ts": 1796766393.7047226,
+   "ok": true,
+   "id": "6b187ab76176b6b864110b21"
   }
  ],
  "hype": {},
