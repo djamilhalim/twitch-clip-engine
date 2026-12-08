@@ -15002,7 +15002,7 @@
   "LovelyDoubtfulBorkResidentSleeper--lSkaH1z8YTDeuL0": {
    "id": "LovelyDoubtfulBorkResidentSleeper--lSkaH1z8YTDeuL0",
    "seit": 1796670047.4191532,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "Rohat bitcoin",
@@ -15010,7 +15010,7 @@
    "views": 16,
    "score": 0.34,
    "erstellt": "2026-12-07T17:22:45Z",
-   "aktualisiert": 1796670104.4938672,
+   "aktualisiert": 1796713546.7199945,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LovelyDoubtfulBorkResidentSleeper--lSkaH1z8YTDeuL0.mp4",
    "dauer": 41.007633,
    "layout": "blur",
@@ -15019,12 +15019,13 @@
    "caption": "Rohat bitcoin 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat bitcoin | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyDoubtfulBorkResidentSleeper--lSkaH1z8YTDeuL0.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyDoubtfulBorkResidentSleeper--lSkaH1z8YTDeuL0.mp4",
+   "fehler": "zu alt"
   },
   "UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ": {
    "id": "UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ",
    "seit": 1796670104.5099752,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "Es ist ein Zeichen Gottes",
@@ -15032,7 +15033,7 @@
    "views": 12,
    "score": 0.0455,
    "erstellt": "2026-12-07T16:58:55Z",
-   "aktualisiert": 1796670120.431476,
+   "aktualisiert": 1796713546.72,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ.mp4",
    "dauer": 8.384,
    "layout": "blur",
@@ -15041,7 +15042,8 @@
    "caption": "Es ist ein Zeichen Gottes 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Es ist ein Zeichen Gottes | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ.mp4",
+   "fehler": "zu alt"
   },
   "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi": {
    "id": "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi",
