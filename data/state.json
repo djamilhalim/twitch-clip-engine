@@ -1,29 +1,5 @@
 {
  "clips": {
-  "HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73": {
-   "id": "HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73",
-   "seit": 1795510450.1999855,
-   "status": "gepostet",
-   "streamer": "baupenner",
-   "quelle": "spiel",
-   "titel": "Was ist das 🤣🤣",
-   "url": "https://www.twitch.tv/baupenner/clip/HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73",
-   "views": 990,
-   "score": 9.9,
-   "erstellt": "2026-11-24T06:39:39Z",
-   "aktualisiert": 1795540582.7846663,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/baupenner_HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73.mp4",
-   "dauer": 16.512,
-   "layout": "blur",
-   "transkript": "BANNAAA HAHAHAHA war für ne Scheiße ich Leben nicht gedacht kannst du Motorrad umbixen kannst du definitiv",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was ist das 🤣🤣 😂\n🎥 BauPenner live auf twitch.tv/baupenner\n#BauPenner #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was ist das 🤣🤣 | BauPenner #shorts",
-   "broadcaster_name": "BauPenner",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/baupenner_HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73.mp4"
-  },
   "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO": {
    "id": "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
    "seit": 1795511742.584969,
@@ -14622,7 +14598,7 @@
   "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t": {
    "id": "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
    "seit": 1796746474.0182645,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "crashout4",
@@ -14630,12 +14606,14 @@
    "views": 28,
    "score": 4.666666666666667,
    "erstellt": "2026-12-07T20:21:15Z",
-   "aktualisiert": 1796746540.2501671,
+   "aktualisiert": 1796750331.3314621,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "gibt Gebt es den Beruf?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14687,13 +14665,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HedonisticNaiveVelociraptorWholeWheat-UQe8DIGgSV4ALc73",
-   "ts": 1795540582.7846525,
-   "ok": true,
-   "id": "6b05c65cbd6e90a32819e83b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
@@ -16653,6 +16624,13 @@
    "ts": 1796745269.445538,
    "ok": true,
    "id": "6b18282bc59bd4dd34b36691"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
+   "ts": 1796750331.3314452,
+   "ok": true,
+   "id": "6b183bf1fee24bcc84e0c6b1"
   }
  ],
  "hype": {},
