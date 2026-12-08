@@ -162,30 +162,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ArtisticKawaiiSoybeanFloof-hdEF2LfCBRjS7hpg.mp4",
    "fehler": "zu alt"
   },
-  "TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S": {
-   "id": "TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S",
-   "seit": 1795520101.7321987,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "nico bangt couch kaputt",
-   "url": "https://www.twitch.tv/coachlim/clip/TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S",
-   "views": 215,
-   "score": 4.3,
-   "erstellt": "2026-11-22T19:39:12Z",
-   "aktualisiert": 1795550240.0000818,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S.mp4",
-   "dauer": 57.874483,
-   "layout": "blur",
-   "transkript": "warte nicht! bist nicht gefühlt! hab's kaputt! weiß, ich hab's kaputt! kaputt! welche Frau wird euch nehmen? Dazu müssen wir was sagen. seh's doch schnell. ist eine Weinhintenisabendweil. das Weinhintenisabendweil. das ist in der",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Nico bangt couch kaputt 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Nico bangt couch kaputt | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S.mp4"
-  },
   "InquisitiveWittyPrariedogWTRuck-Hj9CpO6DmhTjoQON": {
    "id": "InquisitiveWittyPrariedogWTRuck-Hj9CpO6DmhTjoQON",
    "seit": 1795520171.8048253,
@@ -14072,7 +14048,7 @@
   "EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-": {
    "id": "EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-",
    "seit": 1796716029.5529592,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ende",
@@ -14080,7 +14056,7 @@
    "views": 197,
    "score": 17.90909090909091,
    "erstellt": "2026-12-07T22:24:35Z",
-   "aktualisiert": 1796716072.0772395,
+   "aktualisiert": 1796760234.782521,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-.mp4",
    "dauer": 21.824,
    "layout": "blur",
@@ -14089,12 +14065,13 @@
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-.mp4",
+   "fehler": "zu alt"
   },
   "CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm": {
    "id": "CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm",
    "seit": 1796716072.0983782,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dadw",
@@ -14102,7 +14079,7 @@
    "views": 38,
    "score": 15.2,
    "erstellt": "2026-12-07T17:12:57Z",
-   "aktualisiert": 1796716119.9248455,
+   "aktualisiert": 1796760234.782526,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14111,7 +14088,8 @@
    "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm.mp4",
+   "fehler": "zu alt"
   },
   "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig": {
    "id": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
@@ -14140,7 +14118,7 @@
   "TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt": {
    "id": "TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt",
    "seit": 1796716147.8925967,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "fsedff",
@@ -14148,7 +14126,7 @@
    "views": 26,
    "score": 10.4,
    "erstellt": "2026-12-07T19:34:06Z",
-   "aktualisiert": 1796716207.4095728,
+   "aktualisiert": 1796760234.7825294,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14157,7 +14135,8 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt.mp4",
+   "fehler": "zu alt"
   },
   "ImpossibleBoxyAntelopeBatChest-TYxyH1umw3TdLCxf": {
    "id": "ImpossibleBoxyAntelopeBatChest-TYxyH1umw3TdLCxf",
@@ -14186,7 +14165,7 @@
   "AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj": {
    "id": "AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj",
    "seit": 1796730742.0896256,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "2",
@@ -14194,12 +14173,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-07T18:20:01Z",
-   "aktualisiert": 1796730845.4341016,
+   "aktualisiert": 1796760247.2030692,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Leute, die abnehmen wollen, Intermittent, also Intermittent, Intermittiertes Fasten, finde ich eigentlich ganz gut, wenn so 16 Stunden nicht überspringst du das Frühstück und kannst dann so Mittags und Abendessen ein bisschen mehr essen, weil du haltest da ein bisschen mehr aufteilst. Was isst du? Genau, dann würde ich essen, ich würde mir Eier machen. Wie viele? vier Stück machen, vier, fünf Eier würde ich Ja, so Mittag. Ja genau, so vier, fünf Eier. gekocht? Kannst du machen, wie du willst egal wie du willst. Vier Eier, was machst du mit Ich finde so hart gekochte Eier stopfen mehr, irgendwie keiner, psychologisch macht es mehr satt, also Eier im Rührei, geht so zwei Löffel weg, aber so hart gekochte Eier vier Stück ist irgendwie bisschen psychologisch bei mir, irgendwie bisschen mehr. Vier Eier. Vier Eier, dann würde ich mir so bisschen Gemüse dazu schneiden, Tomate, Gurke, je nachdem Paprika, was du halt gerne dazu magst. Und dann würde ich auf jeden Fall irgendwas Kohlenhydratlast",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14649,13 +14630,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TriumphantPreciousTarsierSuperVinlin-jReBlY7F-njXf12S",
-   "ts": 1795550240.0000672,
-   "ok": true,
-   "id": "6b05ec1dea027c5314b35a11"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5",
@@ -16629,6 +16603,13 @@
    "ts": 1796759030.4898741,
    "ok": true,
    "id": "6b185dec1199022a16b582c1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj",
+   "ts": 1796760247.203055,
+   "ok": true,
+   "id": "6b1862ace80204c959eecf3e"
   }
  ],
  "hype": {},
