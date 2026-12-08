@@ -14622,6 +14622,52 @@
    "yt_titel": "GAME NIGHT 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4"
+  },
+  "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9": {
+   "id": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
+   "seit": 1796756391.2528775,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "haha",
+   "url": "https://www.twitch.tv/coachlim/clip/GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
+   "views": 33,
+   "score": 13.2,
+   "erstellt": "2026-12-07T19:11:26Z",
+   "aktualisiert": 1796756527.184979,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "Handy unterschreib meine Eier. Habt ihr aus mir Messi gemacht. Fick ich euch eure Unterschrift planen. Wer das zeigen? Unterschrift von Coach Lim. Puh, verstehe, die beleidigen euch die Leute Unterschreib meine Mutter. So, Schere, grüßt meine Mutter. Grüßt mein Vater. Grüßt mein Onkel. Ich schwöre auf alles, wie viele Onkels ich gestern gegrüßt habe. Wie viele Mütter ich gestern gegrüßt habe. Ach du Scheiße. Ach du Scheiße. Nicht mal meinen eigenen Onkel habe ich so viel gegrüßt, wie ich gestern Onkels gegrüßt habe. Wallabila. Und grüßt meine Mutter sagen, Leute. Was soll ich sagen? Was soll ich sagen? Ich kann nicht beleidigen. Ich kann nicht sagen. Ich grüß halt Ich grüß, was soll ich sagen? Grüßt meine Mutter sagen, die. Was soll ich machen, Was soll ich machen? Du musst. Du kannst nicht mal beleidigen, nichts. Was willst du machen? willst du sagen? Normalerweise, wenn ich grüßt, wie du es ich beleidige immer. Ich beleidige immer. Ich schwanz, liebe Grüße.",
+   "gepostet_auf": [],
+   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4"
+  },
+  "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z": {
+   "id": "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
+   "seit": 1796756527.2053018,
+   "status": "gepostet",
+   "streamer": "papaplatte",
+   "quelle": "fokus",
+   "titel": "Abgeräumt",
+   "url": "https://www.twitch.tv/papaplatte/clip/SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
+   "views": 214,
+   "score": 11.88888888888889,
+   "erstellt": "2026-12-07T20:28:49Z",
+   "aktualisiert": 1796756568.855711,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z.mp4",
+   "dauer": 13.333333,
+   "layout": "blur",
+   "transkript": "Okay, schon mal die zweite rein. Das ist ein bisschen verrückt jetzt gerade. Das ist crazy,",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Papaplatte eskaliert komplett 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Papaplatte eskaliert komplett | Papaplatte #shorts",
+   "broadcaster_name": "Papaplatte",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z.mp4"
   }
  },
  "posts": [
@@ -16598,6 +16644,13 @@
    "ts": 1796755185.9803793,
    "ok": true,
    "id": "6b184ee756c11c3c1a3f7db2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
+   "ts": 1796756568.8556943,
+   "ok": true,
+   "id": "6b18544e5c20a29e3c5c184e"
   }
  ],
  "hype": {},
