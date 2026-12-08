@@ -213,30 +213,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TawdrySingleAntelopeBrokeBack-GN2Xq71MCLfYOglL.mp4",
    "fehler": "zu alt"
   },
-  "JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu": {
-   "id": "JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu",
-   "seit": 1795515874.173763,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "Wie smoof der switch aber war",
-   "url": "https://www.twitch.tv/mertabimula/clip/JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu",
-   "views": 782,
-   "score": 15.64,
-   "erstellt": "2026-11-22T22:59:37Z",
-   "aktualisiert": 1795516088.1024704,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Ich hab mir heute ein Fahrrad heim gekauft, Digger. Mit Licht hinten. Alter. Ach. Du meinst es ernst? Soll ich euch kurz zeigen, Digger? Ich fühl mich wie sein.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Wie smoof der switch aber war 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Wie smoof der switch aber war | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu.mp4"
-  },
   "ThankfulAliveBorkCeilingCat-kfzi9o1uv2WzXeRX": {
    "id": "ThankfulAliveBorkCeilingCat-kfzi9o1uv2WzXeRX",
    "seit": 1795515911.6767907,
@@ -15336,7 +15312,7 @@
   "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig": {
    "id": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
    "seit": 1796716119.9457839,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Ich weiß nicht ob der so chopped ist",
@@ -15344,12 +15320,14 @@
    "views": 61,
    "score": 12.2,
    "erstellt": "2026-12-07T17:29:35Z",
-   "aktualisiert": 1796716147.8717225,
+   "aktualisiert": 1796725842.6733432,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig.mp4",
    "dauer": 14.75,
    "layout": "blur",
    "transkript": "jetzt sind wir ja auf dem Shop für Play -Account. nein, nein, nein, ich weiß nicht, ob der so shoppt ist. Sag mir mal, guck mal. Evo Holzfeld und Evo Rambo brauchen wir eigentlich. Die beide hast wäre ich schon beeindruckt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich weiß nicht ob der so chopped ist 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich weiß nicht ob der so chopped ist | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15379,13 +15357,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "JollyBovineCobraJebaited-xCYgHBMHvhlWGAvu",
-   "ts": 1795516088.1024568,
-   "ok": true,
-   "id": "6b0566ad8feb7d2bb8607760"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "UnusualElegantLorisBuddhaBar-6ckCavZ7zQi6bDSG",
@@ -17352,6 +17323,13 @@
    "ts": 1796721025.076475,
    "ok": true,
    "id": "6b17c97e0d89778d6203db97"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
+   "ts": 1796725842.673328,
+   "ok": true,
+   "id": "6b17dc51d6ddc93db1e5b994"
   }
  ],
  "hype": {},
