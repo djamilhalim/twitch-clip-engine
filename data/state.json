@@ -14904,7 +14904,7 @@
   "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3": {
    "id": "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3",
    "seit": 1796648819.1054504,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ja",
@@ -14912,7 +14912,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-06T20:36:39Z",
-   "aktualisiert": 1796648897.7864985,
+   "aktualisiert": 1796692620.2739007,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14921,12 +14921,13 @@
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3.mp4",
+   "fehler": "zu alt"
   },
   "TangibleAbstemiousElephantSpicyBoy-0MIF-rTCSVT4zo_E": {
    "id": "TangibleAbstemiousElephantSpicyBoy-0MIF-rTCSVT4zo_E",
    "seit": 1796648897.79971,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "crashout",
@@ -14934,7 +14935,7 @@
    "views": 34,
    "score": 1.837837837837838,
    "erstellt": "2026-12-07T00:35:36Z",
-   "aktualisiert": 1796648964.4246638,
+   "aktualisiert": 1796692620.2739048,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TangibleAbstemiousElephantSpicyBoy-0MIF-rTCSVT4zo_E.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14943,12 +14944,13 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TangibleAbstemiousElephantSpicyBoy-0MIF-rTCSVT4zo_E.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TangibleAbstemiousElephantSpicyBoy-0MIF-rTCSVT4zo_E.mp4",
+   "fehler": "zu alt"
   },
   "TameCleanCookieBibleThump-1WoM707mS9X6i89x": {
    "id": "TameCleanCookieBibleThump-1WoM707mS9X6i89x",
    "seit": 1796648964.437998,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "standgebühren",
@@ -14956,7 +14958,7 @@
    "views": 25,
    "score": 1.3513513513513513,
    "erstellt": "2026-12-07T02:40:53Z",
-   "aktualisiert": 1796649029.056581,
+   "aktualisiert": 1796692620.273907,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TameCleanCookieBibleThump-1WoM707mS9X6i89x.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14965,7 +14967,8 @@
    "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TameCleanCookieBibleThump-1WoM707mS9X6i89x.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TameCleanCookieBibleThump-1WoM707mS9X6i89x.mp4",
+   "fehler": "zu alt"
   },
   "IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF": {
    "id": "IronicWrongHorsePrimeMe-QLWb96gs0PmrSZRF",
