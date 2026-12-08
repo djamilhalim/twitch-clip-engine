@@ -1,29 +1,5 @@
 {
  "clips": {
-  "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0": {
-   "id": "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0",
-   "seit": 1795511783.420458,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "spiel",
-   "titel": "gtoy fail gta 6 #1",
-   "url": "https://www.twitch.tv/eliasn97/clip/ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0",
-   "views": 790,
-   "score": 7.9,
-   "erstellt": "2026-11-22T23:02:58Z",
-   "aktualisiert": 1795545420.1146843,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0.mp4",
-   "dauer": 30.826,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Gtoy fail gta 6 #1 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Gtoy fail gta 6 #1 | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0.mp4"
-  },
   "InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm": {
    "id": "InventiveRockyMuleTwitchRaid-fxMpL0KsikHiYTnm",
    "seit": 1795513119.5875354,
@@ -14074,7 +14050,7 @@
   "MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH": {
    "id": "MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH",
    "seit": 1796710950.2743666,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "arme katze",
@@ -14082,7 +14058,7 @@
    "views": 199,
    "score": 19.9,
    "erstellt": "2026-12-07T19:25:07Z",
-   "aktualisiert": 1796711029.0574834,
+   "aktualisiert": 1796755173.7730992,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH.mp4",
    "dauer": 34.837,
    "layout": "blur",
@@ -14091,12 +14067,13 @@
    "caption": "Arme katze 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Arme katze | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH.mp4",
+   "fehler": "zu alt"
   },
   "PiliableSpineySkunkStrawBeary-ektV5UXo_6Kwkq6D": {
    "id": "PiliableSpineySkunkStrawBeary-ektV5UXo_6Kwkq6D",
    "seit": 1796711029.0830324,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "steuer",
@@ -14104,7 +14081,7 @@
    "views": 39,
    "score": 15.6,
    "erstellt": "2026-12-07T19:42:42Z",
-   "aktualisiert": 1796711141.4033208,
+   "aktualisiert": 1796755173.7731054,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PiliableSpineySkunkStrawBeary-ektV5UXo_6Kwkq6D.mp4",
    "dauer": 56.2562,
    "layout": "blur",
@@ -14113,7 +14090,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PiliableSpineySkunkStrawBeary-ektV5UXo_6Kwkq6D.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PiliableSpineySkunkStrawBeary-ektV5UXo_6Kwkq6D.mp4",
+   "fehler": "zu alt"
   },
   "EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-": {
    "id": "EasyRacyMacaroniKippa-CvbnpPTa6LwaVnv-",
@@ -14440,7 +14418,7 @@
   "InnocentBloodyAniseSquadGoals-N7ty7frv2HvDWUp2": {
    "id": "InnocentBloodyAniseSquadGoals-N7ty7frv2HvDWUp2",
    "seit": 1796734908.5489032,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "20 uhr LOST BITCOIN mit Rumathra und Chefstrobel! Morgen 65.000€ Turnier!  | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -14448,12 +14426,14 @@
    "views": 42,
    "score": 8.4,
    "erstellt": "2026-12-07T20:34:26Z",
-   "aktualisiert": 1796735020.1863499,
+   "aktualisiert": 1796755185.9803963,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InnocentBloodyAniseSquadGoals-N7ty7frv2HvDWUp2.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "bist krank. Ich bin immer von dir weg gelaufen. Ich bin immer von dir weg gelaufen. Das deine Wind kölzen, Bro. Du bist so scheiße, du bist so scheiße. Ich lauf so von dir weg. Ich lauf so weit von dir weg. Ich hab mir wirklich vier Kurven ein Loch gebaut. Vier Kurven ich gebaut, Bro. geb jetzt ab. Oh, einer ist gesperrt. Fick ich dich. Serie, geht los. Geht ihr Serie weiter ich abgebe? 23 .000 wahrscheinlich ja.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "20 uhr LOST BITCOIN mit Rumathra und Chefstrobel! Morgen 65.000€ Turnier! | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "20 uhr LOST BITCOIN mit Rumathra und Chefstrobel! Morgen 65.000€ Turnier! | !ES… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14645,13 +14625,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0",
-   "ts": 1795545420.1146698,
-   "ok": true,
-   "id": "6b05d941a1fe31a32b35978b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "NeighborlyCutePidgeonWow-_KgigH3ww2aWDP21",
@@ -16618,6 +16591,13 @@
    "ts": 1796753969.2468894,
    "ok": true,
    "id": "6b184a27469aeabef780c619"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InnocentBloodyAniseSquadGoals-N7ty7frv2HvDWUp2",
+   "ts": 1796755185.9803793,
+   "ok": true,
+   "id": "6b184ee756c11c3c1a3f7db2"
   }
  ],
  "hype": {},
