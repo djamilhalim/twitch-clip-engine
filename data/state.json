@@ -69,30 +69,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TawdrySingleAntelopeBrokeBack-GN2Xq71MCLfYOglL.mp4",
    "fehler": "zu alt"
   },
-  "PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5": {
-   "id": "PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5",
-   "seit": 1795518725.611041,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Nico reitet coach",
-   "url": "https://www.twitch.tv/coachlim/clip/PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5",
-   "views": 229,
-   "score": 4.58,
-   "erstellt": "2026-11-22T19:29:29Z",
-   "aktualisiert": 1795552737.5504394,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5.mp4",
-   "dauer": 20.3203,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Nico reitet coach 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Nico reitet coach | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5.mp4"
-  },
   "EnticingAdventurousBaguetteGingerPower-Y6Mp7Z-8U4bz8bpx": {
    "id": "EnticingAdventurousBaguetteGingerPower-Y6Mp7Z-8U4bz8bpx",
    "seit": 1795518763.130852,
@@ -14696,13 +14672,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PlumpCautiousBurritoSaltBae-9jsX0c57L4wL0nk5",
-   "ts": 1795552737.550404,
-   "ok": true,
-   "id": "6b05f5dfbbd94e83696b95ab"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InquisitiveWittyPrariedogWTRuck-Hj9CpO6DmhTjoQON",
