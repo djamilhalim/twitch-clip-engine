@@ -14438,7 +14438,7 @@
   "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW": {
    "id": "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW",
    "seit": 1796734861.2476695,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "mert geht suf die 10 mio von mert",
@@ -14446,12 +14446,14 @@
    "views": 104,
    "score": 9.454545454545455,
    "erstellt": "2026-12-07T19:22:26Z",
-   "aktualisiert": 1796734908.528231,
+   "aktualisiert": 1796751547.8873148,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert geht suf die 10 mio von mert 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert geht suf die 10 mio von mert | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16631,6 +16633,13 @@
    "ts": 1796750331.3314452,
    "ok": true,
    "id": "6b183bf1fee24bcc84e0c6b1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW",
+   "ts": 1796751547.887299,
+   "ok": true,
+   "id": "6b1840b156e7a0594a7cdada"
   }
  ],
  "hype": {},
