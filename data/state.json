@@ -14370,7 +14370,7 @@
   "SingleGoodBeefHassanChop-otyHso68S8uV9P9f": {
    "id": "SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
    "seit": 1796732262.3542745,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn",
@@ -14378,12 +14378,14 @@
    "views": 25,
    "score": 10.0,
    "erstellt": "2026-12-07T19:12:58Z",
-   "aktualisiert": 1796732315.6505098,
+   "aktualisiert": 1796753969.2469056,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SingleGoodBeefHassanChop-otyHso68S8uV9P9f.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16609,6 +16611,13 @@
    "ts": 1796751547.887299,
    "ok": true,
    "id": "6b1840b156e7a0594a7cdada"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
+   "ts": 1796753969.2468894,
+   "ok": true,
+   "id": "6b184a27469aeabef780c619"
   }
  ],
  "hype": {},
