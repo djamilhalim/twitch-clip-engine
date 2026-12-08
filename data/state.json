@@ -14602,7 +14602,7 @@
   "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9": {
    "id": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
    "seit": 1796756391.2528775,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "haha",
@@ -14610,12 +14610,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-07T19:11:26Z",
-   "aktualisiert": 1796756527.184979,
+   "aktualisiert": 1796759030.4898896,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Handy unterschreib meine Eier. Habt ihr aus mir Messi gemacht. Fick ich euch eure Unterschrift planen. Wer das zeigen? Unterschrift von Coach Lim. Puh, verstehe, die beleidigen euch die Leute Unterschreib meine Mutter. So, Schere, grüßt meine Mutter. Grüßt mein Vater. Grüßt mein Onkel. Ich schwöre auf alles, wie viele Onkels ich gestern gegrüßt habe. Wie viele Mütter ich gestern gegrüßt habe. Ach du Scheiße. Ach du Scheiße. Nicht mal meinen eigenen Onkel habe ich so viel gegrüßt, wie ich gestern Onkels gegrüßt habe. Wallabila. Und grüßt meine Mutter sagen, Leute. Was soll ich sagen? Was soll ich sagen? Ich kann nicht beleidigen. Ich kann nicht sagen. Ich grüß halt Ich grüß, was soll ich sagen? Grüßt meine Mutter sagen, die. Was soll ich machen, Was soll ich machen? Du musst. Du kannst nicht mal beleidigen, nichts. Was willst du machen? willst du sagen? Normalerweise, wenn ich grüßt, wie du es ich beleidige immer. Ich beleidige immer. Ich schwanz, liebe Grüße.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16620,6 +16622,13 @@
    "ts": 1796756568.8556943,
    "ok": true,
    "id": "6b18544e5c20a29e3c5c184e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
+   "ts": 1796759030.4898741,
+   "ok": true,
+   "id": "6b185dec1199022a16b582c1"
   }
  ],
  "hype": {},
