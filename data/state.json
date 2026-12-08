@@ -1,29 +1,5 @@
 {
  "clips": {
-  "SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl": {
-   "id": "SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl",
-   "seit": 1795510378.6628697,
-   "status": "gepostet",
-   "streamer": "schradin",
-   "quelle": "spiel",
-   "titel": "Was war das",
-   "url": "https://www.twitch.tv/schradin/clip/SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl",
-   "views": 1134,
-   "score": 11.34,
-   "erstellt": "2026-11-22T21:27:30Z",
-   "aktualisiert": 1795510484.8230083,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/schradin_SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl.mp4",
-   "dauer": 11.616667,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was war das 😂\n🎥 SCHRADIN live auf twitch.tv/schradin\n#SCHRADIN #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was war das | SCHRADIN #shorts",
-   "broadcaster_name": "SCHRADIN",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/schradin_SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl.mp4"
-  },
   "MoistCautiousFoxPunchTrees-slESOVAU20sjv-jM": {
    "id": "MoistCautiousFoxPunchTrees-slESOVAU20sjv-jM",
    "seit": 1795510399.7349741,
@@ -15387,7 +15363,7 @@
   "DeadSuperShingleANELE-9WZbSHsV3GHy3-td": {
    "id": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
    "seit": 1796710924.976812,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "oaka",
@@ -15395,12 +15371,14 @@
    "views": 54,
    "score": 21.6,
    "erstellt": "2026-12-07T19:10:00Z",
-   "aktualisiert": 1796710950.248316,
+   "aktualisiert": 1796721025.07649,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_DeadSuperShingleANELE-9WZbSHsV3GHy3-td.mp4",
    "dauer": 12.5125,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15540,13 +15518,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SpineyAgitatedOctopusPJSugar-zMD-jeQwezFuXysl",
-   "ts": 1795510484.8229945,
-   "ok": true,
-   "id": "6b0550ca2acbde8befbb5071"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FragileBraveTomatoImGlitch-tV-QX82PJsHvczeh",
@@ -17520,6 +17491,13 @@
    "ts": 1796715963.9518547,
    "ok": true,
    "id": "6b17b5b1a28b87b0a4289e3e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
+   "ts": 1796721025.076475,
+   "ok": true,
+   "id": "6b17c97e0d89778d6203db97"
   }
  ],
  "hype": {},
