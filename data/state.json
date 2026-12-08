@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AbstruseGeniusYogurtSoBayed-O6Zzaeli89zIEfgV.mp4",
    "fehler": "zu alt"
   },
-  "GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL": {
-   "id": "GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL",
-   "seit": 1795563773.9036298,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "[DROPS] GTA VI CHEATS & EASTER EGGS ERKUNDEN | CHARITYSTREAM - TAG 23 | !spenden !spendenziel !giveaway !wolt !revolut",
-   "url": "https://www.twitch.tv/xrohat/clip/GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL",
-   "views": 323,
-   "score": 6.46,
-   "erstellt": "2026-11-23T16:59:16Z",
-   "aktualisiert": 1795564003.2713902,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL.mp4",
-   "dauer": 29.77975,
-   "layout": "blur",
-   "transkript": "Scheiße! hast gedacht... Denk dir, würde auch zu mir sagen, dass ich ein lieblich Mensch bin. Na ja. Wer weiß die Zukunft mit sich bringt. Das weiß ich selber nicht mal. Ich finde, sie ist von der Art her ein Mädchen. Was ist...? Oh, Bruder. Was ist das? Es reicht! Tschüss!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "[DROPS] GTA VI CHEATS & EASTER EGGS ERKUNDEN | CHARITYSTREAM - TAG 23 | !spenden !spendenziel !giveaway !wolt !revolut 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "[DROPS] GTA VI CHEATS & EASTER EGGS ERKUNDEN | CHARITYSTREAM - TAG 23 | !spenden… | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL.mp4"
-  },
   "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB": {
    "id": "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB",
    "seit": 1795563833.3726628,
@@ -14642,13 +14618,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GleamingBrightDurianChocolateRain-0KojwtNdD3djfuuL",
-   "ts": 1795564003.2713768,
-   "ok": true,
-   "id": "6b0621e1c4ff71faa81aabb4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G",
