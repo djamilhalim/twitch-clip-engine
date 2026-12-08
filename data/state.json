@@ -1,29 +1,5 @@
 {
  "clips": {
-  "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO": {
-   "id": "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
-   "seit": 1795511742.584969,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "spiel",
-   "titel": "STEIG EIN",
-   "url": "https://www.twitch.tv/eliasn97/clip/HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
-   "views": 813,
-   "score": 8.13,
-   "erstellt": "2026-11-23T00:30:12Z",
-   "aktualisiert": 1795543002.1587923,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO.mp4",
-   "dauer": 35.37,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "STEIG EIN 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #GTA #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "STEIG EIN | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO.mp4"
-  },
   "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0": {
    "id": "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0",
    "seit": 1795511783.420458,
@@ -14667,13 +14643,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HilariousShinyWalrusKevinTurtle-NUOlCi5ndVOr-0vO",
-   "ts": 1795543002.158777,
-   "ok": true,
-   "id": "6b05cfcf04f9f3a5e600eaef"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ResourcefulJazzyHippoOSkomodo-zB0hOU4EP9s1nra0",
