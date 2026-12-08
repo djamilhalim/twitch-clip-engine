@@ -15072,7 +15072,7 @@
   "ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY": {
    "id": "ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY",
    "seit": 1796676276.9218004,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "2",
@@ -15080,7 +15080,7 @@
    "views": 31,
    "score": 2.5833333333333335,
    "erstellt": "2026-12-07T00:32:01Z",
-   "aktualisiert": 1796676357.8567545,
+   "aktualisiert": 1796719815.7297983,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -15089,7 +15089,8 @@
    "caption": "Damit hat mertabimula nicht gerechnet 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat mertabimula nicht gerechnet | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY.mp4",
+   "fehler": "zu alt"
   },
   "BoredPlainGullOSfrog-hiCSPh3mahODyOA1": {
    "id": "BoredPlainGullOSfrog-hiCSPh3mahODyOA1",
