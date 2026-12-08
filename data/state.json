@@ -15269,7 +15269,7 @@
   "LightScrumptiousLardBloodTrail-w0yxWbizZ4CkM-Tz": {
    "id": "LightScrumptiousLardBloodTrail-w0yxWbizZ4CkM-Tz",
    "seit": 1796693825.8894417,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "verrückt",
@@ -15277,12 +15277,14 @@
    "views": 230,
    "score": 23.0,
    "erstellt": "2026-12-07T21:37:26Z",
-   "aktualisiert": 1796693875.6375573,
+   "aktualisiert": 1796709690.581887,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_LightScrumptiousLardBloodTrail-w0yxWbizZ4CkM-Tz.mp4",
    "dauer": 37.61,
    "layout": "blur",
    "transkript": "Was ist denn hier los? Boah, das ist original. die grüne Neune. dachte ich, da liegt eine Fremde. Selbst Leonie konnte nicht glauben, dass das ihre Mama ist. Geh mal spielen. Hör mal, hast du einen Socken -Schuss oder was? Was machst du hier? Wer liegt denn da? ich hatte das auch nicht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Papaplatte kann nicht mehr 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte kann nicht mehr | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -17322,6 +17324,13 @@
    "ts": 1796685191.2519445,
    "ok": true,
    "id": "6b173d7cdec145c65b145715"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LightScrumptiousLardBloodTrail-w0yxWbizZ4CkM-Tz",
+   "ts": 1796709690.5818655,
+   "ok": true,
+   "id": "6b179d387206e7ff620af44d"
   }
  ],
  "hype": {},
