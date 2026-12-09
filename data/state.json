@@ -14620,6 +14620,52 @@
    "yt_titel": "Zarbex ist so schlau | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u.mp4"
+  },
+  "SuperRockyOwlKlappa-557K1PgXEjLfSPIn": {
+   "id": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
+   "seit": 1796852582.1595528,
+   "status": "gepostet",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut  !clips",
+   "url": "https://www.twitch.tv/eliasn97/clip/SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
+   "views": 60,
+   "score": 13.333333333333334,
+   "erstellt": "2026-12-08T22:20:39Z",
+   "aktualisiert": 1796852682.5328941,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SuperRockyOwlKlappa-557K1PgXEjLfSPIn.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "ist deine Content -Idee? Haare sind gefickt. Ich habe eine Frage. Hier ist nicht mehr Fragen. Hier ist mit Content -Idee. Geht das trotzdem, weil ihr habt sie darüber Nee, es ist halt auch einfach Respekt, weißt, kriegt gerade 30 .000 Leute zu und wir wollen Content -Ideen und du denkst halt gerade du bist wichtiger als 30 .000 Leute und kannst das Ganze hier unterbrechen.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SuperRockyOwlKlappa-557K1PgXEjLfSPIn.mp4"
+  },
+  "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157": {
+   "id": "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157",
+   "seit": 1796852613.4154148,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "schlägerei",
+   "url": "https://www.twitch.tv/mertabimula/clip/PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157",
+   "views": 48,
+   "score": 9.6,
+   "erstellt": "2026-12-08T21:58:28Z",
+   "aktualisiert": 1796852670.4659858,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "war das jetzt? Was war das jetzt? Was war das jetzt? Was war das Was das jetzt? guck mal was ist unser Hackwurt genommen, ja. Ich schasse unser Hackwurt genommen. Der soll Luzern gegen Sionpfeifen in ihrer Schwarte... Digger. ist Kopf so rot geworden? liebe, das ist mit! Ja, die Schiiris wieder, chat. kleiner Hund, du kleiner Hund, Alter, ist noch lächelst du Schietsrichter, du kleiner Hund. Ja, die Schiiris, ja.",
+   "gepostet_auf": [],
+   "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157.mp4"
   }
  },
  "posts": [
@@ -16582,6 +16628,13 @@
    "ts": 1796846527.4084466,
    "ok": true,
    "id": "6b19b3b5b612582ec31e0f7b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
+   "ts": 1796852682.5328813,
+   "ok": true,
+   "id": "6b19cbc06d01b5c615ec3984"
   }
  ],
  "hype": {},
