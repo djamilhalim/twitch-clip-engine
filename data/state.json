@@ -13959,7 +13959,7 @@
   "PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp": {
    "id": "PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp",
    "seit": 1796746540.2700038,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "hack",
@@ -13967,7 +13967,7 @@
    "views": 23,
    "score": 3.8333333333333335,
    "erstellt": "2026-12-07T22:40:34Z",
-   "aktualisiert": 1796746604.1550412,
+   "aktualisiert": 1796789967.9533727,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp.mp4",
    "dauer": 34.4,
    "layout": "blur",
@@ -13976,12 +13976,13 @@
    "caption": "Was macht mertabimula da?! 😂 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht mertabimula da?! 😂 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp.mp4",
+   "fehler": "zu alt"
   },
   "HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul": {
    "id": "HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul",
    "seit": 1796746604.1749926,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "GAME NIGHT 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
@@ -13989,7 +13990,7 @@
    "views": 20,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-07T20:19:14Z",
-   "aktualisiert": 1796746705.093965,
+   "aktualisiert": 1796789967.953376,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13998,7 +13999,8 @@
    "caption": "GAME NIGHT 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "GAME NIGHT 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4",
+   "fehler": "zu alt"
   },
   "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9": {
    "id": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
