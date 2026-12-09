@@ -14455,7 +14455,7 @@
   "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej": {
    "id": "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
    "seit": 1796816017.6361897,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "what if",
@@ -14463,12 +14463,14 @@
    "views": 82,
    "score": 23.428571428571427,
    "erstellt": "2026-12-08T19:04:53Z",
-   "aktualisiert": 1796816070.7992332,
+   "aktualisiert": 1796818679.6981661,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
@@ -16452,6 +16454,13 @@
    "ts": 1796813366.7627366,
    "ok": true,
    "id": "6b193234d0d70e13138e3121"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
+   "ts": 1796818679.6981504,
+   "ok": true,
+   "id": "6b1946f5485ba4d17f010446"
   }
  ],
  "hype": {},
