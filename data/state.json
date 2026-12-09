@@ -14092,7 +14092,7 @@
   "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz": {
    "id": "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
    "seit": 1796815868.5688198,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert beeft mit Security",
@@ -14100,12 +14100,14 @@
    "views": 68,
    "score": 13.6,
    "erstellt": "2026-12-09T01:50:17Z",
-   "aktualisiert": 1796815918.7232914,
+   "aktualisiert": 1796842891.1042933,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert beeft mit Security 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert beeft mit Security | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16531,6 +16533,13 @@
    "ts": 1796841674.5105827,
    "ok": true,
    "id": "6b19a0bf48c6799ab3f20d56"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
+   "ts": 1796842891.1042802,
+   "ok": true,
+   "id": "6b19a5803c728527582c0566"
   }
  ],
  "hype": {},
