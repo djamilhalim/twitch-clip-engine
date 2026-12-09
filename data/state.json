@@ -185,30 +185,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BusyBlueQueleaCoolCat-G5c8QPLQZFNsF859.mp4"
   },
-  "BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK": {
-   "id": "BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK",
-   "seit": 1795599982.4008489,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "facts",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK",
-   "views": 45,
-   "score": 15.0,
-   "erstellt": "2026-11-23T14:30:21Z",
-   "aktualisiert": 1795609111.8757448,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK.mp4",
-   "dauer": 36.181,
-   "layout": "blur",
-   "transkript": "Wenn ihr daran interessiert seid, etwas mit jemandem zu klären, setzt euch nicht mit denjenigen hin und redet 8 Stunden über, was passiert ist früher. Und verfügt Damit, weil du hast so gemacht, das ist alles. ihr? Macht ihr mal zu. Macht zu, steht auf, vertragt euch und kallerts und dann lässt man es sein. Weil wenn du irgendwo dich hinsetzt und sagst, jetzt reden wir, wer im Recht ist von damals. Bruder, das ist Gift. Weil, bei dem Gespräch, klar, wenn jetzt eine neue Sache jetzt gestern passiert ist, kann man rüber reden. Aber über alte Kamel, die hochzuholen, du hast so gemacht, hast so gemacht, wo so kennt man keinen Streit.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK.mp4"
-  },
   "RenownedSpicyWrenCoolStoryBro-6JquOxnrYgnktvzn": {
    "id": "RenownedSpicyWrenCoolStoryBro-6JquOxnrYgnktvzn",
    "seit": 1795600046.3510628,
@@ -14095,7 +14071,7 @@
   "BetterScaryWormPeteZaroll-05lsSsMlPdstF9JJ": {
    "id": "BetterScaryWormPeteZaroll-05lsSsMlPdstF9JJ",
    "seit": 1796776569.3949351,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "65.000€ Clash Royale Chaos und 2vs2 Turnier! Mit BigSpin und Morten! | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -14103,7 +14079,7 @@
    "views": 68,
    "score": 27.2,
    "erstellt": "2026-12-08T18:56:57Z",
-   "aktualisiert": 1796776610.6069047,
+   "aktualisiert": 1796819884.086854,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BetterScaryWormPeteZaroll-05lsSsMlPdstF9JJ.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14112,12 +14088,13 @@
    "caption": "65.000€ Clash Royale Chaos und 2vs2 Turnier! Mit BigSpin und Morten! | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "65.000€ Clash Royale Chaos und 2vs2 Turnier! Mit BigSpin und Morten! | !ESN !Wo… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BetterScaryWormPeteZaroll-05lsSsMlPdstF9JJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BetterScaryWormPeteZaroll-05lsSsMlPdstF9JJ.mp4",
+   "fehler": "zu alt"
   },
   "TawdrySmokyDurianSoBayed-zdeVBeTvIbCWkLRW": {
    "id": "TawdrySmokyDurianSoBayed-zdeVBeTvIbCWkLRW",
    "seit": 1796776610.6208236,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Geilstes Konzert",
@@ -14125,7 +14102,7 @@
    "views": 167,
    "score": 12.37037037037037,
    "erstellt": "2026-12-08T15:29:35Z",
-   "aktualisiert": 1796776623.4069052,
+   "aktualisiert": 1796819884.0868614,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TawdrySmokyDurianSoBayed-zdeVBeTvIbCWkLRW.mp4",
    "dauer": 8.0,
    "layout": "blur",
@@ -14134,12 +14111,13 @@
    "caption": "Geilstes Konzert 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Geilstes Konzert | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TawdrySmokyDurianSoBayed-zdeVBeTvIbCWkLRW.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TawdrySmokyDurianSoBayed-zdeVBeTvIbCWkLRW.mp4",
+   "fehler": "zu alt"
   },
   "DeliciousNeighborlyShieldPRChase-Y_vAzoyo3KqGlDpS": {
    "id": "DeliciousNeighborlyShieldPRChase-Y_vAzoyo3KqGlDpS",
    "seit": 1796776623.4205647,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "fib",
@@ -14147,7 +14125,7 @@
    "views": 77,
    "score": 10.266666666666667,
    "erstellt": "2026-12-08T20:57:37Z",
-   "aktualisiert": 1796776665.4025435,
+   "aktualisiert": 1796819884.086865,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_DeliciousNeighborlyShieldPRChase-Y_vAzoyo3KqGlDpS.mp4",
    "dauer": 36.803433,
    "layout": "blur",
@@ -14156,12 +14134,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_DeliciousNeighborlyShieldPRChase-Y_vAzoyo3KqGlDpS.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_DeliciousNeighborlyShieldPRChase-Y_vAzoyo3KqGlDpS.mp4",
+   "fehler": "zu alt"
   },
   "FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn": {
    "id": "FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn",
    "seit": 1796776665.4168658,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "FI",
@@ -14169,7 +14148,7 @@
    "views": 74,
    "score": 9.866666666666667,
    "erstellt": "2026-12-08T21:16:32Z",
-   "aktualisiert": 1796776732.5508733,
+   "aktualisiert": 1796819884.0868669,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn.mp4",
    "dauer": 59.075683,
    "layout": "blur",
@@ -14178,7 +14157,8 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn.mp4",
+   "fehler": "zu alt"
   },
   "GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH": {
    "id": "GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH",
@@ -14367,7 +14347,7 @@
   "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4": {
    "id": "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4",
    "seit": 1796815775.3891551,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Twitch Recap",
@@ -14375,12 +14355,14 @@
    "views": 89,
    "score": 22.25,
    "erstellt": "2026-12-08T18:51:16Z",
-   "aktualisiert": 1796815814.6713831,
+   "aktualisiert": 1796819896.5438957,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ist mir. bin dass er ist. wenn du Tatsumahndigger kannst, kannst du auch bei Philo kommen. Ruhige Tato du hier machen. ich komme Und sein Vater ist ein herzlicher Einglern. Vater, Junge, Jan. Ganz ruhige Vater. hat bester Mann. Mali, das Vater hat auch gut erhalten in Altersklasse. Bruder am Start, weil er ist Playboy. über Vater reden. Aber Bruder ist fact, bro. Much love,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Twitch Recap 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Twitch Recap | marli #shorts",
    "broadcaster_name": "marli",
@@ -14544,13 +14526,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BeautifulSmellyOkapiWholeWheat-n4qNRONoqWdSCGmK",
-   "ts": 1795609111.8757281,
-   "ok": true,
-   "id": "6b06d20de90f5f39bab06417"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SmokyEntertainingSalmonFUNgineer-rkEa6TgwxMJNBJH4",
@@ -16461,6 +16436,13 @@
    "ts": 1796818679.6981504,
    "ok": true,
    "id": "6b1946f5485ba4d17f010446"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4",
+   "ts": 1796819896.5438802,
+   "ok": true,
+   "id": "6b194bae2640f681d1fed5ac"
   }
  ],
  "hype": {},
