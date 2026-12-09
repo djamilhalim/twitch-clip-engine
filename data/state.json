@@ -14548,7 +14548,7 @@
   "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1": {
    "id": "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1",
    "seit": 1796836717.649555,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "peinlich",
@@ -14556,12 +14556,14 @@
    "views": 14,
    "score": 5.6,
    "erstellt": "2026-12-09T15:36:02Z",
-   "aktualisiert": 1796836782.8014717,
+   "aktualisiert": 1796841674.5105958,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "ist das? lass da durchgängig, ich muss da rüber. Ja? Tigger, wieso ist er so schlecht? Boah! Hey, ich steh' raus! Mein, das ernst? Soll ich mich kann Hey Jonas, du siehst, ich bin enttäuscht. Er kommt zu mir. Ich werde ihn konfrontieren. Bruder! Bruder! Einfach extra, extra! Hey, du gerade raus. wie sieht meine Bündnis mit fast Fall ist crazy. Bitte, ich sag, er macht jetzt mal einen Übersteiger. Also, Zeit. ja peinlich. Er geht rechts vorbei. Mach mal was. Bruder! Jetzt geht er wieder hier in die Mitte. Niiih,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka kann nicht mehr 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka kann nicht mehr | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -16522,6 +16524,13 @@
    "ts": 1796839254.7223444,
    "ok": true,
    "id": "6b19974b7abee60ab7831338"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1",
+   "ts": 1796841674.5105827,
+   "ok": true,
+   "id": "6b19a0bf48c6799ab3f20d56"
   }
  ],
  "hype": {},
