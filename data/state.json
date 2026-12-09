@@ -234,30 +234,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir.mp4"
   },
-  "SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ": {
-   "id": "SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ",
-   "seit": 1795576696.441313,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/coachlim/clip/SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ",
-   "views": 70,
-   "score": 1.4,
-   "erstellt": "2026-11-23T21:00:14Z",
-   "aktualisiert": 1795586579.1529226,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "ein Stück schön. musst du mal bisschen gehen. Ich bei mir Laktur.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ.mp4"
-  },
   "BlitheTastyAardvarkOMGScoots-4ya9Ihsp6Hql0OX9": {
    "id": "BlitheTastyAardvarkOMGScoots-4ya9Ihsp6Hql0OX9",
    "seit": 1795576783.2677112,
@@ -14364,7 +14340,7 @@
   "GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH": {
    "id": "GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH",
    "seit": 1796791172.4227726,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "MERT JUMPSCARE",
@@ -14372,12 +14348,14 @@
    "views": 100,
    "score": 25.0,
    "erstellt": "2026-12-09T00:27:34Z",
-   "aktualisiert": 1796791234.994425,
+   "aktualisiert": 1796796235.4355204,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH.mp4",
    "dauer": 45.973,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "MERT JUMPSCARE 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "MERT JUMPSCARE | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14451,13 +14429,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ",
-   "ts": 1795586579.1529086,
-   "ok": true,
-   "id": "6b067a119cddd8483ab31278"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir",
@@ -16375,6 +16346,13 @@
    "ts": 1796771470.8479319,
    "ok": true,
    "id": "6b188e8357f83756bef24e68"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GrotesqueCleverNewtSquadGoals-JG17wxEj29bRj5nH",
+   "ts": 1796796235.435507,
+   "ok": true,
+   "id": "6b18ef419deff8d778f26664"
   }
  ],
  "hype": {},
