@@ -14298,7 +14298,7 @@
   "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L": {
    "id": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
    "seit": 1796821260.535257,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "rewi telefonat",
@@ -14306,12 +14306,14 @@
    "views": 87,
    "score": 8.7,
    "erstellt": "2026-12-08T19:07:23Z",
-   "aktualisiert": 1796821320.193364,
+   "aktualisiert": 1796846527.4084578,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L.mp4",
    "dauer": 37.013,
    "layout": "blur",
    "transkript": "Wie ist es, da war noch irgendwas anderes, was du machen musstest? ein Lutschen. Machst du das dann in der Aquila? Ja, das wollte ich machen. Im Stream am letzten Tag. Ja, du kannst ja so machen, dass du nur unsere Reaction filmst. Also du blest ihn quasi an und wir gucken dabei zu. Ja, gerne. Ich glaube wird mich sogar anmachen. Ja, ist doch super. Wunderbar, dann wünsche ich Paul auch alles Gute. Ja. wird eine richtig geile Zeit nächste Woche. sehen wir uns. sehen uns nächste Woche, ja? Alles klar. Dann hören wir uns",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rewi telefonat 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rewi telefonat | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16549,6 +16551,13 @@
    "ts": 1796845310.858033,
    "ok": true,
    "id": "6b19aef40bc8ffd6c6904f26"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
+   "ts": 1796846527.4084466,
+   "ok": true,
+   "id": "6b19b3b5b612582ec31e0f7b"
   }
  ],
  "hype": {},
