@@ -1,28 +1,5 @@
 {
  "clips": {
-  "TastyEnjoyableCookieCoolStoryBro-eUuWF6RIaok8EFBX": {
-   "id": "TastyEnjoyableCookieCoolStoryBro-eUuWF6RIaok8EFBX",
-   "seit": 1795581734.8115246,
-   "status": "verworfen",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "oh nein",
-   "url": "https://www.twitch.tv/papaplatte/clip/TastyEnjoyableCookieCoolStoryBro-eUuWF6RIaok8EFBX",
-   "views": 120,
-   "score": 0.6,
-   "erstellt": "2026-11-23T19:41:50Z",
-   "aktualisiert": 1795625662.686656,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_TastyEnjoyableCookieCoolStoryBro-eUuWF6RIaok8EFBX.mp4",
-   "dauer": 26.645,
-   "layout": "blur",
-   "transkript": "hier stimmt doch was nicht. hier jiggle jiggle, I like to see you wiggle wiggle, Falsch. muss da raus. Das war ein Hardwatch, der war tough. Der war wirklich sehr sehr sehr tough. Okay.",
-   "gepostet_auf": [],
-   "caption": "Damit hat Papaplatte nicht gerechnet 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat Papaplatte nicht gerechnet | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TastyEnjoyableCookieCoolStoryBro-eUuWF6RIaok8EFBX.mp4",
-   "fehler": "zu alt"
-  },
   "RenownedSpicyWrenCoolStoryBro-6JquOxnrYgnktvzn": {
    "id": "RenownedSpicyWrenCoolStoryBro-6JquOxnrYgnktvzn",
    "seit": 1795600046.3510628,
@@ -13929,7 +13906,7 @@
   "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3": {
    "id": "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3",
    "seit": 1796791324.8595016,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "willy",
@@ -13937,7 +13914,7 @@
    "views": 133,
    "score": 16.625,
    "erstellt": "2026-12-08T19:12:00Z",
-   "aktualisiert": 1796791362.4049382,
+   "aktualisiert": 1796835366.864799,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3.mp4",
    "dauer": 32.899533,
    "layout": "blur",
@@ -13946,12 +13923,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3.mp4",
+   "fehler": "zu alt"
   },
   "PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww": {
    "id": "PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww",
    "seit": 1796791362.4180887,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "jaaa",
@@ -13959,7 +13937,7 @@
    "views": 54,
    "score": 15.428571428571429,
    "erstellt": "2026-12-09T00:50:28Z",
-   "aktualisiert": 1796791404.45897,
+   "aktualisiert": 1796835366.8648038,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -13968,7 +13946,8 @@
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4",
+   "fehler": "zu alt"
   },
   "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv": {
    "id": "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv",
