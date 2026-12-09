@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FairThoughtfulHamburgerFrankerZ-SxmOUa3c-X_CdjUp.mp4",
    "fehler": "zu alt"
   },
-  "DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI": {
-   "id": "DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI",
-   "seit": 1795615603.22921,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "tja das ist ein Überfall",
-   "url": "https://www.twitch.tv/trymacs/clip/DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI",
-   "views": 50,
-   "score": 10.0,
-   "erstellt": "2026-11-23T20:21:05Z",
-   "aktualisiert": 1795621933.477537,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Tja das ist ein Überfall 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Tja das ist ein Überfall | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI.mp4"
-  },
   "ManlyObliqueCockroachJonCarnage-ga703bl2QVpqlYlr": {
    "id": "ManlyObliqueCockroachJonCarnage-ga703bl2QVpqlYlr",
    "seit": 1795615650.127886,
@@ -14521,7 +14497,7 @@
   "VastDarkStingrayBCWarrior-QW2utRRH1adBqGkx": {
    "id": "VastDarkStingrayBCWarrior-QW2utRRH1adBqGkx",
    "seit": 1796829074.0742128,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "marli",
@@ -14529,12 +14505,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-09T14:45:48Z",
-   "aktualisiert": 1796829145.3627377,
+   "aktualisiert": 1796831752.9682174,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_VastDarkStingrayBCWarrior-QW2utRRH1adBqGkx.mp4",
    "dauer": 43.683333,
    "layout": "blur",
    "transkript": "man meine Lieben, der Friede und die Gwärtsdissen Jesus Christus, seien mit euch allen und doch an alle mir hier an. Hier zeigt sie uns das allsehene Auge. Mir Leben, Leute, sie hat ein Auge gezeigt. Also, allsehene Auge. Das Auge im Rauch, hier mit dem Arm, das eine Auge verdeckt und hier zeigt sie uns den Konutus. Konutus. Denkt ihr wirklich, dass die Satanisten untereinander sich einfach zu treffen würden? Die sind alle miteinander vernetzt. Uneingeweihte. Würden sich ja nicht mit eingeweihten treffen. also Dennis heißt er. hat auch etwas von gemacht. Und das, dass nicht tut, ist so Ritual und so Scheiß. Von Koni kommt es mal wirklich so vor. Wie muss das machen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14586,13 +14564,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DirtyClearPigSMOrc-NQS-uY8qIUl4q5qI",
-   "ts": 1795621933.477522,
-   "ok": true,
-   "id": "6b070423304332fdc8e12c24"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlushingCaringAlpacaAliens-a6N6NWoB7wEi-9c-",
@@ -16496,6 +16467,13 @@
    "ts": 1796827759.9830825,
    "ok": true,
    "id": "6b196a6511e443d2abc79746"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VastDarkStingrayBCWarrior-QW2utRRH1adBqGkx",
+   "ts": 1796831752.968198,
+   "ok": true,
+   "id": "6b1979feeeaf35d333d86c67"
   }
  ],
  "hype": {},
