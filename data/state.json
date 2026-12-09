@@ -14320,7 +14320,7 @@
   "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3": {
    "id": "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
    "seit": 1796822538.2213674,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Pap 10 - Private party",
@@ -14328,12 +14328,14 @@
    "views": 165,
    "score": 8.68421052631579,
    "erstellt": "2026-12-08T16:06:34Z",
-   "aktualisiert": 1796822637.7763484,
+   "aktualisiert": 1796845310.8580446,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "hab mich verändert, doch wer nicht? Ich bin noch mehr ich. private party, porzaro Gut, oder? oder? wieder der okay, check mein Paar, check mein Paar. geklappt. Gut gestalt, so wie Gaddafi, im Ferrari, flatter. Fall so Gatti, wir so hart wie Trockfutter. Schick zu klubschern, doppelgehirn. sind noch die ab. John Rockefeller, Pirat mit willkommen. Hamburg, Hamburg, Hamburg, Hamburg, Hamburg. In my bands' Heim, von der Chicken Digger. Immer alles ficken, weil die Zeit rennt. Bitch, Scheinbreit, Diamond. Aber eigentlich nur von den Teilen. Und der Sex so gut, muss weinen. lässt sich scheinen. a private party, Man style German nochmal das Song. Ich schwöre auf alles ohne und nochmal das Song.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Pap 10 - Private party 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Pap 10 - Private party | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16540,6 +16542,13 @@
    "ts": 1796842891.1042802,
    "ok": true,
    "id": "6b19a5803c728527582c0566"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
+   "ts": 1796845310.858033,
+   "ok": true,
+   "id": "6b19aef40bc8ffd6c6904f26"
   }
  ],
  "hype": {},
