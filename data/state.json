@@ -302,30 +302,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_UnsightlyHeadstrongTubersMau5-JZISXvbaZrdqk3fR.mp4"
   },
-  "SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G": {
-   "id": "SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G",
-   "seit": 1795566411.4200735,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "nnnknnn",
-   "url": "https://www.twitch.tv/trymacs/clip/SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G",
-   "views": 156,
-   "score": 3.12,
-   "erstellt": "2026-11-23T19:37:17Z",
-   "aktualisiert": 1795566676.0647125,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Und damit haben sie die Hater gefickt und zwar richtig, alles sind drauf reingefallen. Größter Ragebait in der Gaming History aller Zeiten und es hat gefunkt. Milliarden Klicks damit auf TikTok, wie die Leute darüber ausrasten. Oh ist das geil. Das finde ich gerade richtig toll. Oh mein Gott.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G.mp4"
-  },
   "GloriousCulturedCroquetteSaltBae-NERcIUrZblYXUIzu": {
    "id": "GloriousCulturedCroquetteSaltBae-NERcIUrZblYXUIzu",
    "seit": 1795566481.509075,
@@ -13980,7 +13956,7 @@
   "LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF": {
    "id": "LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF",
    "seit": 1796732217.847286,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "arda",
@@ -13988,7 +13964,7 @@
    "views": 25,
    "score": 10.0,
    "erstellt": "2026-12-07T18:22:54Z",
-   "aktualisiert": 1796732262.333507,
+   "aktualisiert": 1796776481.6753814,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF.mp4",
    "dauer": 25.322,
    "layout": "blur",
@@ -13997,7 +13973,8 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF.mp4",
+   "fehler": "zu alt"
   },
   "SingleGoodBeefHassanChop-otyHso68S8uV9P9f": {
    "id": "SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
@@ -14573,13 +14550,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SlipperyColdbloodedMouseRickroll-wARnA180n2jL6y-G",
-   "ts": 1795566676.0646968,
-   "ok": true,
-   "id": "6b062c51919291941328b2bf"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB",
