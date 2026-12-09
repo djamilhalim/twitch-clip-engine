@@ -1,28 +1,5 @@
 {
  "clips": {
-  "AgreeableCloudyLadiesTTours-aQmlvP1uZk9n_6M-": {
-   "id": "AgreeableCloudyLadiesTTours-aQmlvP1uZk9n_6M-",
-   "seit": 1795525803.098293,
-   "status": "verworfen",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Marli 2000 yard stare",
-   "url": "https://www.twitch.tv/marli/clip/AgreeableCloudyLadiesTTours-aQmlvP1uZk9n_6M-",
-   "views": 122,
-   "score": 2.44,
-   "erstellt": "2026-11-23T20:08:22Z",
-   "aktualisiert": 1795569083.0031564,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AgreeableCloudyLadiesTTours-aQmlvP1uZk9n_6M-.mp4",
-   "dauer": 12.333333,
-   "layout": "blur",
-   "transkript": "Darf ich Selfie machen? Ja, bestimmt. geilste. Danke noch sorry, ich seh Geil.",
-   "gepostet_auf": [],
-   "caption": "Marli 2000 yard stare 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Marli 2000 yard stare | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AgreeableCloudyLadiesTTours-aQmlvP1uZk9n_6M-.mp4",
-   "fehler": "zu alt"
-  },
   "HotHeadstrongVanillaSuperVinlin-NWTTLZP6Y9utntRh": {
    "id": "HotHeadstrongVanillaSuperVinlin-NWTTLZP6Y9utntRh",
    "seit": 1795529956.8629131,
@@ -229,30 +206,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AbstruseGeniusYogurtSoBayed-O6Zzaeli89zIEfgV.mp4",
    "fehler": "zu alt"
-  },
-  "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB": {
-   "id": "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB",
-   "seit": 1795563833.3726628,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "Roads gehts nicht so gut",
-   "url": "https://www.twitch.tv/xrohat/clip/BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB",
-   "views": 167,
-   "score": 3.34,
-   "erstellt": "2026-11-23T19:47:45Z",
-   "aktualisiert": 1795569086.9995427,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB.mp4",
-   "dauer": 16.8168,
-   "layout": "blur",
-   "transkript": "Roads geht's nicht so gut. Der berückt sich kurz und dann geht's weiter. Bis gleich.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Roads gehts nicht so gut 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Roads gehts nicht so gut | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB.mp4"
   },
   "GlamorousDiligentAntThisIsSparta-QKtYxzV_3V1Nk9j5": {
    "id": "GlamorousDiligentAntThisIsSparta-QKtYxzV_3V1Nk9j5",
@@ -14003,7 +13956,7 @@
   "DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg": {
    "id": "DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg",
    "seit": 1796734748.3402238,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "rohat schufa",
@@ -14011,7 +13964,7 @@
    "views": 79,
    "score": 9.875,
    "erstellt": "2026-12-06T19:14:21Z",
-   "aktualisiert": 1796734861.2267723,
+   "aktualisiert": 1796779138.212215,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14020,7 +13973,8 @@
    "caption": "Rohat schufa 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat schufa | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg.mp4",
+   "fehler": "zu alt"
   },
   "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW": {
    "id": "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW",
@@ -14073,7 +14027,7 @@
   "RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ": {
    "id": "RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ",
    "seit": 1796735020.2071755,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "pokemon",
@@ -14081,7 +14035,7 @@
    "views": 40,
    "score": 8.0,
    "erstellt": "2026-12-06T18:25:10Z",
-   "aktualisiert": 1796735117.2171185,
+   "aktualisiert": 1796779138.2122192,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ.mp4",
    "dauer": 59.072,
    "layout": "blur",
@@ -14090,7 +14044,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ.mp4",
+   "fehler": "zu alt"
   },
   "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ": {
    "id": "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ",
@@ -14638,13 +14593,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BigHealthyWalletBrokeBack-RONJykQoe3A7wQIB",
-   "ts": 1795569086.9995263,
-   "ok": true,
-   "id": "6b0635bcf0b405190acc00f4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GlamorousDiligentAntThisIsSparta-QKtYxzV_3V1Nk9j5",
