@@ -13976,7 +13976,7 @@
   "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41": {
    "id": "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41",
    "seit": 1796807179.7464619,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "8",
@@ -13984,7 +13984,7 @@
    "views": 127,
    "score": 14.11111111111111,
    "erstellt": "2026-12-08T19:35:24Z",
-   "aktualisiert": 1796807242.8990898,
+   "aktualisiert": 1796851378.2254245,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13993,7 +13993,8 @@
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41.mp4",
+   "fehler": "zu alt"
   },
   "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga": {
    "id": "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga",
@@ -14022,7 +14023,7 @@
   "FineHeadstrongSageMau5-76SzzerMTkfcnsiT": {
    "id": "FineHeadstrongSageMau5-76SzzerMTkfcnsiT",
    "seit": 1796807297.9805257,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert nimmt NPC hops",
@@ -14030,7 +14031,7 @@
    "views": 58,
    "score": 12.88888888888889,
    "erstellt": "2026-12-08T23:10:16Z",
-   "aktualisiert": 1796807334.7228968,
+   "aktualisiert": 1796851378.2254279,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_FineHeadstrongSageMau5-76SzzerMTkfcnsiT.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14039,7 +14040,8 @@
    "caption": "Mert nimmt NPC hops 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert nimmt NPC hops | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FineHeadstrongSageMau5-76SzzerMTkfcnsiT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FineHeadstrongSageMau5-76SzzerMTkfcnsiT.mp4",
+   "fehler": "zu alt"
   },
   "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4": {
    "id": "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4",
