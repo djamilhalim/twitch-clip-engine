@@ -1,28 +1,5 @@
 {
  "clips": {
-  "DeafMotionlessLatteOpieOP-R6ozV7TY1WQ8SVme": {
-   "id": "DeafMotionlessLatteOpieOP-R6ozV7TY1WQ8SVme",
-   "seit": 1795532676.1470304,
-   "status": "verworfen",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "gamesense",
-   "url": "https://www.twitch.tv/mertabimula/clip/DeafMotionlessLatteOpieOP-R6ozV7TY1WQ8SVme",
-   "views": 57,
-   "score": 1.14,
-   "erstellt": "2026-11-22T23:04:46Z",
-   "aktualisiert": 1795576829.0328445,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DeafMotionlessLatteOpieOP-R6ozV7TY1WQ8SVme.mp4",
-   "dauer": 60.033333,
-   "layout": "blur",
-   "transkript": "mit der mit der bedwäsche die oder die eure eltern dann benutzen die für eltern weil ihr wisst unsere eltern sind über uns über uns selber und über unsere freunde und oft hatte ich das problem dass jetzt mein vater die bedwäsche von keine ahnung maus benutzen muss mit koks und röster und dann habe ich jetzt eine sense entwickelt und zwar ich hole eine auffällige auffällige farbe zuhause alles was diese farbe ist gehört mein eltern",
-   "gepostet_auf": [],
-   "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DeafMotionlessLatteOpieOP-R6ozV7TY1WQ8SVme.mp4",
-   "fehler": "zu alt"
-  },
   "AssiduousBlazingFoxShazBotstix-71H_C-KUXoBN7CoK": {
    "id": "AssiduousBlazingFoxShazBotstix-71H_C-KUXoBN7CoK",
    "seit": 1795534005.5538442,
@@ -301,30 +278,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UgliestCharmingTildeChefFrank-v1nvFZhUc8cMi7fm.mp4",
    "fehler": "zu alt"
-  },
-  "StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL": {
-   "id": "StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL",
-   "seit": 1795576598.3025312,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "hh",
-   "url": "https://www.twitch.tv/eliasn97/clip/StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL",
-   "views": 73,
-   "score": 1.46,
-   "erstellt": "2026-11-24T19:44:45Z",
-   "aktualisiert": 1795576831.7890368,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL.mp4",
-   "dauer": 40.49,
-   "layout": "blur",
-   "transkript": "Fotografen, da ist uns gefickt. Eyeball, Blue Whale Eyeball. Zvulan. Hä? Lass mich mal lassen. Lass mich mal jetzt lassen. Komm, mach mal kurz. Wir machen mal so abwechseln.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL.mp4"
   },
   "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir": {
    "id": "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir",
@@ -14477,13 +14430,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "StormyPricklyOrangeImGlitch-SmhIMfNrl5JhN8oL",
-   "ts": 1795576831.7890203,
-   "ok": true,
-   "id": "6b0653fe608549ccf259f75a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SlickFlirtyJamVoteNay-isOYkl8LdFPdW_FJ",
