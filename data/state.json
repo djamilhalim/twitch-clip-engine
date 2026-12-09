@@ -14074,7 +14074,7 @@
   "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl": {
    "id": "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl",
    "seit": 1796738986.099717,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Auf eure Strafanzeigen reagieren mit Rohat",
@@ -14082,7 +14082,7 @@
    "views": 57,
    "score": 7.6,
    "erstellt": "2026-12-06T20:19:39Z",
-   "aktualisiert": 1796739101.26909,
+   "aktualisiert": 1796782748.0051916,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14091,7 +14091,8 @@
    "caption": "Auf eure Strafanzeigen reagieren mit Rohat 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Auf eure Strafanzeigen reagieren mit Rohat | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl.mp4",
+   "fehler": "zu alt"
   },
   "ArtisticCovertZebraSwiftRage-ES-LmiBFTVoa5IOX": {
    "id": "ArtisticCovertZebraSwiftRage-ES-LmiBFTVoa5IOX",
