@@ -14408,7 +14408,7 @@
   "EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4": {
    "id": "EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4",
    "seit": 1796828964.8475368,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "masha kevin beef?",
@@ -14416,12 +14416,14 @@
    "views": 170,
    "score": 6.071428571428571,
    "erstellt": "2026-12-07T19:24:57Z",
-   "aktualisiert": 1796829074.0558112,
+   "aktualisiert": 1796836584.4712248,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Guck mal. hättest nie in dieser Küche auf. Das ist als würdest du mein Büro gehen und alles -talken. Guck mal, das Ding ist... ich ja auch nicht. Guck mal, das Ding ist, es macht alles keinen Sinn. Der Toaster steht hier unter vier Büchern. Und es ist mega abfackt, wenn der hier stehen würde. Dann hier, wenn wir den Air Fryer benutzen, müssen wir hier irgendwie 15 Sachen wegschieben. Da stehen ja auch keine 15 Sachen. ist es hier, die ganzen Tassen fallen fast raus, weil jeden Tag eine neue Tasse bei DM gekauft wird. Ja, weil ich viel Tee trinke. Dann hier, Bro, ist auch alles maxed. Na ja, gut. Was willst du? Dann mach das alles, wie du es haben willst. Gut. Aber dann darfst du nicht nie wieder fragen, wo was steht. Nein, aber du bist ja öfter hier. Du weißt ja auch, wo die ganzen Sachen sind. Schmeckt mein Nikolausgeschenk? Hab ich ein Nikolausgeschenk bekommen? Nein. Oh, da hat sie dich da hat sie dich. ich nicht. Fahre ich doch nicht. Kennt ihr diese Memes, wo man so, wenn man bei ",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Masha kevin beef? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Masha kevin beef? | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -16407,6 +16409,13 @@
    "ts": 1796831752.968198,
    "ok": true,
    "id": "6b1979feeeaf35d333d86c67"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4",
+   "ts": 1796836584.4712079,
+   "ok": true,
+   "id": "6b198cdda338eb0dec101f9a"
   }
  ],
  "hype": {},
