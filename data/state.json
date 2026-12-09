@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FairThoughtfulHamburgerFrankerZ-SxmOUa3c-X_CdjUp.mp4",
    "fehler": "zu alt"
   },
-  "ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0": {
-   "id": "ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0",
-   "seit": 1795615530.3415694,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "hahha",
-   "url": "https://www.twitch.tv/xrohat/clip/ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0",
-   "views": 73,
-   "score": 18.25,
-   "erstellt": "2026-11-23T14:53:47Z",
-   "aktualisiert": 1795615747.0730681,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0.mp4",
-   "dauer": 29.045683,
-   "layout": "blur",
-   "transkript": "Was ist das für eine Diät, Bruder? hab doch nur probiert! du hast doch nur probiert? Das kann doch nicht sein, Bruder. Jeden Tag, du sagst, ich stehe durch, Diät durch. Und dann ich sehe irgendein anderen Clip, da bist du da. Da bist du da. Dann zwei Dönerbox hier. Ja, jetzt doch nur hier. So ein kleines Neck. Ich bin noch drin in der Diät. 100 % eigentlich in einem Clip. weiß, was das für eine Diät ist. aufhören. gesagt.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0.mp4"
-  },
   "TransparentSoftFinchEleGiggle-WXBq4PhVbFk3-1J2": {
    "id": "TransparentSoftFinchEleGiggle-WXBq4PhVbFk3-1J2",
    "seit": 1795615579.131767,
@@ -14544,13 +14520,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ZealousStrangeEmuOptimizePrime-uqVyEsKz1MtybQY0",
-   "ts": 1795615747.0730495,
-   "ok": true,
-   "id": "6b06ebf8232e485be0c9cbee"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TransparentSoftFinchEleGiggle-WXBq4PhVbFk3-1J2",
