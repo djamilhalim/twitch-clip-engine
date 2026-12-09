@@ -14524,7 +14524,7 @@
   "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8": {
    "id": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
    "seit": 1796836657.4272368,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "3",
@@ -14532,12 +14532,14 @@
    "views": 50,
    "score": 12.5,
    "erstellt": "2026-12-08T20:55:27Z",
-   "aktualisiert": 1796836717.63843,
+   "aktualisiert": 1796839254.7223582,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8.mp4",
    "dauer": 60.014,
    "layout": "blur",
    "transkript": "er hatte noch eine Freundin dabei. Aber die Treffen, die war direkt 2. war aber doch parat. Die meinte doch vorhin, wir Ich wusste nicht mal, wie die heißt. Ich bleibe da hingefahren. Das war Tiktok. Die hat einfach die alle gute. wir gehen dahin. richtige 8 schon. da da nicht mal 15, 20 Minuten da. Wir gehen in Zimmer rein. Und ihr müsst euch vorstellen, am Arbeiten. Aber irgendwann, ich bin der Puste, ich kann nicht mehr. ich kann nicht mehr. kommt. Tschüss. Auf einmal, mein Kollege liegt auf Bett. Wo ich muss, dass Der liegt auf Bett. Ihr müsst euch vorstellen. Der liegt auf diese, diese. Und die sitzt auf Aber rückwärts. Die guckt weg. Und seht, wo ihr arsch. gucke den zu, ich war aus der Puste. Ich weiß, was kommt. Ich muss ja nicht hauen. Ich gehe einfach hin. Ich lasse meinen Kauen. Bruder, ich gehe dahin.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16513,6 +16515,13 @@
    "ts": 1796838032.7481904,
    "ok": true,
    "id": "6b199286c37894bdef3db2ae"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
+   "ts": 1796839254.7223444,
+   "ok": true,
+   "id": "6b19974b7abee60ab7831338"
   }
  ],
  "hype": {},
