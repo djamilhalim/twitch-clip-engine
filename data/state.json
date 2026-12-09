@@ -210,30 +210,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UgliestCharmingTildeChefFrank-v1nvFZhUc8cMi7fm.mp4",
    "fehler": "zu alt"
   },
-  "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir": {
-   "id": "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir",
-   "seit": 1795576668.5478568,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Psycho Max",
-   "url": "https://www.twitch.tv/trymacs/clip/WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir",
-   "views": 70,
-   "score": 1.4,
-   "erstellt": "2026-11-23T23:47:49Z",
-   "aktualisiert": 1795588988.9292738,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir.mp4",
-   "dauer": 21.696,
-   "layout": "blur",
-   "transkript": "Ich muss das machen. Muss",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Psycho Max 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Psycho Max | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir.mp4"
-  },
   "BlitheTastyAardvarkOMGScoots-4ya9Ihsp6Hql0OX9": {
    "id": "BlitheTastyAardvarkOMGScoots-4ya9Ihsp6Hql0OX9",
    "seit": 1795576783.2677112,
@@ -14429,13 +14405,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WildFaithfulFalconRiPepperonis-7-m3YOvPqMFyliir",
-   "ts": 1795588988.9292588,
-   "ok": true,
-   "id": "6b06837ab6204bca46d29474"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GloriousCulturedCroquetteSaltBae-NERcIUrZblYXUIzu",
