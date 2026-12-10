@@ -1,28 +1,5 @@
 {
  "clips": {
-  "ScaryChillyPeppermintChocolateRain-St4O7LcUBiSz1enn": {
-   "id": "ScaryChillyPeppermintChocolateRain-St4O7LcUBiSz1enn",
-   "seit": 1795626866.3690844,
-   "status": "verworfen",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "pullermann fällt ab",
-   "url": "https://www.twitch.tv/papaplatte/clip/ScaryChillyPeppermintChocolateRain-St4O7LcUBiSz1enn",
-   "views": 96,
-   "score": 4.363636363636363,
-   "erstellt": "2026-11-23T20:50:14Z",
-   "aktualisiert": 1795670254.2377706,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ScaryChillyPeppermintChocolateRain-St4O7LcUBiSz1enn.mp4",
-   "dauer": 25.816667,
-   "layout": "blur",
-   "transkript": "ist auch nur noch ein paar Monate haltbar, Bro. ist das? Na ja, das sind die Marcos Flavor Drops. nicht unverdünnt verzehrend. Ja. Oh, steht echt nicht unverdünnt verzehrend. Weil? Pullermann fällt an. dann ist es so. Dann bin ich los. Pullermann. Scheiße, Bro. Scheiße, ja. Krass, mein Gott.",
-   "gepostet_auf": [],
-   "caption": "Pullermann fällt ab 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Pullermann fällt ab | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ScaryChillyPeppermintChocolateRain-St4O7LcUBiSz1enn.mp4",
-   "fehler": "zu alt"
-  },
   "PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie": {
    "id": "PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie",
    "seit": 1795644993.7354581,
@@ -14266,7 +14243,7 @@
   "BetterFaithfulQuailSaltBae-DUfpO_DlMW_2ccWg": {
    "id": "BetterFaithfulQuailSaltBae-DUfpO_DlMW_2ccWg",
    "seit": 1796836782.8124373,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "max disst chatgpt…",
@@ -14274,7 +14251,7 @@
    "views": 10,
    "score": 0.158,
    "erstellt": "2026-12-09T15:18:56Z",
-   "aktualisiert": 1796836815.916161,
+   "aktualisiert": 1796880199.628537,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BetterFaithfulQuailSaltBae-DUfpO_DlMW_2ccWg.mp4",
    "dauer": 27.797,
    "layout": "blur",
@@ -14283,7 +14260,8 @@
    "caption": "Max disst chatgpt… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #PutOuttheSun #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Max disst chatgpt… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BetterFaithfulQuailSaltBae-DUfpO_DlMW_2ccWg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BetterFaithfulQuailSaltBae-DUfpO_DlMW_2ccWg.mp4",
+   "fehler": "zu alt"
   },
   "ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u": {
    "id": "ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u",
