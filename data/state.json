@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PiliableSlickWatercressPeteZaroll-ZYCrTOC3XZ0u21Nr.mp4",
    "fehler": "zu alt"
   },
-  "GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp": {
-   "id": "GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp",
-   "seit": 1795706862.89169,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "w",
-   "url": "https://www.twitch.tv/xrohat/clip/GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp",
-   "views": 73,
-   "score": 9.125,
-   "erstellt": "2026-11-25T17:19:29Z",
-   "aktualisiert": 1795723390.880165,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "gesehen waren vor 16 Stunden, ah man sieht nichts denen sind wir später live. Hättet ihr das gerade gesehen, achts, können voran. vor ja, ich hab das rasiert. Jungs vorbei, ich freu mich. haben hier ein Paket von Knossi, er meinte irgendwas aus Miami. Hier steht sogar mein Name drauf, roh Ich bin totes gespannt. Ich meinte zu ihm, wenn du in Miami bist, du wirst von Rockstar eingeladen und so. Bring mir was mit, ich hab, er meinte hat was für mich. Ich bin mal gespannt. Komm, wir machen das jetzt auf.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp.mp4"
-  },
   "MoralDarlingShrewCoolStoryBob-8nf_vstCtLfP7jj7": {
    "id": "MoralDarlingShrewCoolStoryBob-8nf_vstCtLfP7jj7",
    "seit": 1795706978.182908,
@@ -14601,13 +14577,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp",
-   "ts": 1795723390.8801496,
-   "ok": true,
-   "id": "6b0890743accdac92cf81988"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "EnchantingLightHornetCeilingCat-zTE5dl7kRW4w5CsP",
