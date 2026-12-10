@@ -14689,7 +14689,7 @@
   "ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9": {
    "id": "ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9",
    "seit": 1796907853.2729754,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "flosse auf kopf",
@@ -14697,12 +14697,14 @@
    "views": 28,
    "score": 6.222222222222222,
    "erstellt": "2026-12-09T19:20:50Z",
-   "aktualisiert": 1796907877.3415413,
+   "aktualisiert": 1796910310.1071055,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9.mp4",
    "dauer": 20.842,
    "layout": "blur",
    "transkript": "Ich guck mal seine Füße, wie die aussehen eine Flosse. wirklich sehkuh auf Kopf detoviert. Bok, glaubt ihr? Also es gab ja echt damals...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Flosse auf kopf 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Flosse auf kopf | marli #shorts",
    "broadcaster_name": "marli",
@@ -16676,6 +16678,13 @@
    "ts": 1796907889.4232872,
    "ok": true,
    "id": "6b1aa3663a49efafa176b43a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9",
+   "ts": 1796910310.1070905,
+   "ok": true,
+   "id": "6b1aacdb10743a008f03ae25"
   }
  ],
  "hype": {},
