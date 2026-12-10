@@ -346,30 +346,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FantasticAntsyWormArgieB8-pL_mXq7RY98MGhSp.mp4",
    "fehler": "zu alt"
   },
-  "BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l": {
-   "id": "BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l",
-   "seit": 1795671665.3807397,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "ha siktir",
-   "url": "https://www.twitch.tv/coachlim/clip/BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l",
-   "views": 53,
-   "score": 8.833333333333334,
-   "erstellt": "2026-11-25T15:53:24Z",
-   "aktualisiert": 1795679149.962152,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "ist noch nicht mal auf Twitch Scheiße ist noch nicht mal auf Twitch vorbei. Hallas. Hallas, die zu machen. Hallas, die kann zu machen. zu. Hallas. Hallas. ja, Hallas. Hallas. Hallas. Hallas. Noch nicht mal auf Twitch vorbei. Keine Ist Ronaldo 60 Prime?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l.mp4"
-  },
   "SpikyFrozenPlumKAPOW-npiM7fVZgossR36R": {
    "id": "SpikyFrozenPlumKAPOW-npiM7fVZgossR36R",
    "seit": 1795671798.3629901,
@@ -14622,7 +14598,7 @@
   "TolerantCrackyGoshawkAMPTropPunch-rdlPpzCtNB3EU7gF": {
    "id": "TolerantCrackyGoshawkAMPTropPunch-rdlPpzCtNB3EU7gF",
    "seit": 1796881485.3049252,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "5 min",
@@ -14630,12 +14606,14 @@
    "views": 69,
    "score": 11.5,
    "erstellt": "2026-12-09T19:37:39Z",
-   "aktualisiert": 1796881533.6470516,
+   "aktualisiert": 1796888882.2206664,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TolerantCrackyGoshawkAMPTropPunch-rdlPpzCtNB3EU7gF.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14687,13 +14665,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlightedFurtivePandaKevinTurtle-wYHaJ3IaCn0Avi9l",
-   "ts": 1795679149.9621375,
-   "ok": true,
-   "id": "6b07e3ac17fc84b971b29d78"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FragileAthleticDad4Head-0GxUrtxHHr68BW0D",
@@ -16653,6 +16624,13 @@
    "ts": 1796882858.7637744,
    "ok": true,
    "id": "6b1a41a0ea9a707d3948a8e6"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TolerantCrackyGoshawkAMPTropPunch-rdlPpzCtNB3EU7gF",
+   "ts": 1796888882.2206507,
+   "ok": true,
+   "id": "6b1a5928c0e3979f17d1e75b"
   }
  ],
  "hype": {},
