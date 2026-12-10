@@ -14508,7 +14508,7 @@
   "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA": {
    "id": "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA",
    "seit": 1796915519.5738912,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Faaaaak",
@@ -14516,12 +14516,14 @@
    "views": 29,
    "score": 5.2727272727272725,
    "erstellt": "2026-12-08T21:56:19Z",
-   "aktualisiert": 1796915593.7721536,
+   "aktualisiert": 1796931640.2611604,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16587,6 +16589,13 @@
    "ts": 1796929218.2672024,
    "ok": true,
    "id": "6b1af6b5852692b83dffbf47"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA",
+   "ts": 1796931640.2611432,
+   "ok": true,
+   "id": "6b1b002e244e24c9f77f0cdd"
   }
  ],
  "hype": {},
