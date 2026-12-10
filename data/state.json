@@ -14194,7 +14194,7 @@
   "DiligentConcernedBaguetteBleedPurple-sETPmtiXwba58HNP": {
    "id": "DiligentConcernedBaguetteBleedPurple-sETPmtiXwba58HNP",
    "seit": 1796829145.3811052,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "aua",
@@ -14202,7 +14202,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-09T14:32:48Z",
-   "aktualisiert": 1796829243.5005257,
+   "aktualisiert": 1796872929.7148104,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_DiligentConcernedBaguetteBleedPurple-sETPmtiXwba58HNP.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14211,12 +14211,13 @@
    "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DiligentConcernedBaguetteBleedPurple-sETPmtiXwba58HNP.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DiligentConcernedBaguetteBleedPurple-sETPmtiXwba58HNP.mp4",
+   "fehler": "zu alt"
   },
   "EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi": {
    "id": "EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi",
    "seit": 1796829243.5190897,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "hbvvn",
@@ -14224,7 +14225,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-09T14:01:36Z",
-   "aktualisiert": 1796829334.092977,
+   "aktualisiert": 1796872929.714815,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14233,7 +14234,8 @@
    "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi.mp4",
+   "fehler": "zu alt"
   },
   "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG": {
    "id": "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
