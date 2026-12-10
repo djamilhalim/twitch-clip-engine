@@ -14074,7 +14074,7 @@
   "AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k": {
    "id": "AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k",
    "seit": 1796821213.0103514,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "RayRapani",
@@ -14082,7 +14082,7 @@
    "views": 85,
    "score": 8.947368421052632,
    "erstellt": "2026-12-08T22:28:15Z",
-   "aktualisiert": 1796821260.5149348,
+   "aktualisiert": 1796865379.6313314,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14091,7 +14091,8 @@
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4",
+   "fehler": "zu alt"
   },
   "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L": {
    "id": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
