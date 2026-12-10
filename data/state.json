@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SucculentNiceFriseeVoteNay-fNLehabMjop3Sf3f.mp4",
    "fehler": "zu alt"
   },
-  "FragileAthleticDad4Head-0GxUrtxHHr68BW0D": {
-   "id": "FragileAthleticDad4Head-0GxUrtxHHr68BW0D",
-   "seit": 1795671458.9307365,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "LFDY",
-   "url": "https://www.twitch.tv/eliasn97/clip/FragileAthleticDad4Head-0GxUrtxHHr68BW0D",
-   "views": 110,
-   "score": 12.222222222222221,
-   "erstellt": "2026-11-25T22:00:32Z",
-   "aktualisiert": 1795683962.4990187,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FragileAthleticDad4Head-0GxUrtxHHr68BW0D.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Aber dieses T -Shirt hat Elefth für mich designt. Das kann man nicht kaufen. Es gibt es selber, gab es mal mit Backprint. Ich meine, ob die mir das auch mit so einem Forderprint machen kommen. Not for sale. Da kommt die Tagendeaktion. wieder Scheiße. kein Scheiß, ich schwöre auf alles. ist kein Witz. Das ist kein Witz. Mit wär cooler. gut. Es geht hier um den falsches Gesicht vorne drauf. Und der Code wird Gold sein. Was wird ihr tun? Ich werde den sagen, der Code soll Gold sein. Was wollt ihr machen? Und selbst Messy -Fans werden es machen. Weil dieses T -Shirt vielleicht irgendwann einen dicken Wert hat. Da kannst du nicht kaufen. Was jetzt? Dann werden Messy -Fans den Code Gold eingeben. Weil ihr euch verkaufen werdet. Ihr werdet euch verkaufen,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FragileAthleticDad4Head-0GxUrtxHHr68BW0D.mp4"
-  },
   "FantasticAntsyWormArgieB8-pL_mXq7RY98MGhSp": {
    "id": "FantasticAntsyWormArgieB8-pL_mXq7RY98MGhSp",
    "seit": 1795671561.7520614,
@@ -14623,7 +14599,7 @@
   "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb": {
    "id": "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb",
    "seit": 1796881533.6666398,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "tattoo",
@@ -14631,12 +14607,14 @@
    "views": 28,
    "score": 8.0,
    "erstellt": "2026-12-09T13:57:33Z",
-   "aktualisiert": 1796881591.9667027,
+   "aktualisiert": 1796893697.4303002,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb.mp4",
    "dauer": 35.183333,
    "layout": "blur",
    "transkript": "doch nicht gesicht seine sind schon tot diese aufheiz und so silhouette von selber aber warum ist diesmal sogar reversed sonst ist es immer in der Mitte ist es weiß und dann außen rum mit chartierung einfach gearbeitet und auf stürm macht er andersrum so ein fetten schwarzen balken einfach aber warte ist noch nicht alles digga oh mein god",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14666,13 +14644,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FragileAthleticDad4Head-0GxUrtxHHr68BW0D",
-   "ts": 1795683962.4990058,
-   "ok": true,
-   "id": "6b07f67917fc84b971baee82"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ImpossibleSaltyNewtSmoocherZ-qa5VBXrqREajaqcJ",
@@ -16632,6 +16603,13 @@
    "ts": 1796888882.2206507,
    "ok": true,
    "id": "6b1a5928c0e3979f17d1e75b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb",
+   "ts": 1796893697.430284,
+   "ok": true,
+   "id": "6b1a6c00ededef7c06ee6fbb"
   }
  ],
  "hype": {},
