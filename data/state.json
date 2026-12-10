@@ -14145,7 +14145,7 @@
   "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8": {
    "id": "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8",
    "seit": 1796822637.7944667,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "abdu",
@@ -14153,7 +14153,7 @@
    "views": 43,
    "score": 8.6,
    "erstellt": "2026-12-08T21:58:35Z",
-   "aktualisiert": 1796822735.203416,
+   "aktualisiert": 1796866585.900005,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8.mp4",
    "dauer": 49.749,
    "layout": "blur",
@@ -14162,7 +14162,8 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8.mp4",
+   "fehler": "zu alt"
   },
   "ProductiveArtisticGoblinCeilingCat-g5lm-Ekt8XDW5nir": {
    "id": "ProductiveArtisticGoblinCeilingCat-g5lm-Ekt8XDW5nir",
@@ -14191,7 +14192,7 @@
   "SilkyBrightZucchiniRuleFive-uwmV1AIttJCobK7H": {
    "id": "SilkyBrightZucchiniRuleFive-uwmV1AIttJCobK7H",
    "seit": 1796822805.5122857,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Bonez tour",
@@ -14199,7 +14200,7 @@
    "views": 136,
    "score": 7.157894736842105,
    "erstellt": "2026-12-08T15:04:37Z",
-   "aktualisiert": 1796822923.4292657,
+   "aktualisiert": 1796866585.9000099,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SilkyBrightZucchiniRuleFive-uwmV1AIttJCobK7H.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14208,7 +14209,8 @@
    "caption": "Bonez tour 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Bonez tour | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SilkyBrightZucchiniRuleFive-uwmV1AIttJCobK7H.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SilkyBrightZucchiniRuleFive-uwmV1AIttJCobK7H.mp4",
+   "fehler": "zu alt"
   },
   "EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4": {
    "id": "EmpathicNeighborlyJaguarRitzMitz-Rcr6irXJ4X3io_f4",
