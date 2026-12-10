@@ -13977,7 +13977,7 @@
   "RelievedDiligentBeefChocolateRain-1-hWRvQfAj0aAA1K": {
    "id": "RelievedDiligentBeefChocolateRain-1-hWRvQfAj0aAA1K",
    "seit": 1796902644.7876675,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "BONEZ kette",
@@ -13985,7 +13985,7 @@
    "views": 185,
    "score": 6.607142857142857,
    "erstellt": "2026-12-08T15:00:11Z",
-   "aktualisiert": 1796902700.6729195,
+   "aktualisiert": 1796947037.6998162,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RelievedDiligentBeefChocolateRain-1-hWRvQfAj0aAA1K.mp4",
    "dauer": 49.322,
    "layout": "blur",
@@ -13994,7 +13994,8 @@
    "caption": "BONEZ kette 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "BONEZ kette | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RelievedDiligentBeefChocolateRain-1-hWRvQfAj0aAA1K.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RelievedDiligentBeefChocolateRain-1-hWRvQfAj0aAA1K.mp4",
+   "fehler": "zu alt"
   },
   "MoistEnticingPandaStinkyCheese-Dn7BdXnHzhg6HHyg": {
    "id": "MoistEnticingPandaStinkyCheese-Dn7BdXnHzhg6HHyg",
