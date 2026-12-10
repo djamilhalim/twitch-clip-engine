@@ -230,30 +230,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_StormyClumsyTrollDAESuppy-axCI51ClrqVo9rEH.mp4",
    "fehler": "zu alt"
   },
-  "EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--": {
-   "id": "EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--",
-   "seit": 1795700628.0110772,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "w",
-   "url": "https://www.twitch.tv/xrohat/clip/EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--",
-   "views": 83,
-   "score": 10.375,
-   "erstellt": "2026-11-25T19:21:04Z",
-   "aktualisiert": 1795704409.7268517,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "einem Ja. Wie geht's euch? gut bei euch? Ich hab was geringes. Um 21 Uhr, ich hab die Brüder von Manchis gefragt. Die bringen uns dicke Paket mit Essen. Bombe. haben wir auch was zu essen. Danke dir, aber ich bin auf jeden Fall satt. bester Gastgeber vielen Dank. meiner. sitz schön. Wo sollen wir sitzen, mein Bitt euch in Bojeburg. Wo ist dein Dainas Dein Auto. Nein, nein, Haribo, war Haribo Scheiße, wechseln uns. Achse. warte mal. Ihr habt jetzt 79%. Ich glaube schon, wir melden uns jetzt an, mein Bruder. Wir gucken mal. Habt ihr Eggs gemacht? Ein bisschen, nur nebenbei, oder? Ganz bisschen. Wir sind nur nach Mission eigentlich gegangen, mein Bruder. Ich will nichts falsch machen. Erst mal nicht, dass du dich jetzt nicht mehr einbellen kannst. Geht alles Du kennst auch meine Daten, oder?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--.mp4"
-  },
   "PiliableSlickWatercressPeteZaroll-ZYCrTOC3XZ0u21Nr": {
    "id": "PiliableSlickWatercressPeteZaroll-ZYCrTOC3XZ0u21Nr",
    "seit": 1795700694.065841,
@@ -14693,7 +14669,7 @@
   "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4": {
    "id": "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4",
    "seit": 1796912791.3256497,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "DWA",
@@ -14701,12 +14677,14 @@
    "views": 55,
    "score": 7.857142857142857,
    "erstellt": "2026-12-08T18:44:43Z",
-   "aktualisiert": 1796912863.021226,
+   "aktualisiert": 1796914176.7751212,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "jemand hat gerade 4000 geschrieben, vielleicht ist noch nicht aktualisiert. Sollen wir direkt Insta -Reinfolgen an TikTok Ja Leute, checkt alle Philokazablanke Instagram und TikTok, er macht mir mein Tattoo. der das reinschreiben kann. Andy Mott, könnt ihr den Link von Philokazablanke seinen Dings reinschicken? Von seinen TikTok und Instagram? Guck mal bitte, was Montee mir geschickt hat. Montee schickt mir ein Bild und schreibt dazu, bald so bei ihm. dann dieses Bild schufen. Ey Bruder, das ist wirklich crazy. Wenn man erstmal versteht, Digger, dann hat das Sinn. Ja, aber jedes Tattoo mein Körper gesammelt. Auf ersten Blick denkt man sich, was hat der da, was soll das, Digger? Aber jetzt stellen wir vor, Digger, du erklärst den Leuten das, dann checken die. Weißt du, ich mein? Wenn Digger es gibt, es gibt keinen, der das genau so macht. gibt keinen, man.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14758,13 +14736,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "EagerPleasantFlamingoMVGame-IARbPF6VcAzDor--",
-   "ts": 1795704409.7268364,
-   "ok": true,
-   "id": "6b084658a9607f755582901c"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5",
@@ -16724,6 +16695,13 @@
    "ts": 1796911516.47666,
    "ok": true,
    "id": "6b1ab19b619aa8b764ff6517"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4",
+   "ts": 1796914176.7751071,
+   "ok": true,
+   "id": "6b1abbffd24bc3f47c23c8be"
   }
  ],
  "hype": {},
