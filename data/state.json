@@ -255,30 +255,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AmorphousToughHummingbirdChocolateRain-QwWpWEZpydbzo5yF.mp4",
    "fehler": "zu alt"
   },
-  "CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH": {
-   "id": "CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH",
-   "seit": 1795710690.3096354,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "das war smuuus chat",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH",
-   "views": 7,
-   "score": 2.8,
-   "erstellt": "2026-11-26T14:58:57Z",
-   "aktualisiert": 1795713373.7198515,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH.mp4",
-   "dauer": 46.466667,
-   "layout": "blur",
-   "transkript": "Boot? Checklist. down. Bleibst früh. You ready for landing? I'm down. Landing in 2, 1. smooth Smooth. Mit Landing Checklist, aber auch einfach chat. hast du direkt alles auf dem Schirm, was wichtig ist. Würde ich euch auch empfehlen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war smuuus chat 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war smuuus chat | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH.mp4"
-  },
   "CallousPluckyFloofRiPepperonis-nxu_0rxPCYSH96a1": {
    "id": "CallousPluckyFloofRiPepperonis-nxu_0rxPCYSH96a1",
    "seit": 1795710741.3179774,
@@ -14599,7 +14575,7 @@
   "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv": {
    "id": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
    "seit": 1796912928.4305851,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "marli2",
@@ -14607,12 +14583,14 @@
    "views": 20,
    "score": 5.714285714285714,
    "erstellt": "2026-12-09T14:46:24Z",
-   "aktualisiert": 1796912969.9492729,
+   "aktualisiert": 1796924178.0934582,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv.mp4",
    "dauer": 34.969002,
    "layout": "blur",
    "transkript": "Warte hier meine lieben der friede und die sind dieses ein und an alle die dieses video sehen und zwar möchte ich noch mal was über mali sagen Guckt euch das selbst an wie krank und wie dämonisch das ist komplett unter mk sieht ihr das mein lieber mali doch noch mal müssen ihr möchte noch mal mit ihr reden über die ganzen rittuale erwidrigungs rittuale Dings auch elio und so und auch allerdings auch war auch hier schon",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14712,13 +14690,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH",
-   "ts": 1795713373.7198343,
-   "ok": true,
-   "id": "6b08695cc81617797dc9c6bd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr",
@@ -16685,6 +16656,13 @@
    "ts": 1796922961.8841448,
    "ok": true,
    "id": "6b1ade47e5045ca2c2931483"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
+   "ts": 1796924178.0934432,
+   "ok": true,
+   "id": "6b1ae307d8ebe6dfeac3116b"
   }
  ],
  "hype": {},
