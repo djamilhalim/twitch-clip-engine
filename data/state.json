@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PiliableSlickWatercressPeteZaroll-ZYCrTOC3XZ0u21Nr.mp4",
    "fehler": "zu alt"
   },
-  "LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5": {
-   "id": "LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5",
-   "seit": 1795706820.232288,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "KI Entwicklung",
-   "url": "https://www.twitch.tv/trymacs/clip/LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5",
-   "views": 38,
-   "score": 15.2,
-   "erstellt": "2026-11-25T10:51:52Z",
-   "aktualisiert": 1795708283.0935757,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5.mp4",
-   "dauer": 40.682,
-   "layout": "blur",
-   "transkript": "Was ist das? Ist das geile Entwicklung oder eine Beschissene? Ist 22 Uhr, ja, geil hin.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5.mp4"
-  },
   "GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp": {
    "id": "GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp",
    "seit": 1795706862.89169,
@@ -14645,7 +14621,7 @@
   "MotionlessHotCasettePeoplesChamp-IpAU-3o0Bn0JXT6j": {
    "id": "MotionlessHotCasettePeoplesChamp-IpAU-3o0Bn0JXT6j",
    "seit": 1796915380.5324287,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "bonez und RAF",
@@ -14653,12 +14629,14 @@
    "views": 145,
    "score": 7.073170731707317,
    "erstellt": "2026-12-08T16:15:51Z",
-   "aktualisiert": 1796915446.2968864,
+   "aktualisiert": 1796918137.309628,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_MotionlessHotCasettePeoplesChamp-IpAU-3o0Bn0JXT6j.mp4",
    "dauer": 57.002,
    "layout": "blur",
    "transkript": "Wir haben das alles schon mal erlebt. Irgendwann ist auch mal gut. Ich dachte, macht so ein Stream, ein bisschen quatschen, auf korrekt. Respekt ist sowieso da, vom Bein ihr Aber das man so, weißt du, auf Anhieb, ich gefehlt. haben ja auch davor gesprochen, kurz mit Bohns. Wir meinten, okay, Bohns meinte, hast ja schon so ein Livestream gemacht. Was macht man da? Und ich meinte, einfach, einfach Nichts faken, nichts. Was das jetzt bringt, überhaupt nichts. Ich habe ja schon mal mit ihm geschrieben,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Bonez und RAF 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Bonez und RAF | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14732,13 +14710,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LittleHardTroutRuleFive-ZhHfnmcN1CRkk5R5",
-   "ts": 1795708283.0935614,
-   "ok": true,
-   "id": "6b0855794e32cfdd2302c631"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CovertThankfulStinkbugSaltBae-GfMrfW5T2AnjrFQH",
@@ -16698,6 +16669,13 @@
    "ts": 1796914176.7751071,
    "ok": true,
    "id": "6b1abbffd24bc3f47c23c8be"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MotionlessHotCasettePeoplesChamp-IpAU-3o0Bn0JXT6j",
+   "ts": 1796918137.3096125,
+   "ok": true,
+   "id": "6b1acb6f77f57f7ee1e04af8"
   }
  ],
  "hype": {},
