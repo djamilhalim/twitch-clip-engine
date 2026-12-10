@@ -14241,7 +14241,7 @@
   "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157": {
    "id": "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157",
    "seit": 1796852613.4154148,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "schlägerei",
@@ -14249,7 +14249,7 @@
    "views": 48,
    "score": 9.6,
    "erstellt": "2026-12-08T21:58:28Z",
-   "aktualisiert": 1796852670.4659858,
+   "aktualisiert": 1796896339.9689841,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14258,7 +14258,8 @@
    "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157.mp4",
+   "fehler": "zu alt"
   },
   "RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc": {
    "id": "RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc",
