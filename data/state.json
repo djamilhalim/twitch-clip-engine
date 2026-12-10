@@ -14218,7 +14218,7 @@
   "ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u": {
    "id": "ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u",
    "seit": 1796847731.2910492,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "Zarbex ist so schlau",
@@ -14226,7 +14226,7 @@
    "views": 11,
    "score": 1.144,
    "erstellt": "2026-12-09T20:04:07Z",
-   "aktualisiert": 1796847769.018552,
+   "aktualisiert": 1796891288.2838326,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u.mp4",
    "dauer": 35.008,
    "layout": "blur",
@@ -14235,7 +14235,8 @@
    "caption": "Zarbex ist so schlau 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Zarbex ist so schlau | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u.mp4",
+   "fehler": "zu alt"
   },
   "SuperRockyOwlKlappa-557K1PgXEjLfSPIn": {
    "id": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
