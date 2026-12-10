@@ -1,28 +1,5 @@
 {
  "clips": {
-  "PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie": {
-   "id": "PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie",
-   "seit": 1795644993.7354581,
-   "status": "verworfen",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "GTA VI  59/100% ES GEHT WEITER  🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
-   "url": "https://www.twitch.tv/mertabimula/clip/PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie",
-   "views": 10,
-   "score": 1.5384615384615385,
-   "erstellt": "2026-11-24T22:35:32Z",
-   "aktualisiert": 1795688773.8486874,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie.mp4",
-   "dauer": 60.007,
-   "layout": "blur",
-   "transkript": "Warte mal kurz. Jetzt werden hier Leute sein das direkt geschäft, oder? Hä? Bruder!",
-   "gepostet_auf": [],
-   "caption": "GTA VI 59/100% ES GEHT WEITER 🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "GTA VI 59/100% ES GEHT WEITER 🔥 | !sidejeans !elusa !more !sucuk !insta !yt… | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PluckyAmazonianSwordFunRun-E_q9tcjPAiS9TKie.mp4",
-   "fehler": "zu alt"
-  },
   "TrappedHilariousPeafowlHeyGirl-KvnOMRYTFetJRG9k": {
    "id": "TrappedHilariousPeafowlHeyGirl-KvnOMRYTFetJRG9k",
    "seit": 1795646297.5165427,
@@ -14646,7 +14623,7 @@
   "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3": {
    "id": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
    "seit": 1796894901.5985405,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "azad",
@@ -14654,12 +14631,14 @@
    "views": 265,
    "score": 9.464285714285714,
    "erstellt": "2026-12-08T15:44:52Z",
-   "aktualisiert": 1796894956.954306,
+   "aktualisiert": 1796898816.9420865,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3.mp4",
    "dauer": 35.2,
    "layout": "blur",
    "transkript": "von Napalm mit den Sturrmasten, den richtigen Pitbulls, nicht diese Crack Pitbulls, sondern die guten kopierten, fetten Pitbulls. Dieses Militante mit den Fahnen und so, das auch daraus ist, auch auch entstanden. Das war eigentlich, das ist der erste Urvater von uns allen eigentlich. sage, habe ich auch schon tausendmal erzählt, kann ich noch mal erzählen. War der erste Deutschrapper, wo es nicht peinlich war? Ja, safe. Legende. Ich würde schaff 'n, zu 'n.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16699,6 +16678,13 @@
    "ts": 1796893697.430284,
    "ok": true,
    "id": "6b1a6c00ededef7c06ee6fbb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
+   "ts": 1796898816.9420724,
+   "ok": true,
+   "id": "6b1a7ff6971a0e44b3df1fe8"
   }
  ],
  "hype": {},
