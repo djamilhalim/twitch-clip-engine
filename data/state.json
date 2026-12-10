@@ -185,30 +185,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GiftedNimbleWalrusDBstyle-P3gJ6qWGe7YuRIBp.mp4"
   },
-  "SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr": {
-   "id": "SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr",
-   "seit": 1795706923.6990352,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "HAHAHAH",
-   "url": "https://www.twitch.tv/eliasn97/clip/SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr",
-   "views": 82,
-   "score": 9.11111111111111,
-   "erstellt": "2026-11-25T18:57:32Z",
-   "aktualisiert": 1795714581.2870302,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr.mp4",
-   "dauer": 54.634,
-   "layout": "blur",
-   "transkript": "Erfolg von Walter White beruht darauf, dass er ja, er hatte ein ... ... Produkt. Oder weil es auch eine Serie ist. Ja, aber ich sage, es gibt jeden Scheiß auf der Welt. So was wie Breaking Bad gibt es zu 100 % auf der Welt. Wir kriegen es nur nicht mit logischerweise. cool",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr.mp4"
-  },
   "MoralDarlingShrewCoolStoryBob-8nf_vstCtLfP7jj7": {
    "id": "MoralDarlingShrewCoolStoryBob-8nf_vstCtLfP7jj7",
    "seit": 1795706978.182908,
@@ -14121,7 +14097,7 @@
   "BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx": {
    "id": "BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx",
    "seit": 1796881591.9863107,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄",
@@ -14129,7 +14105,7 @@
    "views": 70,
    "score": 7.0,
    "erstellt": "2026-12-08T18:41:44Z",
-   "aktualisiert": 1796881643.213015,
+   "aktualisiert": 1796925382.0477343,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14138,7 +14114,8 @@
    "caption": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx.mp4",
+   "fehler": "zu alt"
   },
   "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3": {
    "id": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
@@ -14690,13 +14667,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SparklingGiantRadicchioDerp-jzsVVtyHGS2mKmYr",
-   "ts": 1795714581.2870142,
-   "ok": true,
-   "id": "6b086e14c81617797dcbd8a7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HumbleBelovedGuanacoTwitchRPG-5kv_cjlK44MhBt2G",
