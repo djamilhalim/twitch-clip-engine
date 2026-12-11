@@ -14311,7 +14311,7 @@
   "WiseFrozenTriangleSeemsGood-tHGv7pIBzr3wAsVT": {
    "id": "WiseFrozenTriangleSeemsGood-tHGv7pIBzr3wAsVT",
    "seit": 1796944526.7620587,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli wird zu Monte XD",
@@ -14319,7 +14319,7 @@
    "views": 294,
    "score": 19.6,
    "erstellt": "2026-12-10T19:26:50Z",
-   "aktualisiert": 1796944547.9195392,
+   "aktualisiert": 1796987797.514485,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_WiseFrozenTriangleSeemsGood-tHGv7pIBzr3wAsVT.mp4",
    "dauer": 13.525,
    "layout": "blur",
@@ -14328,12 +14328,13 @@
    "caption": "Marli wird zu Monte XD 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli wird zu Monte XD | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_WiseFrozenTriangleSeemsGood-tHGv7pIBzr3wAsVT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_WiseFrozenTriangleSeemsGood-tHGv7pIBzr3wAsVT.mp4",
+   "fehler": "zu alt"
   },
   "TransparentAcceptablePicklesSquadGoals-lOh7F8NmSLze2pui": {
    "id": "TransparentAcceptablePicklesSquadGoals-lOh7F8NmSLze2pui",
    "seit": 1796944547.9378757,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "sosobonus",
@@ -14341,7 +14342,7 @@
    "views": 77,
    "score": 17.11111111111111,
    "erstellt": "2026-12-10T21:36:44Z",
-   "aktualisiert": 1796944617.8107727,
+   "aktualisiert": 1796987797.5144892,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_TransparentAcceptablePicklesSquadGoals-lOh7F8NmSLze2pui.mp4",
    "dauer": 54.549,
    "layout": "blur",
@@ -14350,7 +14351,8 @@
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TransparentAcceptablePicklesSquadGoals-lOh7F8NmSLze2pui.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TransparentAcceptablePicklesSquadGoals-lOh7F8NmSLze2pui.mp4",
+   "fehler": "zu alt"
   },
   "HandsomeEasyNoodleTriHard-JmEjsFtIK4B3rJ6l": {
    "id": "HandsomeEasyNoodleTriHard-JmEjsFtIK4B3rJ6l",
