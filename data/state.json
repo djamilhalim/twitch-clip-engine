@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EncouragingSpikyStorkSquadGoals-ZF6cguSn6blw6gPu.mp4",
    "fehler": "zu alt"
   },
-  "HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD": {
-   "id": "HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD",
-   "seit": 1795805425.775487,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "trymacs props an hunde",
-   "url": "https://www.twitch.tv/trymacs/clip/HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD",
-   "views": 36,
-   "score": 14.4,
-   "erstellt": "2026-11-26T19:56:00Z",
-   "aktualisiert": 1795806826.9316862,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD.mp4",
-   "dauer": 15.125,
-   "layout": "blur",
-   "transkript": "sind toll, dass er das Hund das mitmacht, das ist einfach fantastisch. Erstmal da reinlehnen, würden schon viele Hunde nicht machen. Dann eine Sonnenbrille aufsetzen würde er nicht machen. Und dann noch schaukeln, der bleibt immer noch ruhig. Super, ganz toll.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs props an hunde 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs props an hunde | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD.mp4"
-  },
   "BadRockyPeanutBrainSlug-UWAGMKY4XZ4Dm8C7": {
    "id": "BadRockyPeanutBrainSlug-UWAGMKY4XZ4Dm8C7",
    "seit": 1795805446.336429,
@@ -14534,13 +14510,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD",
-   "ts": 1795806826.931669,
-   "ok": true,
-   "id": "6b09d660e19dcd08fbf39f7d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo",
