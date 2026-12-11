@@ -13955,7 +13955,7 @@
   "ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP": {
    "id": "ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP",
    "seit": 1796976492.537563,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "6.000€ Fusion Strike Special Opening! | [Werbung] !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -13963,12 +13963,14 @@
    "views": 31,
    "score": 10.333333333333334,
    "erstellt": "2026-12-10T19:32:52Z",
-   "aktualisiert": 1796976547.6631997,
+   "aktualisiert": 1797019349.0603426,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Mew art platz eins ist ganger Was gibt es daneben noch? mal reverse holo mit nem beschissenen centering geil Da freue ich mich aber der centering so richtig beschissen ist Je schiefer die karte des so toller finde ich das wenn ich schönes gen 1 reverse holo pokemon Endlich ziel nachdem ich 20 euro ihr ganz entspannt in in 20 euro verwandelt habe",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "6.000€ Fusion Strike Special Opening! | [Werbung] !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "6.000€ Fusion Strike Special Opening! | [Werbung] !blue !shop !dolly | !ESN !Wo… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16454,6 +16456,13 @@
    "ts": 1797018133.482065,
    "ok": true,
    "id": "6b1c520a493a6639d490a6d5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP",
+   "ts": 1797019349.0603256,
+   "ok": true,
+   "id": "6b1c56ca8f298016c65d46f3"
   }
  ],
  "hype": {},
