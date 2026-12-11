@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_VastBombasticPoultryPMSTwin-pGgo4dRaGNcfTpXp.mp4",
    "fehler": "zu alt"
   },
-  "BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE": {
-   "id": "BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE",
-   "seit": 1795791739.5819318,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "whatsefuck",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE",
-   "views": 12,
-   "score": 4.8,
-   "erstellt": "2026-11-26T17:44:15Z",
-   "aktualisiert": 1795804222.03709,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE.mp4",
-   "dauer": 17.112993,
-   "layout": "blur",
-   "transkript": "Sprint Sauce.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE.mp4"
-  },
   "GiftedDarlingCoyoteBudBlast-3y4enTRctQct7Lw0": {
    "id": "GiftedDarlingCoyoteBudBlast-3y4enTRctQct7Lw0",
    "seit": 1795791769.4482574,
@@ -14580,7 +14556,7 @@
   "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq": {
    "id": "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq",
    "seit": 1796997383.5992353,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "ERL",
@@ -14588,12 +14564,14 @@
    "views": 31,
    "score": 6.888888888888889,
    "erstellt": "2026-12-10T14:44:55Z",
-   "aktualisiert": 1796997473.0133028,
+   "aktualisiert": 1797014443.984296,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq.mp4",
    "dauer": 56.447007,
    "layout": "blur",
    "transkript": "Top 5 Länder wo du je warst guter guter Thailand auf eins Platz zwei ist also Thailand wegen Natur oder du kannst chillen ist kein du rumläufst Du musst da nicht fresh aussehen oder nimmst irgendwelche Badlatschen Trikot ja ein Roller für drei Euro am Tag und fährst rum Beste erkundest die Inseln Leben auf zwei USA aber auch weil das erstens welches USA Weibheit richtig fühle so ich bin von da irgendwie USA sehr diverse hat alles mögliche gibt es dort riesig es gibt so viele Städte wo du entweder so du gehst nach New York hast du fette instadt du gehst nach LA bist du auf einmal bei Compton bei GTA gehst du nach Miami da alles Latina mickey Ich war bei so vielen Orten auch nicht wo ich eigentlich noch hin so canyon und so ein ganzes kack las war ich schon aber ja geil",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14623,13 +14601,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BrainyExpensiveHumanDeIlluminati-1LQBpHhfg1FjlgDE",
-   "ts": 1795804222.0370765,
-   "ok": true,
-   "id": "6b09cc3b77ae85b658515bfa"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HelplessDaintyMangoUWot-W7iWT9r0uSKDX2uD",
@@ -16589,6 +16560,13 @@
    "ts": 1797012023.40942,
    "ok": true,
    "id": "6b1c3a33f0acc85badd5f4f6"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq",
+   "ts": 1797014443.9842787,
+   "ok": true,
+   "id": "6b1c43a1a005c256b6087b94"
   }
  ],
  "hype": {},
