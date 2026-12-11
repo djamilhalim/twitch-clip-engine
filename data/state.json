@@ -14213,7 +14213,7 @@
   "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu": {
    "id": "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu",
    "seit": 1796912863.0345683,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "5",
@@ -14221,7 +14221,7 @@
    "views": 39,
    "score": 7.8,
    "erstellt": "2026-12-08T19:16:39Z",
-   "aktualisiert": 1796912928.4168966,
+   "aktualisiert": 1796957136.5808794,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu.mp4",
    "dauer": 60.005,
    "layout": "blur",
@@ -14230,7 +14230,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu.mp4",
+   "fehler": "zu alt"
   },
   "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv": {
    "id": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
