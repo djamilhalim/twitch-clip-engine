@@ -14625,7 +14625,7 @@
   "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy": {
    "id": "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
    "seit": 1796995474.4753582,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "iii",
@@ -14633,12 +14633,14 @@
    "views": 61,
    "score": 9.384615384615385,
    "erstellt": "2026-12-10T19:27:16Z",
-   "aktualisiert": 1796995537.0580962,
+   "aktualisiert": 1796999939.5305567,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "bin ich müde? Ach, Mali. Boah, hat er erst mal krass? Die -Gi -Oh -Time -Rule verändert sich. Die englische FVQ -Seite hat dazu einen zweisaitigen Bericht geschrieben. Bruder, wie gut sieht das aus? Hilfe! Bruder, mit diesem Auge. Hey.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16768,6 +16770,13 @@
    "ts": 1796998732.5063903,
    "ok": true,
    "id": "6b1c064236ed946992541d24"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
+   "ts": 1796999939.5305407,
+   "ok": true,
+   "id": "6b1c0b024ecfa2391e1c92ef"
   }
  ],
  "hype": {},
