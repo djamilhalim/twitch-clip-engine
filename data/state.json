@@ -14219,7 +14219,7 @@
   "OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1": {
    "id": "OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1",
    "seit": 1796935321.6128964,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -14227,7 +14227,7 @@
    "views": 10,
    "score": 0.12,
    "erstellt": "2026-12-10T18:02:16Z",
-   "aktualisiert": 1796935401.2890513,
+   "aktualisiert": 1796979152.891633,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1.mp4",
    "dauer": 44.01,
    "layout": "blur",
@@ -14236,7 +14236,8 @@
    "caption": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1.mp4",
+   "fehler": "zu alt"
   },
   "AmericanEvilMageANELE-D1xiuULZp6tkyezr": {
    "id": "AmericanEvilMageANELE-D1xiuULZp6tkyezr",
