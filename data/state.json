@@ -14624,7 +14624,7 @@
   "DeterminedEnticingEaglePipeHype-znCVQopfb8yV6Af9": {
    "id": "DeterminedEnticingEaglePipeHype-znCVQopfb8yV6Af9",
    "seit": 1796953338.730394,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "bkk",
@@ -14632,12 +14632,14 @@
    "views": 101,
    "score": 14.428571428571429,
    "erstellt": "2026-12-10T19:32:55Z",
-   "aktualisiert": 1796953378.5782456,
+   "aktualisiert": 1796969209.4677188,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_DeterminedEnticingEaglePipeHype-znCVQopfb8yV6Af9.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "bin ich so müde? Ach, Mali. Boah, Bruder, der ist krass. Die -Gi -Oh -Time -Rule verändert sich. Die englische FNQ -Seite hat dazu einen zweisaitigen Bericht geschrieben. Bruder, wie gut sieht das aus?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16677,6 +16679,13 @@
    "ts": 1796944629.583557,
    "ok": true,
    "id": "6b1b32ebffb008d72588a5b0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeterminedEnticingEaglePipeHype-znCVQopfb8yV6Af9",
+   "ts": 1796969209.4676962,
+   "ok": true,
+   "id": "6b1b92f8661563a3c288d94b"
   }
  ],
  "hype": {},
