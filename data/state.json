@@ -392,30 +392,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GloriousAbnegateMushroomMrDestructoid-lQ_nUeLWOKsCTaYT.mp4",
    "fehler": "zu alt"
   },
-  "AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8": {
-   "id": "AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8",
-   "seit": 1795791825.814298,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "uf hahaha",
-   "url": "https://www.twitch.tv/alibumayetv/clip/AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8",
-   "views": 10,
-   "score": 4.0,
-   "erstellt": "2026-11-26T18:02:50Z",
-   "aktualisiert": 1795794334.904769,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "habe das hier mit meinem Loco drauf. Gute. Auch ich. Aber die würde ich nicht an die Wand machen. Dann habe ich das hier. Das finde ich sehr nice. Sehr nice. Und mein Liebling ist das hier. Das ist mein Liebling. Schön, oder?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8.mp4"
-  },
   "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp": {
    "id": "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp",
    "seit": 1795796742.7645352,
@@ -14691,7 +14667,7 @@
   "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS": {
    "id": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
    "seit": 1796997193.6945994,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "duft",
@@ -14699,12 +14675,14 @@
    "views": 64,
    "score": 11.636363636363637,
    "erstellt": "2026-12-10T18:02:17Z",
-   "aktualisiert": 1796997290.1442084,
+   "aktualisiert": 1797004764.7986019,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "CR7 Ronaldo habe schon echt viel von CR7 geschenkt bekommen Lego Sachen auch immer gut Minecraft Uno Minecraft Uno Aber ich muss dazu sagen ein paar Sachen kommen noch Dann habe ich hier ein teures Ding, wollte es eigentlich nicht haben Ich sage jedes mal die sollen mir keine teuren Sachen kaufen ja, wir haben ein paar Füben geschenkt bekommen, ein sehr teures ich auch noch nicht Symphonie von Louis Vuitton aber eher ein Sommerduft, nehme ich mit nach Spanien Na ja, ist sehr gut Sieht reich aus, ja, der ist schon gut Aber Chat, die Flasche kostet 500 Euro, also Preisleistung loslassen Ich sage jedes sollen mir nicht so teure Sachen geben Ja Medina hat es mir geschenkt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14780,13 +14758,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AnimatedLitigiousLeopardVoHiYo-QM-U72fG9sz6DMg8",
-   "ts": 1795794334.904754,
-   "ok": true,
-   "id": "6b09a59432c212878fe1debc"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp",
@@ -16746,6 +16717,13 @@
    "ts": 1796999939.5305407,
    "ok": true,
    "id": "6b1c0b024ecfa2391e1c92ef"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
+   "ts": 1797004764.7985866,
+   "ok": true,
+   "id": "6b1c1dd2a005c256b6fc72ec"
   }
  ],
  "hype": {},
