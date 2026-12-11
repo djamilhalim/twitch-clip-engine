@@ -14218,7 +14218,7 @@
   "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF": {
    "id": "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF",
    "seit": 1796939493.9409382,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "was hab ich damit zu tun",
@@ -14226,7 +14226,7 @@
    "views": 197,
    "score": 28.142857142857142,
    "erstellt": "2026-12-09T22:12:45Z",
-   "aktualisiert": 1796939515.083523,
+   "aktualisiert": 1796982774.9147654,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF.mp4",
    "dauer": 13.12,
    "layout": "blur",
@@ -14235,12 +14235,13 @@
    "caption": "Was hab ich damit zu tun 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was hab ich damit zu tun | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF.mp4",
+   "fehler": "zu alt"
   },
   "HomelyStrongBatPartyTime-gCLx2YdWB6dzLsRj": {
    "id": "HomelyStrongBatPartyTime-gCLx2YdWB6dzLsRj",
    "seit": 1796939515.0989525,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "schlauer",
@@ -14248,7 +14249,7 @@
    "views": 176,
    "score": 25.142857142857142,
    "erstellt": "2026-12-09T22:31:25Z",
-   "aktualisiert": 1796939562.9512684,
+   "aktualisiert": 1796982774.9147694,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HomelyStrongBatPartyTime-gCLx2YdWB6dzLsRj.mp4",
    "dauer": 37.8378,
    "layout": "blur",
@@ -14257,12 +14258,13 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HomelyStrongBatPartyTime-gCLx2YdWB6dzLsRj.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HomelyStrongBatPartyTime-gCLx2YdWB6dzLsRj.mp4",
+   "fehler": "zu alt"
   },
   "SincereLongPastaSoonerLater-zwBMVGlF3f4sffUg": {
    "id": "SincereLongPastaSoonerLater-zwBMVGlF3f4sffUg",
    "seit": 1796939562.966672,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "okan",
@@ -14270,7 +14272,7 @@
    "views": 27,
    "score": 1.2857142857142858,
    "erstellt": "2026-12-08T21:59:34Z",
-   "aktualisiert": 1796939635.0310457,
+   "aktualisiert": 1796982774.914772,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SincereLongPastaSoonerLater-zwBMVGlF3f4sffUg.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14279,7 +14281,8 @@
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SincereLongPastaSoonerLater-zwBMVGlF3f4sffUg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SincereLongPastaSoonerLater-zwBMVGlF3f4sffUg.mp4",
+   "fehler": "zu alt"
   },
   "CrackySassyDaikonImGlitch-d-iXfoGXZUv8Xr8W": {
    "id": "CrackySassyDaikonImGlitch-d-iXfoGXZUv8Xr8W",
