@@ -14118,7 +14118,7 @@
   "HandsomeAuspiciousLEDPeoplesChamp-RCL6p6kEuFlEvrIS": {
    "id": "HandsomeAuspiciousLEDPeoplesChamp-RCL6p6kEuFlEvrIS",
    "seit": 1796907777.9477918,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "haha",
@@ -14126,7 +14126,7 @@
    "views": 184,
    "score": 6.344827586206897,
    "erstellt": "2026-12-08T15:01:16Z",
-   "aktualisiert": 1796907815.1605499,
+   "aktualisiert": 1796952134.1608353,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_HandsomeAuspiciousLEDPeoplesChamp-RCL6p6kEuFlEvrIS.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14135,12 +14135,13 @@
    "caption": "AliBumayeTV eskaliert komplett 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV eskaliert komplett | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_HandsomeAuspiciousLEDPeoplesChamp-RCL6p6kEuFlEvrIS.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_HandsomeAuspiciousLEDPeoplesChamp-RCL6p6kEuFlEvrIS.mp4",
+   "fehler": "zu alt"
   },
   "CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P": {
    "id": "CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P",
    "seit": 1796907815.1741097,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "a",
@@ -14148,7 +14149,7 @@
    "views": 22,
    "score": 6.285714285714286,
    "erstellt": "2026-12-09T13:56:21Z",
-   "aktualisiert": 1796907853.2591805,
+   "aktualisiert": 1796952134.1608412,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14157,7 +14158,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P.mp4",
+   "fehler": "zu alt"
   },
   "ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9": {
    "id": "ProtectiveTrappedClamPeteZaroll-RFccU6X_2xoDbGT9",
