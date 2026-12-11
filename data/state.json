@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CalmPrettyFlamingoRitzMitz-O-BjhNA4wHANGauH.mp4",
    "fehler": "zu alt"
   },
-  "FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo": {
-   "id": "FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo",
-   "seit": 1795808030.6959174,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "123",
-   "url": "https://www.twitch.tv/eliasn97/clip/FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo",
-   "views": 87,
-   "score": 13.384615384615385,
-   "erstellt": "2026-11-27T16:39:11Z",
-   "aktualisiert": 1795808167.3946483,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo.mp4",
-   "dauer": 23.466667,
-   "layout": "blur",
-   "transkript": "du hast es in den Büchern. Matze, ja war heute nicht dabei. Matze ist auch immer bei einem dabei. Ich würde Spiel gerne mit Matze. Matze ist nämlich auch richtiger Malocha. Er zockt immer. Der Gershweiß noch wie früher, bis 4 Uhr, 3 Uhr Monopoly gespielt haben. Risiko bis 3 Uhr. ist alles vorbei",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo.mp4"
-  },
   "YawningEnergeticCoffeePeteZaroll-ri6rwfig-x1uCj5L": {
    "id": "YawningEnergeticCoffeePeteZaroll-ri6rwfig-x1uCj5L",
    "seit": 1795808057.9386547,
@@ -14279,7 +14255,7 @@
   "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM": {
    "id": "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM",
    "seit": 1796992955.557051,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "veni",
@@ -14287,12 +14263,14 @@
    "views": 168,
    "score": 6.588235294117647,
    "erstellt": "2026-12-10T19:19:27Z",
-   "aktualisiert": 1796993021.0759125,
+   "aktualisiert": 1797018133.4820864,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "haben wir denn hier noch so? also dieser fucking Malim, ich find's einfach problematisch, wenn man's mit so einem Menschen zu tun hat und nicht hinterfragt, was dieser Mensch eigentlich anstellt. So ein fucking Monte, der was berühmt geworden ist durch Kassino -Werbung. Ja, wir gesehen ist er einer der schlimmsten auf dieser Plattform und ihr spendet euer hart verdientes Geld an so einen. Okay, okay, okay, okay.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -14510,13 +14488,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FurryFilthyPartridgeVoHiYo-PoZq6qo-103haALo",
-   "ts": 1795808167.3946328,
-   "ok": true,
-   "id": "6b09dba6b5cd052fe2862bcc"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "UglyDelightfulDunlinSoonerLater-xoXTHqw4a6lD5e19",
@@ -16476,6 +16447,13 @@
    "ts": 1797015660.2578986,
    "ok": true,
    "id": "6b1c4861a005c256b609a56a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM",
+   "ts": 1797018133.482065,
+   "ok": true,
+   "id": "6b1c520a493a6639d490a6d5"
   }
  ],
  "hype": {},
