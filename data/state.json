@@ -14647,7 +14647,7 @@
   "TenderReliableBeaverOhMyDog-rRBOudfXumhUBLGd": {
    "id": "TenderReliableBeaverOhMyDog-rRBOudfXumhUBLGd",
    "seit": 1796983979.2453837,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "mclcmcmxm",
@@ -14655,12 +14655,14 @@
    "views": 32,
    "score": 12.8,
    "erstellt": "2026-12-10T21:38:11Z",
-   "aktualisiert": 1796984046.2660823,
+   "aktualisiert": 1796985391.6363366,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_TenderReliableBeaverOhMyDog-rRBOudfXumhUBLGd.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "sehr geiles Frust das gibt es nicht gibt Milie ist nicht so teuer die kostet PSA 100 Euro ist egal es ist meine Lieblingskarte Ich weiß noch nicht wie oft ich die habe das ist so krass ne Wow war erst einer von vier 25 jähriges Jubiläum",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16700,6 +16702,13 @@
    "ts": 1796980368.1946886,
    "ok": true,
    "id": "6b1bbe85fed779e34348e66a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TenderReliableBeaverOhMyDog-rRBOudfXumhUBLGd",
+   "ts": 1796985391.6363213,
+   "ok": true,
+   "id": "6b1bd2259ec8fcea655fc3e0"
   }
  ],
  "hype": {},
