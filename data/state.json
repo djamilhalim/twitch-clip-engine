@@ -14646,7 +14646,7 @@
   "GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx": {
    "id": "GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx",
    "seit": 1796989001.8875952,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "prep my meal",
@@ -14654,12 +14654,14 @@
    "views": 300,
    "score": 50.0,
    "erstellt": "2026-12-10T23:24:06Z",
-   "aktualisiert": 1796989066.020405,
+   "aktualisiert": 1796990439.2615435,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ich habe schon fast ganz. Schau mal, mein Mischter. Das ist das, was du gerade ist. Ja, ganz genau. 44 Gramm Protein, 7 bis 9 Minuten Mikrowelle. Clips, das schick du. Ja, ist so. Das, was ich gerade mache, muss ich nicht machen, aber ich zeige es euch jetzt. Und das Schicken -Terejax -Style. Auch Bombe, aber das geht nicht im Mikrowelle. 20 Minuten Mikrowelle, 16 Minuten Fahne. 1000 Gramm. Also Kilo. Das könnt ihr euch dann aufteilen. Sie haben -Fahne -Manager. Das musst du mal wahrmachen und dann in Protein -Raps rein. Aber ich bin faul, Bruder. ist mir zu ansteigend. Ich mach das rein, fertig. 40 Gramm Eiweiß, weg Ball ab, fertig. Fuck. Mali. Mali nicht mehr da?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Prep my meal 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Prep my meal | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16699,6 +16701,13 @@
    "ts": 1796985391.6363213,
    "ok": true,
    "id": "6b1bd2259ec8fcea655fc3e0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx",
+   "ts": 1796990439.261529,
+   "ok": true,
+   "id": "6b1be5dc536eec105bc73a44"
   }
  ],
  "hype": {},
