@@ -323,30 +323,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GloriousAbnegateMushroomMrDestructoid-lQ_nUeLWOKsCTaYT.mp4",
    "fehler": "zu alt"
   },
-  "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp": {
-   "id": "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp",
-   "seit": 1795796742.7645352,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "tim dämon",
-   "url": "https://www.twitch.tv/marli/clip/GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp",
-   "views": 29,
-   "score": 7.25,
-   "erstellt": "2026-11-26T18:23:35Z",
-   "aktualisiert": 1795799392.0603533,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "geht gerade mich rein. mal die Augen an, Guckt euch mal die Augen an. Guckt euch mal die... Das ist so brutal. Leute, guckt euch mal an, wie dämonisch besessen das ist. Guckt euch das an, nehmt das mal auf, meine Lieben. Nehmt das mal alle auf. Der ist komplett weg. Der Demo hat ihn komplett übernommen. bin wieder da. habt ihr das gesehen? Ist das geil.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Tim dämon 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Tim dämon | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp.mp4"
-  },
   "InterestingSpinelessGnatPartyTime-9K5MGbPI5Uad0VJc": {
    "id": "InterestingSpinelessGnatPartyTime-9K5MGbPI5Uad0VJc",
    "seit": 1795796814.2679996,
@@ -14348,7 +14324,7 @@
   "DarkAffluentLEDPRChase-YbvNKb5ZT-9qPDnm": {
    "id": "DarkAffluentLEDPRChase-YbvNKb5ZT-9qPDnm",
    "seit": 1796989066.037426,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "ali",
@@ -14356,12 +14332,14 @@
    "views": 273,
    "score": 11.617021276595745,
    "erstellt": "2026-12-10T19:21:17Z",
-   "aktualisiert": 1796989133.7515805,
+   "aktualisiert": 1797009589.8455877,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DarkAffluentLEDPRChase-YbvNKb5ZT-9qPDnm.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
@@ -14689,13 +14667,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GiftedPlayfulTermiteHeyGirl-tNkHmW2UzeMuuKJp",
-   "ts": 1795799392.060338,
-   "ok": true,
-   "id": "6b09b95bc4601a35669cdd28"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InterestingSpinelessGnatPartyTime-9K5MGbPI5Uad0VJc",
@@ -16655,6 +16626,13 @@
    "ts": 1797004764.7985866,
    "ok": true,
    "id": "6b1c1dd2a005c256b6fc72ec"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DarkAffluentLEDPRChase-YbvNKb5ZT-9qPDnm",
+   "ts": 1797009589.8455706,
+   "ok": true,
+   "id": "6b1c30aaa005c256b602b3e3"
   }
  ],
  "hype": {},
