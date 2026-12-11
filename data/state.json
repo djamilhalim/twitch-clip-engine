@@ -13955,7 +13955,7 @@
   "BlushingNimbleDuckVoHiYo-jiumEuoBRV5sETyz": {
    "id": "BlushingNimbleDuckVoHiYo-jiumEuoBRV5sETyz",
    "seit": 1796984046.2774742,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dw",
@@ -13963,7 +13963,7 @@
    "views": 66,
    "score": 8.8,
    "erstellt": "2026-12-10T16:43:17Z",
-   "aktualisiert": 1796984085.0041077,
+   "aktualisiert": 1797028038.833682,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BlushingNimbleDuckVoHiYo-jiumEuoBRV5sETyz.mp4",
    "dauer": 38.371667,
    "layout": "blur",
@@ -13972,12 +13972,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BlushingNimbleDuckVoHiYo-jiumEuoBRV5sETyz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BlushingNimbleDuckVoHiYo-jiumEuoBRV5sETyz.mp4",
+   "fehler": "zu alt"
   },
   "ProductiveManlyBorkHoneyBadger-t1fNiSEGz4z3tU9M": {
    "id": "ProductiveManlyBorkHoneyBadger-t1fNiSEGz4z3tU9M",
    "seit": 1796984085.0156643,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach sikim",
@@ -13985,7 +13986,7 @@
    "views": 82,
    "score": 8.631578947368421,
    "erstellt": "2026-12-10T19:18:43Z",
-   "aktualisiert": 1796984116.3781414,
+   "aktualisiert": 1797028038.833688,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ProductiveManlyBorkHoneyBadger-t1fNiSEGz4z3tU9M.mp4",
    "dauer": 28.862167,
    "layout": "blur",
@@ -13994,12 +13995,13 @@
    "caption": "Coach sikim 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach sikim | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ProductiveManlyBorkHoneyBadger-t1fNiSEGz4z3tU9M.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ProductiveManlyBorkHoneyBadger-t1fNiSEGz4z3tU9M.mp4",
+   "fehler": "zu alt"
   },
   "HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ": {
    "id": "HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ",
    "seit": 1796984116.389794,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "1.1",
@@ -14007,7 +14009,7 @@
    "views": 62,
    "score": 8.266666666666667,
    "erstellt": "2026-12-10T17:02:11Z",
-   "aktualisiert": 1796984176.206365,
+   "aktualisiert": 1797028038.8336911,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ.mp4",
    "dauer": 57.040317,
    "layout": "blur",
@@ -14016,7 +14018,8 @@
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ.mp4",
+   "fehler": "zu alt"
   },
   "GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx": {
    "id": "GiantCoyFlamingoNerfBlueBlaster-MoCPswqVHhJ5bqFx",
