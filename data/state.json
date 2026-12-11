@@ -14332,7 +14332,7 @@
   "AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl": {
    "id": "AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl",
    "seit": 1796915593.7859046,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -14340,7 +14340,7 @@
    "views": 15,
    "score": 3.0,
    "erstellt": "2026-12-10T08:21:14Z",
-   "aktualisiert": 1796915670.8248765,
+   "aktualisiert": 1796959583.051233,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14349,7 +14349,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4",
+   "fehler": "zu alt"
   },
   "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48": {
    "id": "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48",
