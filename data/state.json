@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_InventiveUgliestBeeNotATK-PoMrDhEE4L-LPKzv.mp4",
    "fehler": "zu alt"
   },
-  "PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ": {
-   "id": "PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ",
-   "seit": 1795784162.6447499,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "aymen soso",
-   "url": "https://www.twitch.tv/coachlim/clip/PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ",
-   "views": 29,
-   "score": 4.461538461538462,
-   "erstellt": "2026-11-26T21:16:40Z",
-   "aktualisiert": 1795784478.9263012,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "Was ist jetzt für Funk?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Aymen soso 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Aymen soso | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ.mp4"
-  },
   "LitigiousPhilanthropicAnacondaCoolStoryBro-Vib76ErEEhno3InU": {
    "id": "LitigiousPhilanthropicAnacondaCoolStoryBro-Vib76ErEEhno3InU",
    "seit": 1795784263.033372,
@@ -14668,7 +14644,7 @@
   "NimbleAgreeablePenguinPJSugar-WzOhksqJASYtwXTR": {
    "id": "NimbleAgreeablePenguinPJSugar-WzOhksqJASYtwXTR",
    "seit": 1796993021.0872774,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Just Chatting clip at 18m30s",
@@ -14676,12 +14652,14 @@
    "views": 29,
    "score": 6.444444444444445,
    "erstellt": "2026-12-10T18:48:09Z",
-   "aktualisiert": 1796993057.6550815,
+   "aktualisiert": 1796994269.60451,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_NimbleAgreeablePenguinPJSugar-WzOhksqJASYtwXTR.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Just Chatting clip at 18m30s 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Just Chatting clip at 18m30s | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14689,13 +14667,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PatientSmallOkapiHoneyBadger-NOMenxKFlGb3GzLJ",
-   "ts": 1795784478.9262846,
-   "ok": true,
-   "id": "6b097f14e94385a8fda6d6ed"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LitigiousPhilanthropicAnacondaCoolStoryBro-Vib76ErEEhno3InU",
@@ -16655,6 +16626,13 @@
    "ts": 1796993060.7971387,
    "ok": true,
    "id": "6b1bf023536eec105bcad271"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NimbleAgreeablePenguinPJSugar-WzOhksqJASYtwXTR",
+   "ts": 1796994269.604495,
+   "ok": true,
+   "id": "6b1bf4dac8ba57817f85ad7c"
   }
  ],
  "hype": {},
