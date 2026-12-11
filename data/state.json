@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CoyBigBasenjiPlanking-4MzSYyO_PzPhyOqz.mp4",
    "fehler": "zu alt"
   },
-  "QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW": {
-   "id": "QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW",
-   "seit": 1795766589.2355068,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "Soso treue was?",
-   "url": "https://www.twitch.tv/xrohat/clip/QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW",
-   "views": 56,
-   "score": 5.333333333333333,
-   "erstellt": "2026-11-26T21:22:11Z",
-   "aktualisiert": 1795770338.4298267,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW.mp4",
-   "dauer": 23.590233,
-   "layout": "blur",
-   "transkript": "ist oder ist es selber treue Muschi. Was? Was? Was hast du gerade gesagt? Du bastelst? Was? Was Was passiert? Was passiert? Warte mal. Ich distanziere mich hart, Kollege.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Soso treue was? 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Soso treue was? | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW.mp4"
-  },
   "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227": {
    "id": "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227",
    "seit": 1795766615.8981826,
@@ -14242,7 +14218,7 @@
   "AmericanEvilMageANELE-D1xiuULZp6tkyezr": {
    "id": "AmericanEvilMageANELE-D1xiuULZp6tkyezr",
    "seit": 1796936606.25625,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "Endlich das MEW",
@@ -14250,7 +14226,7 @@
    "views": 11,
    "score": 0.148,
    "erstellt": "2026-12-10T18:41:33Z",
-   "aktualisiert": 1796936647.589652,
+   "aktualisiert": 1796980356.056643,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AmericanEvilMageANELE-D1xiuULZp6tkyezr.mp4",
    "dauer": 21.994,
    "layout": "blur",
@@ -14259,7 +14235,8 @@
    "caption": "Endlich das MEW 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Endlich das MEW | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AmericanEvilMageANELE-D1xiuULZp6tkyezr.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AmericanEvilMageANELE-D1xiuULZp6tkyezr.mp4",
+   "fehler": "zu alt"
   },
   "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF": {
    "id": "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF",
@@ -14600,7 +14577,7 @@
   "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-": {
    "id": "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-",
    "seit": 1796976441.768161,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "fib",
@@ -14608,12 +14585,14 @@
    "views": 230,
    "score": 24.210526315789473,
    "erstellt": "2026-12-10T20:41:08Z",
-   "aktualisiert": 1796976492.5177495,
+   "aktualisiert": 1796980368.1947036,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "machen kann. Wo habt ihr gesehen? Phoebe macht drei Klimtzüge mit 10 Kilo würde mich kaputt schlagen. Die die ist breiter als Rohart. nicht macht Backflips aus Stand und so. hat Split. Triathlet. Ich sag der Rohart hat die damals zurückgehalten. 100%. Die hat Potenzialen. die hat Potenzialen bekommen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14687,13 +14666,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "QuaintMistyTroutBabyRage-RmV99D-jWjsrXykW",
-   "ts": 1795770338.429813,
-   "ok": true,
-   "id": "6b0947d8e94385a8fd8d5c46"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227",
@@ -16653,6 +16625,13 @@
    "ts": 1796975237.7334802,
    "ok": true,
    "id": "6b1baa7bf8a960ad80f5e5cf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-",
+   "ts": 1796980368.1946886,
+   "ok": true,
+   "id": "6b1bbe85fed779e34348e66a"
   }
  ],
  "hype": {},
