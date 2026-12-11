@@ -14024,7 +14024,7 @@
   "SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p": {
    "id": "SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p",
    "seit": 1796906370.0730321,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "8 mio für tattoo",
@@ -14032,7 +14032,7 @@
    "views": 55,
    "score": 7.857142857142857,
    "erstellt": "2026-12-08T19:02:50Z",
-   "aktualisiert": 1796906443.4368072,
+   "aktualisiert": 1796949727.2131953,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14041,7 +14041,8 @@
    "caption": "8 mio für tattoo 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "8 mio für tattoo | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p.mp4",
+   "fehler": "zu alt"
   },
   "BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_": {
    "id": "BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_",
@@ -14070,7 +14071,7 @@
   "StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g": {
    "id": "StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g",
    "seit": 1796906455.8255782,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "reaction auf kony",
@@ -14078,7 +14079,7 @@
    "views": 23,
    "score": 6.571428571428571,
    "erstellt": "2026-12-09T13:57:39Z",
-   "aktualisiert": 1796906494.0477097,
+   "aktualisiert": 1796949727.213199,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14087,7 +14088,8 @@
    "caption": "Reaction auf kony 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reaction auf kony | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g.mp4",
+   "fehler": "zu alt"
   },
   "SpookyHeartlessEagleGingerPower-IaSGvTC8i7nZXcnY": {
    "id": "SpookyHeartlessEagleGingerPower-IaSGvTC8i7nZXcnY",
