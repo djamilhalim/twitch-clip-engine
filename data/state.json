@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PlumpProductiveSlothTheRinger-nC8qn7-GciMWx1-B.mp4",
    "fehler": "zu alt"
   },
-  "MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk": {
-   "id": "MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk",
-   "seit": 1795782757.8388262,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/trymacs/clip/MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk",
-   "views": 35,
-   "score": 11.666666666666666,
-   "erstellt": "2026-11-26T10:15:40Z",
-   "aktualisiert": 1795788114.3472588,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk.mp4",
-   "dauer": 34.645,
-   "layout": "blur",
-   "transkript": "gibt dann? Wie soll ich Jason finden? mein Lehrerraum, gut. 1 von 6 verkackt. Scheiße. Das ist ein Klub? Könnt ihr mir bitte sagen, wo die... shit. ihr mir sagen, was die richtige Tür ist, bitte?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk.mp4"
-  },
   "SparklyShinyLatteEleGiggle-nsPhtOEXnMuDAbwO": {
    "id": "SparklyShinyLatteEleGiggle-nsPhtOEXnMuDAbwO",
    "seit": 1795782816.4586954,
@@ -14759,7 +14735,7 @@
   "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-": {
    "id": "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-",
    "seit": 1796997290.1623473,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "schlafparalyse",
@@ -14767,12 +14743,14 @@
    "views": 38,
    "score": 8.444444444444445,
    "erstellt": "2026-12-09T13:53:55Z",
-   "aktualisiert": 1796997383.581269,
+   "aktualisiert": 1796998732.5064065,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "bin ich wieder ins Bett gegangen. Und war dann aber wach. Ich bin dann kurz pissen gegangen und getrunken in echt, weil ich hatte Angst, dass es in echt ist. Dann habe ich mich wieder hingelegt und nach 2 Sekunden, ich merke so, ich lieg so auf Bauch. Ich merke in echt auf einmal meinen Zahlen macht wirklich so, dann war ich kurz in Schlafparalyse. Ich lieg so, ich gucke, ich kann meinen Arm nicht bewegen. Ich atme so ruhig. ich bewege einfach Arm. Ich gucke ich war gefangen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka kann nicht mehr 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka kann nicht mehr | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14824,13 +14802,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MoralKindEndivePeteZaroll-W58zIxLfSJMHmxPk",
-   "ts": 1795788114.3472426,
-   "ok": true,
-   "id": "6b098d48015034238d2f67f7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "StormySuspiciousHareRuleFive-xc8Dg7aQCM6VUzAY",
@@ -16790,6 +16761,13 @@
    "ts": 1796996882.697041,
    "ok": true,
    "id": "6b1bff08660174a97ebd5431"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-",
+   "ts": 1796998732.5063903,
+   "ok": true,
+   "id": "6b1c064236ed946992541d24"
   }
  ],
  "hype": {},
