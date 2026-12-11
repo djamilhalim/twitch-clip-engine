@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_YawningEnergeticCoffeePeteZaroll-ri6rwfig-x1uCj5L.mp4",
    "fehler": "zu alt"
   },
-  "ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN": {
-   "id": "ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN",
-   "seit": 1795811788.384951,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "hallo",
-   "url": "https://www.twitch.tv/coachlim/clip/ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN",
-   "views": 28,
-   "score": 5.090909090909091,
-   "erstellt": "2026-11-26T19:01:11Z",
-   "aktualisiert": 1795815546.1570058,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN.mp4"
-  },
   "WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ": {
    "id": "WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ",
    "seit": 1795811823.987535,
@@ -14445,7 +14421,7 @@
   "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8": {
    "id": "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
    "seit": 1797021871.3642297,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "schlägerei",
@@ -14453,12 +14429,14 @@
    "views": 175,
    "score": 18.42105263157895,
    "erstellt": "2026-12-10T22:00:35Z",
-   "aktualisiert": 1797021964.1036565,
+   "aktualisiert": 1797025631.7294436,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8.mp4",
    "dauer": 51.785067,
    "layout": "blur",
    "transkript": "Ja, bleib unten! Bleib unten, du! Bleib unten! Warte, warte, Kochi, spott mir! Warte, warte, lass mich! Lass mich! Lass mich! Ja!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14488,13 +14466,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ComfortableCourageousJaguarTwitchRaid-EXnPGf828Nw9a3EN",
-   "ts": 1795815546.15699,
-   "ok": true,
-   "id": "6b09f86f585cafb820e388fe"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SparklyHotEagleTTours-oriypU9NHjMIIzPH",
@@ -16454,6 +16425,13 @@
    "ts": 1797019349.0603256,
    "ok": true,
    "id": "6b1c56ca8f298016c65d46f3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
+   "ts": 1797025631.729426,
+   "ok": true,
+   "id": "6b1c6f55a005c256b615230c"
   }
  ],
  "hype": {},
