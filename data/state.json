@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CoyBigBasenjiPlanking-4MzSYyO_PzPhyOqz.mp4",
    "fehler": "zu alt"
   },
-  "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227": {
-   "id": "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227",
-   "seit": 1795766615.8981826,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "hahahahaha",
-   "url": "https://www.twitch.tv/mertabimula/clip/AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227",
-   "views": 57,
-   "score": 5.181818181818182,
-   "erstellt": "2026-11-26T21:00:45Z",
-   "aktualisiert": 1795776437.088489,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Papa stop!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227.mp4"
-  },
   "BlushingPeppyMonitorRalpherZ-inSpo_v-NrFxfWvn": {
    "id": "BlushingPeppyMonitorRalpherZ-inSpo_v-NrFxfWvn",
    "seit": 1795766649.112901,
@@ -14736,13 +14712,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AuspiciousSmoothGiraffeTooSpicy-Jt9hle-Rbs9dz227",
-   "ts": 1795776437.088472,
-   "ok": true,
-   "id": "6b095faa049983dcfbaf388b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ExcitedWrongLaptop4Head-vv5ZAvQPhxqaRAvG",
