@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PrettiestArborealOysterVoteYea-EZgW33rYFa4U_IQ3.mp4",
    "fehler": "zu alt"
   },
-  "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-": {
-   "id": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
-   "seit": 1795881489.6268275,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "amongus",
-   "url": "https://www.twitch.tv/eliasn97/clip/DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
-   "views": 30,
-   "score": 7.5,
-   "erstellt": "2026-11-26T19:52:15Z",
-   "aktualisiert": 1795885495.4012525,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-.mp4",
-   "dauer": 36.586,
-   "layout": "blur",
-   "transkript": "Gewinnt dieser Schmarrn. er nicht. Mannheimen. nicht. Beste Mannheimen. Beste Mannheimen. Weißt du, warum, weil du rausgeflogen bist? Die wussten nicht, in der Runde ein rausgeflogen ist. Wegen dir haben wir auch gewonnen. Ah, ein Trick. Das war locker. So, Bastard, eine Palette, eine ... Hush, Hush, Brownies kannst du damit holen. Hush Brownies. Arrak hast du gewonnen. Komm mal rein, fehlen zwei. Ich komm sofort rein. auf Fosen und Stethik. Was hast du für ein Profi Warum bist du Frau drauf?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-.mp4"
-  },
   "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB": {
    "id": "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB",
    "seit": 1795881543.6278117,
@@ -14483,7 +14459,7 @@
   "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6": {
    "id": "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6",
    "seit": 1797086018.481404,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Interpol most wanted guy",
@@ -14491,12 +14467,14 @@
    "views": 43,
    "score": 5.375,
    "erstellt": "2026-12-10T17:33:10Z",
-   "aktualisiert": 1797086065.9173725,
+   "aktualisiert": 1797095777.666034,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6.mp4",
    "dauer": 33.642,
    "layout": "blur",
    "transkript": "Mächtig im tiefsten Archiv Bruder Interpol most wanted top 10 Liste Er hat Pläne Bruder sieben Sterne suche alles ja",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Interpol most wanted guy 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Interpol most wanted guy | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14528,13 +14506,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
-   "ts": 1795885495.4012377,
-   "ok": true,
-   "id": "6b0b09ad253b566c9ce26f81"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ArtsySlipperyCaterpillarFutureMan-Gia-lLylwMnRXruB",
@@ -16494,6 +16465,13 @@
    "ts": 1797090952.0579355,
    "ok": true,
    "id": "6b1d6e86bc9ba00e32753e9f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6",
+   "ts": 1797095777.6660168,
+   "ok": true,
+   "id": "6b1d8157669944ad5fe7aaa3"
   }
  ],
  "hype": {},
