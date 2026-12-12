@@ -14486,7 +14486,7 @@
   "PopularInventiveSharkPastaThat-cwE6dpSqvHfRhsxp": {
    "id": "PopularInventiveSharkPastaThat-cwE6dpSqvHfRhsxp",
    "seit": 1797040998.0768661,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Der gesamte Planet besteht aus Karotten! Ab 21 uhr PoE2 mit Repaz und Kronko!  | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
@@ -14494,12 +14494,14 @@
    "views": 55,
    "score": 22.0,
    "erstellt": "2026-12-11T18:30:36Z",
-   "aktualisiert": 1797041051.159483,
+   "aktualisiert": 1797055670.8626897,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PopularInventiveSharkPastaThat-cwE6dpSqvHfRhsxp.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Gar nichts verbessert. Okay, und die andere, was andere war. FPS auf 60. ich nicht im FPS schon gesehen? Ah, hier. 60.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der gesamte Planet besteht aus Karotten! Ab 21 uhr PoE2 mit Repaz und Kronko! | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der gesamte Planet besteht aus Karotten! Ab 21 uhr PoE2 mit Repaz und Kronko! |… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16539,6 +16541,13 @@
    "ts": 1797030975.2985234,
    "ok": true,
    "id": "6b1c8434eb81417f37da4e5d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PopularInventiveSharkPastaThat-cwE6dpSqvHfRhsxp",
+   "ts": 1797055670.8626742,
+   "ok": true,
+   "id": "6b1ce4ace4127730e14438f3"
   }
  ],
  "hype": {},
