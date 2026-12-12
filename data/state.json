@@ -14503,6 +14503,30 @@
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz.mp4"
+  },
+  "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ": {
+   "id": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
+   "seit": 1797096981.9970546,
+   "status": "gepostet",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "komplett verschetzt",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
+   "views": 18,
+   "score": 3.0,
+   "erstellt": "2026-12-11T16:29:52Z",
+   "aktualisiert": 1797097041.621353,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "für ein Rochen, Bruder? Riese...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Komplett verschetzt 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Komplett verschetzt | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ.mp4"
   }
  },
  "posts": [
@@ -16472,6 +16496,13 @@
    "ts": 1797095777.6660168,
    "ok": true,
    "id": "6b1d8157669944ad5fe7aaa3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
+   "ts": 1797097041.6213365,
+   "ok": true,
+   "id": "6b1d8647e4127730e174de20"
   }
  ],
  "hype": {},
