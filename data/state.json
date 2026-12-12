@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_UglySilkyMonkeyOptimizePrime-3mX6W51qjeZfuV27.mp4",
    "fehler": "zu alt"
   },
-  "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk": {
-   "id": "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk",
-   "seit": 1795882946.3310516,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "kinder card",
-   "url": "https://www.twitch.tv/alibumayetv/clip/FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk",
-   "views": 5,
-   "score": 2.0,
-   "erstellt": "2026-11-26T21:58:59Z",
-   "aktualisiert": 1795889122.4190445,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "gute Raffaello ist glaube ich mit die Nummer eins mit schon Wunderbar ist mir auch bisschen so zu Weiß ich nicht du was ich gar nicht abhaben kann? Warte, warte, einer schreibt Kinderkarts. Ich schwöre Kinderkarts, der ist finde das richtig, dass es auch so trocken ist. Das ist so richtig fähig dicker haben das aber verändert, habt ihr schon die Neuversion gegessen, weil sie so viele, also die haben einen Neustraus gebracht, das ist so dünner",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Kinder card 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Kinder card | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk.mp4"
-  },
   "PricklyFuriousSproutOptimizePrime-VKe1I5Jz8Gk0r3B7": {
    "id": "PricklyFuriousSproutOptimizePrime-VKe1I5Jz8Gk0r3B7",
    "seit": 1795882991.7642481,
@@ -14413,7 +14389,7 @@
   "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW": {
    "id": "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
    "seit": 1797085994.48507,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali Crashout!",
@@ -14421,12 +14397,14 @@
    "views": 43,
    "score": 7.818181818181818,
    "erstellt": "2026-12-11T17:03:48Z",
-   "aktualisiert": 1797086018.463323,
+   "aktualisiert": 1797099498.9910705,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW.mp4",
    "dauer": 12.36235,
    "layout": "blur",
    "transkript": "Heftig, du bist Platin schätzt du? 19 oder so. Nein, 22. Ja? Darf ich raten bei dir? Ja. 52. Ich bin doch aber 5 Jahre junger jetzt",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali Crashout! 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali Crashout! | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14506,13 +14484,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FriendlySwissHorseradishBigBrother-afC2EvAtS6pch1mk",
-   "ts": 1795889122.4190304,
-   "ok": true,
-   "id": "6b0b17d71a50ad405056e4b3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
@@ -16472,6 +16443,13 @@
    "ts": 1797097041.6213365,
    "ok": true,
    "id": "6b1d8647e4127730e174de20"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
+   "ts": 1797099498.991054,
+   "ok": true,
+   "id": "6b1d8fe0e4127730e1781c55"
   }
  ],
  "hype": {},
