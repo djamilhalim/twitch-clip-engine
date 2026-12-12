@@ -300,30 +300,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB.mp4"
   },
-  "AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ": {
-   "id": "AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ",
-   "seit": 1795871565.4512208,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Sidney GTA6",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ",
-   "views": 19,
-   "score": 7.6,
-   "erstellt": "2026-11-26T16:08:30Z",
-   "aktualisiert": 1795876610.9656703,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "glaube er ist stark. Eigentlich glaube er Swiss -Santhan uns. Ninga? Schwachschen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Sidney GTA6 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sidney GTA6 | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ.mp4"
-  },
   "FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1": {
    "id": "FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1",
    "seit": 1795871652.4253461,
@@ -14666,13 +14642,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AmorphousAwkwardCrabsDuDudu-uLtl0duElU60d_QQ",
-   "ts": 1795876610.9656558,
-   "ok": true,
-   "id": "6b0ae6f88e7dd71de797c3ca"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo",
