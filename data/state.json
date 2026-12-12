@@ -277,30 +277,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4",
    "fehler": "zu alt"
   },
-  "FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya": {
-   "id": "FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya",
-   "seit": 1795850274.5287645,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "☀️ GEILER MANN GEILER TAG ☀️",
-   "url": "https://www.twitch.tv/papaplatte/clip/FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya",
-   "views": 59,
-   "score": 5.9,
-   "erstellt": "2026-11-27T19:33:39Z",
-   "aktualisiert": 1795856626.697379,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "das ist so crazy. Yo, Lini, was geht ab? Bist du gerade locked in? Yo. Was geht ab, Bro? Goonslayer 1? sagt nicht den ganzen Namen, Bro.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "☀️ GEILER MANN GEILER TAG ☀️ 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "☀️ GEILER MANN GEILER TAG ☀️ | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya.mp4"
-  },
   "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA": {
    "id": "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA",
    "seit": 1795851576.8475575,
@@ -14417,7 +14393,7 @@
   "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM": {
    "id": "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM",
    "seit": 1797062948.378914,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Buli Prediction",
@@ -14425,12 +14401,14 @@
    "views": 241,
    "score": 25.36842105263158,
    "erstellt": "2026-12-11T18:31:55Z",
-   "aktualisiert": 1797062982.062261,
+   "aktualisiert": 1797066800.1754525,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM.mp4",
    "dauer": 23.125,
    "layout": "blur",
    "transkript": "Unentschieden. Bremen Leverkusen unentschieden. Hoffen wir Bayern Mainz gewinnt gegen Freiburg. Frankfurt gewinnt gegen Klappar. Stuttgart gewinnt gegen Union. Elversberg gewinnt gegen Palaborn. Dortmund gewinnt gegen Augsburg. Leipzig gewinnt gegen Köln. Und der glorische HSV gewinnt gegen Scheike. So.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Buli Prediction 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Buli Prediction | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14504,13 +14482,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FurtiveGloriousIguanaFailFish-PoMc9Q9Xn4USy-Ya",
-   "ts": 1795856626.6973646,
-   "ok": true,
-   "id": "6b0a98e8057799d308b2447e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ProudWrongAlfalfaTakeNRG-aX8fgrVZDjKI2YWx",
@@ -16470,6 +16441,13 @@
    "ts": 1797061743.86747,
    "ok": true,
    "id": "6b1cfc65669944ad5fbedd86"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM",
+   "ts": 1797066800.1754324,
+   "ok": true,
+   "id": "6b1d102e6424bceeb20a2062"
   }
  ],
  "hype": {},
