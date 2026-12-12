@@ -14150,7 +14150,7 @@
   "SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx": {
    "id": "SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx",
    "seit": 1797030863.2850008,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ELI CRASHOUT",
@@ -14158,7 +14158,7 @@
    "views": 265,
    "score": 33.125,
    "erstellt": "2026-12-11T20:48:02Z",
-   "aktualisiert": 1797030895.0505967,
+   "aktualisiert": 1797074208.503083,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx.mp4",
    "dauer": 16.085,
    "layout": "blur",
@@ -14167,12 +14167,13 @@
    "caption": "ELI CRASHOUT 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "ELI CRASHOUT | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx.mp4",
+   "fehler": "zu alt"
   },
   "UnsightlyCalmPeachUncleNox-QfzUy0yKnWqfgHsn": {
    "id": "UnsightlyCalmPeachUncleNox-QfzUy0yKnWqfgHsn",
    "seit": 1797030895.0704784,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "entschuldigung",
@@ -14180,7 +14181,7 @@
    "views": 157,
    "score": 31.4,
    "erstellt": "2026-12-10T22:41:26Z",
-   "aktualisiert": 1797030962.5672548,
+   "aktualisiert": 1797074208.5030878,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_UnsightlyCalmPeachUncleNox-QfzUy0yKnWqfgHsn.mp4",
    "dauer": 37.3373,
    "layout": "blur",
@@ -14189,7 +14190,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UnsightlyCalmPeachUncleNox-QfzUy0yKnWqfgHsn.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UnsightlyCalmPeachUncleNox-QfzUy0yKnWqfgHsn.mp4",
+   "fehler": "zu alt"
   },
   "ImpossibleGiftedCrocodileBibleThump-9HYAc4fc97qfH7n6": {
    "id": "ImpossibleGiftedCrocodileBibleThump-9HYAc4fc97qfH7n6",
