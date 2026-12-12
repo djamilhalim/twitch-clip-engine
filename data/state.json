@@ -1,28 +1,5 @@
 {
  "clips": {
-  "WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ": {
-   "id": "WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ",
-   "seit": 1795811823.987535,
-   "status": "verworfen",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "msrli realt",
-   "url": "https://www.twitch.tv/alibumayetv/clip/WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ",
-   "views": 8,
-   "score": 3.2,
-   "erstellt": "2026-11-25T21:08:36Z",
-   "aktualisiert": 1795855410.781114,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Torz nicht sehr gut. Für jeden Topf gibt es einige Deckel, meine Achse. Bruder, wir haben, wir haben acht Milliarden Menschen auf dieser Erde, Bruder. eine Person, Bruder, mit der du in Klasse warst und so, wird jetzt nicht die einzige Person sein, mit der du Chemie hast, Bruder. Ach, sag ich doch auch immer, es gibt so viele Menschen auf der Welt, Es kann auch jederzeit passieren. Wir sind fünf Männer hier und wie viele Geschichten wir haben, obwohl wir nur zu 15 sind. Überleg mal,",
-   "gepostet_auf": [],
-   "caption": "Msrli realt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Msrli realt | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_WimpyPlausibleLorisCoolCat-upoQjr5pTXIsQqLJ.mp4",
-   "fehler": "zu alt"
-  },
   "ObeseExpensiveBillResidentSleeper-3fvjrVQ6_ccuOwgu": {
    "id": "ObeseExpensiveBillResidentSleeper-3fvjrVQ6_ccuOwgu",
    "seit": 1795821585.5656934,
@@ -14034,7 +14011,7 @@
   "PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ": {
    "id": "PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ",
    "seit": 1797021756.9836912,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "where im from",
@@ -14042,7 +14019,7 @@
    "views": 85,
    "score": 24.285714285714285,
    "erstellt": "2026-12-11T15:54:58Z",
-   "aktualisiert": 1797021871.3442736,
+   "aktualisiert": 1797065593.1792405,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14051,7 +14028,8 @@
    "caption": "Where im from 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Where im from | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ.mp4",
+   "fehler": "zu alt"
   },
   "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8": {
    "id": "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
@@ -14080,7 +14058,7 @@
   "SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W": {
    "id": "SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W",
    "seit": 1797021964.1235905,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "Tutorial und Schalke brechen Trymacs",
@@ -14088,7 +14066,7 @@
    "views": 13,
    "score": 1.166,
    "erstellt": "2026-12-11T20:20:29Z",
-   "aktualisiert": 1797022009.3615184,
+   "aktualisiert": 1797065593.1792452,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W.mp4",
    "dauer": 23.253,
    "layout": "blur",
@@ -14097,7 +14075,8 @@
    "caption": "Tutorial und Schalke brechen Trymacs 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #PathofExile2 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tutorial und Schalke brechen Trymacs | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W.mp4",
+   "fehler": "zu alt"
   },
   "FurtivePeacefulChowderSpicyBoy-7pBrvjiOxrUsjWtI": {
    "id": "FurtivePeacefulChowderSpicyBoy-7pBrvjiOxrUsjWtI",
