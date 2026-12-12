@@ -14078,7 +14078,7 @@
   "IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE": {
    "id": "IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE",
    "seit": 1796995537.0700965,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "tim1",
@@ -14086,7 +14086,7 @@
    "views": 135,
    "score": 5.510204081632653,
    "erstellt": "2026-12-10T19:26:55Z",
-   "aktualisiert": 1796995602.8730466,
+   "aktualisiert": 1797039793.4158504,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14095,7 +14095,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE.mp4",
+   "fehler": "zu alt"
   },
   "BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i": {
    "id": "BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i",
@@ -14124,7 +14125,7 @@
   "SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0": {
    "id": "SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0",
    "seit": 1796995635.6515212,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Just Chatting clip at 56m21s",
@@ -14132,7 +14133,7 @@
    "views": 17,
    "score": 3.7777777777777777,
    "erstellt": "2026-12-10T19:26:00Z",
-   "aktualisiert": 1796995666.6429324,
+   "aktualisiert": 1797039793.4158576,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14141,7 +14142,8 @@
    "caption": "Just Chatting clip at 56m21s 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Just Chatting clip at 56m21s | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0.mp4",
+   "fehler": "zu alt"
   },
   "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS": {
    "id": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
