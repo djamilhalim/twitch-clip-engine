@@ -184,30 +184,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PricklyFuriousSproutOptimizePrime-VKe1I5Jz8Gk0r3B7.mp4",
    "fehler": "zu alt"
   },
-  "SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm": {
-   "id": "SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm",
-   "seit": 1795896608.1080039,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "hahaha",
-   "url": "https://www.twitch.tv/coachlim/clip/SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm",
-   "views": 57,
-   "score": 7.125,
-   "erstellt": "2026-11-27T16:39:23Z",
-   "aktualisiert": 1795901694.382942,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "fahr mal die steck fingern danach du checkst gar nicht so schnell würdest du machen wie also so einfach leckt alles nass hin her von Seite oder dies auch in diese domina filmen du weißt du nicht man die steck fingern danach aber was machst du wenn es die gefällt würdest du weiterlassen und würdest du sagen boah fingern geht nicht aber krank es gefällt mutterfucker du da in habe Angst dass mir zu sehr gefällt man schwanz haben nicht ich mal geht richtig ab oder du fühlst richtig du stöhnt so irgendwann du schwanzlern ja man auf einmal du",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm.mp4"
-  },
   "InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV": {
    "id": "InnocentCrepuscularPandaRlyTho-sbwy_Nq9Fx6wzHpV",
    "seit": 1795896709.4303868,
@@ -14328,7 +14304,7 @@
   "AmazingPoisedOilLeeroyJenkins-3086e4pEj20QmUdo": {
    "id": "AmazingPoisedOilLeeroyJenkins-3086e4pEj20QmUdo",
    "seit": 1797108020.0503647,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "serda atci",
@@ -14336,12 +14312,14 @@
    "views": 44,
    "score": 7.333333333333333,
    "erstellt": "2026-12-11T16:42:50Z",
-   "aktualisiert": 1797108075.0549493,
+   "aktualisiert": 1797111744.180228,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AmazingPoisedOilLeeroyJenkins-3086e4pEj20QmUdo.mp4",
    "dauer": 35.05,
    "layout": "blur",
    "transkript": "wirklich. machst du das? Tage, je Tag. ich fahre jeden Tag nach Hause, schön nach der",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Serda atci 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Serda atci | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14371,13 +14349,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SpinelessUgliestHumanUnSane-jprt_ZWrQmPhU1Jm",
-   "ts": 1795901694.3829255,
-   "ok": true,
-   "id": "6b0b48f464285fb3373bb6a2"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "EsteemedSparklyCocoaDendiFace-Sb_v8Eairp15rm_v",
@@ -16337,6 +16308,13 @@
    "ts": 1797106816.4960318,
    "ok": true,
    "id": "6b1dac76669944ad5ff46823"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmazingPoisedOilLeeroyJenkins-3086e4pEj20QmUdo",
+   "ts": 1797111744.180213,
+   "ok": true,
+   "id": "6b1dbfb5f30f22d706ed6791"
   }
  ],
  "hype": {},
