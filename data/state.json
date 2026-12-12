@@ -13770,7 +13770,7 @@
   "ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA": {
    "id": "ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA",
    "seit": 1797072827.5746117,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Lex",
@@ -13778,7 +13778,7 @@
    "views": 30,
    "score": 12.0,
    "erstellt": "2026-12-11T17:48:37Z",
-   "aktualisiert": 1797072879.6754265,
+   "aktualisiert": 1797116693.9433799,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA.mp4",
    "dauer": 34.56,
    "layout": "blur",
@@ -13787,7 +13787,8 @@
    "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA.mp4",
+   "fehler": "zu alt"
   },
   "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI": {
    "id": "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI",
@@ -13816,7 +13817,7 @@
   "EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx": {
    "id": "EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx",
    "seit": 1797072922.6590295,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "DER DÜMMSTE FLIEGT | !wolt !idealo !inzone !supercell !scuf",
@@ -13824,7 +13825,7 @@
    "views": 44,
    "score": 5.866666666666666,
    "erstellt": "2026-12-11T17:37:45Z",
-   "aktualisiert": 1797072967.8489444,
+   "aktualisiert": 1797116693.9433837,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -13833,12 +13834,13 @@
    "caption": "DER DÜMMSTE FLIEGT | !wolt !idealo !inzone !supercell !scuf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "DER DÜMMSTE FLIEGT | !wolt !idealo !inzone !supercell !scuf | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx.mp4",
+   "fehler": "zu alt"
   },
   "PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc": {
    "id": "PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc",
    "seit": 1797072967.872885,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -13846,7 +13848,7 @@
    "views": 156,
    "score": 4.9523809523809526,
    "erstellt": "2026-12-10T19:31:21Z",
-   "aktualisiert": 1797073005.2780824,
+   "aktualisiert": 1797116693.9433858,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc.mp4",
    "dauer": 24.64,
    "layout": "blur",
@@ -13855,7 +13857,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc.mp4",
+   "fehler": "zu alt"
   },
   "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU": {
    "id": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
@@ -14346,6 +14349,96 @@
    "yt_titel": "SidneyEweka eskaliert komplett | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HedonisticFrailCrabsUnSane-fzBE_gNw9xhbdZbe.mp4"
+  },
+  "StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG": {
+   "id": "StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG",
+   "seit": 1797116556.4481342,
+   "status": "gepostet",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "Jonas Klaut",
+   "url": "https://www.twitch.tv/marli/clip/StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG",
+   "views": 745,
+   "score": 48.064516129032256,
+   "erstellt": "2026-12-12T20:38:04Z",
+   "aktualisiert": 1797116705.779134,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG.mp4",
+   "dauer": 18.005,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Jonas Klaut 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Jonas Klaut | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG.mp4"
+  },
+  "SavageGentleArugulaANELE-sAEkwFODxnz9Yyq2": {
+   "id": "SavageGentleArugulaANELE-sAEkwFODxnz9Yyq2",
+   "seit": 1797116583.0818646,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "GG",
+   "url": "https://www.twitch.tv/trymacs/clip/SavageGentleArugulaANELE-sAEkwFODxnz9Yyq2",
+   "views": 80,
+   "score": 32.0,
+   "erstellt": "2026-12-12T18:41:55Z",
+   "aktualisiert": 1797116631.5227988,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SavageGentleArugulaANELE-sAEkwFODxnz9Yyq2.mp4",
+   "dauer": 24.64,
+   "layout": "blur",
+   "transkript": "Gott, ich ziehe ab, ich hab keine Ahnung, ich zieh ab. ist denn? Das ist das gleiche Art, wie mein Regenbogen irgendwie katscht, aber in Gold, in Gold schwarz? Digger bei der Hand zittert, was ist das für eine Scheiße? Oh Gott, oh Gott, oh Gott, oh Gott, oh Gott, oh Gott, oh Gott.",
+   "gepostet_auf": [],
+   "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SavageGentleArugulaANELE-sAEkwFODxnz9Yyq2.mp4"
+  },
+  "FurtiveSecretiveWoodcockJKanStyle-gSvtyEe492JondeE": {
+   "id": "FurtiveSecretiveWoodcockJKanStyle-gSvtyEe492JondeE",
+   "seit": 1797116631.5382986,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "fibii",
+   "url": "https://www.twitch.tv/coachlim/clip/FurtiveSecretiveWoodcockJKanStyle-gSvtyEe492JondeE",
+   "views": 71,
+   "score": 28.4,
+   "erstellt": "2026-12-11T06:00:59Z",
+   "aktualisiert": 1797116670.5717778,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_FurtiveSecretiveWoodcockJKanStyle-gSvtyEe492JondeE.mp4",
+   "dauer": 29.312617,
+   "layout": "blur",
+   "transkript": "Ich muss ja bloß eins machen. habt ihr gesehen? Phoebe macht drei Klimzüge mit 10 Kilo Zuge, würde mich kaputt schlagen. Die die ist breiter als Rohart, Potenziale entfacht.",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FurtiveSecretiveWoodcockJKanStyle-gSvtyEe492JondeE.mp4"
+  },
+  "AstuteFancyHedgehogPJSalt-GC8GknPZpdvuQisR": {
+   "id": "AstuteFancyHedgehogPJSalt-GC8GknPZpdvuQisR",
+   "seit": 1797116670.5871794,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "schneedo rastet aus",
+   "url": "https://www.twitch.tv/marli/clip/AstuteFancyHedgehogPJSalt-GC8GknPZpdvuQisR",
+   "views": 421,
+   "score": 27.161290322580644,
+   "erstellt": "2026-12-12T19:16:05Z",
+   "aktualisiert": 1797116693.927855,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AstuteFancyHedgehogPJSalt-GC8GknPZpdvuQisR.mp4",
+   "dauer": 13.653,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Schneedo rastet aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Schneedo rastet aus | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AstuteFancyHedgehogPJSalt-GC8GknPZpdvuQisR.mp4"
   }
  },
  "posts": [
@@ -16315,6 +16408,13 @@
    "ts": 1797111744.180213,
    "ok": true,
    "id": "6b1dbfb5f30f22d706ed6791"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StrangeVainTigerTBCheesePull-5aMHEgei3JdskPCG",
+   "ts": 1797116705.7791188,
+   "ok": true,
+   "id": "6b1dd317bee0e9daaea90090"
   }
  ],
  "hype": {},
