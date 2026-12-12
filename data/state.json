@@ -14489,7 +14489,7 @@
   "ObliqueSolidArugulaPipeHype-HB4yCMaYRe7Tx1oQ": {
    "id": "ObliqueSolidArugulaPipeHype-HB4yCMaYRe7Tx1oQ",
    "seit": 1797075473.959048,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "john jones gegen Gorilla",
@@ -14497,12 +14497,14 @@
    "views": 58,
    "score": 12.88888888888889,
    "erstellt": "2026-12-10T23:48:12Z",
-   "aktualisiert": 1797075517.6923704,
+   "aktualisiert": 1797079482.398997,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ObliqueSolidArugulaPipeHype-HB4yCMaYRe7Tx1oQ.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "sollen die machen? Also 20 Stück, was sollen die machen? Ja, genau. was? Feustern! Ich sag wo gegen Feustern? Nein, Auf einmal ist Todes -Easy, ich dachte, nacheinander. Auf einmal, Bruder, alle gegen einen. Ja, das ist ja noch einfacher dann. Bruder, 20, John Jones. Prime, John Jones, wir reden von Prime. Guck mal, ey. Ein Silverback -Gorilla, ein Männchen, wiegt maximal 200 Kilo.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "John jones gegen Gorilla 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "John jones gegen Gorilla | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16608,6 +16610,13 @@
    "ts": 1797077025.6561124,
    "ok": true,
    "id": "6b1d3817bc9ba00e3263844d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ObliqueSolidArugulaPipeHype-HB4yCMaYRe7Tx1oQ",
+   "ts": 1797079482.3989801,
+   "ok": true,
+   "id": "6b1d41b96424bceeb217d4dd"
   }
  ],
  "hype": {},
