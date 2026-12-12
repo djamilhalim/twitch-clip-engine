@@ -14417,7 +14417,7 @@
   "RenownedResilientJamWutFace-gzfoq452uWwdCyYg": {
    "id": "RenownedResilientJamWutFace-gzfoq452uWwdCyYg",
    "seit": 1797062982.07776,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "das nervt",
@@ -14425,12 +14425,14 @@
    "views": 62,
    "score": 24.8,
    "erstellt": "2026-12-11T19:45:32Z",
-   "aktualisiert": 1797063046.566213,
+   "aktualisiert": 1797071623.3312116,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RenownedResilientJamWutFace-gzfoq452uWwdCyYg.mp4",
    "dauer": 51.2,
    "layout": "blur",
    "transkript": "ist auch gut. Ich will jetzt hier nicht, dass es Kult -Duell in der ersten Liga haben, auf einmal ist 5 -1 Schalke. Das wollen wir nicht. Das wäre nicht so kultig. ein schönes 2 -2 wollen wir.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das nervt 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das nervt | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16448,6 +16450,13 @@
    "ts": 1797066800.1754324,
    "ok": true,
    "id": "6b1d102e6424bceeb20a2062"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RenownedResilientJamWutFace-gzfoq452uWwdCyYg",
+   "ts": 1797071623.331196,
+   "ok": true,
+   "id": "6b1d22fde4127730e155bd80"
   }
  ],
  "hype": {},
