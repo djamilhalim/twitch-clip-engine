@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ObliqueGoodBananaKeepo-UsQ5ZylNDR35_TWk.mp4",
    "fehler": "zu alt"
   },
-  "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ": {
-   "id": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
-   "seit": 1795866318.4027598,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "OPA VERKACKT ÜBERFALL",
-   "url": "https://www.twitch.tv/mertabimula/clip/DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
-   "views": 156,
-   "score": 9.176470588235293,
-   "erstellt": "2026-11-28T03:12:24Z",
-   "aktualisiert": 1795870075.8577816,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "willst du mich verarschen dass das umkippt? du mich verarschen? ich denke ich hab ein Panzer Fortsättiger",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "OPA VERKACKT ÜBERFALL 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "OPA VERKACKT ÜBERFALL | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ.mp4"
-  },
   "PlumpSincereRedpandaUncleNox-gtYE69phVWjZdAfK": {
    "id": "PlumpSincereRedpandaUncleNox-gtYE69phVWjZdAfK",
    "seit": 1795866351.2934256,
@@ -14513,7 +14489,7 @@
   "PleasantSpikyFennelTBTacoRight-eQ-vppasnG0n7hpA": {
    "id": "PleasantSpikyFennelTBTacoRight-eQ-vppasnG0n7hpA",
    "seit": 1797075517.708013,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Es beginnt",
@@ -14521,12 +14497,14 @@
    "views": 154,
    "score": 12.833333333333334,
    "erstellt": "2026-12-11T22:00:49Z",
-   "aktualisiert": 1797075535.8849344,
+   "aktualisiert": 1797080699.202411,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PleasantSpikyFennelTBTacoRight-eQ-vppasnG0n7hpA.mp4",
    "dauer": 9.258,
    "layout": "blur",
    "transkript": "Ja, Hüsa hat mal wieder verrückt. nono. Ach, digga, diese Hure war!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14644,13 +14622,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DistinctObedientAlmondOSfrog-SvFZLprAh1Bu_RKQ",
-   "ts": 1795870075.857767,
-   "ok": true,
-   "id": "6b0acd71c6d7f1e722418470"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MildObservantPelicanPipeHype-qczOghC5RRZguwL3",
@@ -16617,6 +16588,13 @@
    "ts": 1797079482.3989801,
    "ok": true,
    "id": "6b1d41b96424bceeb217d4dd"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PleasantSpikyFennelTBTacoRight-eQ-vppasnG0n7hpA",
+   "ts": 1797080699.2023938,
+   "ok": true,
+   "id": "6b1d46706424bceeb219be71"
   }
  ],
  "hype": {},
