@@ -14093,7 +14093,7 @@
   "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU": {
    "id": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
    "seit": 1797075413.1892805,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trymacs zieht speziall card",
@@ -14101,12 +14101,14 @@
    "views": 35,
    "score": 14.0,
    "erstellt": "2026-12-11T14:08:21Z",
-   "aktualisiert": 1797075473.9433427,
+   "aktualisiert": 1797100706.692834,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs zieht speziall card 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs zieht speziall card | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16450,6 +16452,13 @@
    "ts": 1797099498.991054,
    "ok": true,
    "id": "6b1d8fe0e4127730e1781c55"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
+   "ts": 1797100706.6928194,
+   "ok": true,
+   "id": "6b1d94a06424bceeb231b7eb"
   }
  ],
  "hype": {},
