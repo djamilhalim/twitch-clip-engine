@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PrettiestArborealOysterVoteYea-EZgW33rYFa4U_IQ3.mp4",
    "fehler": "zu alt"
   },
-  "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS": {
-   "id": "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
-   "seit": 1795881574.0597477,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "Der Lehrer wenn die Klasse scheiße macht",
-   "url": "https://www.twitch.tv/papaplatte/clip/PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
-   "views": 31,
-   "score": 3.1,
-   "erstellt": "2026-11-26T18:21:10Z",
-   "aktualisiert": 1795891531.8353195,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS.mp4",
-   "dauer": 9.566667,
-   "layout": "blur",
-   "transkript": "Digger, ihr Verzicken, Bastarde, ich hoffe ihr brennt alle in der Hülle, Digger. Was eine Schwanz Kenning!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Lehrer wenn die Klasse scheiße macht 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Lehrer wenn die Klasse scheiße macht | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS.mp4"
-  },
   "AgileBoredAlligatorBrainSlug-AyeMYPonacb6hjU6": {
    "id": "AgileBoredAlligatorBrainSlug-AyeMYPonacb6hjU6",
    "seit": 1795882808.3016179,
@@ -14483,16 +14459,31 @@
    "yt_titel": "Komplett verschetzt | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ.mp4"
+  },
+  "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg": {
+   "id": "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg",
+   "seit": 1797101910.374783,
+   "status": "warteschlange",
+   "streamer": "papaplatte",
+   "quelle": "community",
+   "titel": "Papaplatte lacht über meinen Namen! 😂",
+   "url": "https://www.twitch.tv/papaplatte/clip/TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg",
+   "views": 12,
+   "score": 0.0525,
+   "erstellt": "2026-12-12T17:11:11Z",
+   "aktualisiert": 1797101936.4199772,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg.mp4",
+   "dauer": 15.018,
+   "layout": "blur",
+   "transkript": "Kommon, da war jetzt noch nicht einer dabei, der besser ist als Und sogar. Babambi? Timbo Schaffel? Nein, nein, nein, nein, Gott. Ich schürre, mein Name ist nicht so Mein Name ist nicht so bad.",
+   "gepostet_auf": [],
+   "caption": "Papaplatte lacht über meinen Namen! 😂 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Papaplatte lacht über meinen Namen! 😂 | Papaplatte #shorts",
+   "broadcaster_name": "Papaplatte",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PiercingThankfulHamFrankerZ--8Fbeeq5HLvhPuUS",
-   "ts": 1795891531.8353043,
-   "ok": true,
-   "id": "6b0b214a64285fb3372ac406"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
