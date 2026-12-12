@@ -14078,7 +14078,7 @@
   "PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5": {
    "id": "PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5",
    "seit": 1797041051.1791613,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ayman represent",
@@ -14086,7 +14086,7 @@
    "views": 92,
    "score": 12.266666666666667,
    "erstellt": "2026-12-11T23:18:55Z",
-   "aktualisiert": 1797041120.3280125,
+   "aktualisiert": 1797084731.784048,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5.mp4",
    "dauer": 36.38635,
    "layout": "blur",
@@ -14095,12 +14095,13 @@
    "caption": "Ayman represent 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ayman represent | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5.mp4",
+   "fehler": "zu alt"
   },
   "FrailFastCakeThisIsSparta-c6NdosMi47Q_9YbY": {
    "id": "FrailFastCakeThisIsSparta-c6NdosMi47Q_9YbY",
    "seit": 1797041120.347566,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Test Beziehung",
@@ -14108,7 +14109,7 @@
    "views": 121,
    "score": 12.1,
    "erstellt": "2026-12-11T21:51:15Z",
-   "aktualisiert": 1797041176.9999454,
+   "aktualisiert": 1797084731.7840533,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FrailFastCakeThisIsSparta-c6NdosMi47Q_9YbY.mp4",
    "dauer": 30.55,
    "layout": "blur",
@@ -14117,12 +14118,13 @@
    "caption": "Test Beziehung 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Test Beziehung | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FrailFastCakeThisIsSparta-c6NdosMi47Q_9YbY.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FrailFastCakeThisIsSparta-c6NdosMi47Q_9YbY.mp4",
+   "fehler": "zu alt"
   },
   "AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q": {
    "id": "AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q",
    "seit": 1797041177.019879,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali probiert sido döner",
@@ -14130,7 +14132,7 @@
    "views": 56,
    "score": 11.2,
    "erstellt": "2026-12-11T16:40:57Z",
-   "aktualisiert": 1797041224.9159048,
+   "aktualisiert": 1797084731.7840571,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q.mp4",
    "dauer": 26.760067,
    "layout": "blur",
@@ -14139,7 +14141,8 @@
    "caption": "Ali probiert sido döner 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali probiert sido döner | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q.mp4",
+   "fehler": "zu alt"
   },
   "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM": {
    "id": "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM",
@@ -14506,7 +14509,7 @@
   "SullenRelentlessOkapiTBTacoLeft-f0NBLXl4-FZAYqQ7": {
    "id": "SullenRelentlessOkapiTBTacoLeft-f0NBLXl4-FZAYqQ7",
    "seit": 1797081904.2599463,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "arafattt",
@@ -14514,12 +14517,14 @@
    "views": 51,
    "score": 9.272727272727273,
    "erstellt": "2026-12-11T18:21:00Z",
-   "aktualisiert": 1797081981.0303895,
+   "aktualisiert": 1797084744.1793373,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SullenRelentlessOkapiTBTacoLeft-f0NBLXl4-FZAYqQ7.mp4",
    "dauer": 46.954,
    "layout": "blur",
    "transkript": "doch immer bei jeden Tag im Laden. Würde ich auch immer noch. Würde ich auch immer noch. ob ich noch war? mach ich du jetzt diese Arabischsprache? Nein, so einfach mal alle sagen. ich Aber er hat danach auch Erdhoff danach.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16561,6 +16566,13 @@
    "ts": 1797082324.0793855,
    "ok": true,
    "id": "6b1d4cd26424bceeb21c1fa0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SullenRelentlessOkapiTBTacoLeft-f0NBLXl4-FZAYqQ7",
+   "ts": 1797084744.1792758,
+   "ok": true,
+   "id": "6b1d563df30f22d706ce28fe"
   }
  ],
  "hype": {},
