@@ -1,28 +1,5 @@
 {
  "clips": {
-  "RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs": {
-   "id": "RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs",
-   "seit": 1795850229.3484216,
-   "status": "verworfen",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "SHOPPING STREAM BLACK FRIDAY",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs",
-   "views": 20,
-   "score": 8.0,
-   "erstellt": "2026-11-27T14:38:10Z",
-   "aktualisiert": 1795893987.1557798,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "und war habt ihr den habt ihr den so selber konfiguriert oder habt ihr so ein sind meistens nicht so perfekt für stream oder okay doch für gaming schon aber nicht für stream so ist oft selber gebaut alles selbst gemacht seit die für freaks decker 2 7 broder tschüsch gibt es für max pc",
-   "gepostet_auf": [],
-   "caption": "SHOPPING STREAM BLACK FRIDAY 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "SHOPPING STREAM BLACK FRIDAY | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_RealOnerousArmadilloCorgiDerp-BQbo7N-NvYfTboFs.mp4",
-   "fehler": "zu alt"
-  },
   "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA": {
    "id": "DifficultTolerantKumquatNerfBlueBlaster-yl2Mq0wV-IKheaOA",
    "seit": 1795851576.8475575,
@@ -14161,7 +14138,7 @@
   "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp": {
    "id": "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
    "seit": 1797076870.808245,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hab zwei weiße väter und checke nicht",
@@ -14169,12 +14146,14 @@
    "views": 38,
    "score": 8.444444444444445,
    "erstellt": "2026-12-10T21:30:58Z",
-   "aktualisiert": 1797076892.6706111,
+   "aktualisiert": 1797104367.9552968,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp.mp4",
    "dauer": 14.57,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Hab zwei weiße väter und checke nicht 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hab zwei weiße väter und checke nicht | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16428,6 +16407,13 @@
    "ts": 1797103152.4964786,
    "ok": true,
    "id": "6b1d9e25466ad54a07872ec7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
+   "ts": 1797104367.9552803,
+   "ok": true,
+   "id": "6b1da2e5e4127730e17cd5e0"
   }
  ],
  "hype": {},
