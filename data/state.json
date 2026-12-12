@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PrettiestArborealOysterVoteYea-EZgW33rYFa4U_IQ3.mp4",
    "fehler": "zu alt"
   },
-  "BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo": {
-   "id": "BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo",
-   "seit": 1795881423.9664605,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/trymacs/clip/BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo",
-   "views": 46,
-   "score": 13.142857142857142,
-   "erstellt": "2026-11-27T16:46:06Z",
-   "aktualisiert": 1795881603.70364,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo.mp4",
-   "dauer": 41.258,
-   "layout": "blur",
-   "transkript": "Ja, die Leute fragen mich einer Alchemy Factory. Ja, das stimmt, das müssen wir auch noch weiter zocken. haben nicht die sind die Videos, die performen zwischendurch richtig geil, auch wenn du nicht dabei bist. Das ist geil, ja, ich hab's gesehen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo.mp4"
-  },
   "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-": {
    "id": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
    "seit": 1795881489.6268275,
@@ -14552,13 +14528,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BillowingClearButterflyAsianGlow-zFbDippLhKfvB2yo",
-   "ts": 1795881603.7036264,
-   "ok": true,
-   "id": "6b0afa794ebef2b6d4e90c96"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DeliciousPunchyDillOMGScoots-NSXghEkCmlqOa0G-",
