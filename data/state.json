@@ -184,30 +184,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RockyJollyLocustTheTarFu-gPc54Bwqhew72dgh.mp4",
    "fehler": "zu alt"
   },
-  "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB": {
-   "id": "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
-   "seit": 1795871313.2447748,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Coach verschenkt Rolex",
-   "url": "https://www.twitch.tv/coachlim/clip/MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
-   "views": 42,
-   "score": 4.9411764705882355,
-   "erstellt": "2026-11-27T19:35:58Z",
-   "aktualisiert": 1795892783.4084396,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "hülle dran dir das hier ist meine hülle dran und wenn ich die aufmacht kann ich nicht mehr hinmachen sonst hätte ich angezogen",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Coach verschenkt Rolex 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Coach verschenkt Rolex | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB.mp4"
-  },
   "FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1": {
    "id": "FamousVictoriousSmoothieAMPTropPunch-KF9I90JLfofNGFL1",
    "seit": 1795871652.4253461,
@@ -14299,7 +14275,7 @@
   "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z": {
    "id": "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
    "seit": 1797082076.655688,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "dwadaw",
@@ -14307,12 +14283,14 @@
    "views": 126,
    "score": 5.142857142857143,
    "erstellt": "2026-12-10T18:49:37Z",
-   "aktualisiert": 1797082213.6198661,
+   "aktualisiert": 1797103152.4964976,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MistyHelplessCurryYee--XmaDKB1I_zh-W4Z.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "VFITI Wemthais, Leute, der neue Wemthais Drop ist jetzt, okay? Und mit Spinning -Dings auch so genial, Bruder! Das ist so genial, Bruder! Das ist so genial, Bruder! Scoop, Scoop, Scoopa! Okay. Okay, okay, okay.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
@@ -14484,13 +14462,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MotionlessPlainCamelPhilosoraptor-5BzWllmFJi_layjB",
-   "ts": 1795892783.4084234,
-   "ok": true,
-   "id": "6b0b262d5d4376bde3cf1986"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CleverEsteemedMageUncleNox-vccdoCVP57UyF3WA",
@@ -16450,6 +16421,13 @@
    "ts": 1797100706.6928194,
    "ok": true,
    "id": "6b1d94a06424bceeb231b7eb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
+   "ts": 1797103152.4964786,
+   "ok": true,
+   "id": "6b1d9e25466ad54a07872ec7"
   }
  ],
  "hype": {},
