@@ -14416,7 +14416,7 @@
   "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ": {
    "id": "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
    "seit": 1797151232.0216074,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "deep talk haha",
@@ -14424,12 +14424,14 @@
    "views": 40,
    "score": 7.2727272727272725,
    "erstellt": "2026-12-11T17:31:02Z",
-   "aktualisiert": 1797151268.7129416,
+   "aktualisiert": 1797152644.4931028,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Deep talk haha 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Deep talk haha | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16469,6 +16471,13 @@
    "ts": 1797147620.9950435,
    "ok": true,
    "id": "6b1e4bda576400542862478a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
+   "ts": 1797152644.4930878,
+   "ok": true,
+   "id": "6b1e5f7a4e5641fbccb06f3d"
   }
  ],
  "hype": {},
