@@ -14095,7 +14095,7 @@
   "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK": {
    "id": "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK",
    "seit": 1797162482.5040488,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "hhv",
@@ -14103,12 +14103,14 @@
    "views": 181,
    "score": 7.24,
    "erstellt": "2026-12-12T19:30:06Z",
-   "aktualisiert": 1797162552.4775531,
+   "aktualisiert": 1797187306.7156408,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Tim. Kennst du irgendwelche Clips von Tim? Na klar. Rezitier mal eben was. Machen wir jetzt hier Rolpe. der muss immer schön die Miluletten Tee trinken, weißt du? Weil er mag wirklich Tee und weißt du? Und er trinkt auch mal aus einer großen Tasse. Weißt du? Und manchmal ist er so, weißt du? ist er einfach wirklich in seiner Wenn er in der Rolle ist, dann sagt er nicht mehr du, dann sagt er weißt du. Weißt du? Und ihr müsst einfach wissen, dass meinem Tag heute wirklich schon mit einem schönen violetten Tee angefangen hat. Und ich verstehe auch nicht den Redo, weil er ist...wollte ich durcheinander. Und er macht mir auch ein bisschen Angst und deswegen will ich auch nicht mit denen um zu tun haben.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -16375,6 +16377,13 @@
    "ts": 1797184886.5362167,
    "ok": true,
    "id": "6b1edd6b409ff9579885c00e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK",
+   "ts": 1797187306.7156227,
+   "ok": true,
+   "id": "6b1ee6e0409ff9579888d6c3"
   }
  ],
  "hype": {},
