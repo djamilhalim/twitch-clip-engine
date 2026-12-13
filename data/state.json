@@ -92,30 +92,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "fehler": "zu alt"
   },
-  "ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB": {
-   "id": "ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB",
-   "seit": 1795952801.3496509,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "Haha Ulne Jaa",
-   "url": "https://www.twitch.tv/xrohat/clip/ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB",
-   "views": 189,
-   "score": 9.0,
-   "erstellt": "2026-11-28T10:14:47Z",
-   "aktualisiert": 1795955738.698353,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "mal raststellen. Was? Hörst du komische Sachen zu schreiben? Das ist nicht korrekt. Hörst du auch damit? Fick's Kopf, wir pack deine Sachen, wir Endlich!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Haha Ulne Jaa 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Haha Ulne Jaa | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB.mp4"
-  },
   "ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co": {
    "id": "ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co",
    "seit": 1795952842.4305406,
@@ -14529,13 +14505,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB",
-   "ts": 1795955738.6983368,
-   "ok": true,
-   "id": "6b0c1c106bb6589bea76131d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K",
