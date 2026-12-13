@@ -71,30 +71,6 @@
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy.mp4"
   },
-  "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg": {
-   "id": "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
-   "seit": 1795961895.404619,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Zuschauerin bricht vater denn Fuß 🤯🤯",
-   "url": "https://www.twitch.tv/coachlim/clip/UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
-   "views": 41,
-   "score": 5.857142857142857,
-   "erstellt": "2026-11-28T20:17:33Z",
-   "aktualisiert": 1795974383.9772089,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "mich so schlecht gefühlt. hat im Verderben gestürzt, Bruder, die lacht einmal, Nein, ich schwöre, ich habe mich so schlecht gefühlt, aus, keine Luft mehr kommen, mir zu sehen. Wie ich mich? Ist der sauber geworden? Also ich habe mich mal geschubst, um als er sich so er hoch gezogen hat, er hat mich so richtig schlimm angeschaut. Ich habe noch nie so einen Blick gesehen in meinem Leben. Dann ich sage so mein Gott, es tut mir so leid und so. bin in mein Zimmer gegangen und bin nicht mal rausgekommen für einen Tag.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Zuschauerin bricht vater denn Fuß 🤯🤯 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Zuschauerin bricht vater denn Fuß 🤯🤯 | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg.mp4"
-  },
   "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5": {
    "id": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
    "seit": 1795965686.896335,
@@ -14073,7 +14049,7 @@
   "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa": {
    "id": "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
    "seit": 1797161161.74653,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "a",
@@ -14081,12 +14057,14 @@
    "views": 18,
    "score": 6.0,
    "erstellt": "2026-12-11T21:06:34Z",
-   "aktualisiert": 1797161228.4911144,
+   "aktualisiert": 1797184886.536242,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "jetzt, ich bin Millionär, ich bin Millionär geworden. Leute, ich habe immer auf Kürch gespuckt, gespuckt in Dortmund. heute, wenn ich alle volle Fotos. Alle volle Fotos mit mir. Ich habe geschmuckt. gesichter, abgeschmackt,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14462,13 +14440,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
-   "ts": 1795974383.977194,
-   "ok": true,
-   "id": "6b0c64ed7409e3e8629a8f18"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
@@ -16428,6 +16399,13 @@
    "ts": 1797183669.4434512,
    "ok": true,
    "id": "6b1ed8aba50980c69c647a4e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
+   "ts": 1797184886.5362167,
+   "ok": true,
+   "id": "6b1edd6b409ff9579885c00e"
   }
  ],
  "hype": {},
