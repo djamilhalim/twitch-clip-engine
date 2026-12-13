@@ -116,30 +116,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ThirstyFitCourgetteJebaited-R_mo_6ioqPf6K5Co.mp4"
   },
-  "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp": {
-   "id": "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
-   "seit": 1795954257.819756,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "bn",
-   "url": "https://www.twitch.tv/marli/clip/HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
-   "views": 22,
-   "score": 8.8,
-   "erstellt": "2026-11-28T18:37:50Z",
-   "aktualisiert": 1795959420.5841405,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp.mp4",
-   "dauer": 59.008,
-   "layout": "blur",
-   "transkript": "denke es wird gleich jemanden hauptet oder so kurz hier ich bin ready oder was du lange nicht mehr gesehen okay ist richtig tot Bruder. Oh nein Bruder, du bist nicht am trappen Bruder Ist krass nein Nein ist gar nicht krass Bruder. Was hast du dafür bezahlt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp.mp4"
-  },
   "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK": {
    "id": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
    "seit": 1795954343.7335417,
@@ -14056,7 +14032,7 @@
   "LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa": {
    "id": "LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa",
    "seit": 1797126924.7748954,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "GTA Fokus Hype trymacs",
@@ -14064,7 +14040,7 @@
    "views": 40,
    "score": 16.0,
    "erstellt": "2026-12-12T18:14:34Z",
-   "aktualisiert": 1797126970.0221221,
+   "aktualisiert": 1797170215.689523,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14073,12 +14049,13 @@
    "caption": "GTA Fokus Hype trymacs 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "GTA Fokus Hype trymacs | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa.mp4",
+   "fehler": "zu alt"
   },
   "DignifiedPowerfulFriseeEleGiggle-LhlNg15y9L8p7fAn": {
    "id": "DignifiedPowerfulFriseeEleGiggle-LhlNg15y9L8p7fAn",
    "seit": 1797126970.0375965,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Schnecke",
@@ -14086,7 +14063,7 @@
    "views": 92,
    "score": 13.142857142857142,
    "erstellt": "2026-12-12T00:06:37Z",
-   "aktualisiert": 1797127058.246983,
+   "aktualisiert": 1797170215.6895266,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_DignifiedPowerfulFriseeEleGiggle-LhlNg15y9L8p7fAn.mp4",
    "dauer": 57.834,
    "layout": "blur",
@@ -14095,7 +14072,8 @@
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DignifiedPowerfulFriseeEleGiggle-LhlNg15y9L8p7fAn.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DignifiedPowerfulFriseeEleGiggle-LhlNg15y9L8p7fAn.mp4",
+   "fehler": "zu alt"
   },
   "EasySmoothDiamondNinjaGrumpy-LXPaLDY_RtZ4vOju": {
    "id": "EasySmoothDiamondNinjaGrumpy-LXPaLDY_RtZ4vOju",
@@ -14573,13 +14551,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
-   "ts": 1795959420.5841198,
-   "ok": true,
-   "id": "6b0c2a72ccd8867028f9e020"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TiredHardWrenchCurseLit-t2eyHuGvwhIHEZwp",
