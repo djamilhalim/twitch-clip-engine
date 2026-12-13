@@ -95,30 +95,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg.mp4"
   },
-  "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF": {
-   "id": "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF",
-   "seit": 1795965632.2423875,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "hai",
-   "url": "https://www.twitch.tv/trymacs/clip/ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF",
-   "views": 30,
-   "score": 12.0,
-   "erstellt": "2026-11-28T18:43:56Z",
-   "aktualisiert": 1795968211.5996225,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "ist so ein Albtraum -Szenario für mich? Ja toll! Ich sterb! Da ist ein riesiger Tiger -High! Oh Mann!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF.mp4"
-  },
   "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5": {
    "id": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
    "seit": 1795965686.896335,
@@ -14507,13 +14483,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ResourcefulVivaciousMartenArgieB8-8QB6tF0lRJRB9HfF",
-   "ts": 1795968211.5996048,
-   "ok": true,
-   "id": "6b0c4cc929c771e720b7bef2"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
