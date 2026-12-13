@@ -23,30 +23,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "fehler": "zu alt"
   },
-  "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq": {
-   "id": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
-   "seit": 1795975588.3918366,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "community",
-   "titel": "kevin reagiert auf tiktok",
-   "url": "https://www.twitch.tv/papaplatte/clip/AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
-   "views": 11,
-   "score": 0.0595,
-   "erstellt": "2026-11-29T16:40:54Z",
-   "aktualisiert": 1795980628.8821335,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq.mp4",
-   "dauer": 31.424,
-   "layout": "blur",
-   "transkript": "wird aber immer sehr, sehr geil. Da freu ich mich sehr drauf. Würdest du sagen, bei ihm läuft es gut? Was ist das? hast du mit mir gemacht? ja, Holy shit. Holy shit, bro. Oder, least der Disney -Long ging gut ab. Bruder, der muss doch, als ob der noch nicht einmal gegangen ist, er immer noch Geld übrig oder was?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Kevin reagiert auf tiktok 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Kevin reagiert auf tiktok | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq.mp4"
-  },
   "BusyScaryPigWow-7EOeM0O3yT_js4UR": {
    "id": "BusyScaryPigWow-7EOeM0O3yT_js4UR",
    "seit": 1795975643.152893,
@@ -14257,7 +14233,7 @@
   "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp": {
    "id": "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp",
    "seit": 1797168914.5776217,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sid sri lanka",
@@ -14265,12 +14241,14 @@
    "views": 14,
    "score": 2.1538461538461537,
    "erstellt": "2026-12-11T15:43:36Z",
-   "aktualisiert": 1797168950.399393,
+   "aktualisiert": 1797190942.0339298,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp.mp4",
    "dauer": 35.34,
    "layout": "blur",
    "transkript": "language that you heard earlier was Tamil and I hope you have the How did you do? Geist mich so Sri Lanka. war ein Call. Mein Gott.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sid sri lanka 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sid sri lanka | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14372,13 +14350,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
-   "ts": 1795980628.8821192,
-   "ok": true,
-   "id": "6b0c7d52ccd886702822aa86"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
@@ -16331,6 +16302,13 @@
    "ts": 1797188522.250532,
    "ok": true,
    "id": "6b1eeb9f576400542895d347"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp",
+   "ts": 1797190942.033913,
+   "ok": true,
+   "id": "6b1ef513576400542898cd01"
   }
  ],
  "hype": {},
