@@ -14462,7 +14462,7 @@
   "InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt": {
    "id": "InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt",
    "seit": 1797172725.3356411,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali über gtine",
@@ -14470,12 +14470,14 @@
    "views": 24,
    "score": 4.363636363636363,
    "erstellt": "2026-12-13T11:41:03Z",
-   "aktualisiert": 1797172760.569426,
+   "aktualisiert": 1797181249.6235428,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "sag dir ehrlich, 60 .000 Schritte bei der Kälte war auch kalt. einer Woche war das. Wo ist das denn? der Kirche oder so. Irgendwann er das gemacht. Was macht Streamer? Streamer, -Tile, Streamer, Gamer. Die sitzen den ganzen Tag. Für die .000 Schritte als würde der ... redest gerade klein, die sind 100 .000 Schritte.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali über gtine 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali über gtine | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16449,6 +16451,13 @@
    "ts": 1797177629.806484,
    "ok": true,
    "id": "6b1ec11b57640054288917f2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt",
+   "ts": 1797181249.6235251,
+   "ok": true,
+   "id": "6b1ecf3ba50980c69c618fe9"
   }
  ],
  "hype": {},
