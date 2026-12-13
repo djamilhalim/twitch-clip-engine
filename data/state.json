@@ -14393,7 +14393,7 @@
   "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU": {
    "id": "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU",
    "seit": 1797151268.7246344,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "s",
@@ -14401,12 +14401,14 @@
    "views": 21,
    "score": 7.0,
    "erstellt": "2026-12-11T19:11:47Z",
-   "aktualisiert": 1797151336.615143,
+   "aktualisiert": 1797158708.6329026,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Scheiße. das war alles Tims Idee. Ich hab damit nichts zu tun. aber, nicht wohnt der denn? Ist das meine Nachbarschaft? glaub, Tim, ich glaub, du bist Ja, ich glaub, Tim, du wirst gejagt werden. weiß, ich hab geschworen. kurze Ansage, du kannst dich im Göttingen nicht verpicken lassen. Ja, hier ist meine Stadt. Ich jeder Herausforderung an, dann ist gut. Was? du Göttingen ein Verbot erteilt? eine verboten. Bruder, was kochst du? Was hast du gerade gemacht? Ja, ja, ey, ey, ey, ey, müssen hier, wir müssen, muss auch Kante zeigen, ne? hat Kante. Ich, ich, ich, ich, ich, ich zeig keine Kante. zeig den Schwarm am Messer. Warte mal, hier ist eine, die macht ASMR. Ich liebe ASMR. das Kati? Nee, Yasmin ASMR. Hat so eine Idee, Die hat abgelehnt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16424,6 +16426,13 @@
    "ts": 1797152644.4930878,
    "ok": true,
    "id": "6b1e5f7a4e5641fbccb06f3d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU",
+   "ts": 1797158708.6328886,
+   "ok": true,
+   "id": "6b1e772abee0e9daaed467fe"
   }
  ],
  "hype": {},
