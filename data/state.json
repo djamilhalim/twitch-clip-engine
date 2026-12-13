@@ -1,28 +1,5 @@
 {
  "clips": {
-  "TenderFineRedpandaFutureMan-T75JXpex5inSh26f": {
-   "id": "TenderFineRedpandaFutureMan-T75JXpex5inSh26f",
-   "seit": 1795939392.4299936,
-   "status": "verworfen",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "sid grüsst",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/TenderFineRedpandaFutureMan-T75JXpex5inSh26f",
-   "views": 7,
-   "score": 2.3333333333333335,
-   "erstellt": "2026-11-27T15:35:04Z",
-   "aktualisiert": 1795983075.9351156,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "Wie ihr wollt hab eh alles von LFT Schicken wir mal alles 2x 350 und nur an Mods Wo der Galileo Dampferprime? Ich küsse dich gerne doch Abschicken hier",
-   "gepostet_auf": [],
-   "caption": "Sid grüsst 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sid grüsst | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
-   "fehler": "zu alt"
-  },
   "BusyScaryPigWow-7EOeM0O3yT_js4UR": {
    "id": "BusyScaryPigWow-7EOeM0O3yT_js4UR",
    "seit": 1795975643.152893,
@@ -45,30 +22,6 @@
    "broadcaster_name": "Papaplatte",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BusyScaryPigWow-7EOeM0O3yT_js4UR.mp4",
    "fehler": "zu alt"
-  },
-  "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK": {
-   "id": "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
-   "seit": 1795981833.3575046,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "community",
-   "titel": "Reactions & Talks 🔥 |  !iconleague !doku !eligella !gaming !uncut !clips",
-   "url": "https://www.twitch.tv/eliasn97/clip/LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
-   "views": 14,
-   "score": 0.202,
-   "erstellt": "2026-11-29T17:40:52Z",
-   "aktualisiert": 1795983088.2361825,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Reactions & Talks 🔥 | !iconleague !doku !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Reactions & Talks 🔥 | !iconleague !doku !eligella !gaming !uncut !clips | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK.mp4"
   },
   "ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH": {
    "id": "ObservantEncouragingPenguinRalpherZ-5jFErZNSmXXm5_yH",
@@ -14352,13 +14305,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LitigiousAmericanNikudonHassaanChop-3oB4Nyd_-p2FscRK",
-   "ts": 1795983088.2361674,
-   "ok": true,
-   "id": "6b0c86e63e3c740122e1d572"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MotionlessAbstemiousCakeAMPEnergyCherry-9Kz22sU_chctAMEd",
