@@ -13981,7 +13981,7 @@
   "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3": {
    "id": "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3",
    "seit": 1797162588.609205,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "zypern malta",
@@ -13989,7 +13989,7 @@
    "views": 25,
    "score": 4.545454545454546,
    "erstellt": "2026-12-11T18:26:51Z",
-   "aktualisiert": 1797162655.1744177,
+   "aktualisiert": 1797206229.5068562,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -13998,7 +13998,8 @@
    "caption": "Zypern malta 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Zypern malta | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3.mp4",
+   "fehler": "zu alt"
   },
   "CrypticInquisitiveTurnipKevinTurtle-ne0kOt4MbTk7BVHm": {
    "id": "CrypticInquisitiveTurnipKevinTurtle-ne0kOt4MbTk7BVHm",
