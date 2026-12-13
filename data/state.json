@@ -119,31 +119,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5.mp4"
   },
-  "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD": {
-   "id": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
-   "seit": 1795970619.5684521,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "WTF",
-   "url": "https://www.twitch.tv/trymacs/clip/BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-11-28T18:45:40Z",
-   "aktualisiert": 1795973175.0061305,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "das geht ab, ich hab keine Ahnung. Maximale Ausdauer, Gesundheit und Fokus erholt. Wo der hin? Hals, Maul, Einfach Alien -Luftunterstützung?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD.mp4",
-   "fehlversuche": 1
-  },
   "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq": {
    "id": "AbstruseLachrymosePistachioRaccAttack-PvmOJtfiIF9EzLcq",
    "seit": 1795975588.3918366,
@@ -14348,7 +14323,7 @@
   "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7": {
    "id": "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
    "seit": 1797168883.491869,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "GTA VI STORY 20% Chapter II",
@@ -14356,12 +14331,14 @@
    "views": 16,
    "score": 2.4615384615384617,
    "erstellt": "2026-12-11T17:37:38Z",
-   "aktualisiert": 1797168914.5667048,
+   "aktualisiert": 1797183669.443468,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "GTA VI STORY 20% Chapter II 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "GTA VI STORY 20% Chapter II | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14485,13 +14462,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlitheRoundPieDatSheffy-rx8YxAnEOWL4lWPD",
-   "ts": 1795973175.0061147,
-   "ok": true,
-   "id": "6b0c602cfdca5b4894ea85a5"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "UninterestedPeacefulBasenjiAMPEnergyCherry-p01ryxg49ULdDoDg",
@@ -16451,6 +16421,13 @@
    "ts": 1797181249.6235251,
    "ok": true,
    "id": "6b1ecf3ba50980c69c618fe9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
+   "ts": 1797183669.4434512,
+   "ok": true,
+   "id": "6b1ed8aba50980c69c647a4e"
   }
  ],
  "hype": {},
