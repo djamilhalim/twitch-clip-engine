@@ -14438,7 +14438,7 @@
   "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT": {
    "id": "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT",
    "seit": 1797172636.6369288,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "1",
@@ -14446,12 +14446,14 @@
    "views": 65,
    "score": 9.285714285714286,
    "erstellt": "2026-12-11T19:07:39Z",
-   "aktualisiert": 1797172692.3095818,
+   "aktualisiert": 1797177629.8065007,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT.mp4",
    "dauer": 54.314,
    "layout": "blur",
    "transkript": "Endlich weiß ich woran es liegt. Ohne Reuz Reuz treffe ich einfach nicht mehr. Als ich den vor zwei Jahren noch hatte, habe ich Tore gemacht wie am Fließband. Danke für die Top Analyse. Bin ganz happy mit meinem derzeitigen Fuhrpark. Warum? Was hat Matthäus gesagt? Was hat er gesagt? Hat er ihn gefrontet wegen den Autos oder was hat er genau gesagt? Ein bisschen cringe aber auch. Aber guck mal Jbo, ich finde in einer heutigen Welt du kannst auch professionell sein und einfach ignorieren, aber ich finde genau so was fehlt heutzutage. Einfach mal so Fick drauf geben. Hier willst du von mir? So leicht zurück ragebetten. Wenn dich jemand dumm vollquatscht, dass du ihn auch mal zurück provozieren kannst.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16471,6 +16473,13 @@
    "ts": 1797172772.5004478,
    "ok": true,
    "id": "6b1eae1a2efac0defc21e9c2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT",
+   "ts": 1797177629.806484,
+   "ok": true,
+   "id": "6b1ec11b57640054288917f2"
   }
  ],
  "hype": {},
