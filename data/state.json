@@ -23,30 +23,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "fehler": "zu alt"
   },
-  "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy": {
-   "id": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
-   "seit": 1795954418.2214618,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "bdkekennd",
-   "url": "https://www.twitch.tv/marli/clip/ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
-   "views": 18,
-   "score": 7.2,
-   "erstellt": "2026-11-28T18:32:17Z",
-   "aktualisiert": 1795978212.1618278,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "ja. Und noch, deutsche Gabbana Jeans. Warte, ich leg die mal auf den Boden. Warte. Kaspar Scheiße, warte. Ja, die sieht gut aus. schön. sieht ordentlich aus. Ih, dein Fuß, Junge! Guck nicht auf meine Fisse, ja? Und hier guck mal, ich war bei so Cliffboch.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy.mp4"
-  },
   "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5": {
    "id": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
    "seit": 1795965686.896335,
@@ -14003,7 +13979,7 @@
   "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj": {
    "id": "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj",
    "seit": 1797161146.8013735,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "ich bin in der ahäüüü",
@@ -14011,12 +13987,14 @@
    "views": 31,
    "score": 8.857142857142858,
    "erstellt": "2026-12-11T22:17:33Z",
-   "aktualisiert": 1797161161.7354765,
+   "aktualisiert": 1797188522.2505476,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj.mp4",
    "dauer": 10.24,
    "layout": "blur",
    "transkript": "macht da .O .E. Scheiße. Inzackl! Jungs, pass auf! ich bin",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich bin in der ahäüüü 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich bin in der ahäüüü | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14418,13 +14396,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
-   "ts": 1795978212.1618125,
-   "ok": true,
-   "id": "6b0c73dd3e3c740122d8ab12"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ElegantSassyWolfBIRB-Bi7eRvLYPth1S0O5",
@@ -16384,6 +16355,13 @@
    "ts": 1797187306.7156227,
    "ok": true,
    "id": "6b1ee6e0409ff9579888d6c3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj",
+   "ts": 1797188522.250532,
+   "ok": true,
+   "id": "6b1eeb9f576400542895d347"
   }
  ],
  "hype": {},
