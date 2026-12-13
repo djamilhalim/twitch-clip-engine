@@ -13839,7 +13839,7 @@
   "ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq": {
    "id": "ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq",
    "seit": 1797151371.6728418,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "..",
@@ -13847,7 +13847,7 @@
    "views": 33,
    "score": 6.0,
    "erstellt": "2026-12-11T18:24:16Z",
-   "aktualisiert": 1797151429.4007201,
+   "aktualisiert": 1797195797.5466301,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq.mp4",
    "dauer": 49.173,
    "layout": "blur",
@@ -13856,7 +13856,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq.mp4",
+   "fehler": "zu alt"
   },
   "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z": {
    "id": "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z",
@@ -14303,6 +14304,28 @@
    "yt_titel": "Ali über gtine | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt.mp4"
+  },
+  "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV": {
+   "id": "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV",
+   "seit": 1797195770.6893663,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "d",
+   "url": "https://www.twitch.tv/coachlim/clip/CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV",
+   "views": 20,
+   "score": 2.857142857142857,
+   "erstellt": "2026-12-12T21:26:13Z",
+   "aktualisiert": 1797195797.5316906,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
+   "dauer": 17.578,
+   "layout": "blur",
+   "transkript": "Also dann Deutschland sucht die Latina, würd ich machen bei Discord? ja, Latina! Puff Streamer, ne? Ja, ja, nein, nein Coach, ich glaube, du würdest da gut passen. ich würd passen oder? Willst du eine Prostisone? nee, mal, komm mal!",
+   "gepostet_auf": [],
+   "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4"
   }
  },
  "posts": [
