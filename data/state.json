@@ -23,30 +23,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "fehler": "zu alt"
   },
-  "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK": {
-   "id": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
-   "seit": 1795954343.7335417,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "ist das echt?",
-   "url": "https://www.twitch.tv/xrohat/clip/LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
-   "views": 170,
-   "score": 7.555555555555555,
-   "erstellt": "2026-11-27T13:48:30Z",
-   "aktualisiert": 1795975752.9501598,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK.mp4",
-   "dauer": 53.4534,
-   "layout": "blur",
-   "transkript": "Das ist nicht echt gerade. Das schmeckt so wie Parfüm. öppne Öppne es! Öppne es! Öppne es! Bruder. Das schmeckt so wie Parfüm. das stinkig? Nein. Willst du das hier? es Fenster riechen. hast Ding? Ja. schmeckt gut. Bist du sicher, Nein.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ist das echt? 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ist das echt? | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK.mp4"
-  },
   "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy": {
    "id": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
    "seit": 1795954418.2214618,
@@ -14440,13 +14416,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LivelyTenuousBadgerSmoocherZ-49EEfRLtBnf5hdqK",
-   "ts": 1795975752.950145,
-   "ok": true,
-   "id": "6b0c6a467409e3e8629d6d84"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ZanyEncouragingNeanderthalBigBrother-6BKxJvJQ992--2Wy",
