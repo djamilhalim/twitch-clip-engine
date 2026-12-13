@@ -164,30 +164,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CoweringRockyFerretSwiftRage-vI6HSFxsq9qlo38K.mp4"
   },
-  "CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg": {
-   "id": "CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg",
-   "seit": 1795954169.1103928,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "sehr gut aussehnde streamerin",
-   "url": "https://www.twitch.tv/marli/clip/CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg",
-   "views": 24,
-   "score": 9.6,
-   "erstellt": "2026-11-28T17:50:21Z",
-   "aktualisiert": 1795954522.3442943,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "war sogar der ich für mich eigentlich haben wollte ja, ja, diese diese diese diese macht man mit ist nicht für chat weil es nur für Kunden eigentlich tatsächlich ja choppen",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Sehr gut aussehnde streamerin 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sehr gut aussehnde streamerin | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg.mp4"
-  },
   "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp": {
    "id": "HedonisticWealthyLionKAPOW-5KjXWh9PDW7ZGAFp",
    "seit": 1795954257.819756,
@@ -14286,7 +14262,7 @@
   "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z": {
    "id": "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z",
    "seit": 1797161116.4072526,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli spielt Glegg song",
@@ -14294,12 +14270,14 @@
    "views": 262,
    "score": 10.693877551020408,
    "erstellt": "2026-12-12T19:09:35Z",
-   "aktualisiert": 1797161146.7904117,
+   "aktualisiert": 1797165236.6322598,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z.mp4",
    "dauer": 20.037,
    "layout": "blur",
    "transkript": "schanke runter, Leute. Es ist halt Schlucken, denke ich mehr. Und trotzdem schadert es mich. Es gibt beider nichts Schöneres als Typen, die sich endlich mal trauen, so eine kleine Fotze wie mich anzusprechen und dann viel zu früh abspritzen. was, was, was, was? Was ist denn jetzt hier?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli spielt Glegg song 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli spielt Glegg song | marli #shorts",
    "broadcaster_name": "marli",
@@ -14551,13 +14529,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CredulousDoubtfulHerdKlappa-GocQMLW6hs-sm8Sg",
-   "ts": 1795954522.3442812,
-   "ok": true,
-   "id": "6b0c174fb0c89c1e602905a3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ObliqueConcernedOxPraiseIt-H_SEvMVsxltFmEiB",
@@ -16524,6 +16495,13 @@
    "ts": 1797164029.4279537,
    "ok": true,
    "id": "6b1e8bf32efac0defc152e9c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z",
+   "ts": 1797165236.6322455,
+   "ok": true,
+   "id": "6b1e90b2cc218f1d97a3cb4d"
   }
  ],
  "hype": {},
