@@ -1,28 +1,5 @@
 {
  "clips": {
-  "ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2": {
-   "id": "ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2",
-   "seit": 1795899223.1916168,
-   "status": "verworfen",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "paahahahahha",
-   "url": "https://www.twitch.tv/mertabimula/clip/ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2",
-   "views": 22,
-   "score": 1.9130434782608696,
-   "erstellt": "2026-11-26T21:58:07Z",
-   "aktualisiert": 1795943083.7546403,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ReliableGenerousWallabySpicyBoy-8pfMVp1azZis7Ye2.mp4",
-   "fehler": "zu alt"
-  },
   "AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW": {
    "id": "AdventurousInspiringMosquitoFutureMan-ZliuKDPzW0rakjrW",
    "seit": 1795907744.915694,
@@ -275,30 +252,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TenderFineRedpandaFutureMan-T75JXpex5inSh26f.mp4",
    "fehler": "zu alt"
-  },
-  "DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET": {
-   "id": "DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET",
-   "seit": 1795941842.6376333,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "luscholl",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET",
-   "views": 7,
-   "score": 2.3333333333333335,
-   "erstellt": "2026-11-27T17:46:35Z",
-   "aktualisiert": 1795943095.89252,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET.mp4",
-   "dauer": 23.133333,
-   "layout": "blur",
-   "transkript": "boah! Wenn ihr macht geiles Tor, freut sich gerade einfach, ihr erzählen siegundens Aura danach, macht Lukas du. kommt ich hoffe dieses Video hat euch sehr viel Spaß gemacht. Ich so neidig, dass die keine Kniechmerzen haben nach so viel Schüssen. Das gab ein Traumtor nach dem anderen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET.mp4"
   },
   "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU": {
    "id": "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU",
@@ -14505,13 +14458,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DeterminedPoisedQuailWTRuck-2A__dXa-NrfGSUET",
-   "ts": 1795943095.8925054,
-   "ok": true,
-   "id": "6b0beaad16ff01c0e510727a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AttractiveHeartlessDragonfruitCopyThis-B6_pLASUKyFjjQiU",
