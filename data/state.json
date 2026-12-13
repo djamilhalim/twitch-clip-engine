@@ -14049,7 +14049,7 @@
   "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K": {
    "id": "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K",
    "seit": 1797162552.4889293,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "redo spielt ball",
@@ -14057,12 +14057,14 @@
    "views": 161,
    "score": 6.44,
    "erstellt": "2026-12-12T19:24:34Z",
-   "aktualisiert": 1797162588.5982106,
+   "aktualisiert": 1797192159.205006,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "mal, klären. nein, nein. erstmal dribbeln. Äthianish Ding. Alter, der ist auf dem Punkt. kann nehmen. Guck mal hier, das schon was ist hier los? Scheiße, ja! Schere. wir den Pusten mal spielen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Redo spielt ball 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Redo spielt ball | marli #shorts",
    "broadcaster_name": "marli",
@@ -16309,6 +16311,13 @@
    "ts": 1797190942.033913,
    "ok": true,
    "id": "6b1ef513576400542898cd01"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K",
+   "ts": 1797192159.2049894,
+   "ok": true,
+   "id": "6b1ef9d44e5641fbcce1cd69"
   }
  ],
  "hype": {},
