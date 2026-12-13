@@ -14128,7 +14128,7 @@
   "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg": {
    "id": "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg",
    "seit": 1797101910.374783,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "Papaplatte lacht über meinen Namen! 😂",
@@ -14136,7 +14136,7 @@
    "views": 12,
    "score": 0.0525,
    "erstellt": "2026-12-12T17:11:11Z",
-   "aktualisiert": 1797101936.4199772,
+   "aktualisiert": 1797145203.7685115,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg.mp4",
    "dauer": 15.018,
    "layout": "blur",
@@ -14145,7 +14145,8 @@
    "caption": "Papaplatte lacht über meinen Namen! 😂 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte lacht über meinen Namen! 😂 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg.mp4",
+   "fehler": "zu alt"
   },
   "UglyCourteousJuiceAMPEnergy-WBaKSdAUngFZv4q_": {
    "id": "UglyCourteousJuiceAMPEnergy-WBaKSdAUngFZv4q_",
