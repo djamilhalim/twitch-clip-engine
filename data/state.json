@@ -14440,7 +14440,7 @@
   "EnchantingTentativeCurlewOptimizePrime-DPJNpkNf-OQ_BfHc": {
    "id": "EnchantingTentativeCurlewOptimizePrime-DPJNpkNf-OQ_BfHc",
    "seit": 1797163894.806082,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trymacs zieht evoli",
@@ -14448,12 +14448,14 @@
    "views": 30,
    "score": 7.5,
    "erstellt": "2026-12-11T13:59:59Z",
-   "aktualisiert": 1797163926.7990234,
+   "aktualisiert": 1797167648.5138447,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_EnchantingTentativeCurlewOptimizePrime-DPJNpkNf-OQ_BfHc.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Geileres können aber ein shiny cool habe ich doch noch nicht einfach eine karte damals so das glurak hier raus gejagt wenn wir viele verschiedene setz sehen das cool Gott Leider keine kein gutes centering war evoli reverse holo im wasser schwimmt ist leider keine zehn Und eivoli reverse holo",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs zieht evoli 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs zieht evoli | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16471,6 +16473,13 @@
    "ts": 1797165236.6322455,
    "ok": true,
    "id": "6b1e90b2cc218f1d97a3cb4d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "EnchantingTentativeCurlewOptimizePrime-DPJNpkNf-OQ_BfHc",
+   "ts": 1797167648.5138307,
+   "ok": true,
+   "id": "6b1e9a1e57640054287c9ba8"
   }
  ],
  "hype": {},
