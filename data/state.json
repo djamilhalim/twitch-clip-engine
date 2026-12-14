@@ -13979,7 +13979,7 @@
   "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU": {
    "id": "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU",
    "seit": 1797240444.7798178,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dhshwj",
@@ -13987,7 +13987,7 @@
    "views": 31,
    "score": 10.333333333333334,
    "erstellt": "2026-12-13T20:58:09Z",
-   "aktualisiert": 1797240493.764904,
+   "aktualisiert": 1797284074.087529,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -13996,7 +13996,8 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU.mp4",
+   "fehler": "zu alt"
   },
   "AffluentPolishedLegTriHard-XjPU78068x9HkMYC": {
    "id": "AffluentPolishedLegTriHard-XjPU78068x9HkMYC",
@@ -14235,7 +14236,7 @@
   "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM": {
    "id": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
    "seit": 1797249566.0709796,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "verrückt",
@@ -14243,12 +14244,14 @@
    "views": 128,
    "score": 5.565217391304348,
    "erstellt": "2026-12-12T21:18:35Z",
-   "aktualisiert": 1797249681.950981,
+   "aktualisiert": 1797284086.342413,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM.mp4",
    "dauer": 57.759,
    "layout": "blur",
    "transkript": "Also es macht auch schon was mit dir auf jeden Fall. ja. Aber ja. Ich bin ein bisschen speziell. Ich habe mir auch schon ein Stück von meinem Ohr abschneiden lassen. Das nächste Ohr kommt auch ab. Ich will noch ein Finger von mir amputieren. ist das, was du hast? ist denn, abschneiden lassen? Ja, ich habe mir so ein Stück raus schneiden lassen. Und den Bodel hier runter. Ich habe das an meine Community in ein Gewinnspiel verlos. Da gab es zwei glückliche Gewinner. gab einen Ohr zum Gewinnen? Ja, richtig. Per Anwalt. Ich habe alles abgeklärt und so, dass ich da nicht in den Schulitäten und so reinkomme. jetzt ich mir kommt das Ohr hier noch ab. Vielleicht auch eventuell komplett. Ich weiß noch nicht, wie man eine Reise, wo die hingeht. Wie komplettes Ohr? Ja, kann ich mir gut vorstellen jeden Fall. Ich wollte auch meine Nase vorne kappen. Da habe ich eine Abstimmung gehabt bei Instagram. Aber da hat die gesagt, ich soll das nicht machen. Also ich würde jetzt noch Relo Mali machen würde ",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli rastet komplett aus | marli #shorts",
    "broadcaster_name": "marli",
@@ -16467,6 +16470,13 @@
    "ts": 1797279260.1535327,
    "ok": true,
    "id": "6b204e111555530ac513ac72"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
+   "ts": 1797284086.342398,
+   "ok": true,
+   "id": "6b2060ec8e94aac05a3e0e14"
   }
  ],
  "hype": {},
