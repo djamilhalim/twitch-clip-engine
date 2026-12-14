@@ -14443,7 +14443,7 @@
   "SourCrowdedSardineOMGScoots-G8LpLgP590ZqEOhc": {
    "id": "SourCrowdedSardineOMGScoots-G8LpLgP590ZqEOhc",
    "seit": 1797248061.3294566,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "daniel",
@@ -14451,12 +14451,14 @@
    "views": 30,
    "score": 8.571428571428571,
    "erstellt": "2026-12-13T21:02:09Z",
-   "aktualisiert": 1797248111.4684792,
+   "aktualisiert": 1797256008.80325,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SourCrowdedSardineOMGScoots-G8LpLgP590ZqEOhc.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Aber ich meine, wir konnten doch...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16623,6 +16625,13 @@
    "ts": 1797253598.5660264,
    "ok": true,
    "id": "6b1fe9dd550d677fa20b130f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SourCrowdedSardineOMGScoots-G8LpLgP590ZqEOhc",
+   "ts": 1797256008.8032324,
+   "ok": true,
+   "id": "6b1ff347af95f8f041a1de17"
   }
  ],
  "hype": {},
