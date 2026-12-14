@@ -14052,7 +14052,7 @@
   "FitCaringSardineBudStar-fTnXf0vZV3yieDds": {
    "id": "FitCaringSardineBudStar-fTnXf0vZV3yieDds",
    "seit": 1797163926.8098347,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄",
@@ -14060,7 +14060,7 @@
    "views": 33,
    "score": 2.75,
    "erstellt": "2026-12-12T17:25:37Z",
-   "aktualisiert": 1797163957.771913,
+   "aktualisiert": 1797207433.6076267,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_FitCaringSardineBudStar-fTnXf0vZV3yieDds.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14069,12 +14069,13 @@
    "caption": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "🎄 GEILER MANN MACHT GEILE SACHEN 🎄 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_FitCaringSardineBudStar-fTnXf0vZV3yieDds.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_FitCaringSardineBudStar-fTnXf0vZV3yieDds.mp4",
+   "fehler": "zu alt"
   },
   "SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I": {
    "id": "SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I",
    "seit": 1797163957.7830074,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sid origins",
@@ -14082,7 +14083,7 @@
    "views": 15,
    "score": 2.3076923076923075,
    "erstellt": "2026-12-11T15:36:54Z",
-   "aktualisiert": 1797164017.3655243,
+   "aktualisiert": 1797207433.6076312,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14091,7 +14092,8 @@
    "caption": "Sid origins 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sid origins | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I.mp4",
+   "fehler": "zu alt"
   },
   "BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6": {
    "id": "BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6",
