@@ -14170,7 +14170,7 @@
   "PrettiestSpotlessKaleFloof-7BeBwsIzuRAF1CKL": {
    "id": "PrettiestSpotlessKaleFloof-7BeBwsIzuRAF1CKL",
    "seit": 1797168950.4102077,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "spiel",
@@ -14178,7 +14178,7 @@
    "views": 13,
    "score": 2.0,
    "erstellt": "2026-12-11T15:27:46Z",
-   "aktualisiert": 1797169008.3933234,
+   "aktualisiert": 1797212434.4132926,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PrettiestSpotlessKaleFloof-7BeBwsIzuRAF1CKL.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14187,7 +14187,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PrettiestSpotlessKaleFloof-7BeBwsIzuRAF1CKL.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PrettiestSpotlessKaleFloof-7BeBwsIzuRAF1CKL.mp4",
+   "fehler": "zu alt"
   },
   "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT": {
    "id": "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT",
