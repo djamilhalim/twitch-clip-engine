@@ -14511,7 +14511,7 @@
   "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j": {
    "id": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
    "seit": 1797204801.6167393,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "wowi",
@@ -14519,12 +14519,14 @@
    "views": 32,
    "score": 12.8,
    "erstellt": "2026-12-12T23:17:35Z",
-   "aktualisiert": 1797204869.5899117,
+   "aktualisiert": 1797228138.515319,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j.mp4",
    "dauer": 53.12,
    "layout": "blur",
    "transkript": "spirit link Es ist vorbei Es ist wirklich also leute wir haben glumander glutex glurak und charizard spirit link in einem booster Was ist das ich glaube sogar fairy ist potenzie",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16645,6 +16647,13 @@
    "ts": 1797203596.837667,
    "ok": true,
    "id": "6b1f2682bee0e9daae0c2ae4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
+   "ts": 1797228138.5153046,
+   "ok": true,
+   "id": "6b1f86605f81751efe4fb1b4"
   }
  ],
  "hype": {},
