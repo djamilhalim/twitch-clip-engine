@@ -46,30 +46,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AstuteTolerantPineappleDoggo-y9YF1xv743iUHKhN.mp4",
    "fehler": "zu alt"
   },
-  "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp": {
-   "id": "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
-   "seit": 1796031241.232586,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "masha träumt von basti?",
-   "url": "https://www.twitch.tv/papaplatte/clip/BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
-   "views": 38,
-   "score": 3.8,
-   "erstellt": "2026-11-29T17:19:09Z",
-   "aktualisiert": 1796053719.2325008,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Masha träumt von basti? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Masha träumt von basti? | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp.mp4"
-  },
   "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T": {
    "id": "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T",
    "seit": 1796031284.6640763,
@@ -14509,7 +14485,7 @@
   "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7": {
    "id": "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
    "seit": 1797253369.5578742,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Comeback",
@@ -14517,12 +14493,14 @@
    "views": 135,
    "score": 5.74468085106383,
    "erstellt": "2026-12-12T19:07:43Z",
-   "aktualisiert": 1797253424.7798605,
+   "aktualisiert": 1797263369.2301607,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7.mp4",
    "dauer": 31.765,
    "layout": "blur",
    "transkript": "Er hat gesagt, er mag es und ich bin ein. Mein Körper gehört nicht mehr mir und macht was er will. Das ist gut, um sich ficken lassen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -14642,13 +14620,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
-   "ts": 1796053719.232487,
-   "ok": true,
-   "id": "6b0d9acce2c26961e19ac697"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DependableArtsyPeanutAMPTropPunch-J6DO2aGsZk-L_w0T",
@@ -16601,6 +16572,13 @@
    "ts": 1797259709.1499534,
    "ok": true,
    "id": "6b2001b28f81ea77ce7852b7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
+   "ts": 1797263369.2301452,
+   "ok": true,
+   "id": "6b200ffe97e5a10744e84e49"
   }
  ],
  "hype": {},
