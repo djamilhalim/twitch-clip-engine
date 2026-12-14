@@ -14171,7 +14171,7 @@
   "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV": {
    "id": "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV",
    "seit": 1797195770.6893663,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "d",
@@ -14179,7 +14179,7 @@
    "views": 20,
    "score": 2.857142857142857,
    "erstellt": "2026-12-12T21:26:13Z",
-   "aktualisiert": 1797195797.5316906,
+   "aktualisiert": 1797239022.2821984,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
    "dauer": 17.578,
    "layout": "blur",
@@ -14188,7 +14188,8 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
+   "fehler": "zu alt"
   },
   "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy": {
    "id": "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy",
@@ -14553,7 +14554,7 @@
   "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B": {
    "id": "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
    "seit": 1797208754.9191465,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "uu",
@@ -14561,12 +14562,14 @@
    "views": 14,
    "score": 5.6,
    "erstellt": "2026-12-13T22:22:34Z",
-   "aktualisiert": 1797208788.754959,
+   "aktualisiert": 1797239035.8542416,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16555,6 +16558,13 @@
    "ts": 1797234165.5176933,
    "ok": true,
    "id": "6b1f9deb5764005428c8983a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
+   "ts": 1797239035.8542247,
+   "ok": true,
+   "id": "6b1fb0f1409ff95798c2a666"
   }
  ],
  "hype": {},
