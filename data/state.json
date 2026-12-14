@@ -14003,7 +14003,7 @@
   "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x": {
    "id": "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x",
    "seit": 1797244186.7999432,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "abu",
@@ -14011,7 +14011,7 @@
    "views": 19,
    "score": 4.222222222222222,
    "erstellt": "2026-12-13T12:28:14Z",
-   "aktualisiert": 1797244304.907994,
+   "aktualisiert": 1797287761.6715195,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14020,12 +14020,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x.mp4",
+   "fehler": "zu alt"
   },
   "ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh": {
    "id": "ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh",
    "seit": 1797244304.9277482,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "bitte",
@@ -14033,7 +14034,7 @@
    "views": 19,
    "score": 4.222222222222222,
    "erstellt": "2026-12-13T00:28:57Z",
-   "aktualisiert": 1797244346.7502675,
+   "aktualisiert": 1797287761.671523,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14042,7 +14043,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh.mp4",
+   "fehler": "zu alt"
   },
   "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS": {
    "id": "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
