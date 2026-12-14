@@ -47,30 +47,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc.mp4"
   },
-  "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck": {
-   "id": "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck",
-   "seit": 1796064767.5161567,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "z",
-   "url": "https://www.twitch.tv/coachlim/clip/PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck",
-   "views": 34,
-   "score": 7.555555555555555,
-   "erstellt": "2026-11-29T14:39:24Z",
-   "aktualisiert": 1796066016.1872566,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck.mp4"
-  },
   "SlipperyNiceSoybeanPicoMause-bimMhCn-chNSNnrA": {
    "id": "SlipperyNiceSoybeanPicoMause-bimMhCn-chNSNnrA",
    "seit": 1796068429.413555,
@@ -14073,7 +14049,7 @@
   "AffluentPolishedLegTriHard-XjPU78068x9HkMYC": {
    "id": "AffluentPolishedLegTriHard-XjPU78068x9HkMYC",
    "seit": 1797244105.2476969,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "a",
@@ -14081,12 +14057,14 @@
    "views": 34,
    "score": 6.8,
    "erstellt": "2026-12-14T00:56:37Z",
-   "aktualisiert": 1797244157.8631904,
+   "aktualisiert": 1797276818.0087116,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AffluentPolishedLegTriHard-XjPU78068x9HkMYC.mp4",
    "dauer": 33.621,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht mertabimula da?! 😂 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht mertabimula da?! 😂 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14554,13 +14532,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PeacefulProtectiveFoxPrimeMe-U13eWxrIDbimxZck",
-   "ts": 1796066016.1872416,
-   "ok": true,
-   "id": "6b0dcadec6757e84a18fb88b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc",
@@ -16520,6 +16491,13 @@
    "ts": 1797275566.2765021,
    "ok": true,
    "id": "6b203fa422b5db086d40bf5c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AffluentPolishedLegTriHard-XjPU78068x9HkMYC",
+   "ts": 1797276818.0086951,
+   "ok": true,
+   "id": "6b204490889b2fdd1115cd3c"
   }
  ],
  "hype": {},
