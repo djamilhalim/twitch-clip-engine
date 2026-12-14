@@ -14509,7 +14509,7 @@
   "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr": {
    "id": "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
    "seit": 1797278022.0885518,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Direkt brand",
@@ -14517,12 +14517,14 @@
    "views": 17,
    "score": 6.8,
    "erstellt": "2026-12-14T19:17:35Z",
-   "aktualisiert": 1797278043.7957373,
+   "aktualisiert": 1797279260.1535497,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr.mp4",
    "dauer": 18.645,
    "layout": "blur",
    "transkript": "Lass mich mal kurz landen. So, Rabattcode, Coach. Wattema? Wattema, Wattema, Wattema.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Direkt brand 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Direkt brand | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16489,6 +16491,13 @@
    "ts": 1797276818.0086951,
    "ok": true,
    "id": "6b204490889b2fdd1115cd3c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
+   "ts": 1797279260.1535327,
+   "ok": true,
+   "id": "6b204e111555530ac513ac72"
   }
  ],
  "hype": {},
