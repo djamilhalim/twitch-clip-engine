@@ -93,30 +93,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL.mp4"
   },
-  "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH": {
-   "id": "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
-   "seit": 1796062213.1836925,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ali",
-   "url": "https://www.twitch.tv/alibumayetv/clip/ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
-   "views": 5,
-   "score": 0.4166666666666667,
-   "erstellt": "2026-11-29T18:25:29Z",
-   "aktualisiert": 1796062260.9899948,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "Es tut mir leid. Aber so schlecht muss man jetzt aber auch nicht... Ich rede ja nicht schlecht über Dortmund. Ich sage ja nur, dass sie einfach nicht konkurrenzfähig sind. Gegensatz... Loflecht, ich heiße Ali, nicht mal Ali. Du gehst mir auf den Herzen mit diesen Ali. Ach, Bundesliga tot, man ja. Aber so schnell... Ja. Aber Hertha. Hertha ist gut. Hertha heute oder gestern, viel Null wiedergewonnen. Ich sage euch ehrlich...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH.mp4"
-  },
   "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc": {
    "id": "SwissPrettyBeeDeIlluminati-vt39NYWD0phXWTAc",
    "seit": 1796064683.6684346,
@@ -14121,7 +14097,7 @@
   "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj": {
    "id": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
    "seit": 1797240356.5326252,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ahahahhaa",
@@ -14129,12 +14105,14 @@
    "views": 37,
    "score": 12.333333333333334,
    "erstellt": "2026-12-13T22:06:26Z",
-   "aktualisiert": 1797240444.7594972,
+   "aktualisiert": 1797271931.398331,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "Du checkst nicht. Das ist Mortadella Wurst, Butter und Brot. Ist das in der dicke Scheibe? Sind die selber geschnitten? der doppelte Stack genommen. Der hat zwei Stacks genommen. Ich meine hier, das hier ist eine Scheibe und das eine Scheibe. Das und das. Aber allgemein von der dicke her ist sie ein bisschen dick. Nein, das kommt dir nur so vor, weil du hier diese siehst. Hier siehst du das, weißt du? ist doppelte Schicht. Nein, ich guck hier, Bruder. Hier weiß ich doppelt, eins, zwei. Ich guck hier nur das hier. Und das hier sieht mir ein bisschen dick aus, als normal aus der Packung. Ich würde gerne wissen vom Ding her. Aber ja, es ist ganz einfaches Brot, aber das macht, was es soll, einfach lecker. hat Schwein noch dazu geschrieben. hat geschrieben, das kann ich nicht bewerten.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14642,13 +14620,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ConcernedIncredulousWitchCorgiDerp-OCZNsv4Xyf38ExHH",
-   "ts": 1796062260.9899802,
-   "ok": true,
-   "id": "6b0dbc321905b1dabbc9f874"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL",
@@ -16601,6 +16572,13 @@
    "ts": 1797269510.9332068,
    "ok": true,
    "id": "6b2028051014cb15cf4a0a82"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
+   "ts": 1797271931.3983169,
+   "ok": true,
+   "id": "6b203171328c08138e48d157"
   }
  ],
  "hype": {},
