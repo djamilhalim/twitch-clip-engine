@@ -1,28 +1,5 @@
 {
  "clips": {
-  "SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH": {
-   "id": "SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH",
-   "seit": 1795993059.3642032,
-   "status": "verworfen",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Outift des jahres",
-   "url": "https://www.twitch.tv/alibumayetv/clip/SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH",
-   "views": 5,
-   "score": 1.1111111111111112,
-   "erstellt": "2026-11-29T19:52:51Z",
-   "aktualisiert": 1796036360.6441753,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Outift des jahres 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Outift des jahres | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SillyIronicDiscPrimeMe-_dmVvfpefek8q9pH.mp4",
-   "fehler": "zu alt"
-  },
   "CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O": {
    "id": "CrispyNiceBunnyPeoplesChamp-mO6KpRYpZwpl116O",
    "seit": 1795994370.8005085,
@@ -14194,7 +14171,7 @@
   "WildCourteousHippoFutureMan-7samVi8SdeWvCCfG": {
    "id": "WildCourteousHippoFutureMan-7samVi8SdeWvCCfG",
    "seit": 1797203474.4946697,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "f",
@@ -14202,7 +14179,7 @@
    "views": 158,
    "score": 13.73913043478261,
    "erstellt": "2026-12-13T18:15:52Z",
-   "aktualisiert": 1797203512.336387,
+   "aktualisiert": 1797246765.7412524,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_WildCourteousHippoFutureMan-7samVi8SdeWvCCfG.mp4",
    "dauer": 30.066667,
    "layout": "blur",
@@ -14211,12 +14188,13 @@
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_WildCourteousHippoFutureMan-7samVi8SdeWvCCfG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_WildCourteousHippoFutureMan-7samVi8SdeWvCCfG.mp4",
+   "fehler": "zu alt"
   },
   "DarlingKitschyAntBudStar-utVvh0vx-SDfDGHe": {
    "id": "DarlingKitschyAntBudStar-utVvh0vx-SDfDGHe",
    "seit": 1797203512.3495116,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Schief",
@@ -14224,7 +14202,7 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-12T21:17:22Z",
-   "aktualisiert": 1797203551.1607854,
+   "aktualisiert": 1797246765.7412574,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DarlingKitschyAntBudStar-utVvh0vx-SDfDGHe.mp4",
    "dauer": 30.336,
    "layout": "blur",
@@ -14233,12 +14211,13 @@
    "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DarlingKitschyAntBudStar-utVvh0vx-SDfDGHe.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DarlingKitschyAntBudStar-utVvh0vx-SDfDGHe.mp4",
+   "fehler": "zu alt"
   },
   "RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h": {
    "id": "RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h",
    "seit": 1797203551.1741016,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Pokale an Kroko",
@@ -14246,7 +14225,7 @@
    "views": 92,
    "score": 8.0,
    "erstellt": "2026-12-13T20:46:26Z",
-   "aktualisiert": 1797203584.7750878,
+   "aktualisiert": 1797246765.7412605,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h.mp4",
    "dauer": 25.194,
    "layout": "blur",
@@ -14255,7 +14234,8 @@
    "caption": "Pokale an Kroko 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Pokale an Kroko | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h.mp4",
+   "fehler": "zu alt"
   },
   "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j": {
    "id": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
