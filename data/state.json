@@ -14509,7 +14509,7 @@
   "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_": {
    "id": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
    "seit": 1797253472.9722009,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "anscheinend unendlich scheiße...",
@@ -14517,12 +14517,14 @@
    "views": 36,
    "score": 2.25,
    "erstellt": "2026-12-12T19:52:17Z",
-   "aktualisiert": 1797253504.6814818,
+   "aktualisiert": 1797269510.9332209,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_.mp4",
    "dauer": 15.872,
    "layout": "blur",
    "transkript": "sind Team Eliminier. Oh, geil! Die waren anscheinend scheiße, checkt ihr? Club noch Ist nicht mein Tag heute. Scheiße auf.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Anscheinend unendlich scheiße... 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Anscheinend unendlich scheiße... | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14617,6 +14619,50 @@
    "yt_titel": "Max is beleidigt | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_EagerClumsyPidgeonHassanChop-P_bKZ6cqtP4L8v31.mp4"
+  },
+  "AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6": {
+   "id": "AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6",
+   "seit": 1797269414.6774611,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "community",
+   "titel": "LMAOOOOOOOO",
+   "url": "https://www.twitch.tv/trymacs/clip/AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6",
+   "views": 21,
+   "score": 0.218,
+   "erstellt": "2026-12-14T14:38:23Z",
+   "aktualisiert": 1797269475.4439554,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6.mp4",
+   "dauer": 59.84,
+   "layout": "blur",
+   "transkript": "Keine inschweiligen haben keine türen schloss du kannst keine tü abschließen schon mal zack dann du hörst die leute du hörst romatra husten hörst revi auflegen du hast platte englisch reden du hörst und rum schreien in du hörst du hörst röpsten und furzen also ich weiß nicht wie die in den vibe kommen ich will sie auch nicht vorstellen ich finde finde es schlimm das zbx und romatra so offen damit umgehen auch",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #ARKSurvivalAscended #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6.mp4"
+  },
+  "JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM": {
+   "id": "JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM",
+   "seit": 1797269475.454799,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "community",
+   "titel": "regel",
+   "url": "https://www.twitch.tv/trymacs/clip/JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM",
+   "views": 11,
+   "score": 0.186,
+   "erstellt": "2026-12-14T15:44:52Z",
+   "aktualisiert": 1797269508.1658208,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4",
+   "dauer": 30.004,
+   "layout": "blur",
+   "transkript": "kommst hier, darf keiner er, seitdem wir hier sind, über Sexspitzeuge fixen. ist das ist ja Aber Das ist ganze Flugzone, das sich... ist ist nicht so schwer. ist nicht so schwer. Außer dem du haust doch auch die Buczitzel auf. Ja, du bist ein Horspritzer hier. ich den Horspritzer. Nein, also die vier ist schon... Nein, nicht ich. ich, so Nein, ihr, du bist Sexkrank.",
+   "gepostet_auf": [],
+   "caption": "Trymacs eskaliert komplett 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #ARKSurvivalAscended #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Trymacs eskaliert komplett | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4"
   }
  },
  "posts": [
@@ -16579,6 +16625,13 @@
    "ts": 1797268210.622238,
    "ok": true,
    "id": "6b2022f14ffc4a8bbcdf2b0d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
+   "ts": 1797269510.9332068,
+   "ok": true,
+   "id": "6b2028051014cb15cf4a0a82"
   }
  ],
  "hype": {},
