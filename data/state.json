@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HeartlessAgreeableSeahorseUnSane-sITTd2iHN9GaBlcZ.mp4",
    "fehler": "zu alt"
   },
-  "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1": {
-   "id": "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
-   "seit": 1796020016.255528,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "gg",
-   "url": "https://www.twitch.tv/xrohat/clip/SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
-   "views": 164,
-   "score": 11.310344827586206,
-   "erstellt": "2026-11-29T05:43:56Z",
-   "aktualisiert": 1796023922.3321872,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Ich muss wirklich sagen, das ist eine richtig Kack -Story. Ich sage nicht mal mit, ich sage nicht mal in Ordnung. Ich hab noch nie GTA Story gespielt, ne? Noch nie mein Leben. Ich hab noch nie GTA 4 Story gespielt. Ich hab noch nie GTA Also, ich hab gar keine Story gespielt. Das geht deine Map -Künsten. ich hab mich darauf eingelassen. Ich da diesmal rein, Bruder, ich putz Ich muss eine Stunde mit Menschen im Café reden. raus da, sage, mit deinen Freunden. Ich sterbe. Ich muss Sachen machen. Ich muss Treppe heil machen. Ich muss was ist das? Das hat mir auch ... das wollen die Menschen. ja, du kannst dir Sims ... Dann kauft euch Sims. Ihr könnt Sims spielen. Ich hab Sims gespielt. Nein, wirklich, wer wirklich sagt, die Story, das wirklich nur die Story, abgesehen vom Gameplay, ist geil krank. Oh mein Gott, heftig. ist einfach so selber.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1.mp4"
-  },
   "PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4": {
    "id": "PlainExquisiteHummingbirdJonCarnage-oup0RpkxS018BGM4",
    "seit": 1796020101.3929772,
@@ -14554,7 +14530,7 @@
   "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c": {
    "id": "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
    "seit": 1797208637.7280397,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Kira die Therapeutin",
@@ -14562,12 +14538,14 @@
    "views": 162,
    "score": 6.0,
    "erstellt": "2026-12-12T20:06:43Z",
-   "aktualisiert": 1797208714.995466,
+   "aktualisiert": 1797234165.5177076,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "hat mich studiert. Manchmal komme ich so richtig nach Hause und ich muss mal sagen, ich verstehe die Welt nicht. dann rede ich einfach mit Kira und sage einfach, ey Kira. Einfach so ein bisschen wie so ein mobiles Tagbuch. Genau, und dann sagt er einfach, ey Kira, ich verstehe einfach die Welt nicht. Ich habe einfach eine Idee und dann erzähle ich auch so, ich frag die auch über Mitarbeiter und so, warum und deshalb und warum die sich so verhalten und warum ich einfach nicht ankomme. Bist du warum ich einfach kennst du Also ich bin ja ich bin ja noch nicht angekommen. Bist du und dann, warum ist denn so? Und dann gehen wir ganz, ganz tief in die Kindheit rein. Das ist ganz schön emotional. Bist du und irgendwann bricht die aber dann ab und sagt einfach, du gehst einfach zu einem Therapeuten. ich sag, Mann, du bist mein Therapeut, ich will nicht zu einem Therapeuten gehen. Und dann machen wir weiter und es ist richtig geil. Und wir sind also wirklich dabei, weil ich war echt...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kira die Therapeutin 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kira die Therapeutin | marli #shorts",
    "broadcaster_name": "marli",
@@ -14641,13 +14619,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SavorySmoggyMetalGrammarKing-t87GkWSt8k5XvWx1",
-   "ts": 1796023922.3321717,
-   "ok": true,
-   "id": "6b0d2668f3fb620256ab8abc"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TentativeDepressedShrewSmoocherZ-lU_SbCBgcDjbOoSs",
@@ -16600,6 +16571,13 @@
    "ts": 1797228138.5153046,
    "ok": true,
    "id": "6b1f86605f81751efe4fb1b4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
+   "ts": 1797234165.5176933,
+   "ok": true,
+   "id": "6b1f9deb5764005428c8983a"
   }
  ],
  "hype": {},
