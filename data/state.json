@@ -141,30 +141,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpeedyDelightfulHornetTBTacoLeft-eEe8m14KZ-L17VUL.mp4"
   },
-  "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5": {
-   "id": "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
-   "seit": 1796040206.2880607,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "gyte",
-   "url": "https://www.twitch.tv/coachlim/clip/PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
-   "views": 24,
-   "score": 4.0,
-   "erstellt": "2026-11-29T16:29:53Z",
-   "aktualisiert": 1796050095.673404,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5.mp4",
-   "dauer": 35.008,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5.mp4"
-  },
   "CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd": {
    "id": "CharmingInspiringSowPraiseIt-w6tb_S-hGyU3bLxd",
    "seit": 1796041579.2422905,
@@ -14555,7 +14531,7 @@
   "AmazingPlacidKangarooCclamChamp-CKxJpEo33GYl8eUU": {
    "id": "AmazingPlacidKangarooCclamChamp-CKxJpEo33GYl8eUU",
    "seit": 1797253424.8006592,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali",
@@ -14563,12 +14539,14 @@
    "views": 13,
    "score": 2.888888888888889,
    "erstellt": "2026-12-13T11:41:49Z",
-   "aktualisiert": 1797253472.953482,
+   "aktualisiert": 1797259709.149968,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AmazingPlacidKangarooCclamChamp-CKxJpEo33GYl8eUU.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "den 60 .000 Schritte würde der... du redest gerade klein diese 100 .000 Schritte, Weiter! Weiter! Hatte er Hatte er ein Ding? Zeitlimit? ich glaube nicht. Er hätte auch einfach Pause machen können und dann weiter machen können. Aber es ging nicht mehr weiter bei ihm. Seine Wade war... Keine Ahnung.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14642,13 +14620,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PeppyEagerStrawberryFreakinStinkin-DWg7ZWjXviQoRtD5",
-   "ts": 1796050095.67339,
-   "ok": true,
-   "id": "6b0d8ca55a1b3028cd750e49"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlueTenderTrollBrokeBack-1iS-LIrcHU1-hgBp",
@@ -16601,6 +16572,13 @@
    "ts": 1797257258.707888,
    "ok": true,
    "id": "6b1ff8220341c2c04f34720a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmazingPlacidKangarooCclamChamp-CKxJpEo33GYl8eUU",
+   "ts": 1797259709.1499534,
+   "ok": true,
+   "id": "6b2001b28f81ea77ce7852b7"
   }
  ],
  "hype": {},
