@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EntertainingAstuteWebKevinTurtle-xmoldl1kXAttQXRO.mp4",
    "fehler": "zu alt"
   },
-  "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm": {
-   "id": "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
-   "seit": 1796155702.26633,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/trymacs/clip/MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
-   "views": 31,
-   "score": 12.4,
-   "erstellt": "2026-12-01T08:44:29Z",
-   "aktualisiert": 1796155787.4934537,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm.mp4",
-   "dauer": 47.274,
-   "layout": "blur",
-   "transkript": "was bei mir jetzt ick ist? nein, nein, was nicht so... Doch, was bei ihr ick ist. Was ist nicht so Ideales? Vielleicht bist du manchmal... verstehst du nicht... Also, du bist slow einfach! Was ist dein Red Du bist slow! Du bist verdammt aber slow! Wir haben das doch hier geregelt! er hat... Du hast ein Ping! 'ne, wer ist dein Celebrity -Cush? Pausen sind der Wahnsinn! Das ist aber wirklich eine absolut fantastische Gegenbewegung zu dieses unendlich schnelle Doom -Scrollen und kleine Aufmerksamkeits -Spanne. Sie macht vor jedem Satz 20 Sekunden Pause. Das ist unglaublich! Ähm, Udo Lindenberg! Der Schärfe verstand jetzt die schärfste Waffe.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm.mp4"
-  },
   "CalmGorgeousSnailPJSugar-YglwcaUUwwRONOkL": {
    "id": "CalmGorgeousSnailPJSugar-YglwcaUUwwRONOkL",
    "seit": 1796155831.8133645,
@@ -14647,7 +14623,7 @@
   "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU": {
    "id": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
    "seit": 1797351132.1542675,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Rohat verlosung vergessen",
@@ -14655,12 +14631,14 @@
    "views": 26,
    "score": 2.736842105263158,
    "erstellt": "2026-12-14T13:34:32Z",
-   "aktualisiert": 1797351197.3826818,
+   "aktualisiert": 1797365956.0450873,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU.mp4",
    "dauer": 56.576,
    "layout": "blur",
    "transkript": "jetzt hör mir mal zu. Waller, weil ich diese vergessen habe, Waller, er hat mir auch leid, weil ich diese vergessen habe, ich muss die jetzt holen und die hat 900 Euro jetzt gekostet, statt 500 Euro. Aber das Discord geht zu will der mir, der Schwanz? Keine Ahnung, also die wird noch zugeschickt. Er sagt, er kontaktieren, hohat und so, ich hab Kato geschrieben, er bellt sich nicht mehr. Oh, hat Kato... schön, mein Bruder. Hat die gerade? Kato kümmert sich immer mal alles.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rohat verlosung vergessen 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat verlosung vergessen | marli #shorts",
    "broadcaster_name": "marli",
@@ -14760,13 +14738,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
-   "ts": 1796155787.4934394,
-   "ok": true,
-   "id": "6b0f2989d8d608a754f11fc3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MistySpookyMangetoutMrDestructoid-VbCinvvfpzExJm49",
@@ -16719,6 +16690,13 @@
    "ts": 1797363535.6704917,
    "ok": true,
    "id": "6b21974ec91e8ca822402750"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
+   "ts": 1797365956.0450735,
+   "ok": true,
+   "id": "6b21a0b99f30ec2de90b181b"
   }
  ],
  "hype": {},
