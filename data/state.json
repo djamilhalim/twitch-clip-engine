@@ -14091,7 +14091,7 @@
   "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD": {
    "id": "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD",
    "seit": 1797330903.6028216,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ich hab ein Trauma",
@@ -14099,7 +14099,7 @@
    "views": 40,
    "score": 10.0,
    "erstellt": "2026-12-14T23:57:25Z",
-   "aktualisiert": 1797330933.611619,
+   "aktualisiert": 1797374393.016862,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD.mp4",
    "dauer": 24.277,
    "layout": "blur",
@@ -14108,12 +14108,13 @@
    "caption": "Ich hab ein Trauma 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich hab ein Trauma | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD.mp4",
+   "fehler": "zu alt"
   },
   "KitschyOpenHerbsCclamChamp-7AxfNn7aghw5iKHY": {
    "id": "KitschyOpenHerbsCclamChamp-7AxfNn7aghw5iKHY",
    "seit": 1797330933.6247368,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Hast du Waffe dabei, Leute, Jenny?",
@@ -14121,7 +14122,7 @@
    "views": 33,
    "score": 8.25,
    "erstellt": "2026-12-14T23:57:55Z",
-   "aktualisiert": 1797330957.39732,
+   "aktualisiert": 1797374393.0168655,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_KitschyOpenHerbsCclamChamp-7AxfNn7aghw5iKHY.mp4",
    "dauer": 17.8,
    "layout": "blur",
@@ -14130,12 +14131,13 @@
    "caption": "Hast du Waffe dabei, Leute, Jenny? 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hast du Waffe dabei, Leute, Jenny? | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_KitschyOpenHerbsCclamChamp-7AxfNn7aghw5iKHY.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_KitschyOpenHerbsCclamChamp-7AxfNn7aghw5iKHY.mp4",
+   "fehler": "zu alt"
   },
   "SpeedyHealthyCarabeefCopyThis-S3evd7xkGoAnWWHQ": {
    "id": "SpeedyHealthyCarabeefCopyThis-S3evd7xkGoAnWWHQ",
    "seit": 1797330957.410885,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert wird emotional wegen ki",
@@ -14143,7 +14145,7 @@
    "views": 55,
    "score": 7.857142857142857,
    "erstellt": "2026-12-15T00:28:55Z",
-   "aktualisiert": 1797330988.2077065,
+   "aktualisiert": 1797374393.0168676,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SpeedyHealthyCarabeefCopyThis-S3evd7xkGoAnWWHQ.mp4",
    "dauer": 25.386,
    "layout": "blur",
@@ -14152,7 +14154,8 @@
    "caption": "Mert wird emotional wegen ki 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert wird emotional wegen ki | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpeedyHealthyCarabeefCopyThis-S3evd7xkGoAnWWHQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpeedyHealthyCarabeefCopyThis-S3evd7xkGoAnWWHQ.mp4",
+   "fehler": "zu alt"
   },
   "EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8": {
    "id": "EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8",
