@@ -14334,7 +14334,7 @@
   "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10": {
    "id": "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10",
    "seit": 1797262116.6508718,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "jo :)",
@@ -14342,7 +14342,7 @@
    "views": 10,
    "score": 0.1415,
    "erstellt": "2026-12-14T14:55:37Z",
-   "aktualisiert": 1797262152.8299854,
+   "aktualisiert": 1797306483.4060962,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14351,7 +14351,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10.mp4",
+   "fehler": "zu alt"
   },
   "EagerClumsyPidgeonHassanChop-P_bKZ6cqtP4L8v31": {
    "id": "EagerClumsyPidgeonHassanChop-P_bKZ6cqtP4L8v31",
