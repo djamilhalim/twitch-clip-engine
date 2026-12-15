@@ -1,29 +1,5 @@
 {
  "clips": {
-  "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7": {
-   "id": "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
-   "seit": 1796111816.6739507,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "1",
-   "url": "https://www.twitch.tv/coachlim/clip/VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
-   "views": 120,
-   "score": 21.818181818181817,
-   "erstellt": "2026-11-30T19:35:47Z",
-   "aktualisiert": 1796128680.1379817,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7.mp4",
-   "dauer": 49.6496,
-   "layout": "blur",
-   "transkript": "Gewinnspiel mitmachen meine besten könnt ihr eine Rolex gewinnen immer noch nebenbei Stücke immer noch da ist immer noch parat aber unbedingt mitmachen egal ihr habt keine Ausrede und die fitgarn ist auch immer noch krass im Angebot könnt ihr kaufen als Wichtel geschenk oder weihnachtsgeschenk für euren vater für euren onkel egal für wen aber bestellt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7.mp4"
-  },
   "PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO": {
    "id": "PolishedQuaintGarlicCopyThis-bL5L9KLPS77ORCcO",
    "seit": 1796111898.9486556,
@@ -14580,7 +14556,7 @@
   "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z": {
    "id": "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z",
    "seit": 1797334766.6924722,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ich will ihre Dienstnummer haben",
@@ -14588,12 +14564,14 @@
    "views": 32,
    "score": 8.0,
    "erstellt": "2026-12-14T23:57:43Z",
-   "aktualisiert": 1797334777.9998963,
+   "aktualisiert": 1797338609.089325,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z.mp4",
    "dauer": 8.333333,
    "layout": "blur",
    "transkript": "will Dienstnummer, Dienstnummer. kriege Dienstnummer, sofort kriege ich die, weil ich schon seit Jahren schon habe.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich will ihre Dienstnummer haben 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich will ihre Dienstnummer haben | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14711,13 +14689,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
-   "ts": 1796128680.1379669,
-   "ok": true,
-   "id": "6b0ebf9dae63d4b0f7cf5580"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66",
@@ -16670,6 +16641,13 @@
    "ts": 1797336034.4013367,
    "ok": true,
    "id": "6b212bd56e0af5e59f3d909b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z",
+   "ts": 1797338609.0893102,
+   "ok": true,
+   "id": "6b2135e64cf9744b83bc8170"
   }
  ],
  "hype": {},
