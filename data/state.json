@@ -14380,7 +14380,7 @@
   "AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6": {
    "id": "AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6",
    "seit": 1797269414.6774611,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "LMAOOOOOOOO",
@@ -14388,7 +14388,7 @@
    "views": 21,
    "score": 0.218,
    "erstellt": "2026-12-14T14:38:23Z",
-   "aktualisiert": 1797269475.4439554,
+   "aktualisiert": 1797313700.1880634,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6.mp4",
    "dauer": 59.84,
    "layout": "blur",
@@ -14397,12 +14397,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #ARKSurvivalAscended #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AssiduousTameShrewFloof-8CCRfB12VXGQ1hB6.mp4",
+   "fehler": "zu alt"
   },
   "JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM": {
    "id": "JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM",
    "seit": 1797269475.454799,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "community",
    "titel": "regel",
@@ -14410,7 +14411,7 @@
    "views": 11,
    "score": 0.186,
    "erstellt": "2026-12-14T15:44:52Z",
-   "aktualisiert": 1797269508.1658208,
+   "aktualisiert": 1797313700.188068,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4",
    "dauer": 30.004,
    "layout": "blur",
@@ -14419,7 +14420,8 @@
    "caption": "Trymacs eskaliert komplett 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #ARKSurvivalAscended #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs eskaliert komplett | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4",
+   "fehler": "zu alt"
   },
   "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr": {
    "id": "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
