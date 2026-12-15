@@ -14391,7 +14391,7 @@
   "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4": {
    "id": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
    "seit": 1797337276.2665548,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Trymacs kackt sich ein",
@@ -14399,12 +14399,14 @@
    "views": 127,
    "score": 11.043478260869565,
    "erstellt": "2026-12-14T17:33:16Z",
-   "aktualisiert": 1797337290.668046,
+   "aktualisiert": 1797363535.6705084,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4.mp4",
    "dauer": 11.392,
    "layout": "blur",
    "transkript": "Warte, lemme check. ich hab nichts. Ich einfach eh hier.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs kackt sich ein 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kackt sich ein | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16741,6 +16743,13 @@
    "ts": 1797362328.992138,
    "ok": true,
    "id": "6b21928e8d03dfd0b223b81c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
+   "ts": 1797363535.6704917,
+   "ok": true,
+   "id": "6b21974ec91e8ca822402750"
   }
  ],
  "hype": {},
