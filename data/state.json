@@ -14779,6 +14779,52 @@
    "yt_titel": "Kony for president | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB.mp4"
+  },
+  "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL": {
+   "id": "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL",
+   "seit": 1797359791.298799,
+   "status": "gepostet",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "eli kiregt super gescjenk",
+   "url": "https://www.twitch.tv/eliasn97/clip/ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL",
+   "views": 287,
+   "score": 5.171171171171171,
+   "erstellt": "2026-12-14T16:07:23Z",
+   "aktualisiert": 1797359908.7263684,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "Und da habe ich mir überlegt, dass wir da abends mal eine kleine Geschichtstunde machen. Ohne Bilder? Ist das so ein Sexbuch? Lies mal ein. Kannst du mal hinten vorlesen, was das geht? das ist gut. Lies mal hinten vor. Sobald die Nächste länger werden, wird es spicy. Enzo, der Jahrhundert, Erzfeil, Erzfeil, Erzfeil, Erzfeil, Erzfeil alles vergessen. Sogar dass er... Jäger? Sogar dass er sie töten will. Der Unsterbliche Breigen trifft derweil auf Kett. Die erste Frau 900 Jahren, die all seiner magischen Anziehungskraft wieder stehen kann.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Eli kiregt super gescjenk 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Eli kiregt super gescjenk | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL.mp4"
+  },
+  "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR": {
+   "id": "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
+   "seit": 1797359836.8292835,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "1",
+   "url": "https://www.twitch.tv/mertabimula/clip/BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
+   "views": 31,
+   "score": 3.6470588235294117,
+   "erstellt": "2026-12-14T20:15:45Z",
+   "aktualisiert": 1797359896.6571941,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR.mp4",
+   "dauer": 44.983333,
+   "layout": "blur",
+   "transkript": "Jibbit, tschüch, Bruder, ja. Kaputtet gefickt, gefickt. Affe mit Schwanz im Kopf, mehr nicht. Wunder?",
+   "gepostet_auf": [],
+   "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR.mp4"
   }
  },
  "posts": [
@@ -16741,6 +16787,13 @@
    "ts": 1797358586.5243344,
    "ok": true,
    "id": "6b2183ef93c5b5ab8e44bd01"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL",
+   "ts": 1797359908.7263546,
+   "ok": true,
+   "id": "6b21891a354c4ab91728965f"
   }
  ],
  "hype": {},
