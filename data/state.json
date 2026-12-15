@@ -69,30 +69,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7.mp4",
    "fehler": "zu alt"
   },
-  "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr": {
-   "id": "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
-   "seit": 1796124512.250388,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "ddd",
-   "url": "https://www.twitch.tv/mertabimula/clip/OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
-   "views": 20,
-   "score": 2.857142857142857,
-   "erstellt": "2026-11-29T23:10:07Z",
-   "aktualisiert": 1796154497.4451249,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "hab Maus Schuhe angezogen. macht Fenster auf, er guckt Ponys. Wenn ich Fenster aufmache, drache kommt mir, gegen drache. sagt drache. Mutter, hier draußen. Plan wird sein, dass wir hier eine Launch, die auch abdeckbar ist. gucken uns hier, mal hier, das Fliegen geht dazu. Sonst haben wir hier alles gleich drin. Das ist auch Fliegen getragen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr.mp4"
-  },
   "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa": {
    "id": "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa",
    "seit": 1796125961.142282,
@@ -14784,13 +14760,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
-   "ts": 1796154497.4451098,
-   "ok": true,
-   "id": "6b0f247f786142508d671df9"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MoistLazyButterflyTF2John-wWMXqGPfnYTy0JJm",
