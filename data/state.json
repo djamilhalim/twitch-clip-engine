@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ProudMoralMacaroniPicoMause-A2Jx55CUvmRDpU00.mp4",
    "fehler": "zu alt"
   },
-  "HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC": {
-   "id": "HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC",
-   "seit": 1796111722.6929057,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "1",
-   "url": "https://www.twitch.tv/coachlim/clip/HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC",
-   "views": 199,
-   "score": 36.18181818181818,
-   "erstellt": "2026-11-30T13:31:55Z",
-   "aktualisiert": 1796115681.3228242,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC.mp4",
-   "dauer": 52.842,
-   "layout": "blur",
-   "transkript": "Thai Curry Asian von My Zeichen Proud My Million Chat mein treuer begleitend Sabaton gewesen die haben mich durchgecarried lecker und gesundlich essen konnte dann ist unbeschreiblich und seitdem ich angefangen habe jetzt mit Süßigkeit aufzuhören ich nur eine Tüte zum Beispiel dann habe ich gar keinen Hunger mehr den Rest des Tages davor ich habe immer so nebenbei ein Kinderriege gegessen dann hatte ich Hunger aber jetzt die letzten -3 Tage ich höre ich hatte gar keinen Hunger mehr deswegen check unbedingt mein Meal ab benutzen wir den Code Coach dann könnt ihr auch noch gut sparen von der Seite mein Lieblingsgericht ist immer noch Mac n' Cheese aber ein bisschen Abwechslung",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC.mp4"
-  },
   "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7": {
    "id": "VenomousAbstemiousCasetteFailFish-_T21HsWaEwwIOSP7",
    "seit": 1796111816.6739507,
@@ -14600,7 +14576,7 @@
   "SilkyLazyLocustOSkomodo-6KygdRWe_wnbybMz": {
    "id": "SilkyLazyLocustOSkomodo-6KygdRWe_wnbybMz",
    "seit": 1797298997.058558,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "7",
@@ -14608,12 +14584,14 @@
    "views": 46,
    "score": 13.142857142857142,
    "erstellt": "2026-12-13T17:15:16Z",
-   "aktualisiert": 1797299096.4014897,
+   "aktualisiert": 1797326054.1672506,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SilkyLazyLocustOSkomodo-6KygdRWe_wnbybMz.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "bloß gestellt hat oder schlecht geredet hat. Ich habe hunderte Nachrichten bekommen, dass er es doch getan hat. Danach habe ich ihn drum gebeten, auf seinen Social Media Plattform das nochmal klarzustellen in seiner Story, dass es seine Entscheidung gewesen ist, dass ich seinen Wunsch umgesetzt habe und daran nichts geändert habe oder sonst Er meinte dann zu mir, ja klar ich easy bro, hat mir noch eine Sprachnachricht geschickt. Oder ich sage dir Leute im Internet, die sind einfach sensationsgeil und die lieben Leute runterzumachen und abzufangen. werden sehen wie sich das entwickelt, das Tattoo und dann werden die Eier chillen. macht ihr Stress, ich dir ehrlich. Internetding, wenn so viel auf einmal ist, ich verstehe, wenn das überrumpelt ist, aber leg einfach dein Handy weg, guck nicht in deine DMs, was die Leute sagen, sondern entspann dich. mach dir nicht so viel Stress deswegen. Aber, also guck mal, der spricht Hack, aber mein Achie -Filo, ich muss eine Sache sagen. Bruder, wenn d",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14779,13 +14757,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HelpfulModernWaffleTwitchRPG-1eBVQ7bglghxw2VC",
-   "ts": 1796115681.322808,
-   "ok": true,
-   "id": "6b0e8cd6007dac407a8502c3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
@@ -16738,6 +16709,13 @@
    "ts": 1797320023.0019965,
    "ok": true,
    "id": "6b20ed4c80293ebbbd416e5e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SilkyLazyLocustOSkomodo-6KygdRWe_wnbybMz",
+   "ts": 1797326054.1672363,
+   "ok": true,
+   "id": "6b2104db58b62afa442dab9b"
   }
  ],
  "hype": {},
