@@ -14597,7 +14597,7 @@
   "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3": {
    "id": "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
    "seit": 1797339909.000274,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "gg",
@@ -14605,12 +14605,14 @@
    "views": 17,
    "score": 6.8,
    "erstellt": "2026-12-14T18:55:36Z",
-   "aktualisiert": 1797339973.9243734,
+   "aktualisiert": 1797356166.7442899,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Was sagst du Kony? Kony Kebony. erster bin ich Fan. Offiziell kann ich jetzt auch nicht sagen. Ich bin offiziell Fan von Kony Kebony. Warum? Warum? Er ist einfach so in sich selber drinne. Er kackt einfach auf alles und macht das was er feiert. Und das muss erstmal jemand machen. Ihn juckt gar nichts, er macht. Kopftattoo, ich will machen, er macht, er zieht das auch durch. Ich weiß, ich weiß, der ist kacke, keine Frage. Aber er hat es gemacht, Bruder. Ich finde er ist auch ein gut aussehender junger Mann. Er hat das gar nicht nötig, aber das weiß er auch selber. Aber ich finde ihn lustig. Ich guck mir seine Clips, wenn ich irgendwo sehe, guck mir die auch immer alle an. Also er unterhält mich, sagen wir mal so, er unterhält mich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16783,6 +16785,13 @@
    "ts": 1797354909.3929467,
    "ok": true,
    "id": "6b217591c6aa5bdbe89b5346"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
+   "ts": 1797356166.7442758,
+   "ok": true,
+   "id": "6b217a85a45bfade28665d98"
   }
  ],
  "hype": {},
