@@ -14192,7 +14192,7 @@
   "FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc": {
    "id": "FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc",
    "seit": 1797249681.9728534,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali",
@@ -14200,7 +14200,7 @@
    "views": 15,
    "score": 3.3333333333333335,
    "erstellt": "2026-12-13T12:56:15Z",
-   "aktualisiert": 1797249732.620506,
+   "aktualisiert": 1797292940.8605103,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14209,7 +14209,8 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc.mp4",
+   "fehler": "zu alt"
   },
   "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7": {
    "id": "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
