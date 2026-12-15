@@ -283,30 +283,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SteamyOnerousPotKreygasm-l0agznpWIV7K43ZT.mp4",
    "fehler": "zu alt"
   },
-  "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66": {
-   "id": "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66",
-   "seit": 1796127276.947025,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "smack that",
-   "url": "https://www.twitch.tv/xrohat/clip/VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66",
-   "views": 61,
-   "score": 3.8125,
-   "erstellt": "2026-11-30T11:20:33Z",
-   "aktualisiert": 1796131097.1045003,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66.mp4",
-   "dauer": 10.538,
-   "layout": "blur",
-   "transkript": "that the floor, make that to make that to your users, make that oh oh",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Smack that 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Smack that | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66.mp4"
-  },
   "CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe": {
    "id": "CovertRefinedGnatOSfrog-k62yAtQqs3fScRZe",
    "seit": 1796127295.3624635,
@@ -14779,13 +14755,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "VibrantIronicMonkeyStinkyCheese-8_bzqV5vZU3yJE66",
-   "ts": 1796131097.1044827,
-   "ok": true,
-   "id": "6b0ec90e992c15c8afd159fd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw",
