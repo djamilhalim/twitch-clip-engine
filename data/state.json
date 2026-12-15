@@ -118,30 +118,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_WrongHandsomeDolphinAMPEnergy-Rwx08SeJDIUYXdsD.mp4",
    "fehler": "zu alt"
   },
-  "CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw": {
-   "id": "CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw",
-   "seit": 1796124436.329629,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "fn",
-   "url": "https://www.twitch.tv/marli/clip/CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw",
-   "views": 43,
-   "score": 8.6,
-   "erstellt": "2026-11-30T18:07:15Z",
-   "aktualisiert": 1796132312.2413867,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Wie soll das funktionieren? Es geht gar nicht. Sogar mit Scuff -Pedals. Full Boxed. Dead. Dead, dead, dead, dead. Ich OE, ich OE. Ich hab Heid! Ich hab Heid! Ich hab Heid.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht marli da?! 😂 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht marli da?! 😂 | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw.mp4"
-  },
   "StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7": {
    "id": "StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7",
    "seit": 1796124482.08322,
@@ -14238,7 +14214,7 @@
   "FrigidCogentPistachioOptimizePrime-Z_fGDzrJLYPttA8_": {
    "id": "FrigidCogentPistachioOptimizePrime-Z_fGDzrJLYPttA8_",
    "seit": 1797299096.421305,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Ich bin noch der GOTY",
@@ -14246,7 +14222,7 @@
    "views": 569,
    "score": 12.505494505494505,
    "erstellt": "2026-12-13T23:48:41Z",
-   "aktualisiert": 1797299148.36301,
+   "aktualisiert": 1797342451.2503693,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FrigidCogentPistachioOptimizePrime-Z_fGDzrJLYPttA8_.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14255,12 +14231,13 @@
    "caption": "Ich bin noch der GOTY 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich bin noch der GOTY | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FrigidCogentPistachioOptimizePrime-Z_fGDzrJLYPttA8_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FrigidCogentPistachioOptimizePrime-Z_fGDzrJLYPttA8_.mp4",
+   "fehler": "zu alt"
   },
   "CleverLovelyJellyfishOpieOP-vSVBkS1YdeZ-Cm5V": {
    "id": "CleverLovelyJellyfishOpieOP-vSVBkS1YdeZ-Cm5V",
    "seit": 1797299148.3825755,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "1",
@@ -14268,7 +14245,7 @@
    "views": 43,
    "score": 12.285714285714286,
    "erstellt": "2026-12-13T22:01:22Z",
-   "aktualisiert": 1797299211.4182792,
+   "aktualisiert": 1797342451.2503724,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CleverLovelyJellyfishOpieOP-vSVBkS1YdeZ-Cm5V.mp4",
    "dauer": 38.822117,
    "layout": "blur",
@@ -14277,12 +14254,13 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CleverLovelyJellyfishOpieOP-vSVBkS1YdeZ-Cm5V.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CleverLovelyJellyfishOpieOP-vSVBkS1YdeZ-Cm5V.mp4",
+   "fehler": "zu alt"
   },
   "AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd": {
    "id": "AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd",
    "seit": 1797299211.4383554,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach Füße",
@@ -14290,7 +14268,7 @@
    "views": 58,
    "score": 8.923076923076923,
    "erstellt": "2026-12-14T19:35:29Z",
-   "aktualisiert": 1797299267.4418457,
+   "aktualisiert": 1797342451.2503743,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd.mp4",
    "dauer": 34.368,
    "layout": "blur",
@@ -14299,7 +14277,8 @@
    "caption": "Coach Füße 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach Füße | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd.mp4",
+   "fehler": "zu alt"
   },
   "RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx": {
    "id": "RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx",
@@ -14668,7 +14647,7 @@
   "BloodyWiseGorillaBrokeBack-k-DSIgHc0R3cW__h": {
    "id": "BloodyWiseGorillaBrokeBack-k-DSIgHc0R3cW__h",
    "seit": 1797339813.9271832,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "eli ist traurig",
@@ -14676,12 +14655,14 @@
    "views": 444,
    "score": 7.4,
    "erstellt": "2026-12-14T14:47:23Z",
-   "aktualisiert": 1797339846.1675944,
+   "aktualisiert": 1797342463.218566,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BloodyWiseGorillaBrokeBack-k-DSIgHc0R3cW__h.mp4",
    "dauer": 25.984,
    "layout": "blur",
    "transkript": "jetzt sagt der Schad, dass du hier oben sitzt streamst und so. Guck, wenn du jetzt auf guckst. du G -I -G, -I -G. ihr seid aber auch später dran, ne? Komm rein, zu Hause. hier ist das Setup von Zabeck. Ja, wusste doch, dass kommt. Ich hab mir sogar eine Cola bestellt mit dem Knopf. Lass alles. Das geht schon.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Eli ist traurig 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli ist traurig | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14755,13 +14736,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CoweringWimpyWebDxAbomb-MMXAXLX11eslMXdw",
-   "ts": 1796132312.2413735,
-   "ok": true,
-   "id": "6b0ecdcd365055b85e9b5541"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "KnottyOriginalDelicataRedCoat-AhhcTrBdaZBjTdb4",
@@ -16714,6 +16688,13 @@
    "ts": 1797340044.5072927,
    "ok": true,
    "id": "6b213b81e1a1ca8c1a945f31"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BloodyWiseGorillaBrokeBack-k-DSIgHc0R3cW__h",
+   "ts": 1797342463.2185519,
+   "ok": true,
+   "id": "6b2144f5aaef01a4c4a89550"
   }
  ],
  "hype": {},
