@@ -117,30 +117,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr.mp4"
   },
-  "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm": {
-   "id": "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm",
-   "seit": 1796125798.6329947,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "pov",
-   "url": "https://www.twitch.tv/marli/clip/MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm",
-   "views": 39,
-   "score": 7.8,
-   "erstellt": "2026-11-30T18:19:06Z",
-   "aktualisiert": 1796144827.0965378,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm.mp4",
-   "dauer": 40.96,
-   "layout": "blur",
-   "transkript": "es ist auch so dieses war auch selbst so Kleinigkeiten, Bruder Yussef hat eine Sauna gebaut das war so geil, guck sind so Kleinigkeiten, der kann wenn jeder so was überlegt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm.mp4"
-  },
   "PuzzledGiantAntRitzMitz-50bzkDxChLR_sItL": {
    "id": "PuzzledGiantAntRitzMitz-50bzkDxChLR_sItL",
    "seit": 1796125860.947671,
@@ -14759,7 +14735,7 @@
   "CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo": {
    "id": "CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo",
    "seit": 1797351065.0959811,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "mert crashout",
@@ -14767,12 +14743,14 @@
    "views": 29,
    "score": 3.8666666666666667,
    "erstellt": "2026-12-14T19:06:29Z",
-   "aktualisiert": 1797351132.1423638,
+   "aktualisiert": 1797354909.3929646,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "für die sollte in Politik gemacht werden Ist richtig, aber ich sag mal so jeder hätte reich geboren werden können. Du hättest ja auch geboren werden können, reich und hättest noch reicher werden können. Hätte Fahrradkette ist nicht so. Ja, aber da hättest du ja auch nicht gemäckert, dann wärst du vielleicht auch auf ja Elthic, dann wählt doch, dann wählt den, dann wählt die Leute, ist kein Problem, ihr könnt wählen was ihr wollt, das ist... Ich achte nicht auf jemanden, absteuer Bruder, bitte halt deine Fresse ja. arbeiten, du Penner! Darüber freuen Ja, ich bin privilegiert, alles klar, ich bin reich geboren, ja ja, mein Vater ist mit in der, mit Gold in der Yacht ist er hier rübergekommen. Penner! Aber was ist das, aber das ist was... immer noch kein Deutsch, Penner! Das ist ein Argument, ich bin ja nicht reich geboren. Wir arbeiten, du Schwanz, auf guck nicht auf das Geld von anderen, guck nicht nach oben auf die Reichen du Schwanz, selber reich. Und es werden ja nur ganz wenig Penne",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert crashout 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert crashout | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14846,13 +14824,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MoistConcernedRadishSMOrc-P4mG-4kIYrq8_6rm",
-   "ts": 1796144827.0965216,
-   "ok": true,
-   "id": "6b0efeb0bf370b31fc40f1fd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TolerantSlipperyAyeayeDancingBaby-PDjEOAbNBq8VOkeL",
@@ -16805,6 +16776,13 @@
    "ts": 1797349861.173107,
    "ok": true,
    "id": "6b2161da18fe4cbf2e93f377"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo",
+   "ts": 1797354909.3929467,
+   "ok": true,
+   "id": "6b217591c6aa5bdbe89b5346"
   }
  ],
  "hype": {},
