@@ -14713,7 +14713,7 @@
   "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt": {
    "id": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
    "seit": 1797343668.5137346,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "kony",
@@ -14721,12 +14721,14 @@
    "views": 78,
    "score": 8.210526315789474,
    "erstellt": "2026-12-14T20:06:04Z",
-   "aktualisiert": 1797343701.381006,
+   "aktualisiert": 1797345036.207798,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt.mp4",
    "dauer": 27.47745,
    "layout": "blur",
    "transkript": "Philo, dein Essen ist fertig. Also für heute habe ich dir... Hey, zeig mal deine Nägel. Was mit dem hier? Abgebrochen. bin tot. bin tot. Kümmer dich drum. Ich bin tot. Also heute habe ich dir Honey Barbecue Hähnchen Streifen mit Mac n Cheese gemacht. la, am Oh la, I am blind. Die haben nicht gelassen, n?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16761,6 +16763,13 @@
    "ts": 1797343829.059019,
    "ok": true,
    "id": "6b214a53df201ff54228e463"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
+   "ts": 1797345036.2077858,
+   "ok": true,
+   "id": "6b214f0a6a6b90f60dda21ae"
   }
  ],
  "hype": {},
