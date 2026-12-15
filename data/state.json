@@ -302,30 +302,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw.mp4"
   },
-  "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg": {
-   "id": "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
-   "seit": 1796119332.4401352,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Einzeltraining",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
-   "views": 36,
-   "score": 14.4,
-   "erstellt": "2026-11-30T15:25:02Z",
-   "aktualisiert": 1796121978.1362488,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg.mp4",
-   "dauer": 38.381995,
-   "layout": "blur",
-   "transkript": "Bruder, ich habe dafür meinen, wie viel habe ich da verdient? 16 .000 oder so, dass ich einmal am Tag kurz dahingehe. Und danach habe ich gestreamt. So, ich dachte, dich, Digger. Wozu?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg.mp4"
-  },
   "TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ": {
    "id": "TenderDarlingNewtNinjaGrumpy-4haWtV_Simge_KvJ",
    "seit": 1796119386.2702043,
@@ -14309,7 +14285,7 @@
   "BlitheDignifiedBatteryImGlitch-uXCOVmuMhjcy2_2F": {
    "id": "BlitheDignifiedBatteryImGlitch-uXCOVmuMhjcy2_2F",
    "seit": 1797288966.9681237,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "huztrrrr",
@@ -14317,7 +14293,7 @@
    "views": 77,
    "score": 17.11111111111111,
    "erstellt": "2026-12-14T20:29:39Z",
-   "aktualisiert": 1797289003.3805268,
+   "aktualisiert": 1797332203.6236448,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BlitheDignifiedBatteryImGlitch-uXCOVmuMhjcy2_2F.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14326,12 +14302,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BlitheDignifiedBatteryImGlitch-uXCOVmuMhjcy2_2F.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BlitheDignifiedBatteryImGlitch-uXCOVmuMhjcy2_2F.mp4",
+   "fehler": "zu alt"
   },
   "ExcitedAnimatedNostrilMikeHogu-CWOv_Pf4Ja_4aExx": {
    "id": "ExcitedAnimatedNostrilMikeHogu-CWOv_Pf4Ja_4aExx",
    "seit": 1797289003.3924205,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hzgfz",
@@ -14339,7 +14316,7 @@
    "views": 21,
    "score": 6.0,
    "erstellt": "2026-12-14T20:36:27Z",
-   "aktualisiert": 1797289032.510937,
+   "aktualisiert": 1797332203.6236484,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ExcitedAnimatedNostrilMikeHogu-CWOv_Pf4Ja_4aExx.mp4",
    "dauer": 23.716667,
    "layout": "blur",
@@ -14348,7 +14325,8 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ExcitedAnimatedNostrilMikeHogu-CWOv_Pf4Ja_4aExx.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ExcitedAnimatedNostrilMikeHogu-CWOv_Pf4Ja_4aExx.mp4",
+   "fehler": "zu alt"
   },
   "LazyScaryFoxSmoocherZ-UqUMFqgCifLLlY6i": {
    "id": "LazyScaryFoxSmoocherZ-UqUMFqgCifLLlY6i",
@@ -14802,13 +14780,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "OutstandingEnticingEagleResidentSleeper-DGkdM6tMYpkX-Wpg",
-   "ts": 1796121978.1362357,
-   "ok": true,
-   "id": "6b0ea56f206a1ab07afdeb0f"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RockyFrozenBananaJKanStyle-fr3rwNxsUzPSuaPg",
