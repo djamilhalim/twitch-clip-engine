@@ -1,29 +1,5 @@
 {
  "clips": {
-  "MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw": {
-   "id": "MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw",
-   "seit": 1796111972.0145626,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Karriere",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw",
-   "views": 28,
-   "score": 11.2,
-   "erstellt": "2026-11-30T14:57:18Z",
-   "aktualisiert": 1796152085.3289986,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw.mp4",
-   "dauer": 53.05,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "SidneyEweka eskaliert komplett 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "SidneyEweka eskaliert komplett | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw.mp4"
-  },
   "AltruisticAbnegateBeaverBlargNaut-IGOi7sy0YT5VHKhJ": {
    "id": "AltruisticAbnegateBeaverBlargNaut-IGOi7sy0YT5VHKhJ",
    "seit": 1796119442.4670143,
@@ -14783,7 +14759,7 @@
   "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR": {
    "id": "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
    "seit": 1797359836.8292835,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14791,12 +14767,14 @@
    "views": 31,
    "score": 3.6470588235294117,
    "erstellt": "2026-12-14T20:15:45Z",
-   "aktualisiert": 1797359896.6571941,
+   "aktualisiert": 1797362328.992157,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR.mp4",
    "dauer": 44.983333,
    "layout": "blur",
    "transkript": "Jibbit, tschüch, Bruder, ja. Kaputtet gefickt, gefickt. Affe mit Schwanz im Kopf, mehr nicht. Wunder?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14804,13 +14782,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MoldyKawaiiJamCclamChamp-QXbjOVVmIi_ccrvw",
-   "ts": 1796152085.3289824,
-   "ok": true,
-   "id": "6b0f1b12dfc081cb31392edf"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "OptimisticNimbleKimchiBigBrother-SRd8w3UHSfekLNYr",
@@ -16763,6 +16734,13 @@
    "ts": 1797359908.7263546,
    "ok": true,
    "id": "6b21891a354c4ab91728965f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
+   "ts": 1797362328.992138,
+   "ok": true,
+   "id": "6b21928e8d03dfd0b223b81c"
   }
  ],
  "hype": {},
