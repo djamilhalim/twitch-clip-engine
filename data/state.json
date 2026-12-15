@@ -1,28 +1,5 @@
 {
  "clips": {
-  "StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7": {
-   "id": "StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7",
-   "seit": 1796124482.08322,
-   "status": "verworfen",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Sidney pusht Tim",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7",
-   "views": 9,
-   "score": 3.6,
-   "erstellt": "2026-11-30T19:55:49Z",
-   "aktualisiert": 1796168585.9505525,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7.mp4",
-   "dauer": 19.9,
-   "layout": "blur",
-   "transkript": "gemacht, weil die alle vorne sind. Tim stark, Junge! Ich bin Viertal, ja! Stark! Ja! Alter, hat uns noch ein bisschen gerettet? hat neun Punkte gut. uns auch holen hier. Dank! Wenn wir nicht da sind, dann bist du da. Sag doch, Tim ist gut, Chat. Wow!",
-   "gepostet_auf": [],
-   "caption": "Sidney pusht Tim 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sidney pusht Tim | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_StrangeTalentedBobaOMGScoots-390te4kmKJ4EoKL7.mp4",
-   "fehler": "zu alt"
-  },
   "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa": {
    "id": "StylishBoringSandpiperPlanking-H593Wn__l7t-X9Aa",
    "seit": 1796125961.142282,
@@ -14136,7 +14113,7 @@
   "EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8": {
    "id": "EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8",
    "seit": 1797334667.519121,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Die Map ist interessant",
@@ -14144,7 +14121,7 @@
    "views": 107,
    "score": 11.88888888888889,
    "erstellt": "2026-12-14T18:32:35Z",
-   "aktualisiert": 1797334708.607564,
+   "aktualisiert": 1797378600.4474564,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8.mp4",
    "dauer": 23.701,
    "layout": "blur",
@@ -14153,7 +14130,8 @@
    "caption": "Die Map ist interessant 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Die Map ist interessant | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8.mp4",
+   "fehler": "zu alt"
   },
   "TriumphantLitigiousEchidnaChocolateRain-YvGahugIvHo48JOS": {
    "id": "TriumphantLitigiousEchidnaChocolateRain-YvGahugIvHo48JOS",
@@ -14206,7 +14184,7 @@
   "KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51": {
    "id": "KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51",
    "seit": 1797334778.0119328,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "p",
@@ -14214,7 +14192,7 @@
    "views": 72,
    "score": 8.0,
    "erstellt": "2026-12-14T19:14:47Z",
-   "aktualisiert": 1797334811.239307,
+   "aktualisiert": 1797378600.4474602,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14223,7 +14201,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51.mp4",
+   "fehler": "zu alt"
   },
   "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8": {
    "id": "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8",
