@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HotShortGuanacoYee-De44pBQ6EjS_7JjM.mp4",
    "fehler": "zu alt"
   },
-  "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd": {
-   "id": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
-   "seit": 1796192987.0548513,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "psychogella in seiner reinsten form",
-   "url": "https://www.twitch.tv/eliasn97/clip/CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
-   "views": 133,
-   "score": 16.625,
-   "erstellt": "2026-12-01T22:26:59Z",
-   "aktualisiert": 1796202903.1965387,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Boah, Alter! Oh nein, schrei. Etwas in mir sagt mir Mama. solls passieren? So fühlt sich das also an. Ja, das ist gut, Mama. Ich bin doch Keine Angst.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Psychogella in seiner reinsten form 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Psychogella in seiner reinsten form | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd.mp4"
-  },
   "StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2": {
    "id": "StupidHeartlessCougarMcaT-6ct_5idgewJ0mya2",
    "seit": 1796193083.7268763,
@@ -14850,7 +14826,7 @@
   "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ": {
    "id": "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
    "seit": 1797395791.2388153,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Mert geht crashout",
@@ -14858,12 +14834,14 @@
    "views": 155,
    "score": 10.689655172413794,
    "erstellt": "2026-12-16T00:03:16Z",
-   "aktualisiert": 1797395829.287523,
+   "aktualisiert": 1797412706.0141838,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Du hast mich gefickt, Bruder, heute.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert geht crashout 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert geht crashout | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14871,13 +14849,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
-   "ts": 1796202903.196522,
-   "ok": true,
-   "id": "6b0fe18cec574953dbafa422"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CrypticGrossPineappleBCWarrior-wiUasJz4pe9nptva",
@@ -16830,6 +16801,13 @@
    "ts": 1797406676.4490569,
    "ok": true,
    "id": "6b223fcac448eb7dde96500f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
+   "ts": 1797412706.0141683,
+   "ok": true,
+   "id": "6b225757434bb1a60018dfaf"
   }
  ],
  "hype": {},
