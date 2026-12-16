@@ -14552,7 +14552,7 @@
   "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav": {
    "id": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
    "seit": 1797426689.969795,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "2",
@@ -14560,12 +14560,14 @@
    "views": 68,
    "score": 7.555555555555555,
    "erstellt": "2026-12-15T22:40:09Z",
-   "aktualisiert": 1797426735.1822429,
+   "aktualisiert": 1797451431.537039,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav.mp4",
    "dauer": 38.08,
    "layout": "blur",
    "transkript": "stirbt in der Licht. er sehr Das geht ab YouTube. Herzlich willkommen zu unserem neuen Video auf unseren Kanälen. Wir haben heute ein verrücktes -Date vor",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16764,6 +16766,13 @@
    "ts": 1797450224.2161896,
    "ok": true,
    "id": "6b22e9e5c1701d6494a1f563"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
+   "ts": 1797451431.5370228,
+   "ok": true,
+   "id": "6b22eea63cd13139e9cb6133"
   }
  ],
  "hype": {},
