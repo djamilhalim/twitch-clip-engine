@@ -14471,7 +14471,7 @@
   "MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB": {
    "id": "MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB",
    "seit": 1797351223.172259,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Kony for president",
@@ -14479,7 +14479,7 @@
    "views": 19,
    "score": 2.0,
    "erstellt": "2026-12-14T13:21:32Z",
-   "aktualisiert": 1797351286.5390103,
+   "aktualisiert": 1797394460.601217,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB.mp4",
    "dauer": 51.989,
    "layout": "blur",
@@ -14488,7 +14488,8 @@
    "caption": "Kony for president 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kony for president | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB.mp4",
+   "fehler": "zu alt"
   },
   "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL": {
    "id": "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL",
