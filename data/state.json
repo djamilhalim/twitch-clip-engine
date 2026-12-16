@@ -14852,7 +14852,7 @@
   "PlainTransparentToothSoBayed-_wrT1bzTx-BZBFyu": {
    "id": "PlainTransparentToothSoBayed-_wrT1bzTx-BZBFyu",
    "seit": 1797427993.1843708,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "tot",
@@ -14860,12 +14860,14 @@
    "views": 1046,
    "score": 7.4714285714285715,
    "erstellt": "2026-12-15T17:28:49Z",
-   "aktualisiert": 1797428033.240325,
+   "aktualisiert": 1797430516.4618678,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_PlainTransparentToothSoBayed-_wrT1bzTx-BZBFyu.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "Ja man ist auch mal her kann ich hier mal, warte mal, warte mal, warte mal Irgendwas Level 219 von mir ist gestorben Zement, wir brauchen Zement Was war das? Was war das? Irgendwas von mir ist Level 219 ist gestorben War das was, war das was wichtiges? Weiß ich nicht Ist das der neue Vogel von mir?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Papaplatte eskaliert komplett 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte eskaliert komplett | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -16876,6 +16878,13 @@
    "ts": 1797428105.200332,
    "ok": true,
    "id": "6b22937e14a35227cc72b42f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlainTransparentToothSoBayed-_wrT1bzTx-BZBFyu",
+   "ts": 1797430516.4618332,
+   "ok": true,
+   "id": "6b229cf3b131f094f19bcf52"
   }
  ],
  "hype": {},
