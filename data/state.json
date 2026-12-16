@@ -14116,7 +14116,7 @@
   "AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ": {
    "id": "AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ",
    "seit": 1797421435.7019458,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Trymacs verunsichern",
@@ -14124,7 +14124,7 @@
    "views": 229,
    "score": 10.177777777777777,
    "erstellt": "2026-12-15T22:26:00Z",
-   "aktualisiert": 1797421479.925916,
+   "aktualisiert": 1797465177.713535,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ.mp4",
    "dauer": 36.65,
    "layout": "blur",
@@ -14133,7 +14133,8 @@
    "caption": "Trymacs verunsichern 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs verunsichern | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ.mp4",
+   "fehler": "zu alt"
   },
   "RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR": {
    "id": "RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR",
@@ -14162,7 +14163,7 @@
   "CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D": {
    "id": "CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D",
    "seit": 1797421514.6046793,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "voach wird angesprochen",
@@ -14170,7 +14171,7 @@
    "views": 162,
    "score": 9.818181818181818,
    "erstellt": "2026-12-15T20:23:37Z",
-   "aktualisiert": 1797421549.1428106,
+   "aktualisiert": 1797465177.7135394,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14179,7 +14180,8 @@
    "caption": "Voach wird angesprochen 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Voach wird angesprochen | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D.mp4",
+   "fehler": "zu alt"
   },
   "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy": {
    "id": "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
