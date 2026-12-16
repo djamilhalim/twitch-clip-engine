@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ThirstyBrightEchidnaNotATK-Ew0J6pWim9dcU27d.mp4",
    "fehler": "zu alt"
   },
-  "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa": {
-   "id": "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
-   "seit": 1796170996.0527978,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "200 geknackt",
-   "url": "https://www.twitch.tv/xrohat/clip/FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
-   "views": 51,
-   "score": 8.5,
-   "erstellt": "2026-11-30T19:13:11Z",
-   "aktualisiert": 1796191710.7286668,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa.mp4",
-   "dauer": 38.421717,
-   "layout": "blur",
-   "transkript": "wir haben es, glaub ich. Ist 200 .000 Euro, wallah! Das ist wallah! 200 .000 Euro. Das ist krank, wallah! Das ist krank. 200 .000 Euro ist heftig. Danke an alle 4 .830 Menschen, die eine Spende hier rausgehauen haben. Danke an jeden Einzelnen, der auch nur geguckt hat.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa.mp4"
-  },
   "FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba": {
    "id": "FineCrispyPigeonDendiFace-xzHaLjlpuxvPlNba",
    "seit": 1796171049.3414156,
@@ -14874,7 +14850,7 @@
   "DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6": {
    "id": "DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6",
    "seit": 1797395665.3707936,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "dann bin ich bei der nächsten Olympia für Deutschland Stabhochspringer",
@@ -14882,12 +14858,14 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-15T23:24:34Z",
-   "aktualisiert": 1797395695.1927013,
+   "aktualisiert": 1797401853.6311944,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6.mp4",
    "dauer": 20.4,
    "layout": "blur",
    "transkript": "Herr Ume, studierst du nicht? Muss man da nicht auch Englisch können? Englisch braucht unbedingt jedem Studiengang. wenn du studierst, wenn du wirklich studierst, Studentin bist, dann bin ich bei der nächsten Olympia für Deutschland Stabhochspringer. Wenn du studierst, du hast",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Dann bin ich bei der nächsten Olympia für Deutschland Stabhochspringer 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Dann bin ich bei der nächsten Olympia für Deutschland Stabhochspringer | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14961,13 +14939,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FantasticSassyOpossumSmoocherZ-isjxIP_10h4dgUCa",
-   "ts": 1796191710.7286534,
-   "ok": true,
-   "id": "6b0fb5dca547c92df848e4e9"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
@@ -16920,6 +16891,13 @@
    "ts": 1797376038.3290572,
    "ok": true,
    "id": "6b21c825fd8f7c921cd56fd2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6",
+   "ts": 1797401853.631177,
+   "ok": true,
+   "id": "6b222cf37015302f33217c60"
   }
  ],
  "hype": {},
