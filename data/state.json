@@ -327,30 +327,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_KnottyGeniusMoonDxCat-g-1usQqMCaOwA2Tf.mp4"
   },
-  "PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k": {
-   "id": "PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k",
-   "seit": 1796215915.716276,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "HAHAHA",
-   "url": "https://www.twitch.tv/coachlim/clip/PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k",
-   "views": 20,
-   "score": 6.666666666666667,
-   "erstellt": "2026-11-30T17:25:07Z",
-   "aktualisiert": 1796216136.3815732,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "Einfach bunt und kreativ mit ganz viel Glitzer und Konfetti und Einhörnern. Und vielleicht auch noch mit Clowns oder was er organisieren. Als Geschenk? Was würdest du ihm so Geschenk denn hat schon bereit mitbringen. Was sind das für Schwanzfragen am Was ist das für eine Frage? Hat er vielleicht einen Sohn und will, dass er beschenkt wird? Was versuchte er gerade? Was glaubt er jetzt? Als Geschenk. glaube, ein in Disneyland. Okay, cool. Sache fand ich schade, aber kann noch nicht mal Blasen dieser Schwanz lassen. Eeeh, ganze Aura wegklar. Aura weg meine Nichts für Übungsgelassen, Murdek. Nichts für Übungsgelassen, Murdek. Ich will Kinder haben. Ja.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k.mp4"
-  },
   "ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf": {
    "id": "ObedientSnappyThymeOneHand-GMzDQsVhKnS7G8cf",
    "seit": 1796216005.351263,
@@ -14354,7 +14330,7 @@
   "MoldyCorrectPandaDxCat-caHnRUU3MYibVsca": {
    "id": "MoldyCorrectPandaDxCat-caHnRUU3MYibVsca",
    "seit": 1797382213.4358044,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "coach",
@@ -14362,7 +14338,7 @@
    "views": 113,
    "score": 18.833333333333332,
    "erstellt": "2026-12-15T17:31:00Z",
-   "aktualisiert": 1797382269.551974,
+   "aktualisiert": 1797426735.1956694,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MoldyCorrectPandaDxCat-caHnRUU3MYibVsca.mp4",
    "dauer": 47.363983,
    "layout": "blur",
@@ -14371,12 +14347,13 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_MoldyCorrectPandaDxCat-caHnRUU3MYibVsca.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_MoldyCorrectPandaDxCat-caHnRUU3MYibVsca.mp4",
+   "fehler": "zu alt"
   },
   "AnimatedCovertWhaleOMGScoots-eaAm-UjovP0wDzy7": {
    "id": "AnimatedCovertWhaleOMGScoots-eaAm-UjovP0wDzy7",
    "seit": 1797382269.5656962,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "sauna",
@@ -14384,7 +14361,7 @@
    "views": 267,
    "score": 10.26923076923077,
    "erstellt": "2026-12-15T01:44:31Z",
-   "aktualisiert": 1797382308.4169195,
+   "aktualisiert": 1797426735.195673,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AnimatedCovertWhaleOMGScoots-eaAm-UjovP0wDzy7.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14393,12 +14370,13 @@
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AnimatedCovertWhaleOMGScoots-eaAm-UjovP0wDzy7.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AnimatedCovertWhaleOMGScoots-eaAm-UjovP0wDzy7.mp4",
+   "fehler": "zu alt"
   },
   "AbnegateProtectiveMangetoutImGlitch--sfg_qts9M30QOnT": {
    "id": "AbnegateProtectiveMangetoutImGlitch--sfg_qts9M30QOnT",
    "seit": 1797382308.430643,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "sauna",
@@ -14406,7 +14384,7 @@
    "views": 267,
    "score": 10.26923076923077,
    "erstellt": "2026-12-14T23:01:46Z",
-   "aktualisiert": 1797382345.9936805,
+   "aktualisiert": 1797426735.195675,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AbnegateProtectiveMangetoutImGlitch--sfg_qts9M30QOnT.mp4",
    "dauer": 28.885,
    "layout": "blur",
@@ -14415,12 +14393,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AbnegateProtectiveMangetoutImGlitch--sfg_qts9M30QOnT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AbnegateProtectiveMangetoutImGlitch--sfg_qts9M30QOnT.mp4",
+   "fehler": "zu alt"
   },
   "FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md": {
    "id": "FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md",
    "seit": 1797382346.0071783,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "zarmaus",
@@ -14428,7 +14407,7 @@
    "views": 146,
    "score": 8.11111111111111,
    "erstellt": "2026-12-15T02:02:30Z",
-   "aktualisiert": 1797382387.621731,
+   "aktualisiert": 1797426735.1956773,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md.mp4",
    "dauer": 31.786,
    "layout": "blur",
@@ -14437,7 +14416,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md.mp4",
+   "fehler": "zu alt"
   },
   "DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6": {
    "id": "DeadShinyKoalaFrankerZ-thlrrkIp5Wmtreb6",
@@ -14802,16 +14782,99 @@
    "yt_titel": "marli rastet komplett aus | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RelievedLivelyWormPRChase-5purtdUgNfxUlV5K.mp4"
+  },
+  "ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP": {
+   "id": "ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP",
+   "seit": 1797426567.2214606,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "real life ausweichen",
+   "url": "https://www.twitch.tv/trymacs/clip/ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP",
+   "views": 218,
+   "score": 8.89795918367347,
+   "erstellt": "2026-12-15T13:20:05Z",
+   "aktualisiert": 1797426614.5290859,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP.mp4",
+   "dauer": 33.883333,
+   "layout": "blur",
+   "transkript": "150 und das ist ein allosaurus bro das ist der absolute entgegner",
+   "gepostet_auf": [],
+   "caption": "Real life ausweichen 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Real life ausweichen | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP.mp4"
+  },
+  "TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ": {
+   "id": "TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ",
+   "seit": 1797426614.5424645,
+   "status": "gepostet",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "MERT SPUCKT AUF CHAT",
+   "url": "https://www.twitch.tv/mertabimula/clip/TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ",
+   "views": 80,
+   "score": 8.88888888888889,
+   "erstellt": "2026-12-15T23:14:26Z",
+   "aktualisiert": 1797426747.8237903,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ.mp4",
+   "dauer": 33.898,
+   "layout": "blur",
+   "transkript": "bin hier. Ich bin hier. Ich bin hier.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "MERT SPUCKT AUF CHAT 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "MERT SPUCKT AUF CHAT | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ.mp4"
+  },
+  "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU": {
+   "id": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
+   "seit": 1797426654.4129224,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "marli date",
+   "url": "https://www.twitch.tv/coachlim/clip/IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
+   "views": 144,
+   "score": 8.727272727272727,
+   "erstellt": "2026-12-15T20:32:27Z",
+   "aktualisiert": 1797426689.9560814,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU.mp4",
+   "dauer": 29.866,
+   "layout": "blur",
+   "transkript": "ähm... Oh mein Gott. Hey man, Gina. Hey. wir geblieben, to Man, wir hatten besten Zeit. Wir hatten einen besten Zeit in Octoberfest. weißt, ich erinnere mich und Kai. schreibe dich, man. Das war man. weiß, ein klitzekleiner, Genni mir doch. Warte, ich muss jetzt hier mal kurz umstellen.",
+   "gepostet_auf": [],
+   "caption": "Marli date 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Marli date | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU.mp4"
+  },
+  "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav": {
+   "id": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
+   "seit": 1797426689.969795,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "2",
+   "url": "https://www.twitch.tv/mertabimula/clip/ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
+   "views": 68,
+   "score": 7.555555555555555,
+   "erstellt": "2026-12-15T22:40:09Z",
+   "aktualisiert": 1797426735.1822429,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav.mp4",
+   "dauer": 38.08,
+   "layout": "blur",
+   "transkript": "stirbt in der Licht. er sehr Das geht ab YouTube. Herzlich willkommen zu unserem neuen Video auf unseren Kanälen. Wir haben heute ein verrücktes -Date vor",
+   "gepostet_auf": [],
+   "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PlayfulPlausibleGaurKreygasm-6CCABM2rSeD5tI6k",
-   "ts": 1796216136.381557,
-   "ok": true,
-   "id": "6b10153e4cd6aedb6f2d73fb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ElegantProudNoodleRaccAttack-77Yr7JFsu9XJX_BA",
@@ -16771,6 +16834,13 @@
    "ts": 1797425363.0168025,
    "ok": true,
    "id": "6b2288c846ff0d12fad64266"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ",
+   "ts": 1797426747.8237765,
+   "ok": true,
+   "id": "6b228e316298dfc414b6aa6b"
   }
  ],
  "hype": {},
