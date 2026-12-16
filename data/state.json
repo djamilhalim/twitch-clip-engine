@@ -14874,7 +14874,7 @@
   "OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p": {
    "id": "OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p",
    "seit": 1797432929.212936,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trymcs crashouit",
@@ -14882,12 +14882,14 @@
    "views": 154,
    "score": 7.0,
    "erstellt": "2026-12-15T13:24:01Z",
-   "aktualisiert": 1797432969.9340692,
+   "aktualisiert": 1797436773.5346937,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p.mp4",
    "dauer": 28.166667,
    "layout": "blur",
    "transkript": "Schalmer, ich lad Revi ins Together ein. Wir sind sechs Leute im Team Together. Wir haben das gestern 48 Stunden versucht zu besprechen. Wir haben es nicht geschafft. Es gab zwei Optionen. Nehmt drei, vier, Together zu machen, drei und vier oder durchrotieren. Keiner hat geredet, ich hab sechsmal angesprochen. Wir haben keine Lösung gefunden, wir haben versagt als Team. Ich kann dieses Thema nicht mehr weiter ansprechen. Es ist vorbei das Thema. Ich lad einfach morgens immer alle ein und der Reihen kommt drin. Super.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymcs crashouit 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymcs crashouit | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16920,6 +16922,13 @@
    "ts": 1797431723.7025871,
    "ok": true,
    "id": "6b22a1aab8311d37fbc26270"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p",
+   "ts": 1797436773.5346787,
+   "ok": true,
+   "id": "6b22b55b6c86bfa4f5459759"
   }
  ],
  "hype": {},
