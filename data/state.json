@@ -14874,7 +14874,7 @@
   "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc": {
    "id": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
    "seit": 1797445223.9653804,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trimak ark rant",
@@ -14882,12 +14882,14 @@
    "views": 184,
    "score": 11.870967741935484,
    "erstellt": "2026-12-16T13:28:41Z",
-   "aktualisiert": 1797445324.962485,
+   "aktualisiert": 1797446587.7316082,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc.mp4",
    "dauer": 58.645,
    "layout": "blur",
    "transkript": "ja, ja. ich, was es ist. Pisser, die 8000 Stunden haben. Du musst das und das machen, das ist Meter und so. Ihr seid dann trotzdem schlechter Arkspieler, weil ihr nicht checkt. Ihr habt so wenig Ahnung von arg, dass ihr unser Level nicht checkt. Dass ihr Tipps gibt, die wir niemals umsetzen können. Und das macht euch dann wiederum zu einem ultra schlechten Arkspieler. Obwohl ihr alles könnt und 8000 Stunden habt, seid ihr zwischenmenschlich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trimak ark rant 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trimak ark rant | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16876,6 +16878,13 @@
    "ts": 1797444019.3022335,
    "ok": true,
    "id": "6b22d1b05d022a505aab809b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
+   "ts": 1797446587.7315924,
+   "ok": true,
+   "id": "6b22dbb166d9ce9af4cf1296"
   }
  ],
  "hype": {},
