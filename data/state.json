@@ -14234,7 +14234,7 @@
   "AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau": {
    "id": "AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau",
    "seit": 1797339846.1791012,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hahaha",
@@ -14242,7 +14242,7 @@
    "views": 67,
    "score": 7.052631578947368,
    "erstellt": "2026-12-14T20:39:37Z",
-   "aktualisiert": 1797339908.9887125,
+   "aktualisiert": 1797383591.5888817,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14251,7 +14251,8 @@
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau.mp4",
+   "fehler": "zu alt"
   },
   "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3": {
    "id": "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
@@ -14280,7 +14281,7 @@
   "DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR": {
    "id": "DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR",
    "seit": 1797339973.938119,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "pinkeln",
@@ -14288,7 +14289,7 @@
    "views": 312,
    "score": 5.522123893805309,
    "erstellt": "2026-12-14T15:03:10Z",
-   "aktualisiert": 1797340031.2742453,
+   "aktualisiert": 1797383591.588885,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4",
    "dauer": 50.73,
    "layout": "blur",
@@ -14297,7 +14298,8 @@
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4",
+   "fehler": "zu alt"
   },
   "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt": {
    "id": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
