@@ -14355,7 +14355,7 @@
   "PlumpAcceptableTomatoTinyFace-ocE_8Kv8S5RhjvsO": {
    "id": "PlumpAcceptableTomatoTinyFace-ocE_8Kv8S5RhjvsO",
    "seit": 1797375909.2882643,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "ei hoch gerutscht",
@@ -14363,7 +14363,7 @@
    "views": 264,
    "score": 16.0,
    "erstellt": "2026-12-14T22:22:18Z",
-   "aktualisiert": 1797375971.387238,
+   "aktualisiert": 1797420213.099516,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PlumpAcceptableTomatoTinyFace-ocE_8Kv8S5RhjvsO.mp4",
    "dauer": 50.709,
    "layout": "blur",
@@ -14372,12 +14372,13 @@
    "caption": "Ei hoch gerutscht 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ei hoch gerutscht | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PlumpAcceptableTomatoTinyFace-ocE_8Kv8S5RhjvsO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PlumpAcceptableTomatoTinyFace-ocE_8Kv8S5RhjvsO.mp4",
+   "fehler": "zu alt"
   },
   "FancyGleamingRatOhMyDog-QzRYogp1UgQshdYO": {
    "id": "FancyGleamingRatOhMyDog-QzRYogp1UgQshdYO",
    "seit": 1797375971.4009883,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "hahahah",
@@ -14385,7 +14386,7 @@
    "views": 86,
    "score": 14.333333333333334,
    "erstellt": "2026-12-15T20:32:38Z",
-   "aktualisiert": 1797376011.168522,
+   "aktualisiert": 1797420213.0995202,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FancyGleamingRatOhMyDog-QzRYogp1UgQshdYO.mp4",
    "dauer": 32.165467,
    "layout": "blur",
@@ -14394,12 +14395,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FancyGleamingRatOhMyDog-QzRYogp1UgQshdYO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FancyGleamingRatOhMyDog-QzRYogp1UgQshdYO.mp4",
+   "fehler": "zu alt"
   },
   "PlacidHonestOrcaYouWHY-m93dIqSn0CQehDrr": {
    "id": "PlacidHonestOrcaYouWHY-m93dIqSn0CQehDrr",
    "seit": 1797376011.1823292,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Happy Birthday",
@@ -14407,7 +14409,7 @@
    "views": 171,
    "score": 10.363636363636363,
    "erstellt": "2026-12-15T01:42:34Z",
-   "aktualisiert": 1797376035.2042985,
+   "aktualisiert": 1797420213.0995228,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PlacidHonestOrcaYouWHY-m93dIqSn0CQehDrr.mp4",
    "dauer": 15.936,
    "layout": "blur",
@@ -14416,7 +14418,8 @@
    "caption": "Happy Birthday 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Happy Birthday | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PlacidHonestOrcaYouWHY-m93dIqSn0CQehDrr.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PlacidHonestOrcaYouWHY-m93dIqSn0CQehDrr.mp4",
+   "fehler": "zu alt"
   },
   "WealthyBombasticDeerItsBoshyTime-dC19b6lYn8_5gN9k": {
    "id": "WealthyBombasticDeerItsBoshyTime-dC19b6lYn8_5gN9k",
