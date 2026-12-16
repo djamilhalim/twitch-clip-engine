@@ -14554,7 +14554,7 @@
   "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy": {
    "id": "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
    "seit": 1797422754.2131577,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "erdbeben in berlin",
@@ -14562,12 +14562,14 @@
    "views": 191,
    "score": 25.466666666666665,
    "erstellt": "2026-12-15T22:48:58Z",
-   "aktualisiert": 1797422771.7639027,
+   "aktualisiert": 1797442806.7336967,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy.mp4",
    "dauer": 12.096,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Erdbeben in berlin 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Erdbeben in berlin | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16876,6 +16878,13 @@
    "ts": 1797441598.1925573,
    "ok": true,
    "id": "6b22c833830846c501982b33"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
+   "ts": 1797442806.7336795,
+   "ok": true,
+   "id": "6b22ccf521b7f825415b1898"
   }
  ],
  "hype": {},
