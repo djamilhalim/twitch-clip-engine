@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardHumbleBeefWutFace-IoU5mohXsRv-L_BG.mp4",
    "fehler": "zu alt"
   },
-  "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC": {
-   "id": "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC",
-   "seit": 1796232292.4665325,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Eier trymacs",
-   "url": "https://www.twitch.tv/trymacs/clip/AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC",
-   "views": 30,
-   "score": 12.0,
-   "erstellt": "2026-12-01T19:43:15Z",
-   "aktualisiert": 1796233588.9193757,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC.mp4",
-   "dauer": 39.833333,
-   "layout": "blur",
-   "transkript": "bist das, er sagt leg meine Eiertrimax, sagte. Du bist das, der das einstellt. Na ich stell das nicht ein. Der hat Voice Lines. Leg meine Eiertrimax, das ist Voice Line. Das ist Voice Line. Das ist eine offizielle Voice Line von Devs. Das ist eine offizielle Voice Lines. Leg meine Eiertrimax, das ist eine offizielle Voice Line. eine Scheiße, Ich kann Ziegel tragen. sagt das auch so, und zu einfach. muss ihn gar nicht ausfeitschen. Warum sagt er das denn?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Eier trymacs 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Eier trymacs | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC.mp4"
-  },
   "CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH": {
    "id": "CrypticFaintPastaCharlieBitMe-jbJ5MPxGdx8ZrvGH",
    "seit": 1796238501.515657,
@@ -14692,7 +14668,7 @@
   "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU": {
    "id": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
    "seit": 1797426654.4129224,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "marli date",
@@ -14700,12 +14676,14 @@
    "views": 144,
    "score": 8.727272727272727,
    "erstellt": "2026-12-15T20:32:27Z",
-   "aktualisiert": 1797426689.9560814,
+   "aktualisiert": 1797444019.302249,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU.mp4",
    "dauer": 29.866,
    "layout": "blur",
    "transkript": "ähm... Oh mein Gott. Hey man, Gina. Hey. wir geblieben, to Man, wir hatten besten Zeit. Wir hatten einen besten Zeit in Octoberfest. weißt, ich erinnere mich und Kai. schreibe dich, man. Das war man. weiß, ein klitzekleiner, Genni mir doch. Warte, ich muss jetzt hier mal kurz umstellen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli date 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli date | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14919,13 +14897,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AssiduousBillowingStorkMau5-2cKPQCVtubq2YyIC",
-   "ts": 1796233588.9193597,
-   "ok": true,
-   "id": "6b10596a0ee7ae8d0560754d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CheerfulTenuousGoblinTooSpicy-HHGsjhojW0RsRV1v",
@@ -16885,6 +16856,13 @@
    "ts": 1797442806.7336795,
    "ok": true,
    "id": "6b22ccf521b7f825415b1898"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
+   "ts": 1797444019.3022335,
+   "ok": true,
+   "id": "6b22d1b05d022a505aab809b"
   }
  ],
  "hype": {},
