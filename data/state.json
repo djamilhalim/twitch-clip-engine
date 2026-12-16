@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HotShortGuanacoYee-De44pBQ6EjS_7JjM.mp4",
    "fehler": "zu alt"
   },
-  "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf": {
-   "id": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
-   "seit": 1796192915.5982308,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "mert mit fakten",
-   "url": "https://www.twitch.tv/eliasn97/clip/GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
-   "views": 158,
-   "score": 19.75,
-   "erstellt": "2026-12-01T19:34:38Z",
-   "aktualisiert": 1796196877.6964223,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf.mp4",
-   "dauer": 44.01,
-   "layout": "blur",
-   "transkript": "hast Das stimmt tatsächlich. Na, das stimmt.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Mert mit fakten 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Mert mit fakten | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf.mp4"
-  },
   "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd": {
    "id": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
    "seit": 1796192987.0548513,
@@ -14874,7 +14850,7 @@
   "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw": {
    "id": "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw",
    "seit": 1797395695.2061832,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "nummerleak",
@@ -14882,12 +14858,14 @@
    "views": 327,
    "score": 11.473684210526315,
    "erstellt": "2026-12-14T15:35:35Z",
-   "aktualisiert": 1797395735.2468376,
+   "aktualisiert": 1797406676.449074,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Champs mit 1 Million Kombination. Bei ihm Royale, oder? auch -Time aufhören. Also, Direktnummer 2, würde ich auch sagen. Hochgeist, fliegt Bordwetten. Saub, auf dem Saub, auf dem Saub. hat die großen Egal, er hat Klash aufklaren. Wir hätten gerade beide Nummern Alter, das ist ja geistskranken. haben gemacht. ein Avengers -Effect, hier zu die Nummer.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14939,13 +14917,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GleamingDarkKuduDoggo-CDgdc08jm9K0Z5Mf",
-   "ts": 1796196877.6964061,
-   "ok": true,
-   "id": "6b0fca03c25c1952e83dc1e7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CuriousTenderWrenchTakeNRG-gTKiyg7OzLdsBpnd",
@@ -16898,6 +16869,13 @@
    "ts": 1797401853.631177,
    "ok": true,
    "id": "6b222cf37015302f33217c60"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw",
+   "ts": 1797406676.4490569,
+   "ok": true,
+   "id": "6b223fcac448eb7dde96500f"
   }
  ],
  "hype": {},
