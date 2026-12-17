@@ -14829,7 +14829,7 @@
   "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L": {
    "id": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
    "seit": 1797533581.4029417,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "rewi zarbex 2",
@@ -14837,12 +14837,14 @@
    "views": 220,
    "score": 9.777777777777779,
    "erstellt": "2026-12-16T13:06:15Z",
-   "aktualisiert": 1797533637.845034,
+   "aktualisiert": 1797534896.5697336,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "der gesagt? Wie in der Schule ist das jetzt hier? Nicht wärmen! Nicht wärmen! den Mund auf, ich rott jetzt da rein. in die Kamera und sagst Entschuldigung. Entschuldigung! Es tut mir leid. Es tut mir leid. es so nicht geht. Weil man so nicht mit Freunden redet. Weil wir nämlich Freunden sind. Weil wir nämlich Freunden sind. Weil auch Gefühle hab. Junge. Jetzt setz dich hin und fahr 'n das verfickte Gammelfleisch.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rewi zarbex 2 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rewi zarbex 2 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16809,6 +16811,13 @@
    "ts": 1797532377.1494553,
    "ok": true,
    "id": "6b242ad5e9232525cb4ecdf9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
+   "ts": 1797534896.5697193,
+   "ok": true,
+   "id": "6b2434a6adff9e63dda70fb6"
   }
  ],
  "hype": {},
