@@ -347,30 +347,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ResourcefulKitschyDumplingsDansGame-J-BBr4srKdtREJT-.mp4",
    "fehler": "zu alt"
   },
-  "CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI": {
-   "id": "CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI",
-   "seit": 1796302656.35545,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "soso marli 1",
-   "url": "https://www.twitch.tv/marli/clip/CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI",
-   "views": 13,
-   "score": 2.888888888888889,
-   "erstellt": "2026-12-02T11:45:21Z",
-   "aktualisiert": 1796303009.9776022,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Sechsterwerte, so mehr aufwachen. Ja, gut. rohert ich alles für dich, Baby. hat Barton geschafft und jetzt diese. So, mal an, wir können die jetzt hier ins Loch treten. Das ist machbar, sag ich. komm, komm, komm, so! Sie ist nicht da. Sie pisst einfach, sie pisst alles voll. Sie sagt doch einfach nicht Bescheid. Sie sagt einfach nicht Bescheid. Kann ich gehen? pinkeln. meinst du musst pinkeln. Du meinst aber du meinst nicht, dass du gehst. Wir haben es erlaubt. unsere Schuld. so, jetzt doppelte Item. Das ist ganz wichtig, okay, weil du hinten bist. je weiter du hinten bist und das Doppelte kann halt Blitz schmeißen. Also, jetzt bauen wir die Erika. Kann das sein, dass Blitzes aussehen? Ich hab noch nicht einen Blitz kassiert.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Soso marli 1 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Soso marli 1 | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI.mp4"
-  },
   "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC": {
    "id": "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC",
    "seit": 1796302780.9425747,
@@ -14805,7 +14781,7 @@
   "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP": {
    "id": "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP",
    "seit": 1797512161.9992626,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "trymacs rastet aus",
@@ -14813,12 +14789,14 @@
    "views": 768,
    "score": 9.846153846153847,
    "erstellt": "2026-12-16T16:09:19Z",
-   "aktualisiert": 1797512213.778309,
+   "aktualisiert": 1797513429.1668808,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP.mp4",
    "dauer": 39.936,
    "layout": "blur",
    "transkript": "Alarm, Eddie! Wir Bude zu! Auf dem Boden, Schocken auf dem Boden! Ich habe einen Schocken auf dem Boden gemacht, Eddie! Kann man, Eddie! Hattest du, Eddie? Support -Knopffluss. Und hier Eddie das sagen. Ja, alles voll gemacht. Ich habe jeden Morgen hier aufgeräumt. Krass. Das ist richtige Drecksau, Max? Ja, ist Schocki, hier ist Kinderbohino. Keine Ahnung, ist ist Jetzt meinten wir Kinderbohino, auf dem Boden, auf dem Paket.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs rastet aus 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs rastet aus | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CleanNaiveMangoPeteZaroll-UZSdOryBb-Xzv3FI",
-   "ts": 1796303009.977588,
-   "ok": true,
-   "id": "6b1168970486f6e453f03a18"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HonestBigBeeDAESuppy-BkY8mubRwSP2ObDC",
@@ -16785,6 +16756,13 @@
    "ts": 1797510795.1600475,
    "ok": true,
    "id": "6b23d6801628344e26779dad"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP",
+   "ts": 1797513429.1668677,
+   "ok": true,
+   "id": "6b23e0ca8d934d231935aff1"
   }
  ],
  "hype": {},
