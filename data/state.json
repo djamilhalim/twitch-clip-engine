@@ -14736,7 +14736,7 @@
   "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i": {
    "id": "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i",
    "seit": 1797517386.8192205,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli pass",
@@ -14744,12 +14744,14 @@
    "views": 97,
    "score": 8.083333333333334,
    "erstellt": "2026-12-15T19:15:55Z",
-   "aktualisiert": 1797517485.8037264,
+   "aktualisiert": 1797531167.8879442,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "ist so süß! Er kann sich nicht benehmen in der Schule, nicht konzentrieren. Weil er ADHS hat. Einer schreibt, welche Schuhe für den Winterbruder falsch...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli pass 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli pass | marli #shorts",
    "broadcaster_name": "marli",
@@ -16830,6 +16832,13 @@
    "ts": 1797528756.2608094,
    "ok": true,
    "id": "6b241ca9f3cc4cb5c3ae3e8f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i",
+   "ts": 1797531167.887927,
+   "ok": true,
+   "id": "6b24261e32d659f724a002ac"
   }
  ],
  "hype": {},
