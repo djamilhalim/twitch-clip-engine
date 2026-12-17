@@ -14553,7 +14553,7 @@
   "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t": {
    "id": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
    "seit": 1797517332.459502,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "chat wieder",
@@ -14561,12 +14561,14 @@
    "views": 187,
    "score": 11.333333333333334,
    "erstellt": "2026-12-16T12:56:19Z",
-   "aktualisiert": 1797517386.8002896,
+   "aktualisiert": 1797543351.5212302,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Chat wieder 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Chat wieder | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16697,6 +16699,13 @@
    "ts": 1797538535.0556993,
    "ok": true,
    "id": "6b2442dc27adaf6de52930b4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
+   "ts": 1797543351.5212147,
+   "ok": true,
+   "id": "6b2455b61944729d888b8aa5"
   }
  ],
  "hype": {},
