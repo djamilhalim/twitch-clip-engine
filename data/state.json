@@ -14209,7 +14209,7 @@
   "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-": {
    "id": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
    "seit": 1797506858.2624562,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonMusic #Werbung",
@@ -14217,12 +14217,14 @@
    "views": 28,
    "score": 11.2,
    "erstellt": "2026-12-16T17:44:57Z",
-   "aktualisiert": 1797506911.6664534,
+   "aktualisiert": 1797538535.0557146,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CreativeExcitedEggStrawBeary-M9msCr04obt8idP-.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ist sind gefüttert. sind bisschen geballert. Warte mal, ich es jetzt. nein. komm! Willst du jibbeln? Nein, nein, nein. Nein? Nein, nein, nein. Nein, du jibbeln, Danke. ey! Wir machen ein paar Fotos. auf locker, kommt einfach. Kommt einfach.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonMusic #Werbung 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonM… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16719,6 +16721,13 @@
    "ts": 1797536115.3738098,
    "ok": true,
    "id": "6b243968755da3bd20f43440"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
+   "ts": 1797538535.0556993,
+   "ok": true,
+   "id": "6b2442dc27adaf6de52930b4"
   }
  ],
  "hype": {},
