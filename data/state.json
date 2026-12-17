@@ -301,30 +301,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PlainSplendidVelociraptorOSsloth-hXIm3NoZ4dVsAWPt.mp4",
    "fehler": "zu alt"
   },
-  "TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6": {
-   "id": "TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6",
-   "seit": 1796306692.1262155,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "vvvvv",
-   "url": "https://www.twitch.tv/alibumayetv/clip/TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6",
-   "views": 29,
-   "score": 9.666666666666666,
-   "erstellt": "2026-12-01T23:21:55Z",
-   "aktualisiert": 1796309367.5648353,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6.mp4",
-   "dauer": 29.616667,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6.mp4"
-  },
   "RoughBlindingDeerKappaPride-CB5a6vSLFXiQFXHN": {
    "id": "RoughBlindingDeerKappaPride-CB5a6vSLFXiQFXHN",
    "seit": 1796306744.3438096,
@@ -14873,13 +14849,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TenaciousRepleteLyrebirdAliens-HY2Bk0Cu8ZGZU2T6",
-   "ts": 1796309367.5648203,
-   "ok": true,
-   "id": "6b11816d0486f6e453fe6bc1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ClearColdbloodedSageMikeHogu-vD5BEhMNjSvhepr2",
