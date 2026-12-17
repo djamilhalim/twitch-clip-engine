@@ -278,30 +278,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_StormyPeacefulBeefBCouch-eRMaBDgTEpRqSwui.mp4",
    "fehler": "zu alt"
   },
-  "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY": {
-   "id": "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY",
-   "seit": 1796296288.270686,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/papaplatte/clip/FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY",
-   "views": 358,
-   "score": 25.571428571428573,
-   "erstellt": "2026-12-02T22:28:36Z",
-   "aktualisiert": 1796300167.757727,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY.mp4",
-   "dauer": 30.013,
-   "layout": "blur",
-   "transkript": "kommen wir zu Tobias! Meinem guten Freund und Helfer, wo ist Kevin? Hier? Bin ich hier? Soll ich das hier sein? Das ist so auffällig, man sieht das direkt da. haben wir hier rechts? Lustige Meme Gifts. Digger, Bro hat sich für mich gar keine Mühe gemacht. Bro hat einfach lustige Meme Gifts.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat Papaplatte nicht gerechnet 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat Papaplatte nicht gerechnet | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY.mp4"
-  },
   "LaconicProductiveMouseHeyGirl-Jt4WG-JWCpiIsSbr": {
    "id": "LaconicProductiveMouseHeyGirl-Jt4WG-JWCpiIsSbr",
    "seit": 1796296339.583137,
@@ -14333,7 +14309,7 @@
   "CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ": {
    "id": "CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ",
    "seit": 1797466383.3945434,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "ghgn",
@@ -14341,7 +14317,7 @@
    "views": 290,
    "score": 16.571428571428573,
    "erstellt": "2026-12-16T16:41:51Z",
-   "aktualisiert": 1797466470.2461417,
+   "aktualisiert": 1797510782.6943157,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ.mp4",
    "dauer": 46.101,
    "layout": "blur",
@@ -14350,12 +14326,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ.mp4",
+   "fehler": "zu alt"
   },
   "PeacefulSpineyLeopardRlyTho-su19OYG4DieHLWHB": {
    "id": "PeacefulSpineyLeopardRlyTho-su19OYG4DieHLWHB",
    "seit": 1797466470.2649257,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": ".",
@@ -14363,7 +14340,7 @@
    "views": 96,
    "score": 14.76923076923077,
    "erstellt": "2026-12-15T19:55:07Z",
-   "aktualisiert": 1797466520.48153,
+   "aktualisiert": 1797510782.6943192,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PeacefulSpineyLeopardRlyTho-su19OYG4DieHLWHB.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14372,12 +14349,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulSpineyLeopardRlyTho-su19OYG4DieHLWHB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulSpineyLeopardRlyTho-su19OYG4DieHLWHB.mp4",
+   "fehler": "zu alt"
   },
   "SuperDependableKoupreyHumbleLife-vLsW0zVu4kD5J6WG": {
    "id": "SuperDependableKoupreyHumbleLife-vLsW0zVu4kD5J6WG",
    "seit": 1797466520.500293,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Eli droppt alles",
@@ -14385,7 +14363,7 @@
    "views": 465,
    "score": 14.307692307692308,
    "erstellt": "2026-12-16T19:10:35Z",
-   "aktualisiert": 1797466622.2053742,
+   "aktualisiert": 1797510782.6943214,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SuperDependableKoupreyHumbleLife-vLsW0zVu4kD5J6WG.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14394,12 +14372,13 @@
    "caption": "Eli droppt alles 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli droppt alles | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SuperDependableKoupreyHumbleLife-vLsW0zVu4kD5J6WG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SuperDependableKoupreyHumbleLife-vLsW0zVu4kD5J6WG.mp4",
+   "fehler": "zu alt"
   },
   "AbnegateMiniatureParrotSeemsGood-veiuKSrscAUZTKp2": {
    "id": "AbnegateMiniatureParrotSeemsGood-veiuKSrscAUZTKp2",
    "seit": 1797466622.2247777,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "1",
@@ -14407,7 +14386,7 @@
    "views": 457,
    "score": 14.061538461538461,
    "erstellt": "2026-12-16T16:02:19Z",
-   "aktualisiert": 1797466677.18364,
+   "aktualisiert": 1797510782.6943226,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AbnegateMiniatureParrotSeemsGood-veiuKSrscAUZTKp2.mp4",
    "dauer": 33.109,
    "layout": "blur",
@@ -14416,7 +14395,8 @@
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AbnegateMiniatureParrotSeemsGood-veiuKSrscAUZTKp2.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AbnegateMiniatureParrotSeemsGood-veiuKSrscAUZTKp2.mp4",
+   "fehler": "zu alt"
   },
   "LuckyEphemeralDonkeySeemsGood--ZnbQ55JuQsE3lg2": {
    "id": "LuckyEphemeralDonkeySeemsGood--ZnbQ55JuQsE3lg2",
@@ -14603,7 +14583,7 @@
   "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih": {
    "id": "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih",
    "seit": 1797506823.4607852,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Cornygebony",
@@ -14611,12 +14591,14 @@
    "views": 146,
    "score": 11.23076923076923,
    "erstellt": "2026-12-15T16:57:57Z",
-   "aktualisiert": 1797506858.2487974,
+   "aktualisiert": 1797510795.1600614,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih.mp4",
    "dauer": 25.859167,
    "layout": "blur",
    "transkript": "da muss man ja schon ein bisschen durch sein für das zu formulieren. Der Schatten wurde verkackt auf dem Stöntetto. Das stand noch nicht mal aus wie auf die Vorlage. Ich hab von Corny dann das Statement gesehen. Corny? ha! Also, bei dem ich das gesehen hab, ich meine, das ist Ich bin die letzten zwei, drei Tage morgens aufgewacht, bin ins Bad gegangen, hab in den Spiegel geguckt und hab mir gedacht,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14780,13 +14762,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FlaccidPoliteTrollNinjaGrumpy-_sJQfXP1shSW8ukY",
-   "ts": 1796300167.7577121,
-   "ok": true,
-   "id": "6b115d7d2981d89f6ce648d2"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CuriousDifficultCurlewCopyThis-_u2ZRAX2S0duLHl5",
@@ -16746,6 +16721,13 @@
    "ts": 1797509579.986819,
    "ok": true,
    "id": "6b23d1c13831f3399ed74e64"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih",
+   "ts": 1797510795.1600475,
+   "ok": true,
+   "id": "6b23d6801628344e26779dad"
   }
  ],
  "hype": {},
