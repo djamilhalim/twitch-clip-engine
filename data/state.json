@@ -14715,7 +14715,7 @@
   "SpinelessTastyPotTTours-H6snf6RnACb4zeSk": {
    "id": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
    "seit": 1797511999.7369852,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Ach Kevin",
@@ -14723,12 +14723,14 @@
    "views": 336,
    "score": 16.8,
    "erstellt": "2026-12-15T21:08:46Z",
-   "aktualisiert": 1797512073.1527884,
+   "aktualisiert": 1797514856.0933127,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SpinelessTastyPotTTours-H6snf6RnACb4zeSk.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ach Kevin 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ach Kevin | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16851,6 +16853,13 @@
    "ts": 1797513429.1668677,
    "ok": true,
    "id": "6b23e0ca8d934d231935aff1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
+   "ts": 1797514856.0932953,
+   "ok": true,
+   "id": "6b23e65d1f313d071a48541b"
   }
  ],
  "hype": {},
