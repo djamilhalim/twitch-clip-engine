@@ -14828,7 +14828,7 @@
   "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq": {
    "id": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
    "seit": 1797523601.6269255,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "kevin tod und greif auch",
@@ -14836,12 +14836,14 @@
    "views": 461,
    "score": 7.203125,
    "erstellt": "2026-12-15T21:00:10Z",
-   "aktualisiert": 1797523651.1279225,
+   "aktualisiert": 1797527539.4586844,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq.mp4",
    "dauer": 23.552,
    "layout": "blur",
    "transkript": "Bro hat erwischt bitte ich sein ernst sein ich schwöre dieser perfekte greif gekackt gekackt Jungs. I'm sorry",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kevin tod und greif auch 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kevin tod und greif auch | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -16874,6 +16876,13 @@
    "ts": 1797522397.4815645,
    "ok": true,
    "id": "6b2403dc4185d867b42bf2af"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
+   "ts": 1797527539.458652,
+   "ok": true,
+   "id": "6b2417e8917ccef3f2e35164"
   }
  ],
  "hype": {},
