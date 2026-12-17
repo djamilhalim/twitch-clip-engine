@@ -14287,7 +14287,7 @@
   "ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr": {
    "id": "ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr",
    "seit": 1797463812.2630367,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "glas ausgekippt trymacs reagiert",
@@ -14295,7 +14295,7 @@
    "views": 1321,
    "score": 18.34722222222222,
    "erstellt": "2026-12-15T20:31:30Z",
-   "aktualisiert": 1797463912.1612186,
+   "aktualisiert": 1797508200.9433084,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14304,12 +14304,13 @@
    "caption": "Glas ausgekippt trymacs reagiert 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Glas ausgekippt trymacs reagiert | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ShinyFamousWaterOSfrog--Vbyhw85FXNzYznr.mp4",
+   "fehler": "zu alt"
   },
   "ProtectiveEndearingGarbageHeyGuys-m84ghwdam2V8mJc_": {
    "id": "ProtectiveEndearingGarbageHeyGuys-m84ghwdam2V8mJc_",
    "seit": 1797463912.179771,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "WTF",
@@ -14317,7 +14318,7 @@
    "views": 1230,
    "score": 17.083333333333332,
    "erstellt": "2026-12-15T15:47:32Z",
-   "aktualisiert": 1797463973.4043312,
+   "aktualisiert": 1797508200.9433122,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ProtectiveEndearingGarbageHeyGuys-m84ghwdam2V8mJc_.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14326,7 +14327,8 @@
    "caption": "Papaplatte rastet komplett aus 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte rastet komplett aus | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ProtectiveEndearingGarbageHeyGuys-m84ghwdam2V8mJc_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ProtectiveEndearingGarbageHeyGuys-m84ghwdam2V8mJc_.mp4",
+   "fehler": "zu alt"
   },
   "CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ": {
    "id": "CrispySneakyCardTwitchRaid-GqZt4LH0Ujd75aPZ",
