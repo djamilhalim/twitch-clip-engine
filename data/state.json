@@ -392,30 +392,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RacyTenaciousLionEleGiggle-4SgahEGNTpiFt76E.mp4",
    "fehler": "zu alt"
   },
-  "WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC": {
-   "id": "WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC",
-   "seit": 1796283356.6120982,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Kalorien",
-   "url": "https://www.twitch.tv/alibumayetv/clip/WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC",
-   "views": 23,
-   "score": 7.666666666666667,
-   "erstellt": "2026-12-02T15:34:47Z",
-   "aktualisiert": 1796283467.3860242,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Haselnüsse, zack, bumm rein, plus Datin, ich hab in, keine Ahnung, halbe Stunde in meiner Mensa -Pause ich mir 1 .400 Kalorien reingeknallt, aber leichte Kalorien, das war nicht schwer. Aber davon nimmt man zu? Davon nimmt man auf jeden Fall zu, ich hab ganz viel zugenommen in der Zeit. Und das ist ja gesund eigentlich, also sind gesunde Lebensmittel. Das Problem ist, das sind Essstörungen, weißt du? Du hast, eigentlich, Krankheit will ich jetzt nicht sagen, aber man hat ja eine Essstörung. sieht gut aus, gut aus, ja. Ich hab mit Atem mal drüber geredet, er meinte, er würde sich wünschen, so wie ich. Wer? Er meinte, das wär geil. Dann würde ich mal zeigen, wie man abnimmt, würde ich so richtig... Abnimmt, man so beweisen kann? Ja, er würde einfach so richtig in sein",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC.mp4"
-  },
   "FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL": {
    "id": "FragileTolerantOcelotBatChest-uMUqWt7RX-Db7_YL",
    "seit": 1796291899.0909913,
@@ -14828,7 +14804,7 @@
   "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq": {
    "id": "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
    "seit": 1797488536.7641625,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "wtf",
@@ -14836,12 +14812,14 @@
    "views": 191,
    "score": 15.28,
    "erstellt": "2026-12-15T20:02:58Z",
-   "aktualisiert": 1797488568.5072124,
+   "aktualisiert": 1797493498.100593,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Gtasty, Abu, 6 '5. Hört doch mal auf zu Ben, ja hallo. Ja, Konik Bonski ist dabei. Ja, ich freu mich. Coach, soll mal auf mein Discord kommen? Wo ist Coach?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14915,13 +14893,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WimpyCreativeEagleDerp-mWvdpZAUce2vQoGC",
-   "ts": 1796283467.386009,
-   "ok": true,
-   "id": "6b111c415b599d9ceabce3e5"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GloriousTsundereMonkeyMikeHogu-PvfXXrNq-2DXihHY",
@@ -16874,6 +16845,13 @@
    "ts": 1797487331.96133,
    "ok": true,
    "id": "6b237ae24de1011d29feca8d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
+   "ts": 1797493498.1005774,
+   "ok": true,
+   "id": "6b2392ef9e2b71323a239a3e"
   }
  ],
  "hype": {},
