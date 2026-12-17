@@ -300,30 +300,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
    "fehler": "zu alt"
   },
-  "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2": {
-   "id": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
-   "seit": 1796324140.1221135,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert)",
-   "url": "https://www.twitch.tv/trymacs/clip/AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-12-03T10:22:46Z",
-   "aktualisiert": 1796325374.5676217,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2.mp4",
-   "dauer": 10.005,
-   "layout": "blur",
-   "transkript": "bin fast schon am maximalen Speed. Wo steht das maximal? Ah, Höchsttempo. 11 ,3 11 ,3ms ist das Maximum.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert) 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "!ALARM GOLDBLOCK! (Vllt visual bug? weil 12von 12 Graviert) | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2.mp4"
-  },
   "JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q": {
    "id": "JoyousModernShingleYouWHY-QYh5vXsJxtgXw4-Q",
    "seit": 1796327786.8178012,
@@ -14785,7 +14761,7 @@
   "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj": {
    "id": "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
    "seit": 1797523741.8522744,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "sss",
@@ -14793,12 +14769,14 @@
    "views": 71,
    "score": 5.916666666666667,
    "erstellt": "2026-12-15T21:28:09Z",
-   "aktualisiert": 1797523830.0872803,
+   "aktualisiert": 1797536115.3738246,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "brauchen mehr Mieter. Wir brauchen mehr Wohnungen. Ich brauche noch mehr. Das ist so dieses perfekte noch eins drüber. Perfekt. Und ganz an der Spitze. Die Kirche. Ganz oben drauf, die Kirche. Ist Checkst du? Elite. Amonakum. Was sein Dings dann?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14852,13 +14830,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
-   "ts": 1796325374.5676038,
-   "ok": true,
-   "id": "6b11bff3430632ecb8112da4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RoughBlindingDeerKappaPride-CB5a6vSLFXiQFXHN",
@@ -16818,6 +16789,13 @@
    "ts": 1797534896.5697193,
    "ok": true,
    "id": "6b2434a6adff9e63dda70fb6"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
+   "ts": 1797536115.3738098,
+   "ok": true,
+   "id": "6b243968755da3bd20f43440"
   }
  ],
  "hype": {},
