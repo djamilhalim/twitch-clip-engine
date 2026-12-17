@@ -14805,7 +14805,7 @@
   "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT": {
    "id": "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT",
    "seit": 1797488568.5187855,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Eli",
@@ -14813,12 +14813,14 @@
    "views": 314,
    "score": 11.849056603773585,
    "erstellt": "2026-12-16T16:15:22Z",
-   "aktualisiert": 1797488627.694374,
+   "aktualisiert": 1797498389.6857076,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "komplette Trainerteam wird neu sein. Es wurde keiner irgendwie... wir haben alle gefragt, niemand wurde rausgeschmissen. aus eigenen Bilden, sag ich mal. Dennis und Edis, die beiden werden die... gut, komisch. Die beiden werden die Zweite übernehmen, als Chef -Trainer Wir vertrauen das ist der nächste Schritt für die. Die haben dann da komplett das Sagen. Die werden höchstwahrscheinlich aufsteigen in die Landesliga. Die Zweite ist ja aktuell erster. ist wie gesagt dann nicht mehr da. Und Tobi wollte sehr gerne mit Panda das Ganze machen. Und ich habe es wirklich lange probiert mit Tobi. Ich mag Tobi sehr, Tobi ist ein Macher.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16829,6 +16831,13 @@
    "ts": 1797493498.1005774,
    "ok": true,
    "id": "6b2392ef9e2b71323a239a3e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT",
+   "ts": 1797498389.685674,
+   "ok": true,
+   "id": "6b23a60b92ff9b69bfb46fe8"
   }
  ],
  "hype": {},
