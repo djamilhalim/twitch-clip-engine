@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AssiduousKathishPistachioSoonerLater-S_KxbJCPVtlYvYwJ.mp4",
    "fehler": "zu alt"
   },
-  "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5": {
-   "id": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
-   "seit": 1796295797.6823053,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
-   "url": "https://www.twitch.tv/mertabimula/clip/RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
-   "views": 15,
-   "score": 6.0,
-   "erstellt": "2026-12-02T16:55:09Z",
-   "aktualisiert": 1796322935.6866593,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Aber jetzt zum Beispiel ein Auto, 60 .000 km ist. Ist es besser oder schlechter als dein Auto? Weißschnee. überlegen. Weißschnee. mal. Besser. Besser. 200 .000. Genau. wir müssen diese Folge genießen, Leute. Es kommen nicht immer solche Patienten zu Ommit. ich meine das ernst. Wie viele langweilige Folgen hatten wir bei Ommit? Das war mir alles zu...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "OMID KAUFT REACTIONS🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5.mp4"
-  },
   "AbstruseBenevolentElkPicoMause-b-3iCE_44T4QOa63": {
    "id": "AbstruseBenevolentElkPicoMause-b-3iCE_44T4QOa63",
    "seit": 1796295916.396516,
@@ -14849,16 +14825,31 @@
    "yt_titel": "MertAbi Knastbruder | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FuriousExpensiveGaurBrokeBack-CrqDBXBT9Zvv72VV.mp4"
+  },
+  "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L": {
+   "id": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
+   "seit": 1797533581.4029417,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "rewi zarbex 2",
+   "url": "https://www.twitch.tv/eliasn97/clip/PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
+   "views": 220,
+   "score": 9.777777777777779,
+   "erstellt": "2026-12-16T13:06:15Z",
+   "aktualisiert": 1797533637.845034,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "der gesagt? Wie in der Schule ist das jetzt hier? Nicht wärmen! Nicht wärmen! den Mund auf, ich rott jetzt da rein. in die Kamera und sagst Entschuldigung. Entschuldigung! Es tut mir leid. Es tut mir leid. es so nicht geht. Weil man so nicht mit Freunden redet. Weil wir nämlich Freunden sind. Weil wir nämlich Freunden sind. Weil auch Gefühle hab. Junge. Jetzt setz dich hin und fahr 'n das verfickte Gammelfleisch.",
+   "gepostet_auf": [],
+   "caption": "Rewi zarbex 2 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Rewi zarbex 2 | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
-   "ts": 1796322935.6866422,
-   "ok": true,
-   "id": "6b11b66d4689bb56a2cbf6f5"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
