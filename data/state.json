@@ -14287,7 +14287,7 @@
   "FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh": {
    "id": "FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh",
    "seit": 1797462417.4024093,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dwa",
@@ -14295,7 +14295,7 @@
    "views": 350,
    "score": 31.818181818181817,
    "erstellt": "2026-12-16T17:36:20Z",
-   "aktualisiert": 1797462464.9061885,
+   "aktualisiert": 1797505619.455129,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14304,7 +14304,8 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh.mp4",
+   "fehler": "zu alt"
   },
   "CallousCourageousSaladKappaRoss-SkhNEtp_A5UcNq5q": {
    "id": "CallousCourageousSaladKappaRoss-SkhNEtp_A5UcNq5q",
