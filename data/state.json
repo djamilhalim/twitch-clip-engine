@@ -14448,7 +14448,7 @@
   "PoliteHealthyMooseFutureMan-fwZZ61lMxQzgqu5y": {
    "id": "PoliteHealthyMooseFutureMan-fwZZ61lMxQzgqu5y",
    "seit": 1797432997.1744158,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "1 Realtalk",
@@ -14456,7 +14456,7 @@
    "views": 249,
    "score": 6.64,
    "erstellt": "2026-12-15T12:55:38Z",
-   "aktualisiert": 1797433067.6997807,
+   "aktualisiert": 1797476503.8788333,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PoliteHealthyMooseFutureMan-fwZZ61lMxQzgqu5y.mp4",
    "dauer": 60.009,
    "layout": "blur",
@@ -14465,12 +14465,13 @@
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PoliteHealthyMooseFutureMan-fwZZ61lMxQzgqu5y.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PoliteHealthyMooseFutureMan-fwZZ61lMxQzgqu5y.mp4",
+   "fehler": "zu alt"
   },
   "TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR": {
    "id": "TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR",
    "seit": 1797433067.7134533,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Reaktion auf E-Date von @marli 🔥 | !dc !youtube !shirt !spotify",
@@ -14478,7 +14479,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-15T21:12:01Z",
-   "aktualisiert": 1797433104.0357883,
+   "aktualisiert": 1797476503.8788366,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14487,7 +14488,8 @@
    "caption": "Reaktion auf E-Date von @marli 🔥 | !dc !youtube !shirt !spotify 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reaktion auf E-Date von @marli 🔥 | !dc !youtube !shirt !spotify | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR.mp4",
+   "fehler": "zu alt"
   },
   "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc": {
    "id": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
