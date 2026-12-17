@@ -14543,7 +14543,7 @@
   "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4": {
    "id": "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4",
    "seit": 1797462381.1168437,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Du gehst heute Abend mit deiner Maus aufs Konzert",
@@ -14551,12 +14551,14 @@
    "views": 101,
    "score": 40.4,
    "erstellt": "2026-12-16T19:04:44Z",
-   "aktualisiert": 1797462417.383782,
+   "aktualisiert": 1797487331.9613452,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4.mp4",
    "dauer": 21.94,
    "layout": "blur",
    "transkript": "das ist eine sehr einfache Frage. Hoho, ich bin drittig. wie sind sie? Okay. sehen und dann... Wer war das Feature auf Ohne Mein Team? Maxwell. Richtig! Herr Strichboss, du gehst heute Du gehst heute Abend mit deiner Maus... ...auf",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Du gehst heute Abend mit deiner Maus aufs Konzert 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Du gehst heute Abend mit deiner Maus aufs Konzert | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16831,6 +16833,13 @@
    "ts": 1797462525.9747806,
    "ok": true,
    "id": "6b2319f3ee13432a3395ba85"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4",
+   "ts": 1797487331.96133,
+   "ok": true,
+   "id": "6b237ae24de1011d29feca8d"
   }
  ],
  "hype": {},
