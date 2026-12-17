@@ -14377,7 +14377,7 @@
   "InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT": {
    "id": "InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT",
    "seit": 1797428033.2537236,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "MERT FIRMA",
@@ -14385,7 +14385,7 @@
    "views": 59,
    "score": 6.555555555555555,
    "erstellt": "2026-12-15T23:56:46Z",
-   "aktualisiert": 1797428067.4076636,
+   "aktualisiert": 1797471489.5412178,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14394,12 +14394,13 @@
    "caption": "MERT FIRMA 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "MERT FIRMA | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT.mp4",
+   "fehler": "zu alt"
   },
   "PowerfulSwissConsoleDansGame-G9H3mT0sxS_0Qx8C": {
    "id": "PowerfulSwissConsoleDansGame-G9H3mT0sxS_0Qx8C",
    "seit": 1797428067.421043,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Förma",
@@ -14407,7 +14408,7 @@
    "views": 110,
    "score": 6.470588235294118,
    "erstellt": "2026-12-15T20:49:30Z",
-   "aktualisiert": 1797428092.967419,
+   "aktualisiert": 1797471489.5412219,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PowerfulSwissConsoleDansGame-G9H3mT0sxS_0Qx8C.mp4",
    "dauer": 20.245,
    "layout": "blur",
@@ -14416,7 +14417,8 @@
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PowerfulSwissConsoleDansGame-G9H3mT0sxS_0Qx8C.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PowerfulSwissConsoleDansGame-G9H3mT0sxS_0Qx8C.mp4",
+   "fehler": "zu alt"
   },
   "OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p": {
    "id": "OutstandingWittyWebRuleFive-oweXUKlFwEsHBi0p",
