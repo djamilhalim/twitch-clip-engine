@@ -14784,7 +14784,7 @@
   "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc": {
    "id": "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc",
    "seit": 1797517279.432672,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Terzi tod",
@@ -14792,12 +14792,14 @@
    "views": 262,
    "score": 15.878787878787879,
    "erstellt": "2026-12-16T16:40:57Z",
-   "aktualisiert": 1797517332.4413726,
+   "aktualisiert": 1797518784.4786782,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Terzi tod 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Terzi tod | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16830,6 +16832,13 @@
    "ts": 1797516075.1296542,
    "ok": true,
    "id": "6b23eb1f23d0df237af48945"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc",
+   "ts": 1797518784.4786618,
+   "ok": true,
+   "id": "6b23f5bf70b907478f25bd74"
   }
  ],
  "hype": {},
