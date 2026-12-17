@@ -14738,7 +14738,7 @@
   "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ": {
    "id": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
    "seit": 1797513588.739057,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "golf",
@@ -14746,12 +14746,14 @@
    "views": 83,
    "score": 6.384615384615385,
    "erstellt": "2026-12-15T21:42:10Z",
-   "aktualisiert": 1797513640.066335,
+   "aktualisiert": 1797522397.4815812,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ.mp4",
    "dauer": 31.3,
    "layout": "blur",
    "transkript": "ist jetzt nicht sein Ernst, Bruder. Das ist nicht sein Ernst, Bruder. Bruder, was ist das? Ich gehe einmal rein, erfahrt mit BMX, jetzt fährt er mit Golfwagen. Sag mal! Ops, geht los. Walla, Jungs! Jedes Mal, wenn ich hier reinklicke, passiert ein Rage -Speed. Das ist ja...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16808,6 +16810,13 @@
    "ts": 1797518784.4786618,
    "ok": true,
    "id": "6b23f5bf70b907478f25bd74"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
+   "ts": 1797522397.4815645,
+   "ok": true,
+   "id": "6b2403dc4185d867b42bf2af"
   }
  ],
  "hype": {},
