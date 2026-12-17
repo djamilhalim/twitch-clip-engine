@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
    "fehler": "zu alt"
   },
-  "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426": {
-   "id": "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426",
-   "seit": 1796320423.5247834,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "pro",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426",
-   "views": 6,
-   "score": 2.4,
-   "erstellt": "2026-12-03T15:24:12Z",
-   "aktualisiert": 1796321718.766062,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "Ich wollte einfach bei Starken bleiben, mit meinen Freunden spielen. Und ich hatte Angst, meinem Trainer zu gehen und ihnen zu sagen, wie sieht's aus. war so geil bei Starken. Wir haben alles gewonnen. Hertha waren immer unsere Erzriere. Ich war aber trotzdem Hertha -Fan, aber trotzdem das halt unsere Gegner, gegen die wir mal gewinnen mussten. Und dann sind wir die besten aus Berlin und wir haben gewonnen. Und danach wollte Hertha mich haben. ich mich nicht getraut, meiner Mannschaft zu sagen, Hertha, ich hab' Angehungspiel Ich muss wechseln oder ich wechsel jetzt oder so. Deswegen...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "SidneyEweka eskaliert komplett 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "SidneyEweka eskaliert komplett | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426.mp4"
-  },
   "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2": {
    "id": "AnnoyingBlindingChinchillaCharlietheUnicorn-efJcO0Zjzk_ptOI2",
    "seit": 1796324140.1221135,
@@ -14280,7 +14256,7 @@
   "AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp": {
    "id": "AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp",
    "seit": 1797488627.706357,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Für Tiktok",
@@ -14288,7 +14264,7 @@
    "views": 298,
    "score": 11.245283018867925,
    "erstellt": "2026-12-16T12:50:10Z",
-   "aktualisiert": 1797488651.5623665,
+   "aktualisiert": 1797532371.5023215,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4",
    "dauer": 23.338,
    "layout": "blur",
@@ -14297,7 +14273,8 @@
    "caption": "Für Tiktok 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Für Tiktok | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4",
+   "fehler": "zu alt"
   },
   "WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo": {
    "id": "WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo",
@@ -14600,7 +14577,7 @@
   "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C": {
    "id": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
    "seit": 1797513477.551655,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach 2",
@@ -14608,12 +14585,14 @@
    "views": 58,
    "score": 8.923076923076923,
    "erstellt": "2026-12-15T21:01:03Z",
-   "aktualisiert": 1797513530.3347266,
+   "aktualisiert": 1797532377.1494741,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "bisschen meine sportliche Seite zeigen und meine seriöse Seite. Okay, check it. die wissen. hat sich einen Kopf gemacht, Achy. danke dir. Danke, Bruder. abgeliefert. Einmal mit vielen Talenten. So, was sagst du zu Vremec? Vremec. Ja, ist korrekt. Er kann wirklich singen. kann gut singen. Der ganze Der bringt einen guten Laune. Sehr guter Typ. der macht sich müde, ne? Ja, hat sich müde gegeben. hat sich auch sehr gefreut mit dem",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14873,13 +14852,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NimbleColdbloodedMallardKevinTurtle-lsEj9pgYCxEhx426",
-   "ts": 1796321718.7660441,
-   "ok": true,
-   "id": "6b11b1acf69a69d0e200ee71"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RespectfulCourteousMartenCharlieBitMe-Bz7S5Bgo9pUgBIo5",
@@ -16839,6 +16811,13 @@
    "ts": 1797531167.887927,
    "ok": true,
    "id": "6b24261e32d659f724a002ac"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
+   "ts": 1797532377.1494553,
+   "ok": true,
+   "id": "6b242ad5e9232525cb4ecdf9"
   }
  ],
  "hype": {},
