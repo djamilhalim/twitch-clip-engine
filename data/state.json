@@ -14333,7 +14333,7 @@
   "RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0": {
    "id": "RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0",
    "seit": 1797549499.737615,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli omid",
@@ -14341,7 +14341,7 @@
    "views": 63,
    "score": 11.454545454545455,
    "erstellt": "2026-12-17T17:59:31Z",
-   "aktualisiert": 1797549542.8778572,
+   "aktualisiert": 1797592757.767662,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14350,12 +14350,13 @@
    "caption": "Marli omid 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli omid | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0.mp4",
+   "fehler": "zu alt"
   },
   "ManlySaltyQuailFreakinStinkin-eNLZO9ANoEn8WRqz": {
    "id": "ManlySaltyQuailFreakinStinkin-eNLZO9ANoEn8WRqz",
    "seit": 1797549542.8935056,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Mentalreset",
@@ -14363,7 +14364,7 @@
    "views": 278,
    "score": 10.692307692307692,
    "erstellt": "2026-12-16T16:42:22Z",
-   "aktualisiert": 1797549630.7168036,
+   "aktualisiert": 1797592757.7676656,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ManlySaltyQuailFreakinStinkin-eNLZO9ANoEn8WRqz.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14372,7 +14373,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ManlySaltyQuailFreakinStinkin-eNLZO9ANoEn8WRqz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ManlySaltyQuailFreakinStinkin-eNLZO9ANoEn8WRqz.mp4",
+   "fehler": "zu alt"
   },
   "CrackyCautiousAlmondJebaited-cxe6yAPMIRLeFzFB": {
    "id": "CrackyCautiousAlmondJebaited-cxe6yAPMIRLeFzFB",
