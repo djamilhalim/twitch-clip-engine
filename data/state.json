@@ -1,28 +1,5 @@
 {
  "clips": {
-  "HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n": {
-   "id": "HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n",
-   "seit": 1796306849.1158721,
-   "status": "verworfen",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "sleepy voice",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n",
-   "views": 5,
-   "score": 2.0,
-   "erstellt": "2026-12-03T03:53:34Z",
-   "aktualisiert": 1796351041.1284475,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
-   "dauer": 36.872993,
-   "layout": "blur",
-   "transkript": "wie heißt Es geht anders, geht anders, Wali. Lieber",
-   "gepostet_auf": [],
-   "caption": "Sleepy voice 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sleepy voice | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelplessBovineRatTriHard-sEnxbGPLY0-Sz01n.mp4",
-   "fehler": "zu alt"
-  },
   "PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC": {
    "id": "PleasantConcernedBottlePJSugar-0QSv2W2xRawlX0nC",
    "seit": 1796327818.280076,
@@ -14354,7 +14331,7 @@
   "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb": {
    "id": "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb",
    "seit": 1797517485.8223226,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "hahah",
@@ -14362,7 +14339,7 @@
    "views": 101,
    "score": 7.481481481481482,
    "erstellt": "2026-12-15T21:13:23Z",
-   "aktualisiert": 1797517577.3565187,
+   "aktualisiert": 1797561261.6096601,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14371,7 +14348,8 @@
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb.mp4",
+   "fehler": "zu alt"
   },
   "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq": {
    "id": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
