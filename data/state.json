@@ -92,30 +92,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BrightCorrectSrirachaStinkyCheese-82TQGI_MmYaq4Jtp.mp4",
    "fehler": "zu alt"
   },
-  "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf": {
-   "id": "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf",
-   "seit": 1796339748.439448,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "REZON WIRD VON MERT GELEITET",
-   "url": "https://www.twitch.tv/mertabimula/clip/DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf",
-   "views": 114,
-   "score": 25.333333333333332,
-   "erstellt": "2026-12-03T22:13:29Z",
-   "aktualisiert": 1796364314.2078784,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Mach einfach die Rechnung. Ey was, was darf mich Lenni eigentlich von hinten Ich muss mich hier konzentrieren. Haste ich so was? Warte, ist so Nein, jetzt ist der Zeitpunkt. Du hast recht. Was? Du hast recht. Mit was? mit ihm. Halt doch mal die Fresse jetzt Okay, Risen tut mir leid.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "REZON WIRD VON MERT GELEITET 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "REZON WIRD VON MERT GELEITET | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf.mp4"
-  },
   "SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-": {
    "id": "SpinelessEasyCobraCmonBruh-ffFngV83mvxbpAi-",
    "seit": 1796339781.1439588,
@@ -14497,7 +14473,7 @@
   "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb": {
    "id": "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb",
    "seit": 1797549451.8193038,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Special Events clip at 2h8m58s",
@@ -14505,12 +14481,14 @@
    "views": 135,
    "score": 24.545454545454547,
    "erstellt": "2026-12-16T18:35:02Z",
-   "aktualisiert": 1797549499.7218995,
+   "aktualisiert": 1797574533.911279,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Special Events clip at 2h8m58s 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Special Events clip at 2h8m58s | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DarlingHonorableWrenchPraiseIt-DyXUqiZSS8HTBpxf",
-   "ts": 1796364314.2078643,
-   "ok": true,
-   "id": "6b1258177081b199b50b0e21"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RamshackleTawdryLapwingStinkyCheese-LGM_19-Z6cE4NsBX",
@@ -16785,6 +16756,13 @@
    "ts": 1797549642.8291557,
    "ok": true,
    "id": "6b246e401944729d8893777b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb",
+   "ts": 1797574533.9112642,
+   "ok": true,
+   "id": "6b24cf7b87fe2d6a446fc3d7"
   }
  ],
  "hype": {},
