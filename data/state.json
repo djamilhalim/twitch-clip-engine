@@ -14212,7 +14212,7 @@
   "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g": {
    "id": "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g",
    "seit": 1797513530.3538768,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "GOD DAMN",
@@ -14220,7 +14220,7 @@
    "views": 97,
    "score": 8.083333333333334,
    "erstellt": "2026-12-15T19:14:46Z",
-   "aktualisiert": 1797513552.732391,
+   "aktualisiert": 1797557434.4824235,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g.mp4",
    "dauer": 12.586,
    "layout": "blur",
@@ -14229,12 +14229,13 @@
    "caption": "GOD DAMN 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "GOD DAMN | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g.mp4",
+   "fehler": "zu alt"
   },
   "DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z": {
    "id": "DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z",
    "seit": 1797513552.751348,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "heute waren mein Kollege und ich mit Ali in Köln unterwegs 😎✌🏼",
@@ -14242,7 +14243,7 @@
    "views": 16,
    "score": 6.4,
    "erstellt": "2026-12-16T23:25:53Z",
-   "aktualisiert": 1797513588.720369,
+   "aktualisiert": 1797557434.4824276,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14251,7 +14252,8 @@
    "caption": "Heute waren mein Kollege und ich mit Ali in Köln unterwegs 😎✌🏼 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Heute waren mein Kollege und ich mit Ali in Köln unterwegs 😎✌🏼 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z.mp4",
+   "fehler": "zu alt"
   },
   "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ": {
    "id": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
