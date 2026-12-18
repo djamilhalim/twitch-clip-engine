@@ -14394,7 +14394,7 @@
   "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k": {
    "id": "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k",
    "seit": 1797599305.5319362,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "MERT AIRLINES GEHT SCHIEF",
@@ -14402,12 +14402,14 @@
    "views": 141,
    "score": 8.8125,
    "erstellt": "2026-12-17T20:09:01Z",
-   "aktualisiert": 1797599358.809601,
+   "aktualisiert": 1797624545.0890212,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k.mp4",
    "dauer": 35.392,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "MERT AIRLINES GEHT SCHIEF 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "MERT AIRLINES GEHT SCHIEF | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16718,6 +16720,13 @@
    "ts": 1797623328.7234378,
    "ok": true,
    "id": "6b258e16e7c97fdf6b2fd1e0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k",
+   "ts": 1797624545.088998,
+   "ok": true,
+   "id": "6b2592d63371caceac4f199a"
   }
  ],
  "hype": {},
