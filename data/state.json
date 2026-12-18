@@ -93,30 +93,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_GoldenCoySwanWutFace-dI2swfmazcbpv8xo.mp4",
    "fehler": "zu alt"
   },
-  "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh": {
-   "id": "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
-   "seit": 1796385339.7859008,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "theorie",
-   "url": "https://www.twitch.tv/trymacs/clip/BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
-   "views": 31,
-   "score": 12.4,
-   "erstellt": "2026-12-03T10:25:08Z",
-   "aktualisiert": 1796394659.371473,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "saugt unsere schuptis schuptis das ist die verschwörungstheorie dass die aliens gekommen sind und sich alles genommen haben ist die menschen haben die pyramiden gebaut haben aliens alles geklaut ist die theoretik von vielen leuten ich sag wir haben es ist ja fast nicht möglich mehr gelb zu haben als wir oder es geht ja fast nicht",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh.mp4"
-  },
   "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY": {
    "id": "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY",
    "seit": 1796385613.1040895,
@@ -14447,7 +14423,7 @@
   "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK": {
    "id": "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
    "seit": 1797592904.3040311,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Wir sind alle gleich",
@@ -14455,12 +14431,14 @@
    "views": 44,
    "score": 17.6,
    "erstellt": "2026-12-17T22:45:50Z",
-   "aktualisiert": 1797592927.946737,
+   "aktualisiert": 1797604710.3718505,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK.mp4",
    "dauer": 14.101,
    "layout": "blur",
    "transkript": "gut jude, ob araber, ob deutscher, ob österreicher, moslem, hindu, inder scheisse wir sind alle gleich, was sollte man ansprechen und nicht der der hat ein der ist syrer, der ist kriminell, der ist dies, fickt alles",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Wir sind alle gleich 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wir sind alle gleich | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14848,13 +14826,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BeautifulMoralSwordOpieOP-J0dcjLCn6t6awBKh",
-   "ts": 1796394659.371457,
-   "ok": true,
-   "id": "6b12ce9822b303247919216a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf",
@@ -16807,6 +16778,13 @@
    "ts": 1797603494.078407,
    "ok": true,
    "id": "6b25409b920e14824b42ab22"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
+   "ts": 1797604710.3718364,
+   "ok": true,
+   "id": "6b25455c2967ee21eeee0f36"
   }
  ],
  "hype": {},
