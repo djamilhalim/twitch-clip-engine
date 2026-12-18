@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_YawningPunchyRedpandaBrainSlug-u2_rndWudvxyPzUZ.mp4",
    "fehler": "zu alt"
   },
-  "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0": {
-   "id": "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0",
-   "seit": 1796365518.9193826,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Eiweißbrot",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0",
-   "views": 79,
-   "score": 31.6,
-   "erstellt": "2026-12-03T16:53:11Z",
-   "aktualisiert": 1796375339.3083022,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0.mp4",
-   "dauer": 24.636009,
-   "layout": "blur",
-   "transkript": "was ich esse, Eiweißbrot, 10 Gramm Eiweiß, 10 Gramm Eiweiß, 10 Gramm Eiweiß, mehrrettig und mit Räuschalax. Heißt ungefähr 40, 50 Gramm Eiweiß und super lecker. Super lecker. Ich liebe mehrrettig. ist halt gewöhnungsbedürftig. Aber gute Kombi kann ich euch empfehlen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht SidneyEweka da?! 😂 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht SidneyEweka da?! 😂 | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0.mp4"
-  },
   "TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_": {
    "id": "TardyAggressiveGarageBabyRage-xVi8x00AOy24DmA_",
    "seit": 1796365551.3795307,
@@ -14782,7 +14758,7 @@
   "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU": {
    "id": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
    "seit": 1797575791.7363338,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "LANDUNG MLO MERT",
@@ -14790,12 +14766,14 @@
    "views": 100,
    "score": 12.5,
    "erstellt": "2026-12-17T20:17:36Z",
-   "aktualisiert": 1797575826.5930405,
+   "aktualisiert": 1797585528.3028216,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "LANDUNG MLO MERT 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "LANDUNG MLO MERT | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14847,13 +14825,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AttractiveDoubtfulStinkbugShazBotstix-TjRgYAS4hETpb5F0",
-   "ts": 1796375339.3082862,
-   "ok": true,
-   "id": "6b128329881f644bb5cc4940"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ResilientRelievedMonkeyDeIlluminati-PUTeUgc34h4oM7iP",
@@ -16806,6 +16777,13 @@
    "ts": 1797579501.1647205,
    "ok": true,
    "id": "6b24e2eb081fd37b14ae4da3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
+   "ts": 1797585528.302807,
+   "ok": true,
+   "id": "6b24fa6eb91efb231728ee57"
   }
  ],
  "hype": {},
