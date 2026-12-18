@@ -14805,7 +14805,7 @@
   "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd": {
    "id": "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
    "seit": 1797575738.1458995,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "rohat eifi",
@@ -14813,12 +14813,14 @@
    "views": 85,
    "score": 24.285714285714285,
    "erstellt": "2026-12-17T21:50:40Z",
-   "aktualisiert": 1797575791.7247694,
+   "aktualisiert": 1797579501.1647315,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd.mp4",
    "dauer": 49.466083,
    "layout": "blur",
    "transkript": "ist meine Frage, die streamen gerade so spät, ist 23 Uhr. Meinst du, der fährt noch nach Hause? bin tot. Manche erfährt noch nach Hause, nachdem die gebacken haben? Und er hat doch Herpes an Lippe. Ui. Gute Frage,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rohat eifi 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat eifi | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16851,6 +16853,13 @@
    "ts": 1797574533.9112642,
    "ok": true,
    "id": "6b24cf7b87fe2d6a446fc3d7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
+   "ts": 1797579501.1647205,
+   "ok": true,
+   "id": "6b24e2eb081fd37b14ae4da3"
   }
  ],
  "hype": {},
