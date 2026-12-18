@@ -93,30 +93,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_GoldenCoySwanWutFace-dI2swfmazcbpv8xo.mp4",
    "fehler": "zu alt"
   },
-  "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY": {
-   "id": "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY",
-   "seit": 1796385613.1040895,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "ali wieder am fühlen",
-   "url": "https://www.twitch.tv/alibumayetv/clip/ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY",
-   "views": 17,
-   "score": 5.666666666666667,
-   "erstellt": "2026-12-03T18:31:18Z",
-   "aktualisiert": 1796408025.8397677,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY.mp4",
-   "dauer": 29.269,
-   "layout": "blur",
-   "transkript": "the day went to nightfall left here, they left through it all And they got down, they left it down They blessed in the nightfall left here, they left through it all",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ali wieder am fühlen 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ali wieder am fühlen | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY.mp4"
-  },
   "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut": {
    "id": "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut",
    "seit": 1796386924.4544632,
@@ -14850,13 +14826,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY",
-   "ts": 1796408025.8397532,
-   "ok": true,
-   "id": "6b1302cfd8e0a5f40ba41db4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RelentlessIgnorantAntImGlitch-FkhhO60yym0FCmut",
