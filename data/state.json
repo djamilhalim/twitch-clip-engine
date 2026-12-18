@@ -14070,7 +14070,7 @@
   "CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN": {
    "id": "CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN",
    "seit": 1797509446.2823908,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "sfdsef",
@@ -14078,7 +14078,7 @@
    "views": 66,
    "score": 9.428571428571429,
    "erstellt": "2026-12-15T20:03:59Z",
-   "aktualisiert": 1797509492.8022032,
+   "aktualisiert": 1797553541.3105404,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN.mp4",
    "dauer": 40.04,
    "layout": "blur",
@@ -14087,12 +14087,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN.mp4",
+   "fehler": "zu alt"
   },
   "SmellyLachrymosePassionfruitPoooound-APjmHXdTbffL_4R9": {
    "id": "SmellyLachrymosePassionfruitPoooound-APjmHXdTbffL_4R9",
    "seit": 1797509492.8155658,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hab gehört du feierst mich",
@@ -14100,7 +14101,7 @@
    "views": 23,
    "score": 9.2,
    "erstellt": "2026-12-16T18:14:07Z",
-   "aktualisiert": 1797509503.6111808,
+   "aktualisiert": 1797553541.310544,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SmellyLachrymosePassionfruitPoooound-APjmHXdTbffL_4R9.mp4",
    "dauer": 8.12,
    "layout": "blur",
@@ -14109,12 +14110,13 @@
    "caption": "Hab gehört du feierst mich 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hab gehört du feierst mich | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmellyLachrymosePassionfruitPoooound-APjmHXdTbffL_4R9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmellyLachrymosePassionfruitPoooound-APjmHXdTbffL_4R9.mp4",
+   "fehler": "zu alt"
   },
   "UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa": {
    "id": "UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa",
    "seit": 1797509503.624649,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Merts filter alle weg",
@@ -14122,7 +14124,7 @@
    "views": 120,
    "score": 8.88888888888889,
    "erstellt": "2026-12-15T17:32:16Z",
-   "aktualisiert": 1797509568.2514448,
+   "aktualisiert": 1797553541.3105466,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa.mp4",
    "dauer": 58.291567,
    "layout": "blur",
@@ -14131,7 +14133,8 @@
    "caption": "Merts filter alle weg 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Merts filter alle weg | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa.mp4",
+   "fehler": "zu alt"
   },
   "SpinelessTastyPotTTours-H6snf6RnACb4zeSk": {
    "id": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
