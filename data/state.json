@@ -164,30 +164,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ColorfulCoySandstormTheThing-kLyg57RlCzl4XW50.mp4",
    "fehler": "zu alt"
   },
-  "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA": {
-   "id": "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA",
-   "seit": 1796388394.484496,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "playlist 2",
-   "url": "https://www.twitch.tv/marli/clip/BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA",
-   "views": 32,
-   "score": 7.111111111111111,
-   "erstellt": "2026-12-03T18:07:53Z",
-   "aktualisiert": 1796405604.997454,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA.mp4",
-   "dauer": 25.366667,
-   "layout": "blur",
-   "transkript": "agin von ja ja und loser auch richtig krass also kummer nicht blind by ena top 20 every single song is a banger von hier im blind auch course of course",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA.mp4"
-  },
   "AntsyProductiveCormorantItsBoshyTime-teuKv4KIGgX3TrIg": {
    "id": "AntsyProductiveCormorantItsBoshyTime-teuKv4KIGgX3TrIg",
    "seit": 1796388437.5408125,
@@ -14805,7 +14781,7 @@
   "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV": {
    "id": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
    "seit": 1797610807.3868532,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Ich bin ein...",
@@ -14813,12 +14789,14 @@
    "views": 112,
    "score": 7.225806451612903,
    "erstellt": "2026-12-18T01:10:15Z",
-   "aktualisiert": 1797610837.9473739,
+   "aktualisiert": 1797615831.517667,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV.mp4",
    "dauer": 23.6,
    "layout": "blur",
    "transkript": "Wenn man SCRG macht und da muss man rechte Maustaste, wenn ich einen mit diesem Pyroman gekillt habe, ist das korrekt? Gut. Ich bin Hurensohn. Das ist korrekt. musst das füllen. nein, nein! nein! du hast jetzt mal die eigene Medizin bekommen, Eli. Ja, aber ich antworte manchmal nicht, weil ich nicht weiß, wie es geht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich bin ein... 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich bin ein... | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14870,13 +14848,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlightedObedientMochaFreakinStinkin-bE0amjYSxGZZ33OA",
-   "ts": 1796405604.9974382,
-   "ok": true,
-   "id": "6b12f95ad8e0a5f40b9e530d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ColdAdorableWasabiNotLikeThis-PAzWacw51LDb-ixY",
@@ -16829,6 +16800,13 @@
    "ts": 1797613346.3579974,
    "ok": true,
    "id": "6b256717b0080467bdba2664"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
+   "ts": 1797615831.517643,
+   "ok": true,
+   "id": "6b2570cd44cf8408dad61edb"
   }
  ],
  "hype": {},
