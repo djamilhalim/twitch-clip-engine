@@ -258,30 +258,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_PuzzledToughSardineTTours-GKDdq4JS7ML5iEvK.mp4",
    "fehler": "zu alt"
   },
-  "BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf": {
-   "id": "BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf",
-   "seit": 1796397066.0034468,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "bricked up",
-   "url": "https://www.twitch.tv/trymacs/clip/BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf",
-   "views": 31,
-   "score": 12.4,
-   "erstellt": "2026-12-03T18:27:43Z",
-   "aktualisiert": 1796399561.5845132,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf.mp4",
-   "dauer": 16.789,
-   "layout": "blur",
-   "transkript": ".000 Breaks du breakt ab? Ja Was heißt das? Nichts Aufzutunten runtergehen warum? runtergehen so viel",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs rastet komplett aus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs rastet komplett aus | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf.mp4"
-  },
   "StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f": {
    "id": "StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f",
    "seit": 1796410446.004382,
@@ -14761,7 +14737,7 @@
   "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ": {
    "id": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
    "seit": 1797603311.8145406,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "iska",
@@ -14769,12 +14745,14 @@
    "views": 52,
    "score": 8.0,
    "erstellt": "2026-12-17T19:01:33Z",
-   "aktualisiert": 1797603406.9910128,
+   "aktualisiert": 1797609527.4586399,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "Oder er ist Diktator Modus gerade. Guck aus Arm das ist die Aufgabe von einem Mann. Sogar Sedat ist schockiert. Ehre des Zuhause zu beschützen. Warte, warte, warte. Auch eine Frau, Ehre Zaun Schön, Ich küsst deine Meinung, aber deine Meinung kannst du gerade durchkriegen. Weil das ist die Aufgabe von einem Mann.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BraveFlaccidDoveRiPepperonis-LusrGVTAY3OWRfwf",
-   "ts": 1796399561.5844984,
-   "ok": true,
-   "id": "6b12e1bf41f94409ba0df9bf"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CautiousTrappedRavenOSfrog-zcoI_P4KdJ0mMtPN",
@@ -16785,6 +16756,13 @@
    "ts": 1797604710.3718364,
    "ok": true,
    "id": "6b25455c2967ee21eeee0f36"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
+   "ts": 1797609527.4586253,
+   "ok": true,
+   "id": "6b2558361e0027272aa50c0d"
   }
  ],
  "hype": {},
