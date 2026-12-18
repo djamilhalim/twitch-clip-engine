@@ -116,30 +116,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_PuzzledToughSardineTTours-GKDdq4JS7ML5iEvK.mp4",
    "fehler": "zu alt"
   },
-  "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46": {
-   "id": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
-   "seit": 1796410482.7413788,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "69k auf Gaming Account",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-12-03T15:57:28Z",
-   "aktualisiert": 1796412947.2035728,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46.mp4",
-   "dauer": 25.797007,
-   "layout": "blur",
-   "transkript": "Aber er ist auch fleißig. ich bin halt wie am Zon. FIFA und so was kommt er immer. 69 .000 Euro hat er gemacht. Jetzt in ein Jahr oder so. Und es war auch einfach so die Idee, der hat ein bisschen Karten gelernt. Er hat von mir den Gaming Account, er hat von Willi Gaming Account, er hat von Rose ein Gaming Account.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "69k auf Gaming Account 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "69k auf Gaming Account | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46.mp4"
-  },
   "LitigiousTrappedManateePicoMause-Its_zZUM1MUa763a": {
    "id": "LitigiousTrappedManateePicoMause-Its_zZUM1MUa763a",
    "seit": 1796415354.1614954,
@@ -14760,7 +14736,7 @@
   "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm": {
    "id": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
    "seit": 1797620840.2701616,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Sidney kann nicht mehr schießen? - Verletzung",
@@ -14768,12 +14744,14 @@
    "views": 14,
    "score": 2.0,
    "erstellt": "2026-12-17T20:30:01Z",
-   "aktualisiert": 1797620901.7929459,
+   "aktualisiert": 1797623328.7234626,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "Maus stopfen. Das Ding ist, nach meiner Verletzung, ich fühle mich nicht mehr so konfident. Und dann würde er gewinnen kann nicht tanken. würde nicht tanken gegen mich. Ich bin nicht mehr echt seit Verletzungen. Ich kann nicht mehr schießen. Jonas sagt für 53 Monate. wenn ich gegen Dann würde er so nerven, obwohl ich fühle ja trotzdem doch. Ich fühle trotzdem doch 2 -1 dann. Dann würde er auf einmal doch ...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sidney kann nicht mehr schießen? - Verletzung 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney kann nicht mehr schießen? - Verletzung | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14781,13 +14759,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
-   "ts": 1796412947.203558,
-   "ok": true,
-   "id": "6b131608e6d8f4e4b9a1ff68"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LitigiousTrappedManateePicoMause-Its_zZUM1MUa763a",
@@ -16740,6 +16711,13 @@
    "ts": 1797620908.5761137,
    "ok": true,
    "id": "6b2584aa6fd6c774bcc33e9d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
+   "ts": 1797623328.7234378,
+   "ok": true,
+   "id": "6b258e16e7c97fdf6b2fd1e0"
   }
  ],
  "hype": {},
