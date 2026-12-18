@@ -14805,7 +14805,7 @@
   "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD": {
    "id": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
    "seit": 1797610731.6687796,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "clip",
@@ -14813,12 +14813,14 @@
    "views": 115,
    "score": 7.419354838709677,
    "erstellt": "2026-12-17T12:55:12Z",
-   "aktualisiert": 1797610807.373513,
+   "aktualisiert": 1797613346.3580115,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ton ist okay, oder? heute bekommen, riecht es krass, Eli hätte ich nicht gedacht. Ich sage ganz selbstbewusst, die Liora perfumes sind von der Qualität her mit 100 %ige Überzeugung sage ich, kann richtig verbrannt werden. Deswegen würde ich das niemals sagen. Ist unter 100 Euro das mit das beste perfüm, was ich jemals gerochen habe und das sage ich nicht, weil es von mir ist. Rein qualitätstechnisch her. Wie es hergestellt wird, wo es hergestellt wird, was wir dafür Sachen reinmachen, wie das Ganze auch aufgebaut ist, das Packaging alleine. wirklich so. Also in dieser Nischenwelt. Du kannst dir auch Designer -Düfte holen, die sind auch nicht schlecht, aber die riechen nicht so. Da wirst du sowas nicht bekommen. Jeder, der schon viele Düfte hat, der wird das Beschädigen, der sowas hat, finde ich persönlich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16851,6 +16853,13 @@
    "ts": 1797609527.4586253,
    "ok": true,
    "id": "6b2558361e0027272aa50c0d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
+   "ts": 1797613346.3579974,
+   "ok": true,
+   "id": "6b256717b0080467bdba2664"
   }
  ],
  "hype": {},
