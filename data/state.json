@@ -14240,7 +14240,7 @@
   "TastyColorfulYogurtWTRuck-HR0-dKCtqr1eeeYG": {
    "id": "TastyColorfulYogurtWTRuck-HR0-dKCtqr1eeeYG",
    "seit": 1797553628.8441997,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "FAKTEN !",
@@ -14248,7 +14248,7 @@
    "views": 167,
    "score": 8.789473684210526,
    "erstellt": "2026-12-17T12:52:07Z",
-   "aktualisiert": 1797553668.8949428,
+   "aktualisiert": 1797598004.871202,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_TastyColorfulYogurtWTRuck-HR0-dKCtqr1eeeYG.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14257,12 +14257,13 @@
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TastyColorfulYogurtWTRuck-HR0-dKCtqr1eeeYG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TastyColorfulYogurtWTRuck-HR0-dKCtqr1eeeYG.mp4",
+   "fehler": "zu alt"
   },
   "LaconicConcernedDoveDxCat-cKFhxnDBXee05fCA": {
    "id": "LaconicConcernedDoveDxCat-cKFhxnDBXee05fCA",
    "seit": 1797553668.9108667,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "wwdadwa",
@@ -14270,7 +14271,7 @@
    "views": 47,
    "score": 8.545454545454545,
    "erstellt": "2026-12-17T18:47:51Z",
-   "aktualisiert": 1797553748.9724321,
+   "aktualisiert": 1797598004.8712049,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LaconicConcernedDoveDxCat-cKFhxnDBXee05fCA.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14279,12 +14280,13 @@
    "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LaconicConcernedDoveDxCat-cKFhxnDBXee05fCA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LaconicConcernedDoveDxCat-cKFhxnDBXee05fCA.mp4",
+   "fehler": "zu alt"
   },
   "FrigidAgileStrawberryRaccAttack-QCOlICL1i1MtN48v": {
    "id": "FrigidAgileStrawberryRaccAttack-QCOlICL1i1MtN48v",
    "seit": 1797553748.9881413,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "hi",
@@ -14292,7 +14294,7 @@
    "views": 20,
    "score": 8.0,
    "erstellt": "2026-12-17T17:59:09Z",
-   "aktualisiert": 1797553825.2326305,
+   "aktualisiert": 1797598004.871207,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FrigidAgileStrawberryRaccAttack-QCOlICL1i1MtN48v.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14301,7 +14303,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FrigidAgileStrawberryRaccAttack-QCOlICL1i1MtN48v.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FrigidAgileStrawberryRaccAttack-QCOlICL1i1MtN48v.mp4",
+   "fehler": "zu alt"
   },
   "VibrantArborealLeopardBudStar-MYxcQ3cqNfL6KEwd": {
    "id": "VibrantArborealLeopardBudStar-MYxcQ3cqNfL6KEwd",
@@ -14556,7 +14559,7 @@
   "MoistSingleBarracudaPRChase-MxE1-AtIWFEPzgyX": {
    "id": "MoistSingleBarracudaPRChase-MxE1-AtIWFEPzgyX",
    "seit": 1797592927.9604201,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "ayip",
@@ -14564,12 +14567,14 @@
    "views": 110,
    "score": 13.75,
    "erstellt": "2026-12-17T21:51:34Z",
-   "aktualisiert": 1797592999.7399032,
+   "aktualisiert": 1797598016.9071896,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistSingleBarracudaPRChase-MxE1-AtIWFEPzgyX.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "war trainieren davor, er war trainieren. ja, er hat noch bisschen Pump, man sieht bisschen Restpump. Guck mal, Schulter an Schulter. Jetzt ist meine Frage, die streamen gerade so spät, es ist 23 Uhr. Meinst du, fährt nach Hause dem, die gebacken haben? Und er hat doch Herpes an Lippe. Ui. Gute Frage, man",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli rastet komplett aus | marli #shorts",
    "broadcaster_name": "marli",
@@ -16624,6 +16629,13 @@
    "ts": 1797595596.7250435,
    "ok": true,
    "id": "6b2521c23eb12fc3b6ee843c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistSingleBarracudaPRChase-MxE1-AtIWFEPzgyX",
+   "ts": 1797598016.9071763,
+   "ok": true,
+   "id": "6b252b36170ef80f0f216e2c"
   }
  ],
  "hype": {},
