@@ -116,30 +116,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_PuzzledToughSardineTTours-GKDdq4JS7ML5iEvK.mp4",
    "fehler": "zu alt"
   },
-  "StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f": {
-   "id": "StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f",
-   "seit": 1796410446.004382,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "FINALE CHATPER 1 GTA VI STORY | 21:00 Uhr Among US Watchparty",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f",
-   "views": 55,
-   "score": 22.0,
-   "erstellt": "2026-12-03T19:47:48Z",
-   "aktualisiert": 1796411728.574909,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "FINALE CHATPER 1 GTA VI STORY | 21:00 Uhr Among US Watchparty 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "FINALE CHATPER 1 GTA VI STORY | 21:00 Uhr Among US Watchparty | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f.mp4"
-  },
   "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46": {
    "id": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
    "seit": 1796410482.7413788,
@@ -14805,13 +14781,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "StrongExquisiteTruffleDogFace-yZCj5mxPaiKs6E-f",
-   "ts": 1796411728.5748932,
-   "ok": true,
-   "id": "6b1311466a4ff8487faa1d69"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AgreeableResoluteButterPunchTrees-zZj8NASh18X52v46",
