@@ -14713,7 +14713,7 @@
   "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz": {
    "id": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
    "seit": 1797603407.0046422,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "tim hahaha",
@@ -14721,12 +14721,14 @@
    "views": 73,
    "score": 7.684210526315789,
    "erstellt": "2026-12-17T17:49:24Z",
-   "aktualisiert": 1797603435.3471076,
+   "aktualisiert": 1797617047.8307252,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz.mp4",
    "dauer": 19.904,
    "layout": "blur",
    "transkript": "nein, nein, nein, das ist Luxus -Wixeln. glaube du bist... Hey, hey, Adi auch beim Luxus -Wixeln mit auf... auf Monte -Event? Nee, ich glaube nicht, bro. Ich glaube nicht. Bro! Junge, Luxus -Wixeln ist das Beste!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Tim hahaha 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tim hahaha | marli #shorts",
    "broadcaster_name": "marli",
@@ -16807,6 +16809,13 @@
    "ts": 1797615831.517643,
    "ok": true,
    "id": "6b2570cd44cf8408dad61edb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
+   "ts": 1797617047.8307016,
+   "ok": true,
+   "id": "6b25758d44cf8408dad7e87d"
   }
  ],
  "hype": {},
