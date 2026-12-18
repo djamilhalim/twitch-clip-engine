@@ -1,29 +1,5 @@
 {
  "clips": {
-  "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA": {
-   "id": "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA",
-   "seit": 1796381563.6171627,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "hahahah",
-   "url": "https://www.twitch.tv/marli/clip/ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA",
-   "views": 37,
-   "score": 8.222222222222221,
-   "erstellt": "2026-12-03T18:01:36Z",
-   "aktualisiert": 1796420270.9551408,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "das ist aber das ist nicht ihr könnt nicht einfach irgendein dicken klatschkopf dahin machen und sagen dass es schelo ich es gar nicht gecheckt fein ja sie an du alles erreicht hast",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA.mp4"
-  },
   "GoldenCoySwanWutFace-dI2swfmazcbpv8xo": {
    "id": "GoldenCoySwanWutFace-dI2swfmazcbpv8xo",
    "seit": 1796381665.0729856,
@@ -14394,7 +14370,7 @@
   "GiantAttractiveLapwingDendiFace-2VR_Evc23uKKLZvI": {
    "id": "GiantAttractiveLapwingDendiFace-2VR_Evc23uKKLZvI",
    "seit": 1797599358.8228352,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Raffaellos gewaschen",
@@ -14402,12 +14378,14 @@
    "views": 161,
    "score": 8.702702702702704,
    "erstellt": "2026-12-17T21:46:17Z",
-   "aktualisiert": 1797599423.5610404,
+   "aktualisiert": 1797630574.0367532,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_GiantAttractiveLapwingDendiFace-2VR_Evc23uKKLZvI.mp4",
    "dauer": 53.781,
    "layout": "blur",
    "transkript": "keinen Kokos. Ich habe als Kind oder im Jugendlichen -Zeitalter über 50 Mal Raffaelos gewaschen. mal! packen wir ein, Unter dem Wasserhandel, Ja, bis hier unter dem Wasserhandel gewaschen. Lieb so Pilze oder so. Habe ich schon auf der wusste die auch alle? wusste die alle? habe Habe ich schon 20 Mal erzählt. Habe ich so in C erzählt schreibe. gewaschen. den Raffaeloschalen sind die Vitamine dumm, Scheiße, das ist voll dumm. Ich habe drüber nachgedacht, dass du wirklich Pilze rüberfeuerst. Ja, überraschte viel weg. Lass dich zu viel dann geht er kaputt. Aber ist ja das erste Wunsch. hast du gemacht? Bro, ich den Meter. Die erste Maler, aber dann ich schön den rausgegeben. Ich wünsche dir jetzt Raffaeloschalen, dass ihr die alle einmal abwaschen könnt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Raffaellos gewaschen 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Raffaellos gewaschen | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14737,13 +14715,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ChillySaltyHornetPJSalt-N1_pdvb-SmSVsnwA",
-   "ts": 1796420270.9551253,
-   "ok": true,
-   "id": "6b1332acd295acd338424ea1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "EasyKindPotBudStar-5eTngu_Kp9HDhbt3",
@@ -16696,6 +16667,13 @@
    "ts": 1797624545.088998,
    "ok": true,
    "id": "6b2592d63371caceac4f199a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GiantAttractiveLapwingDendiFace-2VR_Evc23uKKLZvI",
+   "ts": 1797630574.0367265,
+   "ok": true,
+   "id": "6b25aa631b94594abeb77c1c"
   }
  ],
  "hype": {},
