@@ -14282,7 +14282,7 @@
   "OriginalCalmSpaghettiHoneyBadger-bc9qZPUuiXUKAUuv": {
    "id": "OriginalCalmSpaghettiHoneyBadger-bc9qZPUuiXUKAUuv",
    "seit": 1797600641.4766161,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "haha",
@@ -14290,7 +14290,7 @@
    "views": 81,
    "score": 8.526315789473685,
    "erstellt": "2026-12-17T17:03:11Z",
-   "aktualisiert": 1797600719.4770842,
+   "aktualisiert": 1797644673.9734654,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_OriginalCalmSpaghettiHoneyBadger-bc9qZPUuiXUKAUuv.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14299,12 +14299,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OriginalCalmSpaghettiHoneyBadger-bc9qZPUuiXUKAUuv.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OriginalCalmSpaghettiHoneyBadger-bc9qZPUuiXUKAUuv.mp4",
+   "fehler": "zu alt"
   },
   "ZealousVastBorkTBTacoRight-Nzs2sPqqzXGZeiFT": {
    "id": "ZealousVastBorkTBTacoRight-Nzs2sPqqzXGZeiFT",
    "seit": 1797600719.490194,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "hhjk",
@@ -14312,7 +14313,7 @@
    "views": 59,
    "score": 7.866666666666666,
    "erstellt": "2026-12-17T17:33:00Z",
-   "aktualisiert": 1797600754.2324657,
+   "aktualisiert": 1797644673.9734695,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ZealousVastBorkTBTacoRight-Nzs2sPqqzXGZeiFT.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14321,12 +14322,13 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ZealousVastBorkTBTacoRight-Nzs2sPqqzXGZeiFT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ZealousVastBorkTBTacoRight-Nzs2sPqqzXGZeiFT.mp4",
+   "fehler": "zu alt"
   },
   "CrepuscularCorrectBurritoBuddhaBar-7Na_NSM8ck8EPfdd": {
    "id": "CrepuscularCorrectBurritoBuddhaBar-7Na_NSM8ck8EPfdd",
    "seit": 1797600754.2462296,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "1",
@@ -14334,7 +14336,7 @@
    "views": 164,
    "score": 7.130434782608695,
    "erstellt": "2026-12-17T12:35:00Z",
-   "aktualisiert": 1797600789.6124942,
+   "aktualisiert": 1797644673.9734716,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CrepuscularCorrectBurritoBuddhaBar-7Na_NSM8ck8EPfdd.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14343,12 +14345,13 @@
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrepuscularCorrectBurritoBuddhaBar-7Na_NSM8ck8EPfdd.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrepuscularCorrectBurritoBuddhaBar-7Na_NSM8ck8EPfdd.mp4",
+   "fehler": "zu alt"
   },
   "OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l": {
    "id": "OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l",
    "seit": 1797600789.6259217,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "dad",
@@ -14356,7 +14359,7 @@
    "views": 14,
    "score": 5.6,
    "erstellt": "2026-12-17T19:35:45Z",
-   "aktualisiert": 1797600859.6533651,
+   "aktualisiert": 1797644673.9734733,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14365,7 +14368,8 @@
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4",
+   "fehler": "zu alt"
   },
   "IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9": {
    "id": "IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9",
