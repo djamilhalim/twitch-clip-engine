@@ -187,30 +187,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MiniatureInquisitiveClipsmomFailFish-HoLl2Z3QbS0sGKgO.mp4",
    "fehler": "zu alt"
   },
-  "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN": {
-   "id": "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
-   "seit": 1796476322.768408,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund",
-   "url": "https://www.twitch.tv/alibumayetv/clip/TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
-   "views": 8,
-   "score": 3.2,
-   "erstellt": "2026-12-03T23:19:13Z",
-   "aktualisiert": 1796486072.02184,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN.mp4",
-   "dauer": 58.005,
-   "layout": "blur",
-   "transkript": "Lass die ruhig auf Kamera. woah, woah, woah. Aber wenn die auch Polizei! Alle auf dem Boden! Alle auf dem Boden! Alle an die Hände hoch. Wir wollen niemanden verletzen. Polizei! So, der Herr mit dem weißen Tupeda. Kennen, einmal kurz rauskommen. Einmal rauskommen jetzt. Ich dir angegriffen. Kommt sie raus. Sag mal, wer hat mir hier die Maske vom Kappes geschlagen?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ali und der Typ mit dem weißen Toupet machen Stress ohne Grund | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN.mp4"
-  },
   "LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq": {
    "id": "LovelyMildQuailPicoMause-f4743f6ArTXaX1Uq",
    "seit": 1796488479.7076595,
@@ -14899,7 +14875,7 @@
   "MagnificentIncredulousWormHassanChop-hE74Dxg6OlqFAGoD": {
    "id": "MagnificentIncredulousWormHassanChop-hE74Dxg6OlqFAGoD",
    "seit": 1797691016.9638348,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "20.000€ LOST LEGENDS CUP WINNER POV | !wolt !idealo !iconic !inzone !supercell !scuf",
@@ -14907,12 +14883,14 @@
    "views": 48,
    "score": 6.4,
    "erstellt": "2026-12-18T17:09:00Z",
-   "aktualisiert": 1797691089.2405248,
+   "aktualisiert": 1797696126.4395845,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MagnificentIncredulousWormHassanChop-hE74Dxg6OlqFAGoD.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "nee? das ist zu das geht nicht. Ja, oben ist Todesseafoo. Ähm, ja, höre... Ich hab auch kein Argumie. Decker, nein, das geht nicht. Wenn deine Haare sich ein bisschen bewegen, Bruder, das ist wirklich die Firma, Decker. Bitte, Mali! Bitte, Mali! Ich Camp 2...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "20.000€ LOST LEGENDS CUP WINNER POV | !wolt !idealo !iconic !inzone !supercell !scuf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "20.000€ LOST LEGENDS CUP WINNER POV | !wolt !idealo !iconic !inzone !supercell !… | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14964,13 +14942,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TolerantMagnificentIcecreamDendiFace-Wzh4GxNBv2QKzxtN",
-   "ts": 1796486072.0218225,
-   "ok": true,
-   "id": "6b1433ad13cbf22499018f6b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CulturedGiftedMartenItsBoshyTime-6MfaLl1678EjyHCi",
@@ -16923,6 +16894,13 @@
    "ts": 1797691257.5332646,
    "ok": true,
    "id": "6b26976f7424fca923e51ad3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MagnificentIncredulousWormHassanChop-hE74Dxg6OlqFAGoD",
+   "ts": 1797696126.4395695,
+   "ok": true,
+   "id": "6b26aa737e60991f2d5ecaff"
   }
  ],
  "hype": {},
