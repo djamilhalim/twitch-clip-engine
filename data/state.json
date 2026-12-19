@@ -14446,7 +14446,7 @@
   "GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA": {
    "id": "GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA",
    "seit": 1797603435.3607476,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Rohat fragt arzt um rat",
@@ -14454,7 +14454,7 @@
    "views": 13,
    "score": 5.2,
    "erstellt": "2026-12-17T18:19:44Z",
-   "aktualisiert": 1797603481.724391,
+   "aktualisiert": 1797647291.955845,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA.mp4",
    "dauer": 37.7,
    "layout": "blur",
@@ -14463,7 +14463,8 @@
    "caption": "Rohat fragt arzt um rat 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat fragt arzt um rat | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA.mp4",
+   "fehler": "zu alt"
   },
   "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD": {
    "id": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
