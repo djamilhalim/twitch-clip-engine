@@ -14943,7 +14943,7 @@
   "SlipperyDreamyAirGuitarKappa-ZoTUTW_3nb_5ECcA": {
    "id": "SlipperyDreamyAirGuitarKappa-ZoTUTW_3nb_5ECcA",
    "seit": 1797661868.007758,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ERL",
@@ -14951,12 +14951,14 @@
    "views": 92,
    "score": 7.076923076923077,
    "erstellt": "2026-12-18T18:15:18Z",
-   "aktualisiert": 1797661944.0428398,
+   "aktualisiert": 1797671693.6238294,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SlipperyDreamyAirGuitarKappa-ZoTUTW_3nb_5ECcA.mp4",
    "dauer": 43.566667,
    "layout": "blur",
    "transkript": "wir morgen gewinnen und das Nachruhspiel gewinnen, haben wir glaube ich irgendwie 13 Punkte Abstand auf dem Nicht -Aufstiegsplatz, zweiter Platz Religation und auf den hätten wir glaube ich auch acht. Und da müssen wir auch erstmal alles, also da müssen wir erstmal drei Mal verlieren und die Gegner müssen aber auch alles gewinnen, inklusive gegen uns. Also das sieht schon sehr gut aus. Also falls wir aufsteigen, wären wir verbanntziger und dann sind es Anführungszeichen auch wirklich nur noch drei Aufstiege bis zum Profibereich. Profibereich ist ja dann das Ziel. Aber ich finde der Weg ist das Ziel. stellt euch mal vor, wir sind irgendwann in der Oberliga. Das ist ja schon geil. Oder in der Region. Und Oberliga wäre dann, wenn wir in der verbanntziger sind, auch nur ein Aufstieg entfernt. Wisst ihr, was für große Vereine in der Oberliga spielen?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16967,6 +16969,13 @@
    "ts": 1797665677.546637,
    "ok": true,
    "id": "6b263383b69b913abbad4133"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SlipperyDreamyAirGuitarKappa-ZoTUTW_3nb_5ECcA",
+   "ts": 1797671693.6238055,
+   "ok": true,
+   "id": "6b264b0c26775268ff3ddc8b"
   }
  ],
  "hype": {},
