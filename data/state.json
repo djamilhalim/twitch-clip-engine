@@ -14635,7 +14635,7 @@
   "ZanyVainEggplantKeepo-3uW1dpL9Yi3M1aJd": {
    "id": "ZanyVainEggplantKeepo-3uW1dpL9Yi3M1aJd",
    "seit": 1797635495.3372757,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "abholmacs",
@@ -14643,12 +14643,14 @@
    "views": 148,
    "score": 26.90909090909091,
    "erstellt": "2026-12-17T09:32:42Z",
-   "aktualisiert": 1797635533.5683198,
+   "aktualisiert": 1797660584.6881042,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ZanyVainEggplantKeepo-3uW1dpL9Yi3M1aJd.mp4",
    "dauer": 20.95,
    "layout": "blur",
    "transkript": "was machst du hier? Wir müssen jetzt zum Essen. Warum bist du hier? Komm zum Essen. Du bist schon wieder zu sichtig. Komm. Wir müssen jetzt runter zum Essen. Dies kommen die Leute immer nicht. Und dann essen wir immer viel zu spät. Dann können wir weniger zocken. Komm. Aber warum werde ich persönlich abgeholt? Ja, weil du nicht kommst. Was sind doch alle Handlungsanzocken? Genau, weil...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16923,6 +16925,13 @@
    "ts": 1797635694.9663978,
    "ok": true,
    "id": "6b25be6d0f5247b3d59a99d6"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ZanyVainEggplantKeepo-3uW1dpL9Yi3M1aJd",
+   "ts": 1797660584.6880884,
+   "ok": true,
+   "id": "6b261f9ed0c4ec9f2a3e7c5f"
   }
  ],
  "hype": {},
