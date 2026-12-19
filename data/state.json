@@ -14447,7 +14447,7 @@
   "EphemeralArbitraryBulgogiTF2John-HTNJ4m8Pn_AdTXXK": {
    "id": "EphemeralArbitraryBulgogiTF2John-HTNJ4m8Pn_AdTXXK",
    "seit": 1797640739.2486618,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "aha",
@@ -14455,7 +14455,7 @@
    "views": 691,
    "score": 17.71794871794872,
    "erstellt": "2026-12-18T16:14:56Z",
-   "aktualisiert": 1797640845.88023,
+   "aktualisiert": 1797684394.139672,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_EphemeralArbitraryBulgogiTF2John-HTNJ4m8Pn_AdTXXK.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14464,12 +14464,13 @@
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EphemeralArbitraryBulgogiTF2John-HTNJ4m8Pn_AdTXXK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_EphemeralArbitraryBulgogiTF2John-HTNJ4m8Pn_AdTXXK.mp4",
+   "fehler": "zu alt"
   },
   "SullenHelplessCheetahThisIsSparta-lSBtOWCoauoIYYYB": {
    "id": "SullenHelplessCheetahThisIsSparta-lSBtOWCoauoIYYYB",
    "seit": 1797640845.898593,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "-",
@@ -14477,7 +14478,7 @@
    "views": 92,
    "score": 15.333333333333334,
    "erstellt": "2026-12-17T17:11:53Z",
-   "aktualisiert": 1797640905.1269305,
+   "aktualisiert": 1797684394.139676,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SullenHelplessCheetahThisIsSparta-lSBtOWCoauoIYYYB.mp4",
    "dauer": 36.066667,
    "layout": "blur",
@@ -14486,12 +14487,13 @@
    "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SullenHelplessCheetahThisIsSparta-lSBtOWCoauoIYYYB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SullenHelplessCheetahThisIsSparta-lSBtOWCoauoIYYYB.mp4",
+   "fehler": "zu alt"
   },
   "VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i": {
    "id": "VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i",
    "seit": 1797640905.1450388,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Wir haben gewatched",
@@ -14499,7 +14501,7 @@
    "views": 554,
    "score": 14.205128205128204,
    "erstellt": "2026-12-18T16:10:26Z",
-   "aktualisiert": 1797640955.7622256,
+   "aktualisiert": 1797684394.1396785,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i.mp4",
    "dauer": 30.528,
    "layout": "blur",
@@ -14508,12 +14510,13 @@
    "caption": "Wir haben gewatched 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wir haben gewatched | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i.mp4",
+   "fehler": "zu alt"
   },
   "BoldSeductiveCrabPipeHype-jWoX2MKhRlDql2K8": {
    "id": "BoldSeductiveCrabPipeHype-jWoX2MKhRlDql2K8",
    "seit": 1797640955.7833238,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Trymacs – ARK: Survival Ascended",
@@ -14521,7 +14524,7 @@
    "views": 81,
    "score": 13.5,
    "erstellt": "2026-12-17T19:58:09Z",
-   "aktualisiert": 1797641064.0384152,
+   "aktualisiert": 1797684394.13968,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BoldSeductiveCrabPipeHype-jWoX2MKhRlDql2K8.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14530,7 +14533,8 @@
    "caption": "Trymacs – ARK: Survival Ascended 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs – ARK: Survival Ascended | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BoldSeductiveCrabPipeHype-jWoX2MKhRlDql2K8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BoldSeductiveCrabPipeHype-jWoX2MKhRlDql2K8.mp4",
+   "fehler": "zu alt"
   },
   "PoisedAverageVelociraptorDAESuppy-PfM1INrJp-A0v8so": {
    "id": "PoisedAverageVelociraptorDAESuppy-PfM1INrJp-A0v8so",
@@ -14807,7 +14811,7 @@
   "ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG": {
    "id": "ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG",
    "seit": 1797681757.9944346,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": ".",
@@ -14815,12 +14819,14 @@
    "views": 97,
    "score": 19.4,
    "erstellt": "2026-12-18T14:05:17Z",
-   "aktualisiert": 1797681803.5960827,
+   "aktualisiert": 1797684406.2928703,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "soll ich versuchen zum Holzfarm oder ist das Welt ist krass. mein Gott, oh mein Gott, schnell! passieren, komm! Hallo? Hennu? für die Ja, hallo? Hand of Blood? Ja, hier bin ich. Soll ich Mamutsemen für Holzfarm oder ist Quatsch? Ist geil.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16853,6 +16859,13 @@
    "ts": 1797681986.6260433,
    "ok": true,
    "id": "6b26733826775268ff4c4d65"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG",
+   "ts": 1797684406.2928572,
+   "ok": true,
+   "id": "6b267cac26775268ff4faa24"
   }
  ],
  "hype": {},
