@@ -14517,7 +14517,7 @@
   "FancyVastUdonShadyLulu-VOjdmijDZylTiFyo": {
    "id": "FancyVastUdonShadyLulu-VOjdmijDZylTiFyo",
    "seit": 1797610837.960757,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14525,7 +14525,7 @@
    "views": 53,
    "score": 3.3125,
    "erstellt": "2026-12-17T22:10:54Z",
-   "aktualisiert": 1797610890.8468177,
+   "aktualisiert": 1797654559.1756308,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_FancyVastUdonShadyLulu-VOjdmijDZylTiFyo.mp4",
    "dauer": 44.586,
    "layout": "blur",
@@ -14534,12 +14534,13 @@
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FancyVastUdonShadyLulu-VOjdmijDZylTiFyo.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FancyVastUdonShadyLulu-VOjdmijDZylTiFyo.mp4",
+   "fehler": "zu alt"
   },
   "HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ": {
    "id": "HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ",
    "seit": 1797610890.8603206,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "community",
    "titel": "WILDSCHWEIN GREIFT MERT AN",
@@ -14547,7 +14548,7 @@
    "views": 25,
    "score": 2.374,
    "erstellt": "2026-12-18T15:52:58Z",
-   "aktualisiert": 1797610928.0882342,
+   "aktualisiert": 1797654559.175635,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14556,7 +14557,8 @@
    "caption": "WILDSCHWEIN GREIFT MERT AN 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #Fortnite #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "WILDSCHWEIN GREIFT MERT AN | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ.mp4",
+   "fehler": "zu alt"
   },
   "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V": {
    "id": "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V",
