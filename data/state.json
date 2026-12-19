@@ -46,30 +46,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RudeAlluringArmadilloBigBrother-eenwzFVcz8R1UV3U.mp4",
    "fehler": "zu alt"
   },
-  "BetterSillySangSaltBae-4olVjAUpnFtWdukr": {
-   "id": "BetterSillySangSaltBae-4olVjAUpnFtWdukr",
-   "seit": 1796472130.3364203,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "s",
-   "url": "https://www.twitch.tv/coachlim/clip/BetterSillySangSaltBae-4olVjAUpnFtWdukr",
-   "views": 10,
-   "score": 2.857142857142857,
-   "erstellt": "2026-12-04T19:17:55Z",
-   "aktualisiert": 1796494694.5030694,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BetterSillySangSaltBae-4olVjAUpnFtWdukr.mp4",
-   "dauer": 31.68165,
-   "layout": "blur",
-   "transkript": "lebt er in den Slums? Leer, der ist... war vorgelübt als... Er war vorgelübt umgebaut als Kleiderschrank, weil er hat mich geficklern. Was ist das? passiert hier am Modell -Kimmel? kommt dieser? Er war vorgelübt und umgebaut. Ich höre, habe mich noch nie gesehen. Frankis Leer, der ist scheiße. Ähm... wir haben... Nächste, nächste, nächste,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BetterSillySangSaltBae-4olVjAUpnFtWdukr.mp4"
-  },
   "FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh": {
    "id": "FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh",
    "seit": 1796473506.8465967,
@@ -14944,13 +14920,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BetterSillySangSaltBae-4olVjAUpnFtWdukr",
-   "ts": 1796494694.503054,
-   "ok": true,
-   "id": "6b14555b6f7991d6c5cd6b08"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BigHedonisticBisonDAESuppy-Rc8syt79Ig9DCTVe",
