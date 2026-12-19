@@ -14920,7 +14920,7 @@
   "RelentlessBreakableDoveMcaT-Bvrjhd46e5jM-90c": {
    "id": "RelentlessBreakableDoveMcaT-Bvrjhd46e5jM-90c",
    "seit": 1797661944.0674202,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Die macht mich wahnsinnig, die Frau Walla.",
@@ -14928,12 +14928,14 @@
    "views": 17,
    "score": 6.8,
    "erstellt": "2026-12-18T22:29:49Z",
-   "aktualisiert": 1797661967.7692473,
+   "aktualisiert": 1797676575.0170968,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RelentlessBreakableDoveMcaT-Bvrjhd46e5jM-90c.mp4",
    "dauer": 11.904,
    "layout": "blur",
    "transkript": "Nein, Wallach, nicht Islam. Mach jetzt nicht auf diese Filme. Nein, Wallach, nicht Islam. macht mich wahnsinnig, Frau Wallach. Ich habe mich Alli, Wallach, ich liebe dich, nicht Islam.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Die macht mich wahnsinnig, die Frau Walla. 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Die macht mich wahnsinnig, die Frau Walla. | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16922,6 +16924,13 @@
    "ts": 1797671693.6238055,
    "ok": true,
    "id": "6b264b0c26775268ff3ddc8b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RelentlessBreakableDoveMcaT-Bvrjhd46e5jM-90c",
+   "ts": 1797676575.017078,
+   "ok": true,
+   "id": "6b265e144d1fecd24aa3044f"
   }
  ],
  "hype": {},
