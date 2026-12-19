@@ -184,30 +184,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GlutenFreeDifferentHamsterVoteYea-txjqsMmEx55-qW1c.mp4",
    "fehler": "zu alt"
   },
-  "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs": {
-   "id": "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
-   "seit": 1796497160.6615572,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "s",
-   "url": "https://www.twitch.tv/coachlim/clip/TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
-   "views": 10,
-   "score": 4.0,
-   "erstellt": "2026-12-04T20:47:31Z",
-   "aktualisiert": 1796497229.1929147,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs.mp4",
-   "dauer": 31.402,
-   "layout": "blur",
-   "transkript": "Was passiert hier? Was passiert hier? Was passiert hier? passiert hier? Wann ich schaue zu während mein Backshot skipt? ist das denn? Was ist das, Bruder? Was ist das, Bruder? Was ist das, Bruder? Was das, Bruder? ja, Nunus. Ich sag, Nino. Boah, er wurde sogar noch mit Lichterketten eingehauen. Aber geil, passt sogar zur Wand und so. Sieht gut aus. ist...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs.mp4"
-  },
   "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk": {
    "id": "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk",
    "seit": 1796499638.0528817,
@@ -14896,16 +14872,33 @@
    "yt_titel": "I part of this shit | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G.mp4"
+  },
+  "AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw": {
+   "id": "AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw",
+   "seit": 1797707067.2191625,
+   "status": "gepostet",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "s",
+   "url": "https://www.twitch.tv/coachlim/clip/AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw",
+   "views": 73,
+   "score": 7.3,
+   "erstellt": "2026-12-18T13:52:16Z",
+   "aktualisiert": 1797707141.2589648,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw.mp4",
+   "dauer": 49.877,
+   "layout": "blur",
+   "transkript": "Beschreibst du dich da gerade selber mit String? Musst du nicht, dass du deine Vorlieben in den Tick -Dock -Kommentaren teilst? Eeeeehhhhh... String? -Gioloch? Der fängt an auszuteilen, der hat neue Format, ha! Der hat neue Format, lässt die Kommentare der schickt alle Kommentare brandt, ha! Was passiert jetzt? Ansagen -Gioha! Ansagen -Gioh! geht ja 6, Bruder! Ist ja krank, Gefällt mir, er ist schlagfertig! Gucken wir mal, was wir hier haben. Tag versaut um 16 .19 Uhr? Mit deinem Kommentar versüßt du mir mein Tag! Weißt du, weil der Algorithmus merkt, dass das Video relevant ist? Ich hab Kopf...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TransparentCloudyPandaThisIsSparta-FaYJ2Rbm3rrYXcVs",
-   "ts": 1796497229.1928766,
-   "ok": true,
-   "id": "6b145f42b4760ec00e07c83d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GeniusPiliableNigiriKappaRoss-8GpKIMJXE3-GnJzk",
@@ -16858,6 +16851,13 @@
    "ts": 1797705863.324438,
    "ok": true,
    "id": "6b26d07d425e7504c451379f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AcceptableNaivePuddingKlappa-eteKfbgtB6z4LOSw",
+   "ts": 1797707141.2589514,
+   "ok": true,
+   "id": "6b26d581425e7504c452f999"
   }
  ],
  "hype": {},
