@@ -14921,7 +14921,7 @@
   "AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G": {
    "id": "AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G",
    "seit": 1797697360.3936548,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "I part of this shit",
@@ -14929,12 +14929,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-17T17:49:46Z",
-   "aktualisiert": 1797697401.401858,
+   "aktualisiert": 1797703444.6203966,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Ach so, warte mal, warte mal. Assistent. Ja, genau, genau. Du weißt, ich Ich bin Teil weißt du was ich mache? Hey, Adi, machst du auch beim Luxus -Wichseln mit? Auf dem Monte -Event? ich glaube nicht, bro. Junge, Luxus -Wichseln ist das Beste.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "I part of this shit 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "I part of this shit | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16901,6 +16903,13 @@
    "ts": 1797702229.2722495,
    "ok": true,
    "id": "6b26c254cdca2b4c2a2a91b1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G",
+   "ts": 1797703444.6203823,
+   "ok": true,
+   "id": "6b26c70acdca2b4c2a2c3f9e"
   }
  ],
  "hype": {},
