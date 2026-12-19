@@ -93,30 +93,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FriendlyVainWallabyRitzMitz-EPDWd6p5amZ6ylhh.mp4",
    "fehler": "zu alt"
   },
-  "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U": {
-   "id": "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U",
-   "seit": 1796476178.0422032,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Pop the Ballon Reaction mit @Inscope21tv",
-   "url": "https://www.twitch.tv/marli/clip/NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U",
-   "views": 34,
-   "score": 3.4,
-   "erstellt": "2026-12-04T19:43:26Z",
-   "aktualisiert": 1796492274.6813917,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Wollen wir in prank Ja und was wollen wir dann machen mache schon ich mache schon ich mache mal den guten prank Aufgelegt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Pop the Ballon Reaction mit @Inscope21tv 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Pop the Ballon Reaction mit @Inscope21tv | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U.mp4"
-  },
   "TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2": {
    "id": "TangentialMiniatureWalletKappaRoss-8aK0wohPB0rN7po2",
    "seit": 1796476217.860464,
@@ -14715,7 +14691,7 @@
   "SlickDistinctBeeFreakinStinkin-_ffmp6eGBbkg4YaV": {
    "id": "SlickDistinctBeeFreakinStinkin-_ffmp6eGBbkg4YaV",
    "seit": 1797685759.751426,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "jacke",
@@ -14723,12 +14699,14 @@
    "views": 559,
    "score": 10.647619047619047,
    "erstellt": "2026-12-18T16:54:31Z",
-   "aktualisiert": 1797685833.8723269,
+   "aktualisiert": 1797702229.272264,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SlickDistinctBeeFreakinStinkin-_ffmp6eGBbkg4YaV.mp4",
    "dauer": 49.322,
    "layout": "blur",
    "transkript": "zieh kurz einfach deine sind die? Natürlich. Egal, ich bin Fun -Size. Wie groß bist du? Ich kann auch nicht ,90 so. Ey, guck mal, guck mal, das macht einen krassen Typen wie mich aus. Ich kann einfach Gina's Jagd getragen und die sieht trotzdem krass aus, wann. Ja, dein Andern, Kinderkörper.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -14964,13 +14942,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NicePleasantPenguinMikeHogu-aa5p9gSD9ZHOUy7U",
-   "ts": 1796492274.6813772,
-   "ok": true,
-   "id": "6b144be88f3fff7d72716f5f"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BetterSillySangSaltBae-4olVjAUpnFtWdukr",
@@ -16923,6 +16894,13 @@
    "ts": 1797699820.0110376,
    "ok": true,
    "id": "6b26b8e1425e7504c4485ead"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SlickDistinctBeeFreakinStinkin-_ffmp6eGBbkg4YaV",
+   "ts": 1797702229.2722495,
+   "ok": true,
+   "id": "6b26c254cdca2b4c2a2a91b1"
   }
  ],
  "hype": {},
