@@ -14252,7 +14252,7 @@
   "BillowingHorribleAsparagusOSkomodo-EcaMW9CiyQSCY50I": {
    "id": "BillowingHorribleAsparagusOSkomodo-EcaMW9CiyQSCY50I",
    "seit": 1797680279.3391056,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "rohat fibi",
@@ -14260,7 +14260,7 @@
    "views": 54,
    "score": 8.307692307692308,
    "erstellt": "2026-12-18T21:28:38Z",
-   "aktualisiert": 1797680356.7575674,
+   "aktualisiert": 1797724374.3187125,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BillowingHorribleAsparagusOSkomodo-EcaMW9CiyQSCY50I.mp4",
    "dauer": 60.017,
    "layout": "blur",
@@ -14269,12 +14269,13 @@
    "caption": "Rohat fibi 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat fibi | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BillowingHorribleAsparagusOSkomodo-EcaMW9CiyQSCY50I.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BillowingHorribleAsparagusOSkomodo-EcaMW9CiyQSCY50I.mp4",
+   "fehler": "zu alt"
   },
   "PluckyCrispyFinchPartyTime-YUXEuk57c1BRzRT7": {
    "id": "PluckyCrispyFinchPartyTime-YUXEuk57c1BRzRT7",
    "seit": 1797680356.7725377,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "hahahahaha",
@@ -14282,7 +14283,7 @@
    "views": 118,
    "score": 8.137931034482758,
    "erstellt": "2026-12-18T19:38:32Z",
-   "aktualisiert": 1797680475.4611034,
+   "aktualisiert": 1797724374.3187156,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PluckyCrispyFinchPartyTime-YUXEuk57c1BRzRT7.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14291,12 +14292,13 @@
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PluckyCrispyFinchPartyTime-YUXEuk57c1BRzRT7.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PluckyCrispyFinchPartyTime-YUXEuk57c1BRzRT7.mp4",
+   "fehler": "zu alt"
   },
   "ObliviousObliqueWaterUnSane-ioOHV1xhPcci2-57": {
    "id": "ObliviousObliqueWaterUnSane-ioOHV1xhPcci2-57",
    "seit": 1797680475.476551,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Fibii sub bei coach",
@@ -14304,7 +14306,7 @@
    "views": 70,
    "score": 7.0,
    "erstellt": "2026-12-19T01:42:39Z",
-   "aktualisiert": 1797680553.170107,
+   "aktualisiert": 1797724374.3187177,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ObliviousObliqueWaterUnSane-ioOHV1xhPcci2-57.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14313,7 +14315,8 @@
    "caption": "Fibii sub bei coach 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Fibii sub bei coach | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ObliviousObliqueWaterUnSane-ioOHV1xhPcci2-57.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ObliviousObliqueWaterUnSane-ioOHV1xhPcci2-57.mp4",
+   "fehler": "zu alt"
   },
   "ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG": {
    "id": "ProudShortLouseRlyTho-FvRYNfIMN-_UQLLG",
