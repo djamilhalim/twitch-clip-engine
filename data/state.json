@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TrappedTransparentLaptopShazBotstix-FDWrHJYyNXmnVTuu.mp4",
    "fehler": "zu alt"
   },
-  "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a": {
-   "id": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
-   "seit": 1796456117.840844,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "jjgf",
-   "url": "https://www.twitch.tv/marli/clip/FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
-   "views": 29,
-   "score": 3.411764705882353,
-   "erstellt": "2026-12-04T18:47:15Z",
-   "aktualisiert": 1796462361.9095209,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FaintTardyWeaselSoBayed-aixUvs658b2Twb_a.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "okay. Lass uns, lass uns kurz, kurz diese Debatte anschneiden. Okay, ich habe wirklich eine Frage an alle hier, ja? Prime, oder jetzt gerade Alda Güller? Wen machst du in dein Team? Ich mach Agagüge rein, any day of the week. Any day of the week, Agagüge.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_FaintTardyWeaselSoBayed-aixUvs658b2Twb_a.mp4"
-  },
   "CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E": {
    "id": "CoyGiftedTeaTwitchRaid-j4JoNi_2-MbYJg7E",
    "seit": 1796456167.6758144,
@@ -15010,13 +14986,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
-   "ts": 1796462361.9095023,
-   "ok": true,
-   "id": "6b13d70feaa13026b6590663"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WonderfulWildGerbilDancingBanana-GSV4D9jR9z0MVuKd",
