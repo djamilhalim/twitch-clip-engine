@@ -14540,7 +14540,7 @@
   "TameAntsyLEDANELE-6iPHR86-gfTuHGsZ": {
    "id": "TameAntsyLEDANELE-6iPHR86-gfTuHGsZ",
    "seit": 1797635533.5865145,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Repaz",
@@ -14548,7 +14548,7 @@
    "views": 66,
    "score": 26.4,
    "erstellt": "2026-12-18T16:55:39Z",
-   "aktualisiert": 1797635587.5384283,
+   "aktualisiert": 1797678981.879167,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TameAntsyLEDANELE-6iPHR86-gfTuHGsZ.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14557,12 +14557,13 @@
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TameAntsyLEDANELE-6iPHR86-gfTuHGsZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TameAntsyLEDANELE-6iPHR86-gfTuHGsZ.mp4",
+   "fehler": "zu alt"
   },
   "ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3": {
    "id": "ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3",
    "seit": 1797635587.5568213,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -14570,7 +14571,7 @@
    "views": 878,
    "score": 24.732394366197184,
    "erstellt": "2026-12-18T16:07:34Z",
-   "aktualisiert": 1797635691.5028377,
+   "aktualisiert": 1797678981.8791716,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3.mp4",
    "dauer": 47.744,
    "layout": "blur",
@@ -14579,7 +14580,8 @@
    "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli rastet komplett aus | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ExuberantPrettySushiDxAbomb-dejKxJEy-L54rEj3.mp4",
+   "fehler": "zu alt"
   },
   "WonderfulResoluteFungusDAESuppy-0Q3zhTDTVx42P7Y1": {
    "id": "WonderfulResoluteFungusDAESuppy-0Q3zhTDTVx42P7Y1",
