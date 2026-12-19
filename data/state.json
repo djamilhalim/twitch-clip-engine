@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AgileDifficultPangolinBleedPurple-jV4iQR-9uiYySB9X.mp4",
    "fehler": "zu alt"
   },
-  "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY": {
-   "id": "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
-   "seit": 1796427800.9491184,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "soso",
-   "url": "https://www.twitch.tv/mertabimula/clip/StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
-   "views": 36,
-   "score": 7.2,
-   "erstellt": "2026-12-03T20:02:57Z",
-   "aktualisiert": 1796456068.4203794,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "schön. Blond und gesund jetzt. beides. Wow. Du warst noch immer blond. Ja, aber ich bin jetzt blond, blond. Ich bin jetzt nicht mehr so blond, sondern ich bin jetzt blond, blond. Ist das jetzt gut oder schlecht für diese Ammungers Runde? Dass du blonder geworden bist. Ich sagen, sehr gut. Wir sind gefickert, sie ist blonder geworden. wer liebt es da? Ja. Schauen wir mal Chef Stubbel Stream.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY.mp4"
-  },
   "MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu": {
    "id": "MoldyHotDonkeyAsianGlow-lE83wDlEqQiI1Qxu",
    "seit": 1796427838.1693358,
@@ -14943,7 +14919,7 @@
   "ClearLazyChoughAMPEnergyCherry-J-0vTHd88VCxlTN4": {
    "id": "ClearLazyChoughAMPEnergyCherry-J-0vTHd88VCxlTN4",
    "seit": 1797661788.7856293,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach legt käse im Livestream",
@@ -14951,12 +14927,14 @@
    "views": 98,
    "score": 10.31578947368421,
    "erstellt": "2026-12-18T17:25:05Z",
-   "aktualisiert": 1797661867.9854567,
+   "aktualisiert": 1797665677.546653,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ClearLazyChoughAMPEnergyCherry-J-0vTHd88VCxlTN4.mp4",
    "dauer": 45.482,
    "layout": "blur",
    "transkript": "ich mal sagen Huste, zweimal Wendu ist Mali? Lieber bei mir sind doch warte mal, ist das richtige Nein, ich glaube die sieht nicht, die steht auf Äh, nee, aber demnächst, mein Code ist ja glaube ich eh noch nicht da Doch, Code ist da Okay, ey, ich hab natürlich Schere jetzt Guck mal den wir den darf uns aber nicht liefen Um keinen, um keinen Ghost auswüsten, Jungs Ja",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach legt käse im Livestream 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach legt käse im Livestream | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15030,13 +15008,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "StormyFancyFinchTheTarFu-zHrAF__YFrPBZBnY",
-   "ts": 1796456068.420365,
-   "ok": true,
-   "id": "6b13be82a9e9f3efc0111ff5"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FaintTardyWeaselSoBayed-aixUvs658b2Twb_a",
@@ -16989,6 +16960,13 @@
    "ts": 1797660584.6880884,
    "ok": true,
    "id": "6b261f9ed0c4ec9f2a3e7c5f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ClearLazyChoughAMPEnergyCherry-J-0vTHd88VCxlTN4",
+   "ts": 1797665677.546637,
+   "ok": true,
+   "id": "6b263383b69b913abbad4133"
   }
  ],
  "hype": {},
