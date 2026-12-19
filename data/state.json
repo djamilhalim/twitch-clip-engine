@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_NeighborlyHomelyHyenaSSSsss-s98QxNpgvqd0uguE.mp4",
    "fehler": "zu alt"
   },
-  "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y": {
-   "id": "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y",
-   "seit": 1796503504.2063572,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Mert Crashout",
-   "url": "https://www.twitch.tv/eliasn97/clip/LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y",
-   "views": 119,
-   "score": 47.6,
-   "erstellt": "2026-12-03T21:15:01Z",
-   "aktualisiert": 1796507222.9239733,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Krieger hat das wir hoffen, dass wir Schuld Aufwand gewinnen können. wenn jeder so denkt, wenn jeder so denkt, lass mal nicht arbeiten, lass mal nicht arbeiten, dann passiert genau diese Krise, die wir gerade haben, blond! Leo, Calvin Fünfer Schenken, Soys, TTV, El tschö, immer Oh, wichtig, wichtig, wichtig, wichtig. Richtig, wichtig.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Mert Crashout 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Mert Crashout | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y.mp4"
-  },
   "RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss": {
    "id": "RamshackleManlySpiderBrokeBack-M2PI3JdjFjbg3gss",
    "seit": 1796509630.9184504,
@@ -14390,7 +14366,7 @@
   "BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK": {
    "id": "BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK",
    "seit": 1797681803.6113365,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "du machst mich nervös",
@@ -14398,12 +14374,14 @@
    "views": 622,
    "score": 11.847619047619048,
    "erstellt": "2026-12-18T16:21:09Z",
-   "aktualisiert": 1797681848.2884314,
+   "aktualisiert": 1797716830.973355,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Du machst mich nervös 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Du machst mich nervös | marli #shorts",
    "broadcaster_name": "marli",
@@ -14809,13 +14787,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LovelyRoughSharkTBTacoLeft-Q_M-Seht9K59YO8y",
-   "ts": 1796507222.9239576,
-   "ok": true,
-   "id": "6b1486546f7991d6c5e6d051"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SnappyClumsyEelPrimeMe-TVZswXqi94z7GNrP",
@@ -16768,6 +16739,13 @@
    "ts": 1797710766.636863,
    "ok": true,
    "id": "6b26e3a4ba690c34a1f76a6a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK",
+   "ts": 1797716830.9733412,
+   "ok": true,
+   "id": "6b26fb54544619e160c37a4b"
   }
  ],
  "hype": {},
