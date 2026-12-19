@@ -14783,7 +14783,7 @@
   "ThankfulElatedCocoaPanicVis-JIFg3lI7_E1051UV": {
    "id": "ThankfulElatedCocoaPanicVis-JIFg3lI7_E1051UV",
    "seit": 1797687110.1661036,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hahahha",
@@ -14791,12 +14791,14 @@
    "views": 78,
    "score": 7.428571428571429,
    "erstellt": "2026-12-18T16:59:16Z",
-   "aktualisiert": 1797687195.4806585,
+   "aktualisiert": 1797699820.011052,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ThankfulElatedCocoaPanicVis-JIFg3lI7_E1051UV.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "werde Bestes geben. Ich erwarte heute von euch Hast du denn den Fortnite -Token? Nein. Kannst du mir ein paar Skins schenken, mein Bester? Bruder, du machst 150 .000 Euro im Monat. 150 .000 und du fragst nach Fortnite -Skins, Bruder. wollte mal noch Team -Kapitän testen. Ich wollte nur die Chemie testen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16945,6 +16947,13 @@
    "ts": 1797696126.4395695,
    "ok": true,
    "id": "6b26aa737e60991f2d5ecaff"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ThankfulElatedCocoaPanicVis-JIFg3lI7_E1051UV",
+   "ts": 1797699820.0110376,
+   "ok": true,
+   "id": "6b26b8e1425e7504c4485ead"
   }
  ],
  "hype": {},
