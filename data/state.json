@@ -14965,7 +14965,7 @@
   "SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7": {
    "id": "SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7",
    "seit": 1797747821.2990735,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Drunken Lee",
@@ -14973,12 +14973,14 @@
    "views": 70,
    "score": 6.363636363636363,
    "erstellt": "2026-12-18T19:34:03Z",
-   "aktualisiert": 1797747912.3234324,
+   "aktualisiert": 1797757716.156484,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7.mp4",
    "dauer": 57.301,
    "layout": "blur",
    "transkript": "am Abend vorher mit mir ins dann habe ich Friede Prime auf dem nächsten Platz. Er darf nicht, also Club ist zu viel, dann geht es ihm zu schlecht. Sein Sweet Spot ist 0 ,3. Er muss mit mir vorher ins Gerial, dann sehe ich auch, ich überprüfe das. Er ist Drunk Lee, er ist fucking Drunk Lee von Naruto.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Drunken Lee 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Drunken Lee | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16967,6 +16969,13 @@
    "ts": 1797752829.0982466,
    "ok": true,
    "id": "6b2787f2c7a6e541bd1c0987"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7",
+   "ts": 1797757716.1564667,
+   "ok": true,
+   "id": "6b279b09544619e160f70661"
   }
  ],
  "hype": {},
