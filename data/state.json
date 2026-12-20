@@ -14632,7 +14632,7 @@
   "ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM": {
    "id": "ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM",
    "seit": 1797697330.1894853,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ansage von ali an chat 😱",
@@ -14640,7 +14640,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-18T17:07:47Z",
-   "aktualisiert": 1797697360.3725417,
+   "aktualisiert": 1797741642.3282378,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM.mp4",
    "dauer": 18.112,
    "layout": "blur",
@@ -14649,7 +14649,8 @@
    "caption": "Ansage von ali an chat 😱 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ansage von ali an chat 😱 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM.mp4",
+   "fehler": "zu alt"
   },
   "AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G": {
    "id": "AmorphousHonestCobblerPJSugar-Yl7rT3_UlmBUw75G",
