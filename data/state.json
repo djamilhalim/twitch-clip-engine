@@ -327,30 +327,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_.mp4"
   },
-  "FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel": {
-   "id": "FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel",
-   "seit": 1796558564.4473548,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "df",
-   "url": "https://www.twitch.tv/marli/clip/FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel",
-   "views": 24,
-   "score": 6.857142857142857,
-   "erstellt": "2026-12-04T22:25:22Z",
-   "aktualisiert": 1796558707.141471,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel.mp4",
-   "dauer": 45.013,
-   "layout": "blur",
-   "transkript": "es nicht anders gemacht. Meine Mutter hat es nicht anders gemacht. Bruder, ich schwöre, mir leid, aber dieses, was Amalia gerade da versucht, dass sie aus einer Not -OF machen würde, ist wirklich der größte Quatsch, den ich je in meinem Leben gehört habe, Bruder, bitte. Also, Bruder, stand doch einfach on business. Stand doch einfach on business, Bruder, ich verstehe es nicht. Warum ist es so schwer, wenn man sich für etwas entscheidet, etwas zu tun, dahinter zu stehen. Und wenn du nicht dahinter stehen kannst, dann mach es nicht. Dann mach es nicht. Okay?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht marli da?! 😂 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht marli da?! 😂 | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel.mp4"
-  },
   "FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl": {
    "id": "FlirtyVastTurnipRedCoat-5wRLGmTrq9FJ6Unl",
    "seit": 1796558619.7197368,
@@ -14518,7 +14494,7 @@
   "SuccessfulRoundWoodpeckerDatSheffy-hzJdvhRzitG2Y62j": {
    "id": "SuccessfulRoundWoodpeckerDatSheffy-hzJdvhRzitG2Y62j",
    "seit": 1797725579.7369266,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "frechfratz",
@@ -14526,7 +14502,7 @@
    "views": 561,
    "score": 10.893203883495145,
    "erstellt": "2026-12-18T16:50:05Z",
-   "aktualisiert": 1797725602.781471,
+   "aktualisiert": 1797768826.154949,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SuccessfulRoundWoodpeckerDatSheffy-hzJdvhRzitG2Y62j.mp4",
    "dauer": 16.65,
    "layout": "blur",
@@ -14535,12 +14511,13 @@
    "caption": "Was macht marli da?! 😂 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht marli da?! 😂 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SuccessfulRoundWoodpeckerDatSheffy-hzJdvhRzitG2Y62j.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SuccessfulRoundWoodpeckerDatSheffy-hzJdvhRzitG2Y62j.mp4",
+   "fehler": "zu alt"
   },
   "CrypticUninterestedQuailBloodTrail-8YA5pJ6X8_U0lfw9": {
    "id": "CrypticUninterestedQuailBloodTrail-8YA5pJ6X8_U0lfw9",
    "seit": 1797725602.7925591,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "delay name",
@@ -14548,7 +14525,7 @@
    "views": 116,
    "score": 10.545454545454545,
    "erstellt": "2026-12-18T18:14:15Z",
-   "aktualisiert": 1797725629.7981253,
+   "aktualisiert": 1797768826.1549516,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CrypticUninterestedQuailBloodTrail-8YA5pJ6X8_U0lfw9.mp4",
    "dauer": 25.133333,
    "layout": "blur",
@@ -14557,7 +14534,8 @@
    "caption": "Delay name 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Delay name | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrypticUninterestedQuailBloodTrail-8YA5pJ6X8_U0lfw9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_CrypticUninterestedQuailBloodTrail-8YA5pJ6X8_U0lfw9.mp4",
+   "fehler": "zu alt"
   },
   "NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET": {
    "id": "NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET",
@@ -14870,16 +14848,99 @@
    "yt_titel": "Mertgioh Gameplay | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RichMuddyEggplantNotLikeThis-4h4BBIToW2RvoN_y.mp4"
+  },
+  "TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb": {
+   "id": "TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb",
+   "seit": 1797768697.0076172,
+   "status": "gepostet",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "Be humble, mein Brother",
+   "url": "https://www.twitch.tv/alibumayetv/clip/TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb",
+   "views": 84,
+   "score": 24.0,
+   "erstellt": "2026-12-19T23:32:12Z",
+   "aktualisiert": 1797768838.1591983,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb.mp4",
+   "dauer": 27.626,
+   "layout": "blur",
+   "transkript": "Bodenständigkeit ist eine Sache, meine Damen und Herren. Das liegt daran, dass... Ich habe den Regen miterlebt, mein Bruder. Den Regen habe ich erlebt. Darum ist man auch bodenständig. kommt, wenn du nicht früh genug bist, wirst du irgendwann später sein. Be humble, mein Bruder, be humble. kann alles morgen vorbei sein, besser. Du kannst morgen krank werden, kannst morgen vom Auto überfahren werden. Ich kann alles treffen, mein Bruder.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Be humble, mein Brother 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Be humble, mein Brother | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb.mp4"
+  },
+  "TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk": {
+   "id": "TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk",
+   "seit": 1797768732.4865263,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "Kennt ihr die Geschichte mit dem Vogel?",
+   "url": "https://www.twitch.tv/alibumayetv/clip/TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk",
+   "views": 44,
+   "score": 12.571428571428571,
+   "erstellt": "2026-12-19T23:31:25Z",
+   "aktualisiert": 1797768755.2479963,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk.mp4",
+   "dauer": 17.95,
+   "layout": "blur",
+   "transkript": "Sie hat mir mal was gesagt. Sie da hat mal gesagt, es gibt nicht jeder, der auf dich scheiß meint, auch steigst mit dir. Es gibt Leute, die scheißen auf dich, also die beachten dich nicht, aber die haben geistigen dich. Da gibt es die Geschichte mit dem Vogel. Kennt ihr die Geschichte mit dem Vogel? Und nicht jeder, der dir hilft, meint es gut mit dir.",
+   "gepostet_auf": [],
+   "caption": "Kennt ihr die Geschichte mit dem Vogel? 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Kennt ihr die Geschichte mit dem Vogel? | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk.mp4"
+  },
+  "CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8": {
+   "id": "CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8",
+   "seit": 1797768755.2618625,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "Monster stunt",
+   "url": "https://www.twitch.tv/mertabimula/clip/CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8",
+   "views": 83,
+   "score": 8.736842105263158,
+   "erstellt": "2026-12-19T17:36:48Z",
+   "aktualisiert": 1797768791.6765609,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "Scheiße nicht gehen die Stange Natürlich",
+   "gepostet_auf": [],
+   "caption": "Monster stunt 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Monster stunt | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8.mp4"
+  },
+  "LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb": {
+   "id": "LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb",
+   "seit": 1797768791.6898472,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "Redo",
+   "url": "https://www.twitch.tv/marli/clip/LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb",
+   "views": 382,
+   "score": 7.717171717171717,
+   "erstellt": "2026-12-18T13:59:54Z",
+   "aktualisiert": 1797768826.1413214,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb.mp4",
+   "dauer": 29.216667,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "marli eskaliert komplett | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FamousMotionlessSardineCoolStoryBro-yazu04DKW0ZxFiel",
-   "ts": 1796558707.1414561,
-   "ok": true,
-   "id": "6b154f681c202fc1dc839490"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HelplessFaithfulBobaPJSalt-klpLdy5AFdQPIbWe",
@@ -16832,6 +16893,13 @@
    "ts": 1797763738.960068,
    "ok": true,
    "id": "6b27b2908853afb10b25ed97"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TastyFurtiveGarbageOneHand-DQbwHQ-FyBYW5mOb",
+   "ts": 1797768838.1591825,
+   "ok": true,
+   "id": "6b27c67b8853afb10b2d8b89"
   }
  ],
  "hype": {},
