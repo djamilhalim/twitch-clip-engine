@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e.mp4",
    "fehler": "zu alt"
   },
-  "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt": {
-   "id": "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt",
-   "seit": 1796591238.6915183,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "🤣",
-   "url": "https://www.twitch.tv/alibumayetv/clip/AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt",
-   "views": 7,
-   "score": 2.8,
-   "erstellt": "2026-12-05T23:39:44Z",
-   "aktualisiert": 1796593752.3676763,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "tun habe oben ein sehr entspanntes zimmer und gepustet wird oder was mit dir alles angerichtet oder alles gesagt was sich wünscht ich verspricht es wird eine sehr sehr lange nacht mit dir gerwinn aber erregt ihr sehr sehr gut aber her die abloh her die abloh hören sie doch wir sind doch freunde mit erweiden wir kennen uns ja schon länger bis hin okay dann sollte aber ein pass kennen ja aber",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt.mp4"
-  },
   "HungryObservantMilkSmoocherZ-LoPMH1uTEuYOONpo": {
    "id": "HungryObservantMilkSmoocherZ-LoPMH1uTEuYOONpo",
    "seit": 1796598611.1476278,
@@ -14811,13 +14787,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AwkwardRefinedTofuSuperVinlin-rKNGn4jzFOtS1rTt",
-   "ts": 1796593752.367659,
-   "ok": true,
-   "id": "6b15d84e5a62e4e01af2d0d0"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HungryObservantMilkSmoocherZ-LoPMH1uTEuYOONpo",
