@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PeacefulCaringSalsifyUnSane-7ItWtsD15V-SKPjQ.mp4",
    "fehler": "zu alt"
   },
-  "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_": {
-   "id": "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_",
-   "seit": 1796533573.6718798,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "Mach",
-   "url": "https://www.twitch.tv/mertabimula/clip/NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_",
-   "views": 66,
-   "score": 5.076923076923077,
-   "erstellt": "2026-12-06T00:29:13Z",
-   "aktualisiert": 1796542226.6251318,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "okay. das war's mit der Reaction Hoffe es hat euch gefallen. Merth kommt Anfang Januar wieder zurück. Er wird euch alles erklären, was passiert ist. die Gerichte stimmen oder nicht müsst ihr in den Kommentaren entscheiden. Ja wir gehen in die nächste Reaction rein. GIG. So, fertig. Cut. So Was machen wir jetzt? Was machen wir jetzt?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_.mp4"
-  },
   "DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO": {
    "id": "DirtyHeadstrongFungusCopyThis-CbbKsIx4TV5hWJiO",
    "seit": 1796533633.548296,
@@ -14966,7 +14942,7 @@
   "SpicyAnnoyingBobaTTours-EZnkFBAxLeogsjrN": {
    "id": "SpicyAnnoyingBobaTTours-EZnkFBAxLeogsjrN",
    "seit": 1797747665.9679549,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coach ist parat",
@@ -14974,12 +14950,14 @@
    "views": 50,
    "score": 7.142857142857143,
    "erstellt": "2026-12-18T17:08:39Z",
-   "aktualisiert": 1797747723.6610389,
+   "aktualisiert": 1797752829.0982623,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SpicyAnnoyingBobaTTours-EZnkFBAxLeogsjrN.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Ich hab Stunkel, ich hab noch Schrottli. Ja hier dem Stunkel. Wo wo wo? Hier hinter dir, hinter dir. Nimm das, das ist die Beste, die musst du immer mitnehmen. Ja genau, das musst du mir mal suchen. dir selbst was? Chat, jetzt Parat. vor dir bo bo bo bo mal messen. Bitte, bitte. Ich hab Druck noch, Kreis, weil ich ein Skaftbattle hab, Chat. Ich hab ein Skaftbattel. Sag doch den Namen!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach ist parat 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach ist parat | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15053,13 +15031,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NimbleVivaciousWormGOWSkull-0QoRYDA9zn0bO1C_",
-   "ts": 1796542226.6251178,
-   "ok": true,
-   "id": "6b150f0c917a597feb9b3617"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GoldenTameCheesecakeHeyGirl-KjnIMWz8-rYzEzcq",
@@ -17012,6 +16983,13 @@
    "ts": 1797746461.61647,
    "ok": true,
    "id": "6b276f17425e7504c48444a9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpicyAnnoyingBobaTTours-EZnkFBAxLeogsjrN",
+   "ts": 1797752829.0982466,
+   "ok": true,
+   "id": "6b2787f2c7a6e541bd1c0987"
   }
  ],
  "hype": {},
