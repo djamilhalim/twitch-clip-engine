@@ -258,30 +258,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je.mp4"
   },
-  "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C": {
-   "id": "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C",
-   "seit": 1796563737.6428463,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "coach",
-   "url": "https://www.twitch.tv/coachlim/clip/ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C",
-   "views": 27,
-   "score": 6.0,
-   "erstellt": "2026-12-05T18:58:36Z",
-   "aktualisiert": 1796567517.295411,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C.mp4",
-   "dauer": 53.376,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C.mp4"
-  },
   "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF": {
    "id": "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF",
    "seit": 1796563795.8976731,
@@ -14606,7 +14582,7 @@
   "TrustworthyUninterestedWallabyMVGame-faVUfE2dB0V0Eb9O": {
    "id": "TrustworthyUninterestedWallabyMVGame-faVUfE2dB0V0Eb9O",
    "seit": 1797766176.4969661,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": ".",
@@ -14614,12 +14590,14 @@
    "views": 80,
    "score": 22.857142857142858,
    "erstellt": "2026-12-19T20:46:32Z",
-   "aktualisiert": 1797766219.156984,
+   "aktualisiert": 1797777957.6944885,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TrustworthyUninterestedWallabyMVGame-faVUfE2dB0V0Eb9O.mp4",
    "dauer": 36.083333,
    "layout": "blur",
    "transkript": "wenn wir uns Palästina angucken, was da so in den letzten Jahren passiert ist. Ich wähle meine Worte gerade weise, weil ich keine Lust habe hier, also ich meine, Ali brauche ich das nicht erzählen. Unfassbare Solidarität mit ihm und seinem Volk und wenn man halt so mitbekommt, wofür man indirekt, ja in welchem Apparat man da ein kleines Zahnrad ist und indirekt quasi wozu man da beiträgt, macht mich das extrem fertig. Auf der anderen Seite habe ich immer erzählt meine Familie. Ich habe Frau Kinder zukünftig, die ich natürlich irgendwie auch.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15009,13 +14987,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ProductiveAgitatedTapirSwiftRage-XzpOv3rYmnBlH36C",
-   "ts": 1796567517.2953956,
-   "ok": true,
-   "id": "6b1571d31c202fc1dc96f13d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
@@ -16968,6 +16939,13 @@
    "ts": 1797775539.1028292,
    "ok": true,
    "id": "6b27e0a8ba690c34a14e19b9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TrustworthyUninterestedWallabyMVGame-faVUfE2dB0V0Eb9O",
+   "ts": 1797777957.6944714,
+   "ok": true,
+   "id": "6b27ea1bc7a6e541bd418b67"
   }
  ],
  "hype": {},
