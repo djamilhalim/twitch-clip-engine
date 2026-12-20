@@ -14516,7 +14516,7 @@
   "GleamingFriendlyToothBleedPurple-j_rF6J1tZeIZa8fc": {
    "id": "GleamingFriendlyToothBleedPurple-j_rF6J1tZeIZa8fc",
    "seit": 1797721677.629265,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "omid Statement",
@@ -14524,7 +14524,7 @@
    "views": 58,
    "score": 23.2,
    "erstellt": "2026-12-19T15:44:34Z",
-   "aktualisiert": 1797721724.4431677,
+   "aktualisiert": 1797764941.7018661,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GleamingFriendlyToothBleedPurple-j_rF6J1tZeIZa8fc.mp4",
    "dauer": 43.566667,
    "layout": "blur",
@@ -14533,7 +14533,8 @@
    "caption": "Omid Statement 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Omid Statement | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GleamingFriendlyToothBleedPurple-j_rF6J1tZeIZa8fc.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GleamingFriendlyToothBleedPurple-j_rF6J1tZeIZa8fc.mp4",
+   "fehler": "zu alt"
   },
   "MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1": {
    "id": "MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1",
