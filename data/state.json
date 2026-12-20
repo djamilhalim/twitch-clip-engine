@@ -14680,7 +14680,7 @@
   "MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1": {
    "id": "MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1",
    "seit": 1797721724.4542444,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "BASTIGHG 25K CHESS TURNIER w/ @Rosemondy | !wolt !idealo !iconic !inzone !supercell !scuf",
@@ -14688,12 +14688,14 @@
    "views": 115,
    "score": 20.90909090909091,
    "erstellt": "2026-12-19T16:00:57Z",
-   "aktualisiert": 1797721754.7513301,
+   "aktualisiert": 1797746461.6164856,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "BASTIGHG 25K CHESS TURNIER w/ @Rosemondy | !wolt !idealo !iconic !inzone !supercell !scuf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "BASTIGHG 25K CHESS TURNIER w/ @Rosemondy | !wolt !idealo !iconic !inzone !superc… | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16946,6 +16948,13 @@
    "ts": 1797721802.3783703,
    "ok": true,
    "id": "6b270ec08853afb10bf1f49c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistSmallWoodpeckerKappaWealth-2BHi_lRPj-bpqfP1",
+   "ts": 1797746461.61647,
+   "ok": true,
+   "id": "6b276f17425e7504c48444a9"
   }
  ],
  "hype": {},
