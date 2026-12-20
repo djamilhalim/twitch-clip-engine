@@ -46,30 +46,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SteamyFurryClamTBCheesePull-vYgXZ2r2Bdzylk_k.mp4",
    "fehler": "zu alt"
   },
-  "BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X": {
-   "id": "BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X",
-   "seit": 1796555890.6671872,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "Mert",
-   "url": "https://www.twitch.tv/mertabimula/clip/BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X",
-   "views": 48,
-   "score": 3.5555555555555554,
-   "erstellt": "2026-12-06T00:38:44Z",
-   "aktualisiert": 1796586308.2335289,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "-2 -1.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X.mp4"
-  },
   "ObservantMotionlessFlamingoRitzMitz-Nx7dvu4QGu_jnwHg": {
    "id": "ObservantMotionlessFlamingoRitzMitz-Nx7dvu4QGu_jnwHg",
    "seit": 1796555977.5295765,
@@ -14876,16 +14852,31 @@
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HelplessFantasticButterDatSheffy-qqKqXtJdOeexu3nQ.mp4"
+  },
+  "YummyFantasticEyeballCoolStoryBob-5c7pVcpybWtU2Oo5": {
+   "id": "YummyFantasticEyeballCoolStoryBob-5c7pVcpybWtU2Oo5",
+   "seit": 1797796303.0797527,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "4656456",
+   "url": "https://www.twitch.tv/trymacs/clip/YummyFantasticEyeballCoolStoryBob-5c7pVcpybWtU2Oo5",
+   "views": 33,
+   "score": 8.25,
+   "erstellt": "2026-12-20T18:34:01Z",
+   "aktualisiert": 1797796342.7948265,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_YummyFantasticEyeballCoolStoryBob-5c7pVcpybWtU2Oo5.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "oder? schon. man von da filmt, man filmen. du dampfst auf jeden Fall. Du dampfst richtig krass, ja. ich eine Dampfmaschine. Nimm mal das Dampf weg. hast geschöpft. ist saftige Knackungen, oder? dir aber jetzt auf die Geides, so ein kaltes",
+   "gepostet_auf": [],
+   "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_YummyFantasticEyeballCoolStoryBob-5c7pVcpybWtU2Oo5.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X",
-   "ts": 1796586308.2335138,
-   "ok": true,
-   "id": "6b15bb3953f3e69d92e6b096"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b",
