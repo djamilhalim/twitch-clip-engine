@@ -14834,7 +14834,7 @@
   "CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB": {
    "id": "CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB",
    "seit": 1797772680.1785097,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "s",
@@ -14842,12 +14842,14 @@
    "views": 45,
    "score": 7.5,
    "erstellt": "2026-12-18T13:45:13Z",
-   "aktualisiert": 1797772730.5226905,
+   "aktualisiert": 1797781576.9775732,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB.mp4",
    "dauer": 43.946,
    "layout": "blur",
    "transkript": "der Boxautomate. Wunderbar, so was hab ich noch nie gesehen, Boxer. Richtig gebellt in der Boxautomate. Wurde du noch bist du?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16946,6 +16948,13 @@
    "ts": 1797777957.6944714,
    "ok": true,
    "id": "6b27ea1bc7a6e541bd418b67"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB",
+   "ts": 1797781576.977558,
+   "ok": true,
+   "id": "6b27f83e544619e1601b5958"
   }
  ],
  "hype": {},
