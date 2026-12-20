@@ -14394,7 +14394,7 @@
   "TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk": {
    "id": "TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk",
    "seit": 1797768732.4865263,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Kennt ihr die Geschichte mit dem Vogel?",
@@ -14402,12 +14402,14 @@
    "views": 44,
    "score": 12.571428571428571,
    "erstellt": "2026-12-19T23:31:25Z",
-   "aktualisiert": 1797768755.2479963,
+   "aktualisiert": 1797802373.732366,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk.mp4",
    "dauer": 17.95,
    "layout": "blur",
    "transkript": "Sie hat mir mal was gesagt. Sie da hat mal gesagt, es gibt nicht jeder, der auf dich scheiß meint, auch steigst mit dir. Es gibt Leute, die scheißen auf dich, also die beachten dich nicht, aber die haben geistigen dich. Da gibt es die Geschichte mit dem Vogel. Kennt ihr die Geschichte mit dem Vogel? Und nicht jeder, der dir hilft, meint es gut mit dir.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Kennt ihr die Geschichte mit dem Vogel? 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kennt ihr die Geschichte mit dem Vogel? | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16768,6 +16770,13 @@
    "ts": 1797797558.4150243,
    "ok": true,
    "id": "6b2836acf2c012c1b77b36d5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TallHonorableGarbageTwitchRPG--drYdLwRYEwl2WJk",
+   "ts": 1797802373.7323496,
+   "ok": true,
+   "id": "6b28498469ca630ae2515d67"
   }
  ],
  "hype": {},
