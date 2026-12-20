@@ -163,30 +163,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ObservantMotionlessFlamingoRitzMitz-Nx7dvu4QGu_jnwHg.mp4",
    "fehler": "zu alt"
   },
-  "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_": {
-   "id": "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
-   "seit": 1796558480.9302025,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "leise",
-   "url": "https://www.twitch.tv/xrohat/clip/PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
-   "views": 51,
-   "score": 9.272727272727273,
-   "erstellt": "2026-12-05T16:09:15Z",
-   "aktualisiert": 1796572340.7717483,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "richtige Männer tragen teile händen habe ich auch gesagt bin tot beleidigt dafür ja ja ich muss ein bisschen leiser machen aber ich fühle das weil ohne spaß händi mit händi hülle fühlt sich ganz komisch an es fühlt sich so weiß ich nicht als wenn man so eingesperrt und mein händi fällt auch nicht runter bevor die leute jetzt sagen ja du bist reich händi fällt runter",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_.mp4"
-  },
   "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU": {
    "id": "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
    "seit": 1796562319.3606524,
@@ -14986,16 +14962,31 @@
    "yt_titel": "Maus in gta | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM.mp4"
+  },
+  "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r": {
+   "id": "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r",
+   "seit": 1797782780.5691724,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "reform",
+   "url": "https://www.twitch.tv/eliasn97/clip/HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r",
+   "views": 59,
+   "score": 5.363636363636363,
+   "erstellt": "2026-12-18T18:16:24Z",
+   "aktualisiert": 1797782818.677929,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PlumpRacyMonitorLitty-Df6v6VRqLv298Fl_",
-   "ts": 1796572340.7717323,
-   "ok": true,
-   "id": "6b1584aad2f760b7337cdc6b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je",
