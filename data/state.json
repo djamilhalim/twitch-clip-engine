@@ -279,30 +279,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HandsomeBoredCheesecakeGingerPower-p2VsLdT69UeuJKV8.mp4",
    "fehler": "zu alt"
   },
-  "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS": {
-   "id": "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
-   "seit": 1796578777.2088583,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "hermanos betritt",
-   "url": "https://www.twitch.tv/alibumayetv/clip/GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
-   "views": 9,
-   "score": 3.6,
-   "erstellt": "2026-12-05T23:15:16Z",
-   "aktualisiert": 1796580061.4908168,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "wer wir sind, was wir machen, das würde ich, da später noch gerne erfahren. See? Aber was ich weiß, ist, dass ich meine Heimat vermisse. See? Ich vermisse meine Leute, meine Menschen um mich herum. See? Woher stammt denn deine Heimat? Aus Bolivia. See? Du bist aus Bolivia, aus Brasilia. See, claro, si.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Hermanos betritt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Hermanos betritt | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS.mp4"
-  },
   "HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi": {
    "id": "HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi",
    "seit": 1796582468.0986528,
@@ -14488,7 +14464,7 @@
   "CaringSparklyHorseFeelsBadMan-h9Bv1kaE_U7faM18": {
    "id": "CaringSparklyHorseFeelsBadMan-h9Bv1kaE_U7faM18",
    "seit": 1797766219.1704059,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "TÜRKISCHE HONIG",
@@ -14496,12 +14472,14 @@
    "views": 94,
    "score": 9.894736842105264,
    "erstellt": "2026-12-20T00:25:46Z",
-   "aktualisiert": 1797766252.9981866,
+   "aktualisiert": 1797790065.641879,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CaringSparklyHorseFeelsBadMan-h9Bv1kaE_U7faM18.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Das meine Damen und Herren den ganzen deutschen Touris ja ist türkischer Honig wenn ihr versteht Ganz gefährliche Molition",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "TÜRKISCHE HONIG 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "TÜRKISCHE HONIG | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14897,13 +14875,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GlutenFreePowerfulKittenTBTacoRight-8koRxIMiO0UHW_GS",
-   "ts": 1796580061.4908009,
-   "ok": true,
-   "id": "6b15a2d00b3f568c37c7ac58"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SarcasticPhilanthropicAlmondRiPepperonis-w73Mi7aIb8o1aRRa",
@@ -16856,6 +16827,13 @@
    "ts": 1797788849.8017418,
    "ok": true,
    "id": "6b2814af0a2e7b2b4285c540"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CaringSparklyHorseFeelsBadMan-h9Bv1kaE_U7faM18",
+   "ts": 1797790065.6418638,
+   "ok": true,
+   "id": "6b2819670a2e7b2b4287bb3d"
   }
  ],
  "hype": {},
