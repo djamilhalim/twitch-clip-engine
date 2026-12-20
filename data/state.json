@@ -14609,7 +14609,7 @@
   "BadBillowingBearOMGScoots-Gzqj7RAZ0I_34VMd": {
    "id": "BadBillowingBearOMGScoots-Gzqj7RAZ0I_34VMd",
    "seit": 1797691167.2543318,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "2",
@@ -14617,7 +14617,7 @@
    "views": 27,
    "score": 3.857142857142857,
    "erstellt": "2026-12-19T00:58:12Z",
-   "aktualisiert": 1797691245.1719902,
+   "aktualisiert": 1797734428.7304237,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BadBillowingBearOMGScoots-Gzqj7RAZ0I_34VMd.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14626,7 +14626,8 @@
    "caption": "Was macht mertabimula da?! 😂 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht mertabimula da?! 😂 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BadBillowingBearOMGScoots-Gzqj7RAZ0I_34VMd.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BadBillowingBearOMGScoots-Gzqj7RAZ0I_34VMd.mp4",
+   "fehler": "zu alt"
   },
   "ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM": {
    "id": "ProudNaiveNostrilYouDontSay-o6McPPJ0lNExt9ZM",
