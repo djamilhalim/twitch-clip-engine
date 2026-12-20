@@ -258,30 +258,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_GentleFragileAnteaterStrawBeary-Xt2ouONrB2oVA40b.mp4"
   },
-  "BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN": {
-   "id": "BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN",
-   "seit": 1796563604.6196935,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "gute",
-   "url": "https://www.twitch.tv/coachlim/clip/BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN",
-   "views": 63,
-   "score": 14.0,
-   "erstellt": "2026-12-05T18:13:50Z",
-   "aktualisiert": 1796563884.1531818,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN.mp4",
-   "dauer": 52.1521,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN.mp4"
-  },
   "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je": {
    "id": "ComfortablePoisedEggPoooound-pOJjGBgYeWryN4Je",
    "seit": 1796563666.9141045,
@@ -14766,7 +14742,7 @@
   "CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8": {
    "id": "CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8",
    "seit": 1797768755.2618625,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Monster stunt",
@@ -14774,12 +14750,14 @@
    "views": 83,
    "score": 8.736842105263158,
    "erstellt": "2026-12-19T17:36:48Z",
-   "aktualisiert": 1797768791.6765609,
+   "aktualisiert": 1797774180.8334014,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Scheiße nicht gehen die Stange Natürlich",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Monster stunt 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Monster stunt | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14987,13 +14965,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BeautifulCrispyKimchiSaltBae-HEsjg_SycKASp0IN",
-   "ts": 1796563884.153168,
-   "ok": true,
-   "id": "6b1563a1b4760ec00e827e71"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HappyVainRuffYee-zSz4Cw-L9CuNlpqC",
@@ -16946,6 +16917,13 @@
    "ts": 1797772920.5437448,
    "ok": true,
    "id": "6b27d66e544619e1600d7e80"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrepuscularFairSandwichWholeWheat-wOwxAjfAoGvRaqh8",
+   "ts": 1797774180.8333838,
+   "ok": true,
+   "id": "6b27db5a544619e1600f1485"
   }
  ],
  "hype": {},
