@@ -14674,7 +14674,7 @@
   "SparklingShakingPotatoDuDudu-cROu8DbklRI6Rjvn": {
    "id": "SparklingShakingPotatoDuDudu-cROu8DbklRI6Rjvn",
    "seit": 1797772730.5367432,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "rohat",
@@ -14682,12 +14682,14 @@
    "views": 38,
    "score": 6.333333333333333,
    "erstellt": "2026-12-19T21:54:15Z",
-   "aktualisiert": 1797772787.625965,
+   "aktualisiert": 1797795099.4314797,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SparklingShakingPotatoDuDudu-cROu8DbklRI6Rjvn.mp4",
    "dauer": 51.306,
    "layout": "blur",
    "transkript": "Ich denke immer so, ich will die Nummer eins werden. Das ist Strebigkeit gekämpft, weh. Die krassesten OF -Creatorin in Deutschland, haben wir da. Nicht so viele. Ich würde sagen dich, mich. Mia Julia ist ich bei... Mia Julia ist die Schlager Ballermannsänger. Genau, die Leute diskutieren heutzutage darüber, wer ist der Gold im Basketball, wer ist der Gold im Fußball. Leute sagen Michael Jordan, Leute sagen LeBron James. Leute sagen Christiane Ronaldo, Leute sagen Lionel Messi. Und dann gibt es große Dichter und Denker da draußen, die darüber diskutieren und philosophieren, wer die Nummer eins gach ist in Deutschland. Haben wir eine offizielle Champions League Tabelle, meine lieben Freunde da draußen. Gibt's das?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16836,6 +16838,13 @@
    "ts": 1797793888.468203,
    "ok": true,
    "id": "6b28285ff2c012c1b775a59c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SparklingShakingPotatoDuDudu-cROu8DbklRI6Rjvn",
+   "ts": 1797795099.4314642,
+   "ok": true,
+   "id": "6b282d178a72b0de19086f6d"
   }
  ],
  "hype": {},
