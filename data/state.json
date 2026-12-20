@@ -14966,7 +14966,7 @@
   "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r": {
    "id": "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r",
    "seit": 1797782780.5691724,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "reform",
@@ -14974,12 +14974,14 @@
    "views": 59,
    "score": 5.363636363636363,
    "erstellt": "2026-12-18T18:16:24Z",
-   "aktualisiert": 1797782818.677929,
+   "aktualisiert": 1797786439.2847998,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16946,6 +16948,13 @@
    "ts": 1797781576.977558,
    "ok": true,
    "id": "6b27f83e544619e1601b5958"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r",
+   "ts": 1797786439.2847846,
+   "ok": true,
+   "id": "6b280b3c78d95f3ab20219fc"
   }
  ],
  "hype": {},
