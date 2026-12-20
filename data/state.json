@@ -14540,7 +14540,7 @@
   "NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET": {
    "id": "NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET",
    "seit": 1797725629.8091183,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "jsjajaj",
@@ -14548,7 +14548,7 @@
    "views": 56,
    "score": 10.181818181818182,
    "erstellt": "2026-12-19T14:39:16Z",
-   "aktualisiert": 1797725671.8267128,
+   "aktualisiert": 1797770041.2382863,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET.mp4",
    "dauer": 42.09205,
    "layout": "blur",
@@ -14557,12 +14557,13 @@
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_NastyDarlingRabbitVoteYea-ZQBBhRlPyxCieSET.mp4",
+   "fehler": "zu alt"
   },
   "CrazyFlaccidWolverineTBTacoRight-pTanJVhKjqF9KoKL": {
    "id": "CrazyFlaccidWolverineTBTacoRight-pTanJVhKjqF9KoKL",
    "seit": 1797725671.8382878,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -14570,7 +14571,7 @@
    "views": 515,
    "score": 10.0,
    "erstellt": "2026-12-18T16:08:58Z",
-   "aktualisiert": 1797725739.7329834,
+   "aktualisiert": 1797770041.23829,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CrazyFlaccidWolverineTBTacoRight-pTanJVhKjqF9KoKL.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14579,7 +14580,8 @@
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrazyFlaccidWolverineTBTacoRight-pTanJVhKjqF9KoKL.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrazyFlaccidWolverineTBTacoRight-pTanJVhKjqF9KoKL.mp4",
+   "fehler": "zu alt"
   },
   "LachrymoseCaringTroutSMOrc-0Epa5wEexi8IPt9y": {
    "id": "LachrymoseCaringTroutSMOrc-0Epa5wEexi8IPt9y",
@@ -14764,7 +14766,7 @@
   "FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1": {
    "id": "FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1",
    "seit": 1797766145.267827,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Papaplatte war mal Vegetarier",
@@ -14772,12 +14774,14 @@
    "views": 82,
    "score": 27.333333333333332,
    "erstellt": "2026-12-20T01:58:52Z",
-   "aktualisiert": 1797766176.4837167,
+   "aktualisiert": 1797770045.2661996,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1.mp4",
    "dauer": 24.733333,
    "layout": "blur",
    "transkript": "Und Kevin, du warst Vegetarier, ne? Ja, oder mit Russin zusammen zu sein, ist herrlich, sonst wir die Russen schon. Ach, du warst wirklich Vegetarier? Ja, immer die so. Weg Rings, die Widerstandeswerte, was da. Lebensmittel hat sich gebrochen? Bei ist es döner. Kevin war es diese Padding mit Dental Das geschredderte Katze und so was. die hast, geliebt. So lecker, digga.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Papaplatte war mal Vegetarier 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte war mal Vegetarier | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16900,6 +16904,13 @@
    "ts": 1797768838.1591825,
    "ok": true,
    "id": "6b27c67b8853afb10b2d8b89"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1",
+   "ts": 1797770045.2661858,
+   "ok": true,
+   "id": "6b27cb3bba690c34a1454b64"
   }
  ],
  "hype": {},
