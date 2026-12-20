@@ -14348,7 +14348,7 @@
   "LovelyNeighborlyTapirTBTacoLeft-XZdhFMzZjY9vEcIQ": {
    "id": "LovelyNeighborlyTapirTBTacoLeft-XZdhFMzZjY9vEcIQ",
    "seit": 1797747723.681031,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Rezon Cas",
@@ -14356,7 +14356,7 @@
    "views": 45,
    "score": 6.428571428571429,
    "erstellt": "2026-12-18T20:34:43Z",
-   "aktualisiert": 1797747821.2791638,
+   "aktualisiert": 1797791268.9434607,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_LovelyNeighborlyTapirTBTacoLeft-XZdhFMzZjY9vEcIQ.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14365,7 +14365,8 @@
    "caption": "Rezon Cas 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rezon Cas | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_LovelyNeighborlyTapirTBTacoLeft-XZdhFMzZjY9vEcIQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_LovelyNeighborlyTapirTBTacoLeft-XZdhFMzZjY9vEcIQ.mp4",
+   "fehler": "zu alt"
   },
   "SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7": {
    "id": "SmellyVivaciousFloofKlappa-TseMfPHwsUoEvwn7",
@@ -14394,7 +14395,7 @@
   "SweetGenerousBobaPJSalt-txebAN_FzEuim_vJ": {
    "id": "SweetGenerousBobaPJSalt-txebAN_FzEuim_vJ",
    "seit": 1797747912.3434997,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "kk",
@@ -14402,7 +14403,7 @@
    "views": 43,
    "score": 6.142857142857143,
    "erstellt": "2026-12-18T22:45:40Z",
-   "aktualisiert": 1797748007.7264166,
+   "aktualisiert": 1797791268.9434655,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SweetGenerousBobaPJSalt-txebAN_FzEuim_vJ.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14411,7 +14412,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SweetGenerousBobaPJSalt-txebAN_FzEuim_vJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SweetGenerousBobaPJSalt-txebAN_FzEuim_vJ.mp4",
+   "fehler": "zu alt"
   },
   "FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1": {
    "id": "FragileUgliestCamelBCouch-ioDNTWuMUnhjEwd1",
