@@ -278,30 +278,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HomelyFragilePieEagleEye-qUhMqkzB-TBICTCi.mp4",
    "fehler": "zu alt"
   },
-  "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU": {
-   "id": "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
-   "seit": 1796583724.74943,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "community",
-   "titel": "Gengar für Chef",
-   "url": "https://www.twitch.tv/trymacs/clip/InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
-   "views": 11,
-   "score": 1.002,
-   "erstellt": "2026-12-06T18:41:57Z",
-   "aktualisiert": 1796583772.3646443,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU.mp4",
-   "dauer": 19.033333,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Gengar für Chef 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Gengar für Chef | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU.mp4"
-  },
   "PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul": {
    "id": "PoisedTriangularCiderPMSTwin-Bk2aLjFIgSZKRJul",
    "seit": 1796584976.6643183,
@@ -14878,7 +14854,7 @@
   "HelplessFantasticButterDatSheffy-qqKqXtJdOeexu3nQ": {
    "id": "HelplessFantasticButterDatSheffy-qqKqXtJdOeexu3nQ",
    "seit": 1797792545.2437675,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "o",
@@ -14886,12 +14862,14 @@
    "views": 25,
    "score": 5.0,
    "erstellt": "2026-12-19T11:55:12Z",
-   "aktualisiert": 1797792609.8227599,
+   "aktualisiert": 1797793888.4682174,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HelplessFantasticButterDatSheffy-qqKqXtJdOeexu3nQ.mp4",
    "dauer": 54.187467,
    "layout": "blur",
    "transkript": "Ich versteh ich wir machen das Content, gewartet, das hat von uns keiner gemacht. geht einfach, er fährt einfach wieder nach Hause. Fertig, nix, nix, ich... Er hat selber gesehen, er schaut einen leeren Platz an, er unterhält sich nicht mal, er redet mal mit Kamera, er geht einfach wieder nach Hause. Er sagt, boah, heute war ich froh. Er schaut einfach in Stille an, in diese Räume, er läuft, er geht einfach wieder nach Hause.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14899,13 +14877,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InspiringResilientMonitorAMPTropPunch-UDDqlSInM3feTdrU",
-   "ts": 1796583772.364628,
-   "ok": true,
-   "id": "6b15b151584d9bf481ed6532"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlatantAuspiciousCookieTheThing-pjfSATlKyi79Ft0X",
@@ -16858,6 +16829,13 @@
    "ts": 1797792622.109014,
    "ok": true,
    "id": "6b282363544619e1602dd86b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HelplessFantasticButterDatSheffy-qqKqXtJdOeexu3nQ",
+   "ts": 1797793888.468203,
+   "ok": true,
+   "id": "6b28285ff2c012c1b775a59c"
   }
  ],
  "hype": {},
