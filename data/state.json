@@ -231,30 +231,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AltruisticTenuousMangetoutTebowing-zTp6r9VcgJfEwkEl.mp4",
    "fehler": "zu alt"
   },
-  "SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP": {
-   "id": "SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP",
-   "seit": 1796669901.6055996,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "1/7 Quote das heute gebumst wird",
-   "url": "https://www.twitch.tv/coachlim/clip/SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP",
-   "views": 22,
-   "score": 7.333333333333333,
-   "erstellt": "2026-12-05T20:49:25Z",
-   "aktualisiert": 1796670133.9688811,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Dortmund. Dortmund? Ohne Musik. Ja, wir gehen da durchschenken. Geht ihr in Rashau jetzt? ha, ha. Das ist Lobby, mein Das ist Bot Lobby auch. Was ist Quote, dass ihr heute booms? Was? Was ist Quote, dass ihr heute booms? Monat, Quote heute ja. Ich Quote ist? woher ist die?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "1/7 Quote das heute gebumst wird 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "1/7 Quote das heute gebumst wird | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP.mp4"
-  },
   "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7": {
    "id": "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7",
    "seit": 1796670009.4290051,
@@ -14806,16 +14782,31 @@
    "yt_titel": "Alles was ich mir je gewünscht habe! | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V.mp4"
+  },
+  "AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_": {
+   "id": "AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_",
+   "seit": 1797880912.907849,
+   "status": "warteschlange",
+   "streamer": "xrohat",
+   "quelle": "community",
+   "titel": "d",
+   "url": "https://www.twitch.tv/xrohat/clip/AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_",
+   "views": 13,
+   "score": 0.322,
+   "erstellt": "2026-12-21T17:59:47Z",
+   "aktualisiert": 1797880985.955967,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_.mp4",
+   "dauer": 58.575183,
+   "layout": "blur",
+   "transkript": "Saudi? Und dann noch weiter unten ist Pakistan. sag' Russland? Dann kommt Ukraine. Dann kommt Pakistan. Afghanistan. Russland, Dings, Afghanistan. Nauelo. Es kommt, du musst so runter gehen. Es kommt...Falassin? Genau. Dann oben drüber. Russland? Rieschenland? Nein, nein, nein, da drunter, da drunter, Schere. drunter, was laberst du? Ja, Bruder, du bist krank. Dings, über, hast Jordanien. Russland. Rechte Seite. Wer ist alles rechts? Russland, Asien, Australien. ist du Junkie. Ach du Scheiße.",
+   "gepostet_auf": [],
+   "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SpicyAbrasiveHumanAsianGlow-lfolFHGRGHnPBjlP",
-   "ts": 1796670133.9688666,
-   "ok": true,
-   "id": "6b1702aa9c330c6ae0198b33"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WittyInnocentDadDancingBaby-Mw67qWwPxJT7Wzd7",
