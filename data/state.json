@@ -207,30 +207,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_UninterestedAltruisticFriseeEagleEye-wLMNXCCmoyK_3QzJ.mp4",
    "fehler": "zu alt"
   },
-  "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi": {
-   "id": "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi",
-   "seit": 1796676181.9278054,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "one",
-   "url": "https://www.twitch.tv/coachlim/clip/SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi",
-   "views": 18,
-   "score": 6.0,
-   "erstellt": "2026-12-07T19:08:49Z",
-   "aktualisiert": 1796680165.9353266,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Ja, der ein oder andere Ausländer ist nicht ohne Controller, ohne irgendwas nach Hause gegangen. Gestern habe ich mir ein Philips One Blade mitgehen lassen. Gut. Ein kleines Philips One Blade. Der gestern gemacht. Hab ich mal, hab ich verschwinden lassen in der Jacke. So, hab ich gestern verschwinden lassen in der Jacke, aber ihr wisst ja, die kostenlosen Sachen, weil die schmecken immer besser. treu, mh, treu. Philips One Blade. Aber ich habe heute geguckt, diese Klingen sind sehr teuer, meine Herr Gimla.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi.mp4"
-  },
   "ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY": {
    "id": "ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY",
    "seit": 1796676276.9218004,
@@ -14807,13 +14783,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi",
-   "ts": 1796680165.935312,
-   "ok": true,
-   "id": "6b1729dbacd1c51ff0657299"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BoredPlainGullOSfrog-hiCSPh3mahODyOA1",
