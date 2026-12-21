@@ -14538,7 +14538,7 @@
   "BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj": {
    "id": "BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj",
    "seit": 1797775384.71562,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Nobody in chat was ready for this 😂",
@@ -14546,7 +14546,7 @@
    "views": 60,
    "score": 5.454545454545454,
    "erstellt": "2026-12-18T19:37:14Z",
-   "aktualisiert": 1797775414.7186315,
+   "aktualisiert": 1797818935.103758,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj.mp4",
    "dauer": 24.0,
    "layout": "blur",
@@ -14555,12 +14555,13 @@
    "caption": "Nobody in chat was ready for this 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Nobody in chat was ready for this 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj.mp4",
+   "fehler": "zu alt"
   },
   "SecretiveZanyTarsierTheTarFu-6xqcyPFs0c8qajot": {
    "id": "SecretiveZanyTarsierTheTarFu-6xqcyPFs0c8qajot",
    "seit": 1797775414.7314088,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "w",
@@ -14568,7 +14569,7 @@
    "views": 57,
    "score": 5.181818181818182,
    "erstellt": "2026-12-18T20:11:12Z",
-   "aktualisiert": 1797775483.9894702,
+   "aktualisiert": 1797818935.1037626,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SecretiveZanyTarsierTheTarFu-6xqcyPFs0c8qajot.mp4",
    "dauer": 60.007,
    "layout": "blur",
@@ -14577,12 +14578,13 @@
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SecretiveZanyTarsierTheTarFu-6xqcyPFs0c8qajot.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SecretiveZanyTarsierTheTarFu-6xqcyPFs0c8qajot.mp4",
+   "fehler": "zu alt"
   },
   "HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM": {
    "id": "HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM",
    "seit": 1797775484.0024738,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "maus in gta",
@@ -14590,7 +14592,7 @@
    "views": 38,
    "score": 3.8,
    "erstellt": "2026-12-19T20:03:57Z",
-   "aktualisiert": 1797775526.8687992,
+   "aktualisiert": 1797818935.103765,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM.mp4",
    "dauer": 35.882,
    "layout": "blur",
@@ -14599,7 +14601,8 @@
    "caption": "Maus in gta 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Maus in gta | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HelpfulDarlingSagePRChase-0HPVj7ipJfdU3thM.mp4",
+   "fehler": "zu alt"
   },
   "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r": {
    "id": "HumbleSingleOwlDancingBaby-BNJZpwL9HSdMLI_r",
