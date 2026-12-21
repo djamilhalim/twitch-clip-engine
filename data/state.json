@@ -14467,7 +14467,7 @@
   "FlaccidThoughtfulHawkSSSsss-VHIX61WUneQjjnSn": {
    "id": "FlaccidThoughtfulHawkSSSsss-VHIX61WUneQjjnSn",
    "seit": 1797771409.694758,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "h",
@@ -14475,7 +14475,7 @@
    "views": 40,
    "score": 6.666666666666667,
    "erstellt": "2026-12-19T18:20:41Z",
-   "aktualisiert": 1797771476.4709046,
+   "aktualisiert": 1797815111.3303285,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FlaccidThoughtfulHawkSSSsss-VHIX61WUneQjjnSn.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14484,7 +14484,8 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FlaccidThoughtfulHawkSSSsss-VHIX61WUneQjjnSn.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FlaccidThoughtfulHawkSSSsss-VHIX61WUneQjjnSn.mp4",
+   "fehler": "zu alt"
   },
   "CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB": {
    "id": "CorrectSavageDonutRlyTho-q1kdT4XHIHYxBldB",
