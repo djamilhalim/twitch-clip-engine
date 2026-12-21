@@ -14630,7 +14630,7 @@
   "ToughEnergeticPicklesCclamChamp-spVWwwZ7-OIzDvn0": {
    "id": "ToughEnergeticPicklesCclamChamp-spVWwwZ7-OIzDvn0",
    "seit": 1797874329.3401554,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Rewi wird Versklavt",
@@ -14638,12 +14638,14 @@
    "views": 31,
    "score": 3.1,
    "erstellt": "2026-12-19T23:17:42Z",
-   "aktualisiert": 1797874408.6618364,
+   "aktualisiert": 1797879708.8016005,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_ToughEnergeticPicklesCclamChamp-spVWwwZ7-OIzDvn0.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "was machen wir jetzt? können wir uns jetzt wieder. bringt Abendabendabend wir laufen jetzt los. Okay, aber wir müssen jetzt auch einen Flugprojekt mit dem fliegen kann. schon gekraftet. hab ich. dann holen wir die jetzt auch mit den Traodon. Hey danke für die 10. Danke für die 10 Chat, Los! mega, Danke für die 10 Chat, danke. Bitte lass mich gehen. Nein! müssen so Euro heute Danke den Soundglas, ich feiere nicht voll. Marsha! Bitte lass mich gehen! Bitte! Eine Minute noch! Hey Chat, heute bekommst du den Hey, den. haben auch den. Mod, die haben auch den.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rewi wird Versklavt 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rewi wird Versklavt | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14760,6 +14762,50 @@
    "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AltruisticCooperativeFalconOMGScoots-wYcf32VrdevPrciw.mp4"
+  },
+  "PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU": {
+   "id": "PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU",
+   "seit": 1797879569.2767794,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "Drohnen rennen abschließen... PLATIN JAGEN🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok",
+   "url": "https://www.twitch.tv/mertabimula/clip/PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU",
+   "views": 34,
+   "score": 2.3448275862068964,
+   "erstellt": "2026-12-20T23:05:02Z",
+   "aktualisiert": 1797879643.476324,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "keinen Schaden aus sieben Stunden Bruder, was soll ich denn machen?",
+   "gepostet_auf": [],
+   "caption": "Drohnen rennen abschließen... PLATIN JAGEN🔥 | !sidejeans !elusa !more !sucuk !insta !yt !tiktok 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Drohnen rennen abschließen... PLATIN JAGEN🔥 | !sidejeans !elusa !more !sucu… | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PlayfulBumblingMuleHassaanChop-NhwLF-bPCBaz2HzU.mp4"
+  },
+  "SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V": {
+   "id": "SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V",
+   "seit": 1797879643.4899256,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "community",
+   "titel": "Alles was ich mir je gewünscht habe!",
+   "url": "https://www.twitch.tv/trymacs/clip/SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V",
+   "views": 10,
+   "score": 0.264,
+   "erstellt": "2026-12-21T17:48:12Z",
+   "aktualisiert": 1797879695.8599555,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V.mp4",
+   "dauer": 44.55,
+   "layout": "blur",
+   "transkript": "müssen wir dann auch schnell reinziehen. Das ist mein Lieblingsthumbnail des Jahres, wirklich. geil. Geil, geil, geil.",
+   "gepostet_auf": [],
+   "caption": "Alles was ich mir je gewünscht habe! 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Alles was ich mir je gewünscht habe! | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SolidAmusedBearMingLee-zPmv_x0fsMPkOt5V.mp4"
   }
  },
  "posts": [
@@ -16722,6 +16768,13 @@
    "ts": 1797878364.8465638,
    "ok": true,
    "id": "6b29725b559f09b033cb25e5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ToughEnergeticPicklesCclamChamp-spVWwwZ7-OIzDvn0",
+   "ts": 1797879708.8015845,
+   "ok": true,
+   "id": "6b297792559f09b033cd4b42"
   }
  ],
  "hype": {},
