@@ -14721,7 +14721,7 @@
   "BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc": {
    "id": "BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc",
    "seit": 1797874261.1710987,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "wichtelgeschenk hugo",
@@ -14729,12 +14729,14 @@
    "views": 39,
    "score": 3.9,
    "erstellt": "2026-12-21T16:59:57Z",
-   "aktualisiert": 1797874329.326667,
+   "aktualisiert": 1797876901.1403742,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "jemand vor drei Jahren gesagt, dass Hugo mit einem Girl auf Englisch voll viel zusammen streamen wird, hätte ich niemals gedacht, finde ich auch noch mal geil, feier ich wirklich extrem. Ich will das so random, aber so geil, mein, so, das ist so fucking random, bro. Und zwei Häuser besitzt. ist so, Bro Hugo bault auf euch alle, holy shit. Bro, fuck. Die Schimmelbude, Digger. Nee, Real hm. Ich bin stolz auf diesen Wichser, auch wenn er mir auf die Eier geht manchmal. Weil's ein ist, nee, mir geht's mehr um den Englisch -Part, aber ich hätte Hugo eher vor so drei Jahren, ich war ja wahrscheinlich als ein eher schüchter Nagai im Relief so wahrgenommen, hätte ich jetzt so vor meinem Feeling hergesagt. Ich finde mit jemandem auf Englisch zu streamen und dann halt auch noch mit einem Girl so, check",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Wichtelgeschenk hugo 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wichtelgeschenk hugo | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14761,6 +14763,28 @@
    "yt_titel": "Rewi wird Versklavt | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_ToughEnergeticPicklesCclamChamp-spVWwwZ7-OIzDvn0.mp4"
+  },
+  "SassyBrightCourgetteEagleEye-7w89PTCdDWicuoSk": {
+   "id": "SassyBrightCourgetteEagleEye-7w89PTCdDWicuoSk",
+   "seit": 1797876829.7182999,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "PADEL TURNIER 🎾🎾 HARDYBOYZ 🏆",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/SassyBrightCourgetteEagleEye-7w89PTCdDWicuoSk",
+   "views": 5,
+   "score": 2.0,
+   "erstellt": "2026-12-21T17:08:43Z",
+   "aktualisiert": 1797876888.6909425,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SassyBrightCourgetteEagleEye-7w89PTCdDWicuoSk.mp4",
+   "dauer": 45.013,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "PADEL TURNIER 🎾🎾 HARDYBOYZ 🏆 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "PADEL TURNIER 🎾🎾 HARDYBOYZ 🏆 | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SassyBrightCourgetteEagleEye-7w89PTCdDWicuoSk.mp4"
   }
  },
  "posts": [
@@ -16723,6 +16747,13 @@
    "ts": 1797874421.326212,
    "ok": true,
    "id": "6b2962ea6a53cbf6a53755aa"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BitterHeadstrongCaterpillarChocolateRain-mRFuT9M3FZuL_efc",
+   "ts": 1797876901.140359,
+   "ok": true,
+   "id": "6b296c9ae64b62e1bd156321"
   }
  ],
  "hype": {},
