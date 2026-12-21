@@ -184,30 +184,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HedonisticFancyGoshawkRuleFive-bFMHQbqXQml_2HLP.mp4",
    "fehler": "zu alt"
   },
-  "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1": {
-   "id": "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
-   "seit": 1796643533.7740536,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "eliasn1Schere",
-   "url": "https://www.twitch.tv/eliasn97/clip/InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
-   "views": 57,
-   "score": 8.76923076923077,
-   "erstellt": "2026-12-06T16:25:43Z",
-   "aktualisiert": 1796650240.5170703,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "schon immer ein südländisches Team. Eintracht Spandau. Wobei Jogga Bonito eigentlich nicht so ihr Ding ist. Sie stehen für Mentalität. Muss unbedingt ausschließen. Frappierende Ähnlichkeiten zum Kollegen Erneuen. Gibt es kein Ton oder was ist hier los? wird, wird. Wir haben immer Trolli. etwas Problemes, muss ich hier wieder auskassen. Muss ich schon wieder streiken. Den wird schon geben. Priméo Junior.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Eliasn1Schere 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Eliasn1Schere | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1.mp4"
-  },
   "TardyThirstyEggplantDoritosChip-JmqKUfo0yUOuxNBg": {
    "id": "TardyThirstyEggplantDoritosChip-JmqKUfo0yUOuxNBg",
    "seit": 1796643611.7746243,
@@ -14626,7 +14602,7 @@
   "RenownedSecretiveWheelArsonNoSexy-XNP1Wt5EByA8Liba": {
    "id": "RenownedSecretiveWheelArsonNoSexy-XNP1Wt5EByA8Liba",
    "seit": 1797855287.7515347,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Late Night Talk w/ @gleggmire @aymen @marli | !dc !youtube !shirt !spotify",
@@ -14634,12 +14610,14 @@
    "views": 16,
    "score": 6.4,
    "erstellt": "2026-12-19T22:11:20Z",
-   "aktualisiert": 1797855354.5266638,
+   "aktualisiert": 1797860536.772512,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RenownedSecretiveWheelArsonNoSexy-XNP1Wt5EByA8Liba.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Whatever's me. ist so Joke auf den. Was denn? mit, ich dachte die ganze Zeit, du machst Witze mit, deine Mama hat irgendwie so eine Firma oder sowas. Nein, die haben die haben schönes Haus, ein großes Haus. Krass. Aber und dein Bruder, was macht der? Mein Bruder ist amt aber hier ist der auch mit bei der Firma oder was macht der? ist so, der ist 23, der lebt noch ein bisschen sein Leben Oder er ist noch jung, warum soll er jetzt schon arbeiten? Er ist erst 23. Er macht sein Ding so. Der studiert, er studiert.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Late Night Talk w/ @gleggmire @aymen @marli | !dc !youtube !shirt !spotify 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Late Night Talk w/ @gleggmire @aymen @marli | !dc !youtube !shirt !spotify | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14785,13 +14763,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
-   "ts": 1796650240.5170548,
-   "ok": true,
-   "id": "6b16b4fd67b5bdf1353818c9"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO",
@@ -16744,6 +16715,13 @@
    "ts": 1797858078.4975019,
    "ok": true,
    "id": "6b29231cfef3598bb3e63217"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RenownedSecretiveWheelArsonNoSexy-XNP1Wt5EByA8Liba",
+   "ts": 1797860536.7724965,
+   "ok": true,
+   "id": "6b292caef579e42e769e8590"
   }
  ],
  "hype": {},
