@@ -278,30 +278,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X.mp4"
   },
-  "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7": {
-   "id": "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7",
-   "seit": 1796663643.9705095,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "shns",
-   "url": "https://www.twitch.tv/marli/clip/HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7",
-   "views": 76,
-   "score": 7.238095238095238,
-   "erstellt": "2026-12-06T22:13:25Z",
-   "aktualisiert": 1796665003.523296,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7.mp4",
-   "dauer": 26.922,
-   "layout": "blur",
-   "transkript": "passt es? Ja, das passt. Du hättest mich fast wegen der Menge von Bildern. Ich hab noch mehr. Also ich hab noch mehr Bilder. auf gar keinen Fall lachen. Ich könnte diese 50 Euro nicht.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli eskaliert komplett | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7.mp4"
-  },
   "TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9": {
    "id": "TangibleAffluentHamRitzMitz-6DSFlzUU187lnDn9",
    "seit": 1796663684.1508875,
@@ -14788,13 +14764,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HonestSnappyStorkPogChamp-D3Td0angKq1H_MT7",
-   "ts": 1796665003.5232809,
-   "ok": true,
-   "id": "6b16eea1d2b93f464cf1a1e0"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RockyCorrectCobraCurseLit-zMrIJRgLPE0OE-8X",
