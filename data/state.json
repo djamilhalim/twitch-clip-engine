@@ -14446,7 +14446,7 @@
   "ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G": {
    "id": "ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G",
    "seit": 1797817519.354281,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert bekommt keine luft",
@@ -14454,7 +14454,7 @@
    "views": 65,
    "score": 8.666666666666666,
    "erstellt": "2026-12-20T19:05:23Z",
-   "aktualisiert": 1797817574.336695,
+   "aktualisiert": 1797861741.4874806,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14463,12 +14463,13 @@
    "caption": "Mert bekommt keine luft 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert bekommt keine luft | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ThoughtfulInspiringCookieTheThing-V30gHRbJ30rG9K3G.mp4",
+   "fehler": "zu alt"
   },
   "ArtsyDoubtfulHerringGOWSkull-7b6Jsr1G4S3jI6i9": {
    "id": "ArtsyDoubtfulHerringGOWSkull-7b6Jsr1G4S3jI6i9",
    "seit": 1797817574.3510013,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Clip0028",
@@ -14476,7 +14477,7 @@
    "views": 17,
    "score": 4.857142857142857,
    "erstellt": "2026-12-19T23:28:09Z",
-   "aktualisiert": 1797817650.1258886,
+   "aktualisiert": 1797861741.487484,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ArtsyDoubtfulHerringGOWSkull-7b6Jsr1G4S3jI6i9.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14485,12 +14486,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ArtsyDoubtfulHerringGOWSkull-7b6Jsr1G4S3jI6i9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ArtsyDoubtfulHerringGOWSkull-7b6Jsr1G4S3jI6i9.mp4",
+   "fehler": "zu alt"
   },
   "SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg": {
    "id": "SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg",
    "seit": 1797817650.1413307,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14498,7 +14500,7 @@
    "views": 36,
    "score": 4.8,
    "erstellt": "2026-12-20T18:55:33Z",
-   "aktualisiert": 1797817690.8062196,
+   "aktualisiert": 1797861741.4874856,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14507,12 +14509,13 @@
    "caption": "Was macht mertabimula da?! 😂 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht mertabimula da?! 😂 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SarcasticCheerfulNoodleKlappa-nSbn4kXA59j3WCjg.mp4",
+   "fehler": "zu alt"
   },
   "TemperedEnthusiasticLorisRuleFive-nFU4S7G5Fro_zw7w": {
    "id": "TemperedEnthusiasticLorisRuleFive-nFU4S7G5Fro_zw7w",
    "seit": 1797817690.8240044,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli Verteidigt sein Baby",
@@ -14520,7 +14523,7 @@
    "views": 23,
    "score": 2.0,
    "erstellt": "2026-12-20T18:33:23Z",
-   "aktualisiert": 1797817731.5870197,
+   "aktualisiert": 1797861741.4874873,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TemperedEnthusiasticLorisRuleFive-nFU4S7G5Fro_zw7w.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14529,7 +14532,8 @@
    "caption": "Marli Verteidigt sein Baby 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli Verteidigt sein Baby | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TemperedEnthusiasticLorisRuleFive-nFU4S7G5Fro_zw7w.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TemperedEnthusiasticLorisRuleFive-nFU4S7G5Fro_zw7w.mp4",
+   "fehler": "zu alt"
   },
   "LachrymoseScrumptiousSkirretPogChamp-5lASuPfMXPLEbRyh": {
    "id": "LachrymoseScrumptiousSkirretPogChamp-5lASuPfMXPLEbRyh",
@@ -14720,7 +14724,7 @@
   "SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk": {
    "id": "SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk",
    "seit": 1797856808.5222929,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "gig",
@@ -14728,12 +14732,14 @@
    "views": 17,
    "score": 1.1333333333333333,
    "erstellt": "2026-12-20T15:12:32Z",
-   "aktualisiert": 1797856857.793194,
+   "aktualisiert": 1797861762.540248,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk.mp4",
    "dauer": 43.242,
    "layout": "blur",
    "transkript": "Ja also Redo, du bist ja schon auch alt, du kannst ja gar keine Kinder mehr zeugen. Du bist ja ein rechiert Arschloch! bist ja ein rechiert Arschloch! Menschenfleisch, Alter? Mal die Menschenfleisch, Alter? Er hört doch immer so Harteckmusik. Wie heißt dieser Song, den Redo immer benutzt?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -16722,6 +16728,13 @@
    "ts": 1797860536.7724965,
    "ok": true,
    "id": "6b292caef579e42e769e8590"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk",
+   "ts": 1797861762.5402346,
+   "ok": true,
+   "id": "6b293177644a6394c9872e26"
   }
  ],
  "hype": {},
