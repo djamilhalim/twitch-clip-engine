@@ -1,28 +1,5 @@
 {
  "clips": {
-  "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU": {
-   "id": "TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
-   "seit": 1796562319.3606524,
-   "status": "verworfen",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "fufu essen",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU",
-   "views": 6,
-   "score": 1.5,
-   "erstellt": "2026-12-04T17:42:17Z",
-   "aktualisiert": 1796606263.9974654,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4",
-   "dauer": 38.753991,
-   "layout": "blur",
-   "transkript": "So, jetzt nehme ich ein bisschen Fuffu, eine Banane, zack, zack ich daran, rein in die Sauce mit ein bisschen Fleisch, ah boh, wie heiß, ich habe jetzt kein Bock so alles ersten Mal die ganze Zeit. Ich müsste es essen nicht für ich fühle mich wieder ober auf Benin.",
-   "gepostet_auf": [],
-   "caption": "Fufu essen 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Fufu essen | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TsundereMuddyWasabiFrankerZ-tzOcy9WHHc_oEgkU.mp4",
-   "fehler": "zu alt"
-  },
   "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF": {
    "id": "PlumpHomelyKoupreyAliens-WPI5x4xLFVRLsXcF",
    "seit": 1796563795.8976731,
@@ -14538,7 +14515,7 @@
   "AgreeablePatientPidgeonChefFrank-ZcQCRkUdKANI_sFD": {
    "id": "AgreeablePatientPidgeonChefFrank-ZcQCRkUdKANI_sFD",
    "seit": 1797772787.639796,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "gg",
@@ -14546,7 +14523,7 @@
    "views": 310,
    "score": 6.326530612244898,
    "erstellt": "2026-12-18T16:45:54Z",
-   "aktualisiert": 1797772856.4148104,
+   "aktualisiert": 1797816314.8790748,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AgreeablePatientPidgeonChefFrank-ZcQCRkUdKANI_sFD.mp4",
    "dauer": 56.426,
    "layout": "blur",
@@ -14555,12 +14532,13 @@
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AgreeablePatientPidgeonChefFrank-ZcQCRkUdKANI_sFD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AgreeablePatientPidgeonChefFrank-ZcQCRkUdKANI_sFD.mp4",
+   "fehler": "zu alt"
   },
   "CalmTacitSwallowHassanChop-606qYyY6MolY65EN": {
    "id": "CalmTacitSwallowHassanChop-606qYyY6MolY65EN",
    "seit": 1797772856.4285831,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "xRohat – Highlight",
@@ -14568,7 +14546,7 @@
    "views": 36,
    "score": 6.0,
    "erstellt": "2026-12-19T14:56:24Z",
-   "aktualisiert": 1797772908.7480478,
+   "aktualisiert": 1797816314.879096,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CalmTacitSwallowHassanChop-606qYyY6MolY65EN.mp4",
    "dauer": 45.19515,
    "layout": "blur",
@@ -14577,7 +14555,8 @@
    "caption": "XRohat – Highlight 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "XRohat – Highlight | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CalmTacitSwallowHassanChop-606qYyY6MolY65EN.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CalmTacitSwallowHassanChop-606qYyY6MolY65EN.mp4",
+   "fehler": "zu alt"
   },
   "BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj": {
    "id": "BloodyMoistPhoneDuDudu-tISER8vynQWgNNOj",
