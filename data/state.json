@@ -230,30 +230,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ManlyRelentlessDinosaurTheThing-xAbdVMpCIcOrzwXY.mp4",
    "fehler": "zu alt"
   },
-  "BoredPlainGullOSfrog-hiCSPh3mahODyOA1": {
-   "id": "BoredPlainGullOSfrog-hiCSPh3mahODyOA1",
-   "seit": 1796684979.027892,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ali will Lock in gehen",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BoredPlainGullOSfrog-hiCSPh3mahODyOA1",
-   "views": 132,
-   "score": 52.8,
-   "erstellt": "2026-12-07T18:18:11Z",
-   "aktualisiert": 1796685191.2519572,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BoredPlainGullOSfrog-hiCSPh3mahODyOA1.mp4",
-   "dauer": 56.81,
-   "layout": "blur",
-   "transkript": "ist gerade Mons. Okay, also ich würde erstmal ach du Mons. Ich würde, und du jetzt Tagesablauf, ist jetzt wie bei dir einfach nochmal. Arda, du bist free. Scheiß auf mich. Du bist Arda, du siehst Mons, du siehst aus wie Was du?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ali will Lock in gehen 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ali will Lock in gehen | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BoredPlainGullOSfrog-hiCSPh3mahODyOA1.mp4"
-  },
   "CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6": {
    "id": "CrispyCarelessArtichokeSeemsGood-eSzcz-PJzPq2C7x6",
    "seit": 1796685054.9614131,
@@ -14873,13 +14849,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BoredPlainGullOSfrog-hiCSPh3mahODyOA1",
-   "ts": 1796685191.2519445,
-   "ok": true,
-   "id": "6b173d7cdec145c65b145715"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LightScrumptiousLardBloodTrail-w0yxWbizZ4CkM-Tz",
