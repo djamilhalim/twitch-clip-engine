@@ -14738,7 +14738,7 @@
   "BlatantNaivePigeonSeemsGood-vPXzvSbomaEzQdyo": {
    "id": "BlatantNaivePigeonSeemsGood-vPXzvSbomaEzQdyo",
    "seit": 1797882218.4770136,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Was bitte hat Rumathra gemacht ???",
@@ -14746,12 +14746,14 @@
    "views": 34,
    "score": 13.6,
    "erstellt": "2026-12-19T23:53:28Z",
-   "aktualisiert": 1797882251.6521583,
+   "aktualisiert": 1797889597.6329467,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlatantNaivePigeonSeemsGood-vPXzvSbomaEzQdyo.mp4",
    "dauer": 23.416667,
    "layout": "blur",
    "transkript": "hab Pickel nicht. hab gesagt, viel ist. Ich hab gerade Du durst es noch einmal bei Nicky er Hamburg war, als er Bett schlafen, ne? Ja. lachst du? Leben nicht. hab mit Nicky's ich hab mit Nicky's Bett gewichst. Das war nicht Nicky's Bett, es war Nicky's okay? dann passt das.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was bitte hat Rumathra gemacht ??? 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was bitte hat Rumathra gemacht ??? | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16764,6 +16766,13 @@
    "ts": 1797883523.3495414,
    "ok": true,
    "id": "6b29867fc68fac9a27b54f6c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlatantNaivePigeonSeemsGood-vPXzvSbomaEzQdyo",
+   "ts": 1797889597.6329367,
+   "ok": true,
+   "id": "6b299e33715798936f7d95f1"
   }
  ],
  "hype": {},
