@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MushySilkyMartenRuleFive-zLBTIIVtE-MLb2YF.mp4",
    "fehler": "zu alt"
   },
-  "BlueTardyOwlBCouch-82ZCuYN283jcN8fd": {
-   "id": "BlueTardyOwlBCouch-82ZCuYN283jcN8fd",
-   "seit": 1796644918.0573838,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "fame einsam",
-   "url": "https://www.twitch.tv/marli/clip/BlueTardyOwlBCouch-82ZCuYN283jcN8fd",
-   "views": 73,
-   "score": 9.125,
-   "erstellt": "2026-12-06T11:10:00Z",
-   "aktualisiert": 1796647578.3988183,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlueTardyOwlBCouch-82ZCuYN283jcN8fd.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Kennt ihr dieses Gefühl, wenn ihr so echt lange nicht auf euer Handy geguckt habt, so bestimmt zwei, drei Stunden und ihr denkt euch so, boah, jetzt mein Handy wird bestimmt richtig so voll sein und dann das nicht eine Nachricht. Das so eine Benachrichtigung, das gerade, mehr Abi auch Twitch Live gegangen ist, aber kein Zeichen von irgendeinem sozialen Kontakt auf WhatsApp ist echt Davon. Kann man mich von Submonaten her OG nennen? Ja, Bruder, tschüch, 20 Monate Coach. So lange bist du hier schon? Das schon...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Fame einsam 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Fame einsam | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlueTardyOwlBCouch-82ZCuYN283jcN8fd.mp4"
-  },
   "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO": {
    "id": "GlutenFreeTolerantCobblerDAESuppy-o9c2Saed-jPuXfOO",
    "seit": 1796644991.688823,
@@ -14744,7 +14720,7 @@
   "TolerantEvilPistachioFloof-4I1DVFlmMUvZ_uiP": {
    "id": "TolerantEvilPistachioFloof-4I1DVFlmMUvZ_uiP",
    "seit": 1797856682.8696842,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "FriseurClip",
@@ -14752,12 +14728,14 @@
    "views": 12,
    "score": 3.4285714285714284,
    "erstellt": "2026-12-19T21:55:19Z",
-   "aktualisiert": 1797856746.5720134,
+   "aktualisiert": 1797858078.4975197,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TolerantEvilPistachioFloof-4I1DVFlmMUvZ_uiP.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "ich dann den Anruf von Roat bekommen habe, um approximately 17 .30 Uhr. Ey, Bro, -Date mit Gina Leitschalk. Ich habe alles stehen und liegen gelassen, habe meinen Friseur angerufen. Ui. Das sieht sehr gut aus. Vielen Dank. Ähm, und ja, freut mich, dich mal wieder so digital von Angesicht zu Angesicht zu sehen. Freut mich auch. jetzt verschlägt schon die Stimme. Chill, baby. Ja, mir freut mich auch, Marlin. Danke. Willst du ähm... Ja, ja. Ja, ey, ähm, wie lange hast du vorhin, Deutschland zu bleiben?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14809,13 +14787,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlueTardyOwlBCouch-82ZCuYN283jcN8fd",
-   "ts": 1796647578.3988082,
-   "ok": true,
-   "id": "6b16aa98bdbc5be186d00a36"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW",
@@ -16775,6 +16746,13 @@
    "ts": 1797856869.9584346,
    "ok": true,
    "id": "6b291e5b4241eed151a00204"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TolerantEvilPistachioFloof-4I1DVFlmMUvZ_uiP",
+   "ts": 1797858078.4975019,
+   "ok": true,
+   "id": "6b29231cfef3598bb3e63217"
   }
  ],
  "hype": {},
