@@ -14372,7 +14372,7 @@
   "LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb": {
    "id": "LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb",
    "seit": 1797768791.6898472,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Redo",
@@ -14380,7 +14380,7 @@
    "views": 382,
    "score": 7.717171717171717,
    "erstellt": "2026-12-18T13:59:54Z",
-   "aktualisiert": 1797768826.1413214,
+   "aktualisiert": 1797812656.3076909,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb.mp4",
    "dauer": 29.216667,
    "layout": "blur",
@@ -14389,7 +14389,8 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LaconicDarlingOrcaPhilosoraptor-J0IUi6xkgxqsCKmb.mp4",
+   "fehler": "zu alt"
   },
   "TenaciousEnergeticAdminYouWHY-5eJXunk9RuA9le7l": {
    "id": "TenaciousEnergeticAdminYouWHY-5eJXunk9RuA9le7l",
