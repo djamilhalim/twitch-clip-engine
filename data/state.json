@@ -14495,7 +14495,7 @@
   "VenomousJollyAdminRlyTho-DJsi-Jyzoqqnuv71": {
    "id": "VenomousJollyAdminRlyTho-DJsi-Jyzoqqnuv71",
    "seit": 1797808446.094201,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Alles rein, was Müll ist",
@@ -14503,12 +14503,14 @@
    "views": 73,
    "score": 29.2,
    "erstellt": "2026-12-19T23:31:28Z",
-   "aktualisiert": 1797808479.465097,
+   "aktualisiert": 1797849215.6063724,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_VenomousJollyAdminRlyTho-DJsi-Jyzoqqnuv71.mp4",
    "dauer": 26.794,
    "layout": "blur",
    "transkript": "nimm mal die Mütte in die Hand und mach mal alles rein, was Müll ist. Einmal alles rein, was Müll ist, komm! Jetzt sag 15 Minuten Vollgas. Alles rein, was Müll ist, komm! 5 Minuten Vollgas jetzt, komm Junge! Warte, warte, warte! Schnell, schnell, schnell, okay. gekämpft Alles rein, was Müll ist, komm! Gib Gas jetzt, komm! Schnell, schnell! Ekel, das mit dem Essen ist ekel.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Alles rein, was Müll ist 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Alles rein, was Müll ist | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16831,6 +16833,13 @@
    "ts": 1797844390.980338,
    "ok": true,
    "id": "6b28ed9ca4df03cada6c18b3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VenomousJollyAdminRlyTho-DJsi-Jyzoqqnuv71",
+   "ts": 1797849215.606356,
+   "ok": true,
+   "id": "6b290075e68c80fa912d8e00"
   }
  ],
  "hype": {},
