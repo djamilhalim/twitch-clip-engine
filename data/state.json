@@ -326,30 +326,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ObedientSpotlessBaboonJKanStyle-Gom9Ntl3GXTEycvS.mp4"
   },
-  "WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW": {
-   "id": "WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW",
-   "seit": 1796648782.5168333,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "respekt",
-   "url": "https://www.twitch.tv/alibumayetv/clip/WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW",
-   "views": 8,
-   "score": 3.2,
-   "erstellt": "2026-12-05T23:28:46Z",
-   "aktualisiert": 1796649031.9348378,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "dringend sollte die zu nachten Respekt ist sehr sehr wichtig ich komme euch mit Respekt entgegen also werdet ihr mit dieses Respekt auch wiederum widerspiegeln, das ist sehr sehr wichtig Respekt einfach vor irgendwas zu haben ihr Respekt ihr Respekt bekommt ihr Respekt zeigt ihr keine Respekt kann ich hier in diesem Stadt anrichten ihr hättet euch gewünscht niemals geboren zu sein",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW.mp4"
-  },
   "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3": {
    "id": "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3",
    "seit": 1796648819.1054504,
@@ -14784,16 +14760,31 @@
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk.mp4"
+  },
+  "TrustworthyEasyIcecreamPMSTwin-8W7CGGLr_ZdQxn2I": {
+   "id": "TrustworthyEasyIcecreamPMSTwin-8W7CGGLr_ZdQxn2I",
+   "seit": 1797859282.7852805,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "t",
+   "url": "https://www.twitch.tv/marli/clip/TrustworthyEasyIcecreamPMSTwin-8W7CGGLr_ZdQxn2I",
+   "views": 7,
+   "score": 0.4,
+   "erstellt": "2026-12-21T01:33:25Z",
+   "aktualisiert": 1797859318.6404393,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TrustworthyEasyIcecreamPMSTwin-8W7CGGLr_ZdQxn2I.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "mal mit der Schottgarn",
+   "gepostet_auf": [],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TrustworthyEasyIcecreamPMSTwin-8W7CGGLr_ZdQxn2I.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WanderingSuspiciousCodRaccAttack-0mZZqS6HQ-ozqWEW",
-   "ts": 1796649031.9348207,
-   "ok": true,
-   "id": "6b16b04623bc2c64ee9a7cfd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InnocentAmorphousStinkbugCoolStoryBob-J080_yD44dMnLEG1",
