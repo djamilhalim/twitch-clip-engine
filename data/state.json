@@ -92,30 +92,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MushySilkyMartenRuleFive-zLBTIIVtE-MLb2YF.mp4",
    "fehler": "zu alt"
   },
-  "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l": {
-   "id": "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l",
-   "seit": 1796645034.2978928,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "was hat sie gesagt",
-   "url": "https://www.twitch.tv/eliasn97/clip/BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l",
-   "views": 45,
-   "score": 6.923076923076923,
-   "erstellt": "2026-12-06T17:14:53Z",
-   "aktualisiert": 1796673773.4703383,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "letztes beim Finale gewesen. Er auch viel zu tun. Er hat mittlerweile größter Influencer Deutschland. Sportgesicht. Influencer ist untertrieben. das Sportgesicht. Einmal auch Applaus für dass der Mann hierher kommt. Für Motivation. Maschine. Mann. Aber Besiktasch. Besiktasch. man mal sagen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was hat sie gesagt 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was hat sie gesagt | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l.mp4"
-  },
   "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3": {
    "id": "KitschySecretivePeppermintDxAbomb-iPSx1uOAR70HFDt3",
    "seit": 1796648819.1054504,
@@ -14826,16 +14802,33 @@
    "yt_titel": "Was bitte hat Rumathra gemacht ??? | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlatantNaivePigeonSeemsGood-vPXzvSbomaEzQdyo.mp4"
+  },
+  "SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-": {
+   "id": "SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-",
+   "seit": 1797883458.80984,
+   "status": "gepostet",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "fazit",
+   "url": "https://www.twitch.tv/trymacs/clip/SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-",
+   "views": 38,
+   "score": 15.2,
+   "erstellt": "2026-12-21T09:02:06Z",
+   "aktualisiert": 1797883523.3495548,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-.mp4",
+   "dauer": 47.744,
+   "layout": "blur",
+   "transkript": "dem Großteil der Gruppe nicht ganz vorhanden, aber war es auch sehr witzig. ist auch witzig. Weißt du, wir essen 15 Uhr, damit wir da vorschön zocken können.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BumblingTrustworthyCarabeefMikeHogu-JSkUllXcBvveZE2l",
-   "ts": 1796673773.4703243,
-   "ok": true,
-   "id": "6b1710e2fc17b7cf80cb0cbf"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SplendidSillyAlmondCharlieBitMe-TFeddQ5BQG3JAYKi",
@@ -16788,6 +16781,13 @@
    "ts": 1797882255.2098691,
    "ok": true,
    "id": "6b29818dc68fac9a27b32f54"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpeedyPlacidDuckWutFace-ix6oQGvE1oUHuGv-",
+   "ts": 1797883523.3495414,
+   "ok": true,
+   "id": "6b29867fc68fac9a27b54f6c"
   }
  ],
  "hype": {},
