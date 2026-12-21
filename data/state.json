@@ -14722,7 +14722,7 @@
   "HumbleAntediluvianTigerEagleEye-5Do0LqInbKCIy4_E": {
    "id": "HumbleAntediluvianTigerEagleEye-5Do0LqInbKCIy4_E",
    "seit": 1797862967.0555868,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "mmmmm",
@@ -14730,12 +14730,14 @@
    "views": 10,
    "score": 2.857142857142857,
    "erstellt": "2026-12-20T12:36:14Z",
-   "aktualisiert": 1797863036.0877779,
+   "aktualisiert": 1797867967.593386,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HumbleAntediluvianTigerEagleEye-5Do0LqInbKCIy4_E.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Junge, das ist doch kein Skil. Guck mal, wie er überall der Wind reinzieht. Der frästet Kopf ab. lernst du auch Fahrrad. den Schwiegern. war das hier dabei. Das ist ja toll. Das ist hier eine ganz tolle Skil. Man zieht mal eine Mütze unten drunter. Ich trage sowieso immer eine Skimaske drunter. Marni, aber der kommt Taf der Anzug. Der ist richtig geil. kommt echt krank. Ja, guck, die Innskop sagt auch, der kommt Taf der Anzug. ist Ferelli -Ding. Gute ist, man sieht ihn im Schnee, wenn er gesucht wird. Ja, man sieht mich im Schnee. Das ist vor allem wichtig. Hey, willst du mal meine zukünftige Frau kennenlernen? Schön, Wow. Wow. Das ist aber eine sehr, sehr schöne Frau. Ja, sehr talentiert. Talentiert, intelligent, empathisch. Aber kannst du noch mal mit Brille Ja. Oh, da ist ja auch Koni. hallo. Und macht sogar so ein",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16748,6 +16750,13 @@
    "ts": 1797864343.976428,
    "ok": true,
    "id": "6b293b8d40ba2a4b39efea2c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HumbleAntediluvianTigerEagleEye-5Do0LqInbKCIy4_E",
+   "ts": 1797867967.5933716,
+   "ok": true,
+   "id": "6b2949b56b5cd7cf83287997"
   }
  ],
  "hype": {},
