@@ -1,28 +1,5 @@
 {
  "clips": {
-  "BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e": {
-   "id": "BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e",
-   "seit": 1796591133.7695088,
-   "status": "verworfen",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "rieiie",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e",
-   "views": 7,
-   "score": 2.8,
-   "erstellt": "2026-12-05T23:52:14Z",
-   "aktualisiert": 1796634980.8617008,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "Also kriegen wir jetzt doch einen oder was? Schauen wir mal der, der jetzt einbekommt der Flöte oder wie haben sie das gesagt? Cool, cool, cool, machst du das selber oder wer macht das? werden zuschauen, was gleich passiert. gegen so ein Bloßjob? Ja, sie nicht hier, nicht hier, nicht hier. soll sauber bleiben, okay. Wow, der Flöder ist Eine geile Wende, die jetzt wird doch eingebaut, ja? dass man mir heute nochmal Schrocken wirst einmal hier bei dieser Treppe warten, genau bei dieser Treppe. Stellst du an den Balkon? Er sagt immer noch Na ja, so wurde mir das jetzt kommuniziert, dass ich noch Bloßjob... Ich zeig dir gleich, was es bedeutet, so was in den Mund zu nehmen oder so zu reden mit uns. Mit Ausblick nach außen oder so an die Kasse? sie sollen einen schönen Ausblick haben. Ja, wir haben doch nur gedacht, weil...",
-   "gepostet_auf": [],
-   "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BoxyPeppySheepHassanChop-A9vz-Pcf8VlOGd3e.mp4",
-   "fehler": "zu alt"
-  },
   "FunSoftPelicanKevinTurtle-yZac8Sk_Kip_uce6": {
    "id": "FunSoftPelicanKevinTurtle-yZac8Sk_Kip_uce6",
    "seit": 1796598636.9045248,
@@ -321,30 +298,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TenderScaryGrassRaccAttack-b5XCDGEu0J3decql.mp4",
    "fehler": "zu alt"
-  },
-  "RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY": {
-   "id": "RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY",
-   "seit": 1796631056.8180752,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "beef",
-   "url": "https://www.twitch.tv/mertabimula/clip/RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY",
-   "views": 86,
-   "score": 5.212121212121212,
-   "erstellt": "2026-12-07T00:05:57Z",
-   "aktualisiert": 1796634984.7871256,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY.mp4"
   },
   "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz": {
    "id": "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz",
@@ -14919,13 +14872,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RudeKnottyRutabagaPipeHype-lpOu-0D9zVVI80dY",
-   "ts": 1796634984.78711,
-   "ok": true,
-   "id": "6b167966540dacba0d764fbd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ThoughtfulSquareHam4Head-c2ou25w-39iPRxwz",
