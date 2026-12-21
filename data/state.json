@@ -14564,7 +14564,7 @@
   "SuperCrazyTaroVoteNay-pTv-agCDImNQEac1": {
    "id": "SuperCrazyTaroVoteNay-pTv-agCDImNQEac1",
    "seit": 1797808479.4789095,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dwad",
@@ -14572,12 +14572,14 @@
    "views": 51,
    "score": 14.571428571428571,
    "erstellt": "2026-12-18T23:53:47Z",
-   "aktualisiert": 1797808548.319415,
+   "aktualisiert": 1797844390.9803522,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SuperCrazyTaroVoteNay-pTv-agCDImNQEac1.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "nee? das ist zu Seafoo, das geht nicht. Ja, oben ist Todesseafoo. Ähm, ja, Ich hab auch kein Argumie. Decker, nein, das geht nicht. Wenn deine Haare sich ein bisschen bewegen, Bruder, das ist wirklich die Firma, Decker. Bitte, Mali! Bitte, du Mali! Ich hab Camp 2, Camp 2!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16876,6 +16878,13 @@
    "ts": 1797838364.7627513,
    "ok": true,
    "id": "6b28d61b544619e1606c2415"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SuperCrazyTaroVoteNay-pTv-agCDImNQEac1",
+   "ts": 1797844390.980338,
+   "ok": true,
+   "id": "6b28ed9ca4df03cada6c18b3"
   }
  ],
  "hype": {},
