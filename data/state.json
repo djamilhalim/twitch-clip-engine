@@ -278,30 +278,6 @@
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4"
   },
-  "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z": {
-   "id": "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
-   "seit": 1796756527.2053018,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "Abgeräumt",
-   "url": "https://www.twitch.tv/papaplatte/clip/SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
-   "views": 214,
-   "score": 11.88888888888889,
-   "erstellt": "2026-12-07T20:28:49Z",
-   "aktualisiert": 1796756568.855711,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z.mp4",
-   "dauer": 13.333333,
-   "layout": "blur",
-   "transkript": "Okay, schon mal die zweite rein. Das ist ein bisschen verrückt jetzt gerade. Das ist crazy,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Papaplatte eskaliert komplett 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Papaplatte eskaliert komplett | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z.mp4"
-  },
   "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj": {
    "id": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
    "seit": 1796761452.3677232,
@@ -14211,7 +14187,7 @@
   "UninterestedQuaintPuffinPeanutButterJellyTime-mm1X5QOXteq4Bjb_": {
    "id": "UninterestedQuaintPuffinPeanutButterJellyTime-mm1X5QOXteq4Bjb_",
    "seit": 1797922939.1317668,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Er ist sehr fett aber cooler Typ",
@@ -14219,7 +14195,7 @@
    "views": 29,
    "score": 11.6,
    "erstellt": "2026-12-21T21:55:50Z",
-   "aktualisiert": 1797922956.9355807,
+   "aktualisiert": 1797967204.6977777,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_UninterestedQuaintPuffinPeanutButterJellyTime-mm1X5QOXteq4Bjb_.mp4",
    "dauer": 8.853,
    "layout": "blur",
@@ -14228,12 +14204,13 @@
    "caption": "Er ist sehr fett aber cooler Typ 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Er ist sehr fett aber cooler Typ | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_UninterestedQuaintPuffinPeanutButterJellyTime-mm1X5QOXteq4Bjb_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_UninterestedQuaintPuffinPeanutButterJellyTime-mm1X5QOXteq4Bjb_.mp4",
+   "fehler": "zu alt"
   },
   "PoliteJazzyLatteArsonNoSexy-848YQlh9J6f0SuYZ": {
    "id": "PoliteJazzyLatteArsonNoSexy-848YQlh9J6f0SuYZ",
    "seit": 1797922956.9556496,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Reactions mit @Aymen | !wolt !idealo !iconic !inzone !supercell !scuf",
@@ -14241,7 +14218,7 @@
    "views": 106,
    "score": 11.157894736842104,
    "erstellt": "2026-12-21T18:08:28Z",
-   "aktualisiert": 1797923073.6377351,
+   "aktualisiert": 1797967204.6977818,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PoliteJazzyLatteArsonNoSexy-848YQlh9J6f0SuYZ.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14250,12 +14227,13 @@
    "caption": "Reactions mit @Aymen | !wolt !idealo !iconic !inzone !supercell !scuf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reactions mit @Aymen | !wolt !idealo !iconic !inzone !supercell !scuf | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PoliteJazzyLatteArsonNoSexy-848YQlh9J6f0SuYZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PoliteJazzyLatteArsonNoSexy-848YQlh9J6f0SuYZ.mp4",
+   "fehler": "zu alt"
   },
   "AstuteInnocentMoonFreakinStinkin--4VvnLr29aILJCVR": {
    "id": "AstuteInnocentMoonFreakinStinkin--4VvnLr29aILJCVR",
    "seit": 1797923073.6578634,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Wir raiden Timgioh",
@@ -14263,7 +14241,7 @@
    "views": 43,
    "score": 10.75,
    "erstellt": "2026-12-21T23:23:39Z",
-   "aktualisiert": 1797923167.4005706,
+   "aktualisiert": 1797967204.6977835,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AstuteInnocentMoonFreakinStinkin--4VvnLr29aILJCVR.mp4",
    "dauer": 60.009,
    "layout": "blur",
@@ -14272,7 +14250,8 @@
    "caption": "Wir raiden Timgioh 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wir raiden Timgioh | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AstuteInnocentMoonFreakinStinkin--4VvnLr29aILJCVR.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AstuteInnocentMoonFreakinStinkin--4VvnLr29aILJCVR.mp4",
+   "fehler": "zu alt"
   },
   "FitDoubtfulHerdPipeHype-Rr7oNw6EZ1w1l7jI": {
    "id": "FitDoubtfulHerdPipeHype-Rr7oNw6EZ1w1l7jI",
@@ -14733,16 +14712,33 @@
    "yt_titel": "XXL Win Challenge mit Ausländern bei @xrohat zuhause| !dc !insta !fgn !prepmym… | coachlim #shorts",
    "broadcaster_name": "coachlim",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CarefulOriginalKalePlanking-ivVlluA6jWR8ga_u.mp4"
+  },
+  "BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd": {
+   "id": "BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd",
+   "seit": 1797967131.4509158,
+   "status": "gepostet",
+   "streamer": "xrohat",
+   "quelle": "fokus",
+   "titel": "Das ist keine katze gng",
+   "url": "https://www.twitch.tv/xrohat/clip/BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd",
+   "views": 131,
+   "score": 9.703703703703704,
+   "erstellt": "2026-12-21T18:57:48Z",
+   "aktualisiert": 1797967217.7841933,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "machen wir so ich werde das gesehen. Dann spüle ich mal mit. Ich hatte zwar signalisiert, dass ich erst später Pause im Restaurant machen will, aber das haben sie dieses Mal nicht so richtig akzeptiert.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Das ist keine katze gng 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das ist keine katze gng | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SmellyHeadstrongPangolinWutFace-cbwm6SCVEZIzwF_Z",
-   "ts": 1796756568.8556943,
-   "ok": true,
-   "id": "6b18544e5c20a29e3c5c184e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
@@ -16695,6 +16691,13 @@
    "ts": 1797964722.2919457,
    "ok": true,
    "id": "6b2ac3a8411dac8c342e4c32"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BrightSavoryToothItsBoshyTime-aAhZCdktMDGD6Obd",
+   "ts": 1797967217.7841768,
+   "ok": true,
+   "id": "6b2acd678eb991d92971406e"
   }
  ],
  "hype": {},
