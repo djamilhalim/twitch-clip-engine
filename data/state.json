@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4",
    "fehler": "zu alt"
   },
-  "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9": {
-   "id": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
-   "seit": 1796756391.2528775,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "haha",
-   "url": "https://www.twitch.tv/coachlim/clip/GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-12-07T19:11:26Z",
-   "aktualisiert": 1796759030.4898896,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Handy unterschreib meine Eier. Habt ihr aus mir Messi gemacht. Fick ich euch eure Unterschrift planen. Wer das zeigen? Unterschrift von Coach Lim. Puh, verstehe, die beleidigen euch die Leute Unterschreib meine Mutter. So, Schere, grüßt meine Mutter. Grüßt mein Vater. Grüßt mein Onkel. Ich schwöre auf alles, wie viele Onkels ich gestern gegrüßt habe. Wie viele Mütter ich gestern gegrüßt habe. Ach du Scheiße. Ach du Scheiße. Nicht mal meinen eigenen Onkel habe ich so viel gegrüßt, wie ich gestern Onkels gegrüßt habe. Wallabila. Und grüßt meine Mutter sagen, Leute. Was soll ich sagen? Was soll ich sagen? Ich kann nicht beleidigen. Ich kann nicht sagen. Ich grüß halt Ich grüß, was soll ich sagen? Grüßt meine Mutter sagen, die. Was soll ich machen, Was soll ich machen? Du musst. Du kannst nicht mal beleidigen, nichts. Was willst du machen? willst du sagen? Normalerweise, wenn ich grüßt, wie du es ich beleidige immer. Ich beleidige immer. Ich schwanz, liebe Grüße.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9.mp4"
-  },
   "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj": {
    "id": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
    "seit": 1796761452.3677232,
@@ -14764,7 +14740,7 @@
   "InspiringGracefulFungusWholeWheat-sgwZs8WUobcZWmSJ": {
    "id": "InspiringGracefulFungusWholeWheat-sgwZs8WUobcZWmSJ",
    "seit": 1797968441.460358,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Wahrheit Beste",
@@ -14772,12 +14748,14 @@
    "views": 126,
    "score": 9.0,
    "erstellt": "2026-12-21T19:04:31Z",
-   "aktualisiert": 1797968479.0399928,
+   "aktualisiert": 1797969745.8582077,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_InspiringGracefulFungusWholeWheat-sgwZs8WUobcZWmSJ.mp4",
    "dauer": 24.554,
    "layout": "blur",
    "transkript": "das mann... Ey mann... Ich kann nicht mehr... Ey... Aaaaaaah... Komm mal klar du keine Chara. dein PC wieder neues Ding. Komm mal klar. Ich weiß nicht woran das liegt. ist ein Junkie. keine Luft. Lad neu? Okay, lad das Video neu.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Wahrheit Beste 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wahrheit Beste | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14807,13 +14785,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GleamingHonorableMochaTwitchRPG-nr5l1Vpw5T4C9ne9",
-   "ts": 1796759030.4898741,
-   "ok": true,
-   "id": "6b185dec1199022a16b582c1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj",
@@ -16773,6 +16744,13 @@
    "ts": 1797968532.608535,
    "ok": true,
    "id": "6b2ad29397b6cc552153a3ee"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InspiringGracefulFungusWholeWheat-sgwZs8WUobcZWmSJ",
+   "ts": 1797969745.8581903,
+   "ok": true,
+   "id": "6b2ad74a32ae528f001d4a80"
   }
  ],
  "hype": {},
