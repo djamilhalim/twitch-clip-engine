@@ -14494,7 +14494,7 @@
   "AnimatedKindGarageAliens-HQd4npjP9Grql729": {
    "id": "AnimatedKindGarageAliens-HQd4npjP9Grql729",
    "seit": 1797894527.0687358,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "5.000€ Opening Jagd nach dem RGB Mew! Danach schenke ich meinem Mods Alles! Später Carrot Planet !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -14502,7 +14502,7 @@
    "views": 263,
    "score": 47.81818181818182,
    "erstellt": "2026-12-21T18:13:05Z",
-   "aktualisiert": 1797894564.2006485,
+   "aktualisiert": 1797937983.486013,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AnimatedKindGarageAliens-HQd4npjP9Grql729.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14511,12 +14511,13 @@
    "caption": "5.000€ Opening Jagd nach dem RGB Mew! Danach schenke ich meinem Mods Alles! Später Carrot Planet !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "5.000€ Opening Jagd nach dem RGB Mew! Danach schenke ich meinem Mods Alles! Spä… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AnimatedKindGarageAliens-HQd4npjP9Grql729.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AnimatedKindGarageAliens-HQd4npjP9Grql729.mp4",
+   "fehler": "zu alt"
   },
   "RenownedPrettyKittenStoneLightning-INzSFsGyxmH2mdG6": {
    "id": "RenownedPrettyKittenStoneLightning-INzSFsGyxmH2mdG6",
    "seit": 1797894564.2127516,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "congstar",
@@ -14524,7 +14525,7 @@
    "views": 453,
    "score": 45.3,
    "erstellt": "2026-12-21T18:28:15Z",
-   "aktualisiert": 1797894595.316278,
+   "aktualisiert": 1797937983.4860198,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_RenownedPrettyKittenStoneLightning-INzSFsGyxmH2mdG6.mp4",
    "dauer": 26.005,
    "layout": "blur",
@@ -14533,7 +14534,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_RenownedPrettyKittenStoneLightning-INzSFsGyxmH2mdG6.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_RenownedPrettyKittenStoneLightning-INzSFsGyxmH2mdG6.mp4",
+   "fehler": "zu alt"
   },
   "OnerousBoldNuggetsDatSheffy-wL2MInV-hy6yUis0": {
    "id": "OnerousBoldNuggetsDatSheffy-wL2MInV-hy6yUis0",
