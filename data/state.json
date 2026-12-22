@@ -230,30 +230,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmazingSuccessfulPlumageCharlietheUnicorn-v9f06e-EtikWLbMk.mp4",
    "fehler": "zu alt"
   },
-  "DeadSuperShingleANELE-9WZbSHsV3GHy3-td": {
-   "id": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
-   "seit": 1796710924.976812,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "oaka",
-   "url": "https://www.twitch.tv/xrohat/clip/DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
-   "views": 54,
-   "score": 21.6,
-   "erstellt": "2026-12-07T19:10:00Z",
-   "aktualisiert": 1796721025.07649,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_DeadSuperShingleANELE-9WZbSHsV3GHy3-td.mp4",
-   "dauer": 12.5125,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_DeadSuperShingleANELE-9WZbSHsV3GHy3-td.mp4"
-  },
   "MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH": {
    "id": "MoistObservantPicklesKappaWealth-uAyQ-UNy90GnZUsH",
    "seit": 1796710950.2743666,
@@ -14764,7 +14740,7 @@
   "AttractiveDeafTrollTebowing-xTW3B4MPqRkD5abL": {
    "id": "AttractiveDeafTrollTebowing-xTW3B4MPqRkD5abL",
    "seit": 1797922839.776108,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "🦖 ARBEITSLOSER MANN MACHT ARBEITSLOSE SACHEN 🦖",
@@ -14772,12 +14748,14 @@
    "views": 137,
    "score": 13.7,
    "erstellt": "2026-12-21T16:53:49Z",
-   "aktualisiert": 1797922939.1113737,
+   "aktualisiert": 1797930708.6761625,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AttractiveDeafTrollTebowing-xTW3B4MPqRkD5abL.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "war es jetzt glaube ich hier, ne? bin ich gespannt ist das schon wieder? mal komm mal Eli mal komm mal Monter will ihn gerade eigentlich vom Event werfen Ich gehe auf Tour, nächstes Jahr, & Friends, kommt auf jeden Fall alle vorbei .3 .B habe nur Spaß, gut Ich habe das Gefühl, da wurde keine Ansage getroppt Was ist das hier?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "🦖 ARBEITSLOSER MANN MACHT ARBEITSLOSE SACHEN 🦖 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "🦖 ARBEITSLOSER MANN MACHT ARBEITSLOSE SACHEN 🦖 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -14939,13 +14917,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
-   "ts": 1796721025.076475,
-   "ok": true,
-   "id": "6b17c97e0d89778d6203db97"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
@@ -16898,6 +16869,13 @@
    "ts": 1797925585.5886605,
    "ok": true,
    "id": "6b2a2ac7b3fbd43a63c3bead"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AttractiveDeafTrollTebowing-xTW3B4MPqRkD5abL",
+   "ts": 1797930708.6761472,
+   "ok": true,
+   "id": "6b2a3ed3daea0103b5241242"
   }
  ],
  "hype": {},
