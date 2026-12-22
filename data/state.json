@@ -14782,7 +14782,7 @@
   "GiantPlacidSeahorseHumbleLife-616VFyAMT4pHT1vz": {
    "id": "GiantPlacidSeahorseHumbleLife-616VFyAMT4pHT1vz",
    "seit": 1797958361.9683878,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli über event",
@@ -14790,12 +14790,14 @@
    "views": 21,
    "score": 8.4,
    "erstellt": "2026-12-22T15:56:56Z",
-   "aktualisiert": 1797958463.8405364,
+   "aktualisiert": 1797959869.9144595,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_GiantPlacidSeahorseHumbleLife-616VFyAMT4pHT1vz.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "wir gleich. Ja, es war mein erstes Mal beim Monte Winter Event. 2 .24, kein Inweit bekommen. 2 .25, konnte ich nicht an dem Tag. Und Bruder, nachdem ich gesehen habe, was da rumfliegt, ich schwöre, ich bin sehr offendet, dass ich 2 .24 nicht eingeladen wurde. Also",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli über event 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli über event | marli #shorts",
    "broadcaster_name": "marli",
@@ -16828,6 +16830,13 @@
    "ts": 1797954454.3994842,
    "ok": true,
    "id": "6b2a9b8b73c50221fe6efc82"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GiantPlacidSeahorseHumbleLife-616VFyAMT4pHT1vz",
+   "ts": 1797959869.9144404,
+   "ok": true,
+   "id": "6b2ab0b3325413f17a6327ad"
   }
  ],
  "hype": {},
