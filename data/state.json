@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmazingSuccessfulPlumageCharlietheUnicorn-v9f06e-EtikWLbMk.mp4",
    "fehler": "zu alt"
   },
-  "KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr": {
-   "id": "KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr",
-   "seit": 1796710894.9027946,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "prep",
-   "url": "https://www.twitch.tv/eliasn97/clip/KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr",
-   "views": 230,
-   "score": 21.904761904761905,
-   "erstellt": "2026-12-07T18:15:31Z",
-   "aktualisiert": 1796715963.9518757,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr.mp4",
-   "dauer": 12.16,
-   "layout": "blur",
-   "transkript": "perfekte Moment für hier. Rede mal. Ich esse aber relativ oft Pratman hier. Ja, ich weiß. Aber solche Tage heute, wir den ganzen Tag unterwegs waren.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr.mp4"
-  },
   "DeadSuperShingleANELE-9WZbSHsV3GHy3-td": {
    "id": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
    "seit": 1796710924.976812,
@@ -14720,7 +14696,7 @@
   "CourageousConfidentTrayRalpherZ-vS8LWt7vuyJJVol6": {
    "id": "CourageousConfidentTrayRalpherZ-vS8LWt7vuyJJVol6",
    "seit": 1797921378.9148645,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Mit Mali und Ruhr macht's einfach keinen Sinn",
@@ -14728,12 +14704,14 @@
    "views": 52,
    "score": 20.8,
    "erstellt": "2026-12-21T21:56:21Z",
-   "aktualisiert": 1797921432.3234391,
+   "aktualisiert": 1797925585.5886767,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CourageousConfidentTrayRalpherZ-vS8LWt7vuyJJVol6.mp4",
    "dauer": 28.608,
    "layout": "blur",
    "transkript": "Coach geht noch, aber so Road oder Mali, ich seh die jeden Tag oder ich telefoniere jeden Tag mit denen. Ich rede jeden Tag mit denen. Ich gehe mit Road die Woche dreimal essen. Mit Chindi, Mali in der Woche auch einmal so, manchmal auch öfter. Letzten paar Wochen nicht mehr so oft. Jeder zu tun, aber soll ich dann mit denen noch ins machen, wo wir essen gehen? Das hat keinen Sinn.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mit Mali und Ruhr macht's einfach keinen Sinn 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mit Mali und Ruhr macht's einfach keinen Sinn | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14895,13 +14873,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "KitschySassyPlumageChefFrank-QkgseuMH-N7BTznr",
-   "ts": 1796715963.9518547,
-   "ok": true,
-   "id": "6b17b5b1a28b87b0a4289e3e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DeadSuperShingleANELE-9WZbSHsV3GHy3-td",
@@ -16854,6 +16825,13 @@
    "ts": 1797920174.6562278,
    "ok": true,
    "id": "6b2a15a463db521ce1297b94"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CourageousConfidentTrayRalpherZ-vS8LWt7vuyJJVol6",
+   "ts": 1797925585.5886605,
+   "ok": true,
+   "id": "6b2a2ac7b3fbd43a63c3bead"
   }
  ],
  "hype": {},
