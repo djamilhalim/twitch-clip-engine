@@ -232,30 +232,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AltruisticBeautifulBaguetteOMGScoots-o0cfGA3Mwnokisrj.mp4"
   },
-  "WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ": {
-   "id": "WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ",
-   "seit": 1796730845.4545681,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Bitcoin im Müllhaufen suchen mit @xrohat 🔥| Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn",
-   "url": "https://www.twitch.tv/coachlim/clip/WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ",
-   "views": 29,
-   "score": 11.6,
-   "erstellt": "2026-12-07T19:03:42Z",
-   "aktualisiert": 1796732327.7222462,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Bitcoin im Müllhaufen suchen mit @xrohat 🔥| Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Bitcoin im Müllhaufen suchen mit @xrohat 🔥| Du musst den Käse legen! | !dc !in… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ.mp4"
-  },
   "PiliableCrackySoybeanAMPEnergy-xyW7LXF3PeuTldJ9": {
    "id": "PiliableCrackySoybeanAMPEnergy-xyW7LXF3PeuTldJ9",
    "seit": 1796730890.2882876,
@@ -14761,7 +14737,7 @@
   "FunnyAbstemiousGuanacoPrimeMe-IZk8nMqwimv-iHZq": {
    "id": "FunnyAbstemiousGuanacoPrimeMe-IZk8nMqwimv-iHZq",
    "seit": 1797939220.9069576,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "RGB Mew Pokemon Opening",
@@ -14769,12 +14745,14 @@
    "views": 45,
    "score": 11.25,
    "erstellt": "2026-12-21T20:30:31Z",
-   "aktualisiert": 1797939317.3493602,
+   "aktualisiert": 1797943088.1166773,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FunnyAbstemiousGuanacoPrimeMe-IZk8nMqwimv-iHZq.mp4",
    "dauer": 59.029,
    "layout": "blur",
    "transkript": "ist da habe 63 .000 ausgegeben um die seltenste um die seltenste Karte zu ziehen aller Zeiten die haben schwer zu ziehen karte die seltenste",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "RGB Mew Pokemon Opening 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "RGB Mew Pokemon Opening | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ",
-   "ts": 1796732327.722232,
-   "ok": true,
-   "id": "6b17f59da4ce09588b1e3c6d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o",
@@ -16792,6 +16763,13 @@
    "ts": 1797941872.2535577,
    "ok": true,
    "id": "6b2a6a653471993f9bff15ed"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FunnyAbstemiousGuanacoPrimeMe-IZk8nMqwimv-iHZq",
+   "ts": 1797943088.116662,
+   "ok": true,
+   "id": "6b2a6f25f8057d7efacfef40"
   }
  ],
  "hype": {},
