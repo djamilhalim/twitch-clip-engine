@@ -303,30 +303,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RealRacyAnteaterPanicVis-bgFAj56sttTcArBJ.mp4",
    "fehler": "zu alt"
   },
-  "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ": {
-   "id": "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ",
-   "seit": 1796738800.2288322,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "WWWWWWWWW | !wolt !idealo",
-   "url": "https://www.twitch.tv/xrohat/clip/ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-12-07T17:31:42Z",
-   "aktualisiert": 1796745269.4455547,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "Er schockt, er er kommt aus Leben nicht klar.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "WWW | !wolt !idealo 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "WWW | !wolt !idealo | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ.mp4"
-  },
   "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl": {
    "id": "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl",
    "seit": 1796738986.099717,
@@ -14739,13 +14715,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ",
-   "ts": 1796745269.445538,
-   "ok": true,
-   "id": "6b18282bc59bd4dd34b36691"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
