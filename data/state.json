@@ -14758,7 +14758,7 @@
   "TenuousBlueAlfalfaFrankerZ-KQiYOfa9X3XOhP_Z": {
    "id": "TenuousBlueAlfalfaFrankerZ-KQiYOfa9X3XOhP_Z",
    "seit": 1797958463.8585975,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "silla",
@@ -14766,12 +14766,14 @@
    "views": 17,
    "score": 6.8,
    "erstellt": "2026-12-22T15:59:20Z",
-   "aktualisiert": 1797958514.1659195,
+   "aktualisiert": 1797963506.739646,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TenuousBlueAlfalfaFrankerZ-KQiYOfa9X3XOhP_Z.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "apropos rauspressen Bruder dieses geschenk von silla ich seh tickt eine maise bruder er versteht es einfach nicht dass das massrader ist Bruder silla schiel auge jaymussen was ist los mit dir was ist los mit dir was für ein massrader geschenk Und habt ihr gesehen wie er gut war monten meinte jetzt zu hörbar",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -16784,6 +16786,13 @@
    "ts": 1797961085.9991493,
    "ok": true,
    "id": "6b2ab573325413f17a658205"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TenuousBlueAlfalfaFrankerZ-KQiYOfa9X3XOhP_Z",
+   "ts": 1797963506.7396283,
+   "ok": true,
+   "id": "6b2abee7fa9d6c9e049addff"
   }
  ],
  "hype": {},
