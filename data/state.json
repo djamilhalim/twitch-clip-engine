@@ -185,30 +185,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF.mp4",
    "fehler": "zu alt"
   },
-  "SingleGoodBeefHassanChop-otyHso68S8uV9P9f": {
-   "id": "SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
-   "seit": 1796732262.3542745,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn",
-   "url": "https://www.twitch.tv/coachlim/clip/SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
-   "views": 25,
-   "score": 10.0,
-   "erstellt": "2026-12-07T19:12:58Z",
-   "aktualisiert": 1796753969.2469056,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SingleGoodBeefHassanChop-otyHso68S8uV9P9f.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant !fgn 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Coach ist back!🔥 | Du musst den Käse legen! | !dc !insta !prepmymeal !instant… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SingleGoodBeefHassanChop-otyHso68S8uV9P9f.mp4"
-  },
   "DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg": {
    "id": "DeafIcySlothGivePLZ-OaBrNQgtC7ay0crg",
    "seit": 1796734748.3402238,
@@ -14806,7 +14782,7 @@
   "CarefulOriginalKalePlanking-ivVlluA6jWR8ga_u": {
    "id": "CarefulOriginalKalePlanking-ivVlluA6jWR8ga_u",
    "seit": 1797958560.679948,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "XXL Win Challenge mit Ausländern bei @xrohat zuhause| !dc !insta !fgn !prepmymeal !iconic",
@@ -14814,12 +14790,14 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-22T15:50:26Z",
-   "aktualisiert": 1797958653.5790138,
+   "aktualisiert": 1797964722.2919621,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CarefulOriginalKalePlanking-ivVlluA6jWR8ga_u.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "hier bisschen Doppelkinein. Von wem, habe mir ein Blasen der Schwanz, der schaut auch mit Koffer, der freut sich doch darauf, lan. du, ich stelle leidig mich. Schrei mal so von da hinten. Hört man das Chat? Hört man das, wenn so schreit? Ja, Schnobart habe ich noch gelassen, Schnobart ist komplett tot.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "XXL Win Challenge mit Ausländern bei @xrohat zuhause| !dc !insta !fgn !prepmymeal !iconic 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "XXL Win Challenge mit Ausländern bei @xrohat zuhause| !dc !insta !fgn !prepmym… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14827,13 +14805,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SingleGoodBeefHassanChop-otyHso68S8uV9P9f",
-   "ts": 1796753969.2468894,
-   "ok": true,
-   "id": "6b184a27469aeabef780c619"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InnocentBloodyAniseSquadGoals-N7ty7frv2HvDWUp2",
@@ -16793,6 +16764,13 @@
    "ts": 1797963506.7396283,
    "ok": true,
    "id": "6b2abee7fa9d6c9e049addff"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CarefulOriginalKalePlanking-ivVlluA6jWR8ga_u",
+   "ts": 1797964722.2919457,
+   "ok": true,
+   "id": "6b2ac3a8411dac8c342e4c32"
   }
  ],
  "hype": {},
