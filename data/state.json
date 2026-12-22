@@ -14670,7 +14670,7 @@
   "ConsiderateHonorableSwordLitty-veDThIO7EdcXzlR6": {
    "id": "ConsiderateHonorableSwordLitty-veDThIO7EdcXzlR6",
    "seit": 1797946845.3927846,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "robby eduscho",
@@ -14678,12 +14678,14 @@
    "views": 184,
    "score": 8.55813953488372,
    "erstellt": "2026-12-21T16:56:47Z",
-   "aktualisiert": 1797946897.8458276,
+   "aktualisiert": 1797954454.3995025,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ConsiderateHonorableSwordLitty-veDThIO7EdcXzlR6.mp4",
    "dauer": 30.6,
    "layout": "blur",
    "transkript": "ist ja auch eduscho. Kannst du durch, kannst du durch, kannst du durch. Eduscho ist ja auch Partner von diesem Paddle Up und da würde ich sehr, sehr gerne mal fragen, ob man mir einen Kaffee bringen kann. Ich nehme cappuccino oder ich nehme einfach schwarzen Kaffee. Da wäre ich super glücklich. Also wenn unser Partner Eduscho mir hier... Das kriegen wir organisiert. Super, geil. Vielen, vielen Dank. Da bin ich noch wacher jetzt hier am Start.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Robby eduscho 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Robby eduscho | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16696,6 +16698,13 @@
    "ts": 1797950725.9223974,
    "ok": true,
    "id": "6b2a8cfba79ab3da20b5b827"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ConsiderateHonorableSwordLitty-veDThIO7EdcXzlR6",
+   "ts": 1797954454.3994842,
+   "ok": true,
+   "id": "6b2a9b8b73c50221fe6efc82"
   }
  ],
  "hype": {},
