@@ -279,30 +279,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FurryBraveMetalPhilosoraptor-XvsUiZGA1qZMleBX.mp4"
   },
-  "DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o": {
-   "id": "DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o",
-   "seit": 1796732175.7860436,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/marli/clip/DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o",
-   "views": 82,
-   "score": 10.25,
-   "erstellt": "2026-12-06T19:31:52Z",
-   "aktualisiert": 1796733544.135515,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o.mp4",
-   "dauer": 21.568,
-   "layout": "blur",
-   "transkript": "Wir hätten auch ein paar Hosen fürs Thumbnail. YouTube, was geht? Wir werden heute auf eure Strafanzeigen reagieren. So krass, was? Okay, okay, okay, okay.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli rastet komplett aus | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o.mp4"
-  },
   "LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF": {
    "id": "LightIcySushiCoolStoryBob-B-0b4pnTAnHAU4aF",
    "seit": 1796732217.847286,
@@ -14804,13 +14780,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DeadAgitatedHerringPipeHype-GDBRQ-aFyOF8t3_o",
-   "ts": 1796733544.1354992,
-   "ok": true,
-   "id": "6b17fa5d64c225a4872660e4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ImpossibleBoxyAntelopeBatChest-TYxyH1umw3TdLCxf",
