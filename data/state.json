@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CourteousNimbleLionBleedPurple-Lgjoag29VD1ACAGm.mp4",
    "fehler": "zu alt"
   },
-  "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig": {
-   "id": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
-   "seit": 1796716119.9457839,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Ich weiß nicht ob der so chopped ist",
-   "url": "https://www.twitch.tv/trymacs/clip/RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
-   "views": 61,
-   "score": 12.2,
-   "erstellt": "2026-12-07T17:29:35Z",
-   "aktualisiert": 1796725842.6733432,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig.mp4",
-   "dauer": 14.75,
-   "layout": "blur",
-   "transkript": "jetzt sind wir ja auf dem Shop für Play -Account. nein, nein, nein, ich weiß nicht, ob der so shoppt ist. Sag mir mal, guck mal. Evo Holzfeld und Evo Rambo brauchen wir eigentlich. Die beide hast wäre ich schon beeindruckt.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ich weiß nicht ob der so chopped ist 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ich weiß nicht ob der so chopped ist | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig.mp4"
-  },
   "TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt": {
    "id": "TawdryCloudySkunkOhMyDog-1RioMpYDRPhfHNIt",
    "seit": 1796716147.8925967,
@@ -14696,7 +14672,7 @@
   "TriangularBlueReubenGivePLZ-WE8F8GwXojDbeiVA": {
    "id": "TriangularBlueReubenGivePLZ-WE8F8GwXojDbeiVA",
    "seit": 1797921485.6268878,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "….",
@@ -14704,12 +14680,14 @@
    "views": 114,
    "score": 12.666666666666666,
    "erstellt": "2026-12-21T18:06:25Z",
-   "aktualisiert": 1797921539.5556366,
+   "aktualisiert": 1797935577.9355817,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_TriangularBlueReubenGivePLZ-WE8F8GwXojDbeiVA.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "soll eine Runde laufen. Abbrügel, los? Ali, eine Runde spaziert. Eine Runde. da? Ali, eine Runde spaziert. jungen Schmuck bestellt. du zu, du Hund! komm' wieder drehen. jetzt so richtiger mal drehen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14917,13 +14895,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RichCalmAardvarkSoonerLater-mk2MVMv-28o2r7Ig",
-   "ts": 1796725842.673328,
-   "ok": true,
-   "id": "6b17dc51d6ddc93db1e5b994"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WiseQuaintWatermelonWholeWheat-bHLJ9r_3LEkCoxUJ",
@@ -16876,6 +16847,13 @@
    "ts": 1797930708.6761472,
    "ok": true,
    "id": "6b2a3ed3daea0103b5241242"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TriangularBlueReubenGivePLZ-WE8F8GwXojDbeiVA",
+   "ts": 1797935577.9355655,
+   "ok": true,
+   "id": "6b2a51cf82c63d378f0ba455"
   }
  ],
  "hype": {},
