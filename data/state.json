@@ -14259,7 +14259,7 @@
   "HedonisticAffluentEchidnaTakeNRG-SigIRz4-bO3vrhGu": {
    "id": "HedonisticAffluentEchidnaTakeNRG-SigIRz4-bO3vrhGu",
    "seit": 1797872876.9197817,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "Niki schießt das Siegtor und Eli sagt „Er kann nicht mal schießen“ 😂",
@@ -14267,7 +14267,7 @@
    "views": 15,
    "score": 0.684,
    "erstellt": "2026-12-21T16:29:58Z",
-   "aktualisiert": 1797872921.885991,
+   "aktualisiert": 1797916554.0378213,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HedonisticAffluentEchidnaTakeNRG-SigIRz4-bO3vrhGu.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14276,12 +14276,13 @@
    "caption": "Niki schießt das Siegtor und Eli sagt „Er kann nicht mal schießen“ 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #SpecialEvents #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niki schießt das Siegtor und Eli sagt „Er kann nicht mal schießen“ 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HedonisticAffluentEchidnaTakeNRG-SigIRz4-bO3vrhGu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HedonisticAffluentEchidnaTakeNRG-SigIRz4-bO3vrhGu.mp4",
+   "fehler": "zu alt"
   },
   "ScrumptiousTangentialSeahorseDancingBanana-P-rKxUCEEUMnpkN5": {
    "id": "ScrumptiousTangentialSeahorseDancingBanana-P-rKxUCEEUMnpkN5",
    "seit": 1797872921.8992982,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "community",
    "titel": "1",
@@ -14289,7 +14290,7 @@
    "views": 18,
    "score": 0.618,
    "erstellt": "2026-12-21T16:17:28Z",
-   "aktualisiert": 1797872999.0890977,
+   "aktualisiert": 1797916554.0378268,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ScrumptiousTangentialSeahorseDancingBanana-P-rKxUCEEUMnpkN5.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14298,7 +14299,8 @@
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #SpecialEvents #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ScrumptiousTangentialSeahorseDancingBanana-P-rKxUCEEUMnpkN5.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ScrumptiousTangentialSeahorseDancingBanana-P-rKxUCEEUMnpkN5.mp4",
+   "fehler": "zu alt"
   },
   "SpinelessLightChimpanzeePeteZarollTie-NNeh0Usaouq-EpIv": {
    "id": "SpinelessLightChimpanzeePeteZarollTie-NNeh0Usaouq-EpIv",
