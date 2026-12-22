@@ -14737,7 +14737,7 @@
   "TentativeAbrasivePandaOhMyDog-RxaJRMjuyezY0XmA": {
    "id": "TentativeAbrasivePandaOhMyDog-RxaJRMjuyezY0XmA",
    "seit": 1797939187.655806,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "jeder kann spaß haben",
@@ -14745,12 +14745,14 @@
    "views": 232,
    "score": 19.333333333333332,
    "erstellt": "2026-12-21T20:20:55Z",
-   "aktualisiert": 1797939220.886743,
+   "aktualisiert": 1797941872.2535727,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_TentativeAbrasivePandaOhMyDog-RxaJRMjuyezY0XmA.mp4",
    "dauer": 14.25,
    "layout": "blur",
    "transkript": "Willkommen, willkommen, willkommen. Nein, seien das. dich als Partner für Rock entlegt genommen. Bei dem Kind, der ist das doch schlechte Werbung größer. Nein, Bro, das zeigt, dass jeder hier Spaß haben kann. mein Gott, Digger, das gibt es nicht. Bro, hallo?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Jeder kann spaß haben 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Jeder kann spaß haben | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -16783,6 +16785,13 @@
    "ts": 1797935577.9355655,
    "ok": true,
    "id": "6b2a51cf82c63d378f0ba455"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TentativeAbrasivePandaOhMyDog-RxaJRMjuyezY0XmA",
+   "ts": 1797941872.2535577,
+   "ok": true,
+   "id": "6b2a6a653471993f9bff15ed"
   }
  ],
  "hype": {},
