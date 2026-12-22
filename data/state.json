@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonestJollyPigeonLitFam-7HkiBKJeTC4ScDul.mp4",
    "fehler": "zu alt"
   },
-  "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj": {
-   "id": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
-   "seit": 1796761452.3677232,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "melina Drohung an stream",
-   "url": "https://www.twitch.tv/eliasn97/clip/WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
-   "views": 129,
-   "score": 17.2,
-   "erstellt": "2026-12-07T18:18:04Z",
-   "aktualisiert": 1796766393.7047386,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "ist Danke, dass du mich beschützt. Er geht eh nicht. Sonst kriegt ihr es mit mir zu tun. Ich sehe vielleicht nicht aus, aber das ist meine Masche. Ich kann nicht auf. Melina, ich hab irgendwie meine Holyflasche ist mal wieder weg. Nee, ich hatte ja eine, die war ja hier benutzt, so eine weiße. Ich find sie nicht. Ich glaub, Melek hatte sie irgendwie. Ich weiß nicht, wo sie ist. Das ist mal. Das ist siebter.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Melina Drohung an stream 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Melina Drohung an stream | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj.mp4"
-  },
   "HedonisticBlazingPanPicoMause-Bv2ldMbHvGGWmBln": {
    "id": "HedonisticBlazingPanPicoMause-Bv2ldMbHvGGWmBln",
    "seit": 1796761511.4933023,
@@ -14697,7 +14673,7 @@
   "RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT": {
    "id": "RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT",
    "seit": 1797972155.3230228,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali wird sauer",
@@ -14705,12 +14681,14 @@
    "views": 98,
    "score": 24.5,
    "erstellt": "2026-12-22T19:49:48Z",
-   "aktualisiert": 1797972194.5071123,
+   "aktualisiert": 1797976035.549603,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT.mp4",
    "dauer": 21.816667,
    "layout": "blur",
    "transkript": "du das? Äh, ja, ja. Hier bei dir unten, das bin ich. Schüsse! Hä? Egal, alles gut. Hab doch extra gefragt, ob du das bist, du Eri. Ja, anscheinend weiß ich es nicht. Pass auf, wir nicht sterben. Ja, ja, ich bin...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali wird sauer 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali wird sauer | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -14784,13 +14762,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WiseOpenAubergineBleedPurple-pZyJnGDWclQ0ACKj",
-   "ts": 1796766393.7047226,
-   "ok": true,
-   "id": "6b187ab76176b6b864110b21"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlatantCloudyWolfKevinTurtle-oohoLcAwDDVldPBy",
@@ -16743,6 +16714,13 @@
    "ts": 1797969745.8581903,
    "ok": true,
    "id": "6b2ad74a32ae528f001d4a80"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT",
+   "ts": 1797976035.549588,
+   "ok": true,
+   "id": "6b2aefe226d3a0dbe540c8ba"
   }
  ],
  "hype": {},
