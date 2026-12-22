@@ -14186,7 +14186,7 @@
   "ExuberantTrappedMilkYouWHY-uN_KqnJ7Wgm88EQV": {
    "id": "ExuberantTrappedMilkYouWHY-uN_KqnJ7Wgm88EQV",
    "seit": 1797856746.5835779,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Clip2012",
@@ -14194,7 +14194,7 @@
    "views": 11,
    "score": 3.142857142857143,
    "erstellt": "2026-12-19T23:18:54Z",
-   "aktualisiert": 1797856808.510929,
+   "aktualisiert": 1797900619.01319,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ExuberantTrappedMilkYouWHY-uN_KqnJ7Wgm88EQV.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14203,7 +14203,8 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ExuberantTrappedMilkYouWHY-uN_KqnJ7Wgm88EQV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ExuberantTrappedMilkYouWHY-uN_KqnJ7Wgm88EQV.mp4",
+   "fehler": "zu alt"
   },
   "SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk": {
    "id": "SillyCulturedSquidTwitchRaid-oQKRSImexRfGS3Wk",
