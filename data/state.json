@@ -14494,7 +14494,7 @@
   "FuriousBusyMallardKappaWealth-z7NiEv-TjBYlzCzG": {
    "id": "FuriousBusyMallardKappaWealth-z7NiEv-TjBYlzCzG",
    "seit": 1797884727.725351,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "yes",
@@ -14502,7 +14502,7 @@
    "views": 6,
    "score": 2.4,
    "erstellt": "2026-12-21T17:50:36Z",
-   "aktualisiert": 1797884774.7270694,
+   "aktualisiert": 1797928298.6823936,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_FuriousBusyMallardKappaWealth-z7NiEv-TjBYlzCzG.mp4",
    "dauer": 37.909,
    "layout": "blur",
@@ -14511,7 +14511,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FuriousBusyMallardKappaWealth-z7NiEv-TjBYlzCzG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_FuriousBusyMallardKappaWealth-z7NiEv-TjBYlzCzG.mp4",
+   "fehler": "zu alt"
   },
   "BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y": {
    "id": "BlindingFragileDumplingsKAPOW-Dp4kNoIJrXBp6h5Y",
