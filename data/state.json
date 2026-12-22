@@ -14423,7 +14423,7 @@
   "AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_": {
    "id": "AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_",
    "seit": 1797880912.907849,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "d",
@@ -14431,7 +14431,7 @@
    "views": 13,
    "score": 0.322,
    "erstellt": "2026-12-21T17:59:47Z",
-   "aktualisiert": 1797880985.955967,
+   "aktualisiert": 1797924370.5365963,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_.mp4",
    "dauer": 58.575183,
    "layout": "blur",
@@ -14440,7 +14440,8 @@
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AdventurousFurryWombatRlyTho-bC02_pITj2oGDnQ_.mp4",
+   "fehler": "zu alt"
   },
   "SlipperyVictoriousWombatWutFace-XCVcraT4RF2aN7MP": {
    "id": "SlipperyVictoriousWombatWutFace-XCVcraT4RF2aN7MP",
