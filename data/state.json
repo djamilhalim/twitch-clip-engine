@@ -326,30 +326,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl.mp4",
    "fehler": "zu alt"
   },
-  "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t": {
-   "id": "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
-   "seit": 1796746474.0182645,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "crashout4",
-   "url": "https://www.twitch.tv/mertabimula/clip/SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
-   "views": 28,
-   "score": 4.666666666666667,
-   "erstellt": "2026-12-07T20:21:15Z",
-   "aktualisiert": 1796750331.3314621,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "gibt Gebt es den Beruf?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t.mp4"
-  },
   "PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp": {
    "id": "PiliableKnottyEmuKeyboardCat-uE7nKS-1zr3fXRgp",
    "seit": 1796746540.2700038,
@@ -14828,7 +14804,7 @@
   "DependableProtectiveCaribouGivePLZ-UVnw27NgOvF7nRtA": {
    "id": "DependableProtectiveCaribouGivePLZ-UVnw27NgOvF7nRtA",
    "seit": 1797958514.1843534,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "qka l kjo",
@@ -14836,12 +14812,14 @@
    "views": 13,
    "score": 5.2,
    "erstellt": "2026-12-22T16:30:58Z",
-   "aktualisiert": 1797958560.662084,
+   "aktualisiert": 1797961085.9991677,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DependableProtectiveCaribouGivePLZ-UVnw27NgOvF7nRtA.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Ich nehme Sage ganz normal oder? Halt die 10, gebt jetzt ab, Löhweller, maximale Liebe mein bester Musch kann ich mich beurten und so chat, jetzt kann ich auch Cam wechseln, jetzt fühle ich mich wohl Soll ich Cam hier lassen? Soll ich Cam hier lassen? Soll ich Cam hier lassen?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Qka l kjo 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Qka l kjo | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14871,13 +14849,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SpotlessSullenYakNotATK-MYjiOeFQBTZTie_t",
-   "ts": 1796750331.3314452,
-   "ok": true,
-   "id": "6b183bf1fee24bcc84e0c6b1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlitheReliableTrayFutureMan-ZCBa8L4A7hoLzlaW",
@@ -16837,6 +16808,13 @@
    "ts": 1797959869.9144404,
    "ok": true,
    "id": "6b2ab0b3325413f17a6327ad"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DependableProtectiveCaribouGivePLZ-UVnw27NgOvF7nRtA",
+   "ts": 1797961085.9991493,
+   "ok": true,
+   "id": "6b2ab573325413f17a658205"
   }
  ],
  "hype": {},
