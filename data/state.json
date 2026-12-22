@@ -327,30 +327,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ.mp4"
   },
-  "NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5": {
-   "id": "NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5",
-   "seit": 1796738929.1872542,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "rohats Fallrückzieher",
-   "url": "https://www.twitch.tv/marli/clip/NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5",
-   "views": 66,
-   "score": 8.8,
-   "erstellt": "2026-12-06T21:24:06Z",
-   "aktualisiert": 1796740440.24363,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "nach hinten. mal probieren? Ja noch mal. Ja, war schon gut. besser?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Rohats Fallrückzieher 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Rohats Fallrückzieher | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5.mp4"
-  },
   "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl": {
    "id": "ClearCutePeppermintFUNgineer-OF75BRbuswvZVqDl",
    "seit": 1796738986.099717,
@@ -14646,7 +14622,7 @@
   "KitschyHeadstrongGorillaBabyRage-ib7S4w393zlYR0No": {
    "id": "KitschyHeadstrongGorillaBabyRage-ib7S4w393zlYR0No",
    "seit": 1797946711.972041,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Absolut riesen abgelehnt",
@@ -14654,12 +14630,14 @@
    "views": 49,
    "score": 10.88888888888889,
    "erstellt": "2026-12-22T08:34:44Z",
-   "aktualisiert": 1797946796.9984486,
+   "aktualisiert": 1797950725.922413,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_KitschyHeadstrongGorillaBabyRage-ib7S4w393zlYR0No.mp4",
    "dauer": 54.72,
    "layout": "blur",
    "transkript": "ich jetzt jetzt weg obendrauf drücken zurück einfach",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Absolut riesen abgelehnt 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Absolut riesen abgelehnt | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14759,13 +14737,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NimbleShyAirGuitarANELE--GV3bKBPFcM2EqF5",
-   "ts": 1796740440.2436137,
-   "ok": true,
-   "id": "6b18154db21dd8adab7d8928"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ViscousTemperedBaguetteUncleNox-gFu85GUZWjHFULYZ",
@@ -16718,6 +16689,13 @@
    "ts": 1797948304.8123252,
    "ok": true,
    "id": "6b2a838652db676440bae0d4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "KitschyHeadstrongGorillaBabyRage-ib7S4w393zlYR0No",
+   "ts": 1797950725.9223974,
+   "ok": true,
+   "id": "6b2a8cfba79ab3da20b5b827"
   }
  ],
  "hype": {},
