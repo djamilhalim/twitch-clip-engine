@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4",
    "fehler": "zu alt"
   },
-  "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv": {
-   "id": "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv",
-   "seit": 1796807117.309734,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "TELEFON",
-   "url": "https://www.twitch.tv/xrohat/clip/SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv",
-   "views": 141,
-   "score": 17.625,
-   "erstellt": "2026-12-08T20:37:27Z",
-   "aktualisiert": 1796807347.1033769,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv.mp4",
-   "dauer": 53.866,
-   "layout": "blur",
-   "transkript": "ist ein bisschen... Baby, ich bin bin... Ja? Und zwar haben wir eine kleine Frage in die Runde hier. Du bist mit Elie. Ja. Ich bin mit Elie und Mali hier im Discord und wir wollten für Sonntag ein Make -It -Neme -Squad zusammenstellen und da wollten wir uns... bin nicht da. Schade. Wo ist sie? bin da. Aber dass ihr mich gedacht habt, aber da. sind die Wo ist sie denn? Wo ist sie denn? Genau. Kann man doch auch von dort zu? Kann man doch? Okay, ja, hat sich erledigt. Ach, noch schön. Gut. Aber ganz viel Spaß euch. Danke dir. Ciao Gebrauch. Okay, ciao. out. egal. Wir haben ja noch genug andere. Okay.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv.mp4"
-  },
   "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41": {
    "id": "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41",
    "seit": 1796807179.7464619,
@@ -14941,13 +14917,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv",
-   "ts": 1796807347.103362,
-   "ok": true,
-   "id": "6b191aa83df816a45e52b6f2"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga",
