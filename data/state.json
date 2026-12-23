@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ScaryArborealCrowDatBoi-GiQLXTEnK3_sDm6u.mp4",
    "fehler": "zu alt"
   },
-  "SuperRockyOwlKlappa-557K1PgXEjLfSPIn": {
-   "id": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
-   "seit": 1796852582.1595528,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut  !clips",
-   "url": "https://www.twitch.tv/eliasn97/clip/SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
-   "views": 60,
-   "score": 13.333333333333334,
-   "erstellt": "2026-12-08T22:20:39Z",
-   "aktualisiert": 1796852682.5328941,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SuperRockyOwlKlappa-557K1PgXEjLfSPIn.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "ist deine Content -Idee? Haare sind gefickt. Ich habe eine Frage. Hier ist nicht mehr Fragen. Hier ist mit Content -Idee. Geht das trotzdem, weil ihr habt sie darüber Nee, es ist halt auch einfach Respekt, weißt, kriegt gerade 30 .000 Leute zu und wir wollen Content -Ideen und du denkst halt gerade du bist wichtiger als 30 .000 Leute und kannst das Ganze hier unterbrechen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Talks mit Rohat & Marli 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SuperRockyOwlKlappa-557K1PgXEjLfSPIn.mp4"
-  },
   "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157": {
    "id": "PiliableVictoriousOrcaAMPEnergy-9TZ0-3qAA8Zm_157",
    "seit": 1796852613.4154148,
@@ -14826,16 +14802,54 @@
    "yt_titel": "Das war knapp… | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ThirstyTardyCrabsPeoplesChamp-lfchwLCUeyUDeiLY.mp4"
+  },
+  "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU": {
+   "id": "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
+   "seit": 1798062308.0433881,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "Die Reaction Time OHNE",
+   "url": "https://www.twitch.tv/eliasn97/clip/LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
+   "views": 266,
+   "score": 15.647058823529411,
+   "erstellt": "2026-12-22T22:59:35Z",
+   "aktualisiert": 1798062429.6363745,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU.mp4",
+   "dauer": 17.92,
+   "layout": "blur",
+   "transkript": "hat AWP, ich du nicht, ja. Lass mal Mitte reinnehmen, wir haben keinen Smoke, aber lass mal versucht, Mitte einzunehmen.",
+   "gepostet_auf": [],
+   "caption": "Die Reaction Time OHNE 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Die Reaction Time OHNE | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU.mp4",
+   "fehlversuche": 1
+  },
+  "HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i": {
+   "id": "HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i",
+   "seit": 1798062338.0855882,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "Mert vs Rohat",
+   "url": "https://www.twitch.tv/mertabimula/clip/HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i",
+   "views": 102,
+   "score": 8.16,
+   "erstellt": "2026-12-23T01:06:39Z",
+   "aktualisiert": 1798062427.6984596,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i.mp4",
+   "dauer": 60.016667,
+   "layout": "blur",
+   "transkript": "das hat dich so mitgenommen. Du bist nix. Du hast so einen Downfall. In jedem Spiel bin ich über dir. In jedem Spiel bin ich über dir. Wir haben geredet, ZDF haben geredet. ZDF, ja, ja. ZDF, jede Runde letzter Platz. Jede Runde, ZDF Platz. Jede Runde letzter Platz. Beweise es doch, nicht zu reden. Beweisen!",
+   "gepostet_auf": [],
+   "caption": "Mert vs Rohat 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Mert vs Rohat | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
-   "ts": 1796852682.5328813,
-   "ok": true,
-   "id": "6b19cbc06d01b5c615ec3984"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SweetEvilHedgehogANELE-2bwLV6Rks4vn1aE4",
@@ -16814,6 +16828,13 @@
    "ziel": "buffer_tiktok",
    "clip": "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp",
    "ts": 1798061103.7966807,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
+   "ts": 1798062429.6363654,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
