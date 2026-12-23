@@ -14782,7 +14782,7 @@
   "TsundereBlazingGooseDendiFace-aO7aFLexjHiAFTP5": {
    "id": "TsundereBlazingGooseDendiFace-aO7aFLexjHiAFTP5",
    "seit": 1798030798.8206377,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli reagiert auf hugo geschenk",
@@ -14790,12 +14790,14 @@
    "views": 108,
    "score": 8.64,
    "erstellt": "2026-12-22T16:05:58Z",
-   "aktualisiert": 1798030851.5608022,
+   "aktualisiert": 1798033422.9575589,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TsundereBlazingGooseDendiFace-aO7aFLexjHiAFTP5.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Respektloser Knecht. Lecker, einer muss sein Schielauge ficken. Ohne Spaß. Einfach reinficken in sein Schielauge. Diese Dreistigkeit ihn respektlos zu nennen. Nachdem, was er da abgezogen hat. Kann nicht sein.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli reagiert auf hugo geschenk 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli reagiert auf hugo geschenk | marli #shorts",
    "broadcaster_name": "marli",
@@ -16806,6 +16808,13 @@
    "ts": 1798030954.5654576,
    "ok": true,
    "id": "6b2bc65fcdc497646c7db4c1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TsundereBlazingGooseDendiFace-aO7aFLexjHiAFTP5",
+   "ts": 1798033422.9575405,
+   "ok": true,
+   "id": "6b2bd004cec113a4e06dd7c8"
   }
  ],
  "hype": {},
