@@ -1,51 +1,5 @@
 {
  "clips": {
-  "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3": {
-   "id": "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3",
-   "seit": 1796791324.8595016,
-   "status": "verworfen",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "willy",
-   "url": "https://www.twitch.tv/xrohat/clip/SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3",
-   "views": 133,
-   "score": 16.625,
-   "erstellt": "2026-12-08T19:12:00Z",
-   "aktualisiert": 1796835366.864799,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3.mp4",
-   "dauer": 32.899533,
-   "layout": "blur",
-   "transkript": "from Raid an Phoebe Bro Rhoff das er Loch bekommt Saving from Rored Raid an Phoebe Warum, warum gibt es bei mir immer Leute die dann so TikToks machen und ich werde gekanzelt und so dies und das kommen versammeln sich einmal die Leute werden nicht endlich mal mein Aufruf Awaker und Niklas Wissen, sondern warum haben die noch keine Videos an ihr Marsch, dass sie gekanzelt wurden",
-   "gepostet_auf": [],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3.mp4",
-   "fehler": "zu alt"
-  },
-  "PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww": {
-   "id": "PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww",
-   "seit": 1796791362.4180887,
-   "status": "verworfen",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "jaaa",
-   "url": "https://www.twitch.tv/coachlim/clip/PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww",
-   "views": 54,
-   "score": 15.428571428571429,
-   "erstellt": "2026-12-09T00:50:28Z",
-   "aktualisiert": 1796835366.8648038,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "die schon hier rein, ne Chat? ich nur was ja, Chat, das Spiel ist geil, Bruder, ja. Aber ich habe auch noch paar andere geile Spiele für die nächsten Tage, die nächsten Wochen. Also nicht nur KI -Spiele, sondern auch so...",
-   "gepostet_auf": [],
-   "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlacidAffluentFungusHotPokket-W_k1LrAS-KjeS6ww.mp4",
-   "fehler": "zu alt"
-  },
   "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41": {
    "id": "AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41",
    "seit": 1796807179.7464619,
@@ -14763,7 +14717,7 @@
   "CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc": {
    "id": "CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc",
    "seit": 1798037047.2973344,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dawd",
@@ -14771,12 +14725,14 @@
    "views": 204,
    "score": 8.326530612244898,
    "erstellt": "2026-12-22T16:05:22Z",
-   "aktualisiert": 1798037117.713563,
+   "aktualisiert": 1798046078.8481157,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc.mp4",
    "dauer": 31.998633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16875,6 +16831,13 @@
    "ts": 1798040981.7001584,
    "ok": true,
    "id": "6b2bed8b36782ed6a480bb1b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc",
+   "ts": 1798046078.848099,
+   "ok": true,
+   "id": "6b2c0174fed5c115686424bc"
   }
  ],
  "hype": {},
