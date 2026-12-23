@@ -185,30 +185,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L.mp4"
   },
-  "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3": {
-   "id": "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
-   "seit": 1796822538.2213674,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Pap 10 - Private party",
-   "url": "https://www.twitch.tv/alibumayetv/clip/TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
-   "views": 165,
-   "score": 8.68421052631579,
-   "erstellt": "2026-12-08T16:06:34Z",
-   "aktualisiert": 1796845310.8580446,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "hab mich verändert, doch wer nicht? Ich bin noch mehr ich. private party, porzaro Gut, oder? oder? wieder der okay, check mein Paar, check mein Paar. geklappt. Gut gestalt, so wie Gaddafi, im Ferrari, flatter. Fall so Gatti, wir so hart wie Trockfutter. Schick zu klubschern, doppelgehirn. sind noch die ab. John Rockefeller, Pirat mit willkommen. Hamburg, Hamburg, Hamburg, Hamburg, Hamburg. In my bands' Heim, von der Chicken Digger. Immer alles ficken, weil die Zeit rennt. Bitch, Scheinbreit, Diamond. Aber eigentlich nur von den Teilen. Und der Sex so gut, muss weinen. lässt sich scheinen. a private party, Man style German nochmal das Song. Ich schwöre auf alles ohne und nochmal das Song.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Pap 10 - Private party 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Pap 10 - Private party | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3.mp4"
-  },
   "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8": {
    "id": "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8",
    "seit": 1796822637.7944667,
@@ -14840,7 +14816,7 @@
    "views": 15,
    "score": 3.0,
    "erstellt": "2026-12-22T17:31:03Z",
-   "aktualisiert": 1798052386.5344915,
+   "aktualisiert": 1798056081.0707304,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14849,17 +14825,11 @@
    "caption": "Ali chekct nix 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali chekct nix | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4",
+   "fehlversuche": 1
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
-   "ts": 1796845310.858033,
-   "ok": true,
-   "id": "6b19aef40bc8ffd6c6904f26"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
@@ -16819,6 +16789,13 @@
    "ts": 1798054874.5470607,
    "ok": true,
    "id": "6b2c23d00af4bcbb625b275e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LuckyRudePigeonUWot-7fPACmgYKw_5CMRO",
+   "ts": 1798056081.070722,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
  ],
  "hype": {},
