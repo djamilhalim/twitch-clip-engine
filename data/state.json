@@ -14471,7 +14471,7 @@
   "ScaryDepressedSandstormRuleFive-yuHGMjVeiY0gt8mu": {
    "id": "ScaryDepressedSandstormRuleFive-yuHGMjVeiY0gt8mu",
    "seit": 1797972194.5254984,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "eduscho SHOUTOUT",
@@ -14479,7 +14479,7 @@
    "views": 217,
    "score": 10.85,
    "erstellt": "2026-12-21T17:26:38Z",
-   "aktualisiert": 1797972226.359356,
+   "aktualisiert": 1798015454.6551192,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ScaryDepressedSandstormRuleFive-yuHGMjVeiY0gt8mu.mp4",
    "dauer": 19.883333,
    "layout": "blur",
@@ -14488,12 +14488,13 @@
    "caption": "Eduscho SHOUTOUT 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eduscho SHOUTOUT | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ScaryDepressedSandstormRuleFive-yuHGMjVeiY0gt8mu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ScaryDepressedSandstormRuleFive-yuHGMjVeiY0gt8mu.mp4",
+   "fehler": "zu alt"
   },
   "AmazingLightRabbitAliens-aCNcm_Ba4Vt3uix9": {
    "id": "AmazingLightRabbitAliens-aCNcm_Ba4Vt3uix9",
    "seit": 1797972226.3869884,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "coach",
@@ -14501,7 +14502,7 @@
    "views": 33,
    "score": 4.125,
    "erstellt": "2026-12-22T14:55:40Z",
-   "aktualisiert": 1797972318.516977,
+   "aktualisiert": 1798015454.655125,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AmazingLightRabbitAliens-aCNcm_Ba4Vt3uix9.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14510,7 +14511,8 @@
    "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AmazingLightRabbitAliens-aCNcm_Ba4Vt3uix9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AmazingLightRabbitAliens-aCNcm_Ba4Vt3uix9.mp4",
+   "fehler": "zu alt"
   },
   "EnergeticDirtyFriseeVoteYea-Dk9JMvm4BtyNlDlN": {
    "id": "EnergeticDirtyFriseeVoteYea-Dk9JMvm4BtyNlDlN",
