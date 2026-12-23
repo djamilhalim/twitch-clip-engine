@@ -14828,7 +14828,7 @@
   "AntsyShinyClamUWot-7LthC1YksZ5Tn_4g": {
    "id": "AntsyShinyClamUWot-7LthC1YksZ5Tn_4g",
    "seit": 1798016659.2765675,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "123",
@@ -14836,12 +14836,14 @@
    "views": 629,
    "score": 19.96825396825397,
    "erstellt": "2026-12-22T15:51:04Z",
-   "aktualisiert": 1798016754.64695,
+   "aktualisiert": 1798022955.0935252,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AntsyShinyClamUWot-7LthC1YksZ5Tn_4g.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "den hier hat mir Santan meinem Geburtstag geschenkt. Der ist viel zu teuer, er soll mir nicht so teure Geschenke machen, ich glaube der kostet 250 Euro oder so, 200. Verbitten Plum, ist so ein Pflaumduft. Pflaum, egal. Vibrato, padrino, basso, der Rest ist mit von Sospiro. Aber il padrino ist ein Vollbrett. Muss ich wirklich sagen. So wie heißt der hier? Verbitten. heißt vergessenne Pflaume, oder? Verbitten Plum? ich kann wieder kein Englisch schätten. Ist auch neu. 8 ,8 Pflaume, Gewöhnensäcke, italienische Bergamotte. Verboten, Verbotene Pflaume. Verbotene Pflaume. Oh, aber starke Bewertung, ey. 370 Euro.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16876,6 +16878,13 @@
    "ts": 1798016928.6441514,
    "ok": true,
    "id": "6b2b8f9617fd51e0afc90641"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AntsyShinyClamUWot-7LthC1YksZ5Tn_4g",
+   "ts": 1798022955.0935106,
+   "ok": true,
+   "id": "6b2ba720bb9e79a598e99873"
   }
  ],
  "hype": {},
