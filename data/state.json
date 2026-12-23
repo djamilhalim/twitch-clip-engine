@@ -14762,7 +14762,7 @@
   "HilariousLitigiousCroquettePeteZaroll-4-KZB1mFn394TZ8I": {
    "id": "HilariousLitigiousCroquettePeteZaroll-4-KZB1mFn394TZ8I",
    "seit": 1797992221.2883344,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "DEDE IST BESESSSEN",
@@ -14770,12 +14770,14 @@
    "views": 180,
    "score": 36.0,
    "erstellt": "2026-12-23T01:34:45Z",
-   "aktualisiert": 1797992255.9777045,
+   "aktualisiert": 1798005626.5362258,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_HilariousLitigiousCroquettePeteZaroll-4-KZB1mFn394TZ8I.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "kommen wieder runter, wir kommen wieder runter und hier nehmt die Ziege, nehmt die Ziege. Okay, komm' Ich hab, ich hab eine Ziege. Ich hab keine Heuchel, keine Heuchel auch. Okay Jungs, hört mir jetzt zu. Hört mir jetzt zu. Acht, neun. Nee, sieben, acht. ist eine Ziege, hier ist eine Ziege bei mir. Wo, wo, wo? ich schwöre. ey Jungs, hört mir zu. Ich fick 'e dieses Nutten -Spiel. Jungs. Ja, Bro. Ähm, ich hab jetzt Numero sechs.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "DEDE IST BESESSSEN 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "DEDE IST BESESSSEN | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16808,6 +16810,13 @@
    "ts": 1797981048.1418886,
    "ok": true,
    "id": "6b2b036d0e2d6912ecb46acb"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HilariousLitigiousCroquettePeteZaroll-4-KZB1mFn394TZ8I",
+   "ts": 1798005626.5362115,
+   "ok": true,
+   "id": "6b2b6376a7f3c17585c16c5d"
   }
  ],
  "hype": {},
