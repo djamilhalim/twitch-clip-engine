@@ -208,30 +208,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CrypticTacitZebraTakeNRG-oBj2BU2OQROdMKZB.mp4",
    "fehler": "zu alt"
   },
-  "AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe": {
-   "id": "AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe",
-   "seit": 1796821101.1244426,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Eli schlägt Sigmakitten für Make it meme vor",
-   "url": "https://www.twitch.tv/marli/clip/AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe",
-   "views": 64,
-   "score": 18.285714285714285,
-   "erstellt": "2026-12-08T20:41:26Z",
-   "aktualisiert": 1796825340.0045583,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe.mp4",
-   "dauer": 52.544,
-   "layout": "blur",
-   "transkript": "hatte einen. Was mit Sigma Kitten? tschüss. Bruder, ich... Sie lässt nichts übrig, glaube ich. Ich weiß nicht. Nee? Also... Sigma Kitten? Ey, ich... Also... Ich glaube zu ihrem eigenen Schutz, lieber nicht, Ich glaube lieber nicht. Oder mal ganz anschätten. Ich könnte sie fragen, aber... Boah. Es gibt hier Kombination. Ich schreibe... ist jetzt einfach mal vorher, was hier so ist. Axel, Sophia, Mia, Reason, Tasty.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Eli schlägt Sigmakitten für Make it meme vor 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Eli schlägt Sigmakitten für Make it meme vor | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe.mp4"
-  },
   "PlumpAmusedFungusEleGiggle-RWWm4QPUjTpQKmIk": {
    "id": "PlumpAmusedFungusEleGiggle-RWWm4QPUjTpQKmIk",
    "seit": 1796821189.7188468,
@@ -14306,7 +14282,7 @@
   "TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN": {
    "id": "TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN",
    "seit": 1797992256.0169337,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "OPA FÄLLT UM  JUMPSCARE",
@@ -14314,7 +14290,7 @@
    "views": 122,
    "score": 24.4,
    "erstellt": "2026-12-23T01:37:11Z",
-   "aktualisiert": 1797992287.9186184,
+   "aktualisiert": 1798035842.372106,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14323,12 +14299,13 @@
    "caption": "OPA FÄLLT UM JUMPSCARE 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "OPA FÄLLT UM JUMPSCARE | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TawdryToughTardigradePeoplesChamp-gRMhHZioZGV0vOjN.mp4",
+   "fehler": "zu alt"
   },
   "SwissLittleAlfalfaMcaT-dMTcv4MyrTVKmxI5": {
    "id": "SwissLittleAlfalfaMcaT-dMTcv4MyrTVKmxI5",
    "seit": 1797992287.9300985,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "n",
@@ -14336,7 +14313,7 @@
    "views": 93,
    "score": 12.4,
    "erstellt": "2026-12-22T18:28:28Z",
-   "aktualisiert": 1797992322.4671361,
+   "aktualisiert": 1798035842.3721113,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SwissLittleAlfalfaMcaT-dMTcv4MyrTVKmxI5.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14345,12 +14322,13 @@
    "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SwissLittleAlfalfaMcaT-dMTcv4MyrTVKmxI5.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SwissLittleAlfalfaMcaT-dMTcv4MyrTVKmxI5.mp4",
+   "fehler": "zu alt"
   },
   "RamshacklePlausibleEyeballLeeroyJenkins-yxaKWWWfP48sLfuI": {
    "id": "RamshacklePlausibleEyeballLeeroyJenkins-yxaKWWWfP48sLfuI",
    "seit": 1797992322.4786315,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "...",
@@ -14358,7 +14336,7 @@
    "views": 59,
    "score": 10.727272727272727,
    "erstellt": "2026-12-23T00:24:24Z",
-   "aktualisiert": 1797992384.9263375,
+   "aktualisiert": 1798035842.3721142,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_RamshacklePlausibleEyeballLeeroyJenkins-yxaKWWWfP48sLfuI.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14367,7 +14345,8 @@
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RamshacklePlausibleEyeballLeeroyJenkins-yxaKWWWfP48sLfuI.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RamshacklePlausibleEyeballLeeroyJenkins-yxaKWWWfP48sLfuI.mp4",
+   "fehler": "zu alt"
   },
   "HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC": {
    "id": "HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC",
@@ -14827,13 +14806,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AgitatedExpensiveArtichokeBlargNaut-NbG9jSQ4MDbhxCNe",
-   "ts": 1796825340.0045407,
-   "ok": true,
-   "id": "6b1960f9c6653585cd5cd78b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlumpAmusedFungusEleGiggle-RWWm4QPUjTpQKmIk",
