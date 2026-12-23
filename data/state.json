@@ -14281,7 +14281,7 @@
   "ZanyRockyClipsmomImGlitch-llvm4y19-U2KverA": {
    "id": "ZanyRockyClipsmomImGlitch-llvm4y19-U2KverA",
    "seit": 1797948190.2862942,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "problem",
@@ -14289,7 +14289,7 @@
    "views": 10,
    "score": 2.0,
    "erstellt": "2026-12-22T11:45:23Z",
-   "aktualisiert": 1797948292.6798453,
+   "aktualisiert": 1797992176.2957938,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ZanyRockyClipsmomImGlitch-llvm4y19-U2KverA.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14298,7 +14298,8 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ZanyRockyClipsmomImGlitch-llvm4y19-U2KverA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ZanyRockyClipsmomImGlitch-llvm4y19-U2KverA.mp4",
+   "fehler": "zu alt"
   },
   "ArtisticCoyCasetteDansGame-6rs20PeIRpCwAxDE": {
    "id": "ArtisticCoyCasetteDansGame-6rs20PeIRpCwAxDE",
