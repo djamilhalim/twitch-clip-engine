@@ -14209,7 +14209,7 @@
   "DeadPiliableReubenDerp-4fBI_dLh11wZrFJu": {
    "id": "DeadPiliableReubenDerp-4fBI_dLh11wZrFJu",
    "seit": 1798006866.3198738,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "React auf geile Videos! Später Carrot Planet !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -14217,7 +14217,7 @@
    "views": 91,
    "score": 10.11111111111111,
    "erstellt": "2026-12-22T22:29:22Z",
-   "aktualisiert": 1798006909.199991,
+   "aktualisiert": 1798051004.6221619,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DeadPiliableReubenDerp-4fBI_dLh11wZrFJu.mp4",
    "dauer": 44.01,
    "layout": "blur",
@@ -14226,12 +14226,13 @@
    "caption": "React auf geile Videos! Später Carrot Planet !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "React auf geile Videos! Später Carrot Planet !ESN !Wolt !Nobomi !Prepmymeal !Lo… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DeadPiliableReubenDerp-4fBI_dLh11wZrFJu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DeadPiliableReubenDerp-4fBI_dLh11wZrFJu.mp4",
+   "fehler": "zu alt"
   },
   "OpenFaithfulReindeerAllenHuhu-9UmHKatm3wtKElwz": {
    "id": "OpenFaithfulReindeerAllenHuhu-9UmHKatm3wtKElwz",
    "seit": 1798006909.2111385,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "montes followern die sachen klauen",
@@ -14239,7 +14240,7 @@
    "views": 101,
    "score": 9.619047619047619,
    "erstellt": "2026-12-22T16:03:53Z",
-   "aktualisiert": 1798006942.836925,
+   "aktualisiert": 1798051004.6221652,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_OpenFaithfulReindeerAllenHuhu-9UmHKatm3wtKElwz.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14248,12 +14249,13 @@
    "caption": "Montes followern die sachen klauen 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Montes followern die sachen klauen | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OpenFaithfulReindeerAllenHuhu-9UmHKatm3wtKElwz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OpenFaithfulReindeerAllenHuhu-9UmHKatm3wtKElwz.mp4",
+   "fehler": "zu alt"
   },
   "AdorableRacyClipsdadFailFish-UmQFJcA3jWD9cYlK": {
    "id": "AdorableRacyClipsdadFailFish-UmQFJcA3jWD9cYlK",
    "seit": 1798006942.8483727,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Langsam wird Ali eingebildet",
@@ -14261,7 +14263,7 @@
    "views": 35,
    "score": 8.75,
    "erstellt": "2026-12-22T22:19:56Z",
-   "aktualisiert": 1798006968.8709507,
+   "aktualisiert": 1798051004.6221676,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AdorableRacyClipsdadFailFish-UmQFJcA3jWD9cYlK.mp4",
    "dauer": 24.49,
    "layout": "blur",
@@ -14270,7 +14272,8 @@
    "caption": "Langsam wird Ali eingebildet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Langsam wird Ali eingebildet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AdorableRacyClipsdadFailFish-UmQFJcA3jWD9cYlK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AdorableRacyClipsdadFailFish-UmQFJcA3jWD9cYlK.mp4",
+   "fehler": "zu alt"
   },
   "AntsyShinyClamUWot-7LthC1YksZ5Tn_4g": {
    "id": "AntsyShinyClamUWot-7LthC1YksZ5Tn_4g",
@@ -14801,6 +14804,30 @@
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD.mp4"
+  },
+  "CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy": {
+   "id": "CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy",
+   "seit": 1798050922.110893,
+   "status": "gepostet",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "jvjhv",
+   "url": "https://www.twitch.tv/trymacs/clip/CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy",
+   "views": 114,
+   "score": 22.8,
+   "erstellt": "2026-12-23T08:27:50Z",
+   "aktualisiert": 1798051016.5759346,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy.mp4",
+   "dauer": 54.144,
+   "layout": "blur",
+   "transkript": "erste ist direkt der erhöhten Priorität. Wie komme ich wieder zum... Wie komme ich dahin, wo ich eben war? Wie viel Arbeit da drin ist, steckt das krass.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy.mp4"
   }
  },
  "posts": [
@@ -16763,6 +16790,13 @@
    "ts": 1798049717.971516,
    "ok": true,
    "id": "6b2c0faaff53bdb879a8eb9f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy",
+   "ts": 1798051016.5759187,
+   "ok": true,
+   "id": "6b2c14be33bf98afa2f6a646"
   }
  ],
  "hype": {},
