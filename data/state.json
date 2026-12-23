@@ -14803,6 +14803,51 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4",
    "fehlversuche": 3
+  },
+  "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp": {
+   "id": "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp",
+   "seit": 1798059695.7433753,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "XXL BRUCHPARTY X REACTIONS",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp",
+   "views": 8,
+   "score": 3.2,
+   "erstellt": "2026-12-23T19:28:13Z",
+   "aktualisiert": 1798059854.9485,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp.mp4",
+   "dauer": 45.0,
+   "layout": "blur",
+   "transkript": "ne ne, Fasurslabour, da ist es geschickt. der Gadget oder so ein Scheiß? Eine... Cat und Dog. Breand, der Handelgeist ist ist... la la, bum bum bum bum Pinkie and the Brain. Bum bum bum bum bum bum bum bum bum bum bum. Wie hießt Keiner kennt's. Meine großen Brüder haben das mal geguckt. Hey, Junus, bitte, kann ich Telefonjoker machen? Willst du einen Anruf? Mein größter Bruder, das ist sein... Schmeiß Handy, schmeiß mein Handy. Telefonjoker. Guck mal, dir wird jetzt was vorgesungen und du kennst das. Das ist eine Kindheitsserie von dir.",
+   "gepostet_auf": [],
+   "caption": "XXL BRUCHPARTY X REACTIONS 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "XXL BRUCHPARTY X REACTIONS | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp.mp4",
+   "fehlversuche": 1
+  },
+  "CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO": {
+   "id": "CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO",
+   "seit": 1798059762.1772847,
+   "status": "warteschlange",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "ali",
+   "url": "https://www.twitch.tv/alibumayetv/clip/CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO",
+   "views": 10,
+   "score": 0.26666666666666666,
+   "erstellt": "2026-12-22T19:56:43Z",
+   "aktualisiert": 1798059853.0845478,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "bitte nicht sterben jetzt. Noch 80 Sekunden. Halt noch 80 Sekunden durch. Dann kannst du wieder und wieder gestehen. Kann man auf einem Baum landen? Ja. Ich wieder gefickt. Oha! Noch mal gestehen. mal gestehen. Jetzt aufpassen, Bruder. Aufpassen. Nicht sterben. Ich sterbe. Fuck! Da waren zu viele Leute und Ali ist zu viel so leid. Oh! Warum bist du aber so gierig? Warte doch. Wenn ich wieder da bin, dann kannst du in Ruhe... Ja, aber es ging nicht, Ali. Es ging nicht, Bruder. Jetzt halb ich Ich warten, wir wieder spielen.",
+   "gepostet_auf": [],
+   "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO.mp4"
   }
  },
  "posts": [
@@ -16777,6 +16822,13 @@
    "ziel": "buffer_tiktok",
    "clip": "LuckyRudePigeonUWot-7fPACmgYKw_5CMRO",
    "ts": 1798058491.5205908,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp",
+   "ts": 1798059854.9484916,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
