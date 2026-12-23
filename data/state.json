@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FrigidMoldyClipzGOWSkull-hwZlC6crOnwoHohn.mp4",
    "fehler": "zu alt"
   },
-  "FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2": {
-   "id": "FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2",
-   "seit": 1796791235.0078685,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/eliasn97/clip/FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2",
-   "views": 182,
-   "score": 21.41176470588235,
-   "erstellt": "2026-12-08T20:36:22Z",
-   "aktualisiert": 1796802301.3897965,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Barca 1 -0. Hallo, ich bin Onstream. Hallöchen. zwar haben wir eine kleine Frage in die Runde hier. Du bist mit Elie, Ich bin mit Elie umarli hier im Discord. Und wir wollten für Sonntag ein Make -It -Nine -Squad zusammenstellen. Da ich nicht Schade. Wo ist sie? Schade, aber ich dass ihr mich gedacht habt. Aber wo ist sie denn? Wo ist sie denn? Wo ich bin? man doch auch von dort zu. Kann man doch zu. ja. Hat sich erledigt. gut. Aber ganz viel Spaß euch! Danke dir. Ciao, ciao. ist out. haben ja noch genug andere.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2.mp4"
-  },
   "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3": {
    "id": "SincereWrongCatNinjaGrumpy-oPVncrsQdPexw2u3",
    "seit": 1796791324.8595016,
@@ -14918,13 +14894,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FlirtyArbitraryCobblerDoritosChip-gZyj7dA-iOSuMlH2",
-   "ts": 1796802301.3897798,
-   "ok": true,
-   "id": "6b1906fb638e076e19ac5670"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SullenCarelessDragonflyKippa-ooYHJ65YT4mwCLVv",
