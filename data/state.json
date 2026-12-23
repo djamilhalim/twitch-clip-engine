@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4",
    "fehler": "zu alt"
   },
-  "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L": {
-   "id": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
-   "seit": 1796821260.535257,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "rewi telefonat",
-   "url": "https://www.twitch.tv/eliasn97/clip/QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
-   "views": 87,
-   "score": 8.7,
-   "erstellt": "2026-12-08T19:07:23Z",
-   "aktualisiert": 1796846527.4084578,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L.mp4",
-   "dauer": 37.013,
-   "layout": "blur",
-   "transkript": "Wie ist es, da war noch irgendwas anderes, was du machen musstest? ein Lutschen. Machst du das dann in der Aquila? Ja, das wollte ich machen. Im Stream am letzten Tag. Ja, du kannst ja so machen, dass du nur unsere Reaction filmst. Also du blest ihn quasi an und wir gucken dabei zu. Ja, gerne. Ich glaube wird mich sogar anmachen. Ja, ist doch super. Wunderbar, dann wünsche ich Paul auch alles Gute. Ja. wird eine richtig geile Zeit nächste Woche. sehen wir uns. sehen uns nächste Woche, ja? Alles klar. Dann hören wir uns",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Rewi telefonat 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Rewi telefonat | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L.mp4"
-  },
   "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8": {
    "id": "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8",
    "seit": 1796822637.7944667,
@@ -14816,7 +14792,7 @@
    "views": 15,
    "score": 3.0,
    "erstellt": "2026-12-22T17:31:03Z",
-   "aktualisiert": 1798056081.0707304,
+   "aktualisiert": 1798057286.3313596,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14826,17 +14802,10 @@
    "yt_titel": "Ali chekct nix | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_LuckyRudePigeonUWot-7fPACmgYKw_5CMRO.mp4",
-   "fehlversuche": 1
+   "fehlversuche": 2
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "QuaintSpookyRadicchioChefFrank-SZLSg0J2ePPDym2L",
-   "ts": 1796846527.4084466,
-   "ok": true,
-   "id": "6b19b3b5b612582ec31e0f7b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SuperRockyOwlKlappa-557K1PgXEjLfSPIn",
@@ -16794,6 +16763,13 @@
    "ziel": "buffer_tiktok",
    "clip": "LuckyRudePigeonUWot-7fPACmgYKw_5CMRO",
    "ts": 1798056081.070722,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LuckyRudePigeonUWot-7fPACmgYKw_5CMRO",
+   "ts": 1798057286.3313515,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
