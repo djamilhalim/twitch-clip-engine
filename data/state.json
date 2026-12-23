@@ -14808,7 +14808,7 @@
   "SmokyImpossibleEyeballBudBlast-AyXm7iiUKTXXwxq1": {
    "id": "SmokyImpossibleEyeballBudBlast-AyXm7iiUKTXXwxq1",
    "seit": 1798052249.2516253,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "heavy walk",
@@ -14816,12 +14816,14 @@
    "views": 32,
    "score": 6.4,
    "erstellt": "2026-12-22T15:16:24Z",
-   "aktualisiert": 1798052283.366488,
+   "aktualisiert": 1798054874.5471625,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SmokyImpossibleEyeballBudBlast-AyXm7iiUKTXXwxq1.mp4",
    "dauer": 19.669,
    "layout": "blur",
    "transkript": "traubeln alle zusammen. Ich hol alle. Hallo, Essen ist fertig. Kommst du runter? Nein. Komm runter.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Heavy walk 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Heavy walk | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16810,6 +16812,13 @@
    "ts": 1798052452.8422594,
    "ok": true,
    "id": "6b2c1a5a071dcb71b3722745"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmokyImpossibleEyeballBudBlast-AyXm7iiUKTXXwxq1",
+   "ts": 1798054874.5470607,
+   "ok": true,
+   "id": "6b2c23d00af4bcbb625b275e"
   }
  ],
  "hype": {},
