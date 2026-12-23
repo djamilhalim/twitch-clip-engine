@@ -325,30 +325,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi.mp4",
    "fehler": "zu alt"
   },
-  "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG": {
-   "id": "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
-   "seit": 1796836627.1576025,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "kalorien",
-   "url": "https://www.twitch.tv/xrohat/clip/ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
-   "views": 731,
-   "score": 63.56521739130435,
-   "erstellt": "2026-12-09T11:28:46Z",
-   "aktualisiert": 1796838032.7482033,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "Wie viele Kalorien ist am Tag? gibt Tage Essig 1200, ich gibt Tage der Essig 2200. Aber bin ich im Defizit aktuell. So, okay.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG.mp4"
-  },
   "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8": {
    "id": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
    "seit": 1796836657.4272368,
@@ -14850,13 +14826,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ExcitedAdventurousWaffleEleGiggle-NrrMZjtrk-p8dQVG",
-   "ts": 1796838032.7481904,
-   "ok": true,
-   "id": "6b199286c37894bdef3db2ae"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
