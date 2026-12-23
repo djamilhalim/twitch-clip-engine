@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AmorphousHappyLobsterPermaSmug-kOU3xWGzZap3bx41.mp4",
    "fehler": "zu alt"
   },
-  "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga": {
-   "id": "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga",
-   "seit": 1796807242.91113,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "2",
-   "url": "https://www.twitch.tv/coachlim/clip/AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga",
-   "views": 48,
-   "score": 13.714285714285714,
-   "erstellt": "2026-12-08T20:53:36Z",
-   "aktualisiert": 1796813366.7627518,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga.mp4",
-   "dauer": 48.021,
-   "layout": "blur",
-   "transkript": "fahren dahin, ich gehe erst mal in diese Wohnung rein. Die ist alleine, ich guck so einen Kalb. Ich schwör auf meine Mutter so ein Ding. Machst du das ernst? Denkst du ich, lieber Nese, zwei Meter. Hund oder was? Bruder, was für Hund? Der war so Tier, Tier. Ich dachte, die war ein Kalb, war zwei Meter. Die war auch Kalb, aber der Hund.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga.mp4"
-  },
   "FineHeadstrongSageMau5-76SzzerMTkfcnsiT": {
    "id": "FineHeadstrongSageMau5-76SzzerMTkfcnsiT",
    "seit": 1796807297.9805257,
@@ -14494,7 +14470,7 @@
   "DaintyIronicBisonDBstyle-OBgPdpiTX2KCii5t": {
    "id": "DaintyIronicBisonDBstyle-OBgPdpiTX2KCii5t",
    "seit": 1797980882.7224016,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "ist das echt?",
@@ -14502,7 +14478,7 @@
    "views": 636,
    "score": 45.42857142857143,
    "erstellt": "2026-12-21T23:07:21Z",
-   "aktualisiert": 1797980923.3138127,
+   "aktualisiert": 1798024158.7427044,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_DaintyIronicBisonDBstyle-OBgPdpiTX2KCii5t.mp4",
    "dauer": 29.888,
    "layout": "blur",
@@ -14511,12 +14487,13 @@
    "caption": "Ist das echt? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ist das echt? | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_DaintyIronicBisonDBstyle-OBgPdpiTX2KCii5t.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_DaintyIronicBisonDBstyle-OBgPdpiTX2KCii5t.mp4",
+   "fehler": "zu alt"
   },
   "DifferentShyAardvarkThunBeast-IyJdrpdqTktWc7Vm": {
    "id": "DifferentShyAardvarkThunBeast-IyJdrpdqTktWc7Vm",
    "seit": 1797980923.330022,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "denjsndsdnjsn",
@@ -14524,7 +14501,7 @@
    "views": 99,
    "score": 22.0,
    "erstellt": "2026-12-22T16:02:55Z",
-   "aktualisiert": 1797980953.2575712,
+   "aktualisiert": 1798024158.7427092,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DifferentShyAardvarkThunBeast-IyJdrpdqTktWc7Vm.mp4",
    "dauer": 17.962,
    "layout": "blur",
@@ -14533,12 +14510,13 @@
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DifferentShyAardvarkThunBeast-IyJdrpdqTktWc7Vm.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DifferentShyAardvarkThunBeast-IyJdrpdqTktWc7Vm.mp4",
+   "fehler": "zu alt"
   },
   "PiliableCarelessManateeEleGiggle-CD2ad6TV3qx9w6fO": {
    "id": "PiliableCarelessManateeEleGiggle-CD2ad6TV3qx9w6fO",
    "seit": 1797980953.273716,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hahahha",
@@ -14546,7 +14524,7 @@
    "views": 52,
    "score": 11.555555555555555,
    "erstellt": "2026-12-22T16:01:27Z",
-   "aktualisiert": 1797981036.0432112,
+   "aktualisiert": 1798024158.7427118,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PiliableCarelessManateeEleGiggle-CD2ad6TV3qx9w6fO.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14555,7 +14533,8 @@
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PiliableCarelessManateeEleGiggle-CD2ad6TV3qx9w6fO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PiliableCarelessManateeEleGiggle-CD2ad6TV3qx9w6fO.mp4",
+   "fehler": "zu alt"
   },
   "ShakingAbstemiousBunnyPeteZarollTie-GULFoAumu_yb-8c-": {
    "id": "ShakingAbstemiousBunnyPeteZarollTie-GULFoAumu_yb-8c-",
@@ -14919,13 +14898,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AbrasiveAgreeableNigiriTriHard-4cuQoqxafmR22bga",
-   "ts": 1796813366.7627366,
-   "ok": true,
-   "id": "6b193234d0d70e13138e3121"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
