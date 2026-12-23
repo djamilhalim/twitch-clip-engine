@@ -14847,6 +14847,29 @@
    "yt_titel": "Mert vs Rohat | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i.mp4"
+  },
+  "SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD": {
+   "id": "SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD",
+   "seit": 1798066045.2697027,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "Komplette Firma Teamchemie",
+   "url": "https://www.twitch.tv/eliasn97/clip/SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD",
+   "views": 249,
+   "score": 16.06451612903226,
+   "erstellt": "2026-12-23T01:06:42Z",
+   "aktualisiert": 1798066159.5426953,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD.mp4",
+   "dauer": 48.966667,
+   "layout": "blur",
+   "transkript": "bist du hast Downfall! In jedem Spiel bin ich über dir! In jedem Spiel bin ich über dir! angeredet, zdf haben wir geredet! Zdf, ja! ZDF! Runde letzter Platz! Jede Runde letzter Platz. fecke dich Jede Runde letzter Platz!",
+   "gepostet_auf": [],
+   "caption": "Komplette Firma Teamchemie 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Komplette Firma Teamchemie | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD.mp4",
+   "fehlversuche": 1
   }
  },
  "posts": [
@@ -16849,6 +16872,13 @@
    "ziel": "buffer_tiktok",
    "clip": "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
    "ts": 1798064841.1304004,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD",
+   "ts": 1798066159.5426874,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
