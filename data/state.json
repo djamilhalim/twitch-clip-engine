@@ -46,30 +46,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FineHeadstrongSageMau5-76SzzerMTkfcnsiT.mp4",
    "fehler": "zu alt"
   },
-  "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz": {
-   "id": "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
-   "seit": 1796815868.5688198,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "Mert beeft mit Security",
-   "url": "https://www.twitch.tv/mertabimula/clip/PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
-   "views": 68,
-   "score": 13.6,
-   "erstellt": "2026-12-09T01:50:17Z",
-   "aktualisiert": 1796842891.1042933,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Mert beeft mit Security 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Mert beeft mit Security | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz.mp4"
-  },
   "DeliciousBusyLlamaSuperVinlin-OC_fygXYvA-kOkZc": {
    "id": "DeliciousBusyLlamaSuperVinlin-OC_fygXYvA-kOkZc",
    "seit": 1796815918.7343347,
@@ -14875,13 +14851,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PlainFilthyButterflyBatChest-FbpTQcoobL5XYAmz",
-   "ts": 1796842891.1042802,
-   "ok": true,
-   "id": "6b19a5803c728527582c0566"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TangibleCorrectMonitorJonCarnage-sGYw_di1moQVdlE3",
