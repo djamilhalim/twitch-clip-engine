@@ -325,30 +325,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_EnticingAdorableMooseDeIlluminati-OOktBw2rdpSlMHoi.mp4",
    "fehler": "zu alt"
   },
-  "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8": {
-   "id": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
-   "seit": 1796836657.4272368,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "3",
-   "url": "https://www.twitch.tv/coachlim/clip/CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
-   "views": 50,
-   "score": 12.5,
-   "erstellt": "2026-12-08T20:55:27Z",
-   "aktualisiert": 1796839254.7223582,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8.mp4",
-   "dauer": 60.014,
-   "layout": "blur",
-   "transkript": "er hatte noch eine Freundin dabei. Aber die Treffen, die war direkt 2. war aber doch parat. Die meinte doch vorhin, wir Ich wusste nicht mal, wie die heißt. Ich bleibe da hingefahren. Das war Tiktok. Die hat einfach die alle gute. wir gehen dahin. richtige 8 schon. da da nicht mal 15, 20 Minuten da. Wir gehen in Zimmer rein. Und ihr müsst euch vorstellen, am Arbeiten. Aber irgendwann, ich bin der Puste, ich kann nicht mehr. ich kann nicht mehr. kommt. Tschüss. Auf einmal, mein Kollege liegt auf Bett. Wo ich muss, dass Der liegt auf Bett. Ihr müsst euch vorstellen. Der liegt auf diese, diese. Und die sitzt auf Aber rückwärts. Die guckt weg. Und seht, wo ihr arsch. gucke den zu, ich war aus der Puste. Ich weiß, was kommt. Ich muss ja nicht hauen. Ich gehe einfach hin. Ich lasse meinen Kauen. Bruder, ich gehe dahin.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8.mp4"
-  },
   "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1": {
    "id": "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1",
    "seit": 1796836717.649555,
@@ -14739,7 +14715,7 @@
   "SuperNimblePandaPJSalt-cI9L10lfLSRBkMIy": {
    "id": "SuperNimblePandaPJSalt-cI9L10lfLSRBkMIy",
    "seit": 1798037307.291547,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Reaktion auf Linkhänder Maus",
@@ -14747,12 +14723,14 @@
    "views": 63,
    "score": 6.631578947368421,
    "erstellt": "2026-12-23T01:04:11Z",
-   "aktualisiert": 1798037349.7724364,
+   "aktualisiert": 1798049717.9715326,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SuperNimblePandaPJSalt-cI9L10lfLSRBkMIy.mp4",
    "dauer": 27.946,
    "layout": "blur",
    "transkript": "eine geile neue maus aber das nicht Boah da wird man ja aggressiv von den bildern schon, ne herkömmliche maus vertikale maus Wenn du maus hast fixe raus bei mir ist nicht nur abgelehnt die ist du dir",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Reaktion auf Linkhänder Maus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reaktion auf Linkhänder Maus | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CorrectAthleticShingleTwitchRaid-CHW9VmO_10469tM8",
-   "ts": 1796839254.7223444,
-   "ok": true,
-   "id": "6b19974b7abee60ab7831338"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ApatheticPlayfulJackalSeemsGood-X02RJ1VJv9j_WYi1",
@@ -16785,6 +16756,13 @@
    "ts": 1798047296.0997152,
    "ok": true,
    "id": "6b2c0635c2a283d4c6699efa"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SuperNimblePandaPJSalt-cI9L10lfLSRBkMIy",
+   "ts": 1798049717.971516,
+   "ok": true,
+   "id": "6b2c0faaff53bdb879a8eb9f"
   }
  ],
  "hype": {},
