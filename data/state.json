@@ -279,30 +279,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DeliciousBusyLlamaSuperVinlin-OC_fygXYvA-kOkZc.mp4",
    "fehler": "zu alt"
   },
-  "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej": {
-   "id": "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
-   "seit": 1796816017.6361897,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "what if",
-   "url": "https://www.twitch.tv/marli/clip/LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
-   "views": 82,
-   "score": 23.428571428571427,
-   "erstellt": "2026-12-08T19:04:53Z",
-   "aktualisiert": 1796818679.6981661,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli eskaliert komplett | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej.mp4"
-  },
   "MuddyWimpyKaleBIRB-EEFoLEdGEGW1xm-O": {
    "id": "MuddyWimpyKaleBIRB-EEFoLEdGEGW1xm-O",
    "seit": 1796816070.8176372,
@@ -14764,7 +14740,7 @@
   "HorribleSweetBorkBrokeBack-DljjOqq66NbtFNis": {
    "id": "HorribleSweetBorkBrokeBack-DljjOqq66NbtFNis",
    "seit": 1798025456.3792412,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "coachkar",
@@ -14772,12 +14748,14 @@
    "views": 236,
    "score": 24.842105263157894,
    "erstellt": "2026-12-22T19:37:02Z",
-   "aktualisiert": 1798025516.9291718,
+   "aktualisiert": 1798028311.3433545,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HorribleSweetBorkBrokeBack-DljjOqq66NbtFNis.mp4",
    "dauer": 37.28725,
    "layout": "blur",
    "transkript": "Das ist nicht mal Coach, das ist Schwanzlehm",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14917,13 +14895,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LachrymoseHeartlessRadicchioEagleEye-2raQGWZMyhOOcRej",
-   "ts": 1796818679.6981504,
-   "ok": true,
-   "id": "6b1946f5485ba4d17f010446"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SavageQuaintLarkPanicVis-cYSYaBgYnrJaUlG4",
@@ -16876,6 +16847,13 @@
    "ts": 1798022955.0935106,
    "ok": true,
    "id": "6b2ba720bb9e79a598e99873"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HorribleSweetBorkBrokeBack-DljjOqq66NbtFNis",
+   "ts": 1798028311.343341,
+   "ok": true,
+   "id": "6b2bbc16db0139869a6d86f8"
   }
  ],
  "hype": {},
