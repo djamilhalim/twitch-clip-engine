@@ -14625,7 +14625,7 @@
   "AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz": {
    "id": "AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz",
    "seit": 1798026930.2662895,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert wird von Ailens gehackt",
@@ -14633,12 +14633,14 @@
    "views": 184,
    "score": 16.727272727272727,
    "erstellt": "2026-12-23T01:50:09Z",
-   "aktualisiert": 1798026957.7475443,
+   "aktualisiert": 1798040981.7001753,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz.mp4",
    "dauer": 14.421,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert wird von Ailens gehackt 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert wird von Ailens gehackt | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16831,6 +16833,13 @@
    "ts": 1798037361.9806952,
    "ok": true,
    "id": "6b2bdf6705e4ac11750c5482"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz",
+   "ts": 1798040981.7001584,
+   "ok": true,
+   "id": "6b2bed8b36782ed6a480bb1b"
   }
  ],
  "hype": {},
