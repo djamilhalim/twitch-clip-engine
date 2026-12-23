@@ -14448,7 +14448,7 @@
   "AmorphousZealousPigeonYee-CgtGjh3aCLidOmGA": {
    "id": "AmorphousZealousPigeonYee-CgtGjh3aCLidOmGA",
    "seit": 1797968479.0581727,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "trymacs wird heimlich gefilmt",
@@ -14456,7 +14456,7 @@
    "views": 54,
    "score": 7.714285714285714,
    "erstellt": "2026-12-22T15:37:35Z",
-   "aktualisiert": 1797968529.3561397,
+   "aktualisiert": 1798011780.6202276,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AmorphousZealousPigeonYee-CgtGjh3aCLidOmGA.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14465,7 +14465,8 @@
    "caption": "Trymacs wird heimlich gefilmt 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs wird heimlich gefilmt | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AmorphousZealousPigeonYee-CgtGjh3aCLidOmGA.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AmorphousZealousPigeonYee-CgtGjh3aCLidOmGA.mp4",
+   "fehler": "zu alt"
   },
   "RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT": {
    "id": "RealSingleEagleThisIsSparta-a8YvWO8AKwmgy_ZT",
@@ -14828,7 +14829,7 @@
   "HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC": {
    "id": "HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC",
    "seit": 1798006830.9814975,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "HAHAHAHAHA",
@@ -14836,12 +14837,14 @@
    "views": 375,
    "score": 13.157894736842104,
    "erstellt": "2026-12-23T01:34:47Z",
-   "aktualisiert": 1798006866.3084972,
+   "aktualisiert": 1798011792.643792,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "kommen hier runter kompakt kompakt kalt kalt wir kommen runter wir kommen hier runter hier ist..nimm die Ziege nimm die Ziege komm mit ich hab..ich hab eine Ziege ich hab keine ich hab keine Haare Jungs hört mir jetzt zu hört mir jetzt zu 8, 9 ich hab auch einen in der Hand 7, 8 hier ist eine Ziege hier ist eine Ziege bei mir schwur schwur schwur ey Jungs hört mir zu ich ficke dieses",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16874,6 +16877,13 @@
    "ts": 1798005626.5362115,
    "ok": true,
    "id": "6b2b6376a7f3c17585c16c5d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HilariousSleepyRutabagaYee-Aww812Z7mEbJvjUC",
+   "ts": 1798011792.6437778,
+   "ok": true,
+   "id": "6b2b7b860b13a9773e268630"
   }
  ],
  "hype": {},
