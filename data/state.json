@@ -14808,7 +14808,7 @@
   "MoistGenerousCurryShadyLulu-RkVjmc-A2kfHD_c5": {
    "id": "MoistGenerousCurryShadyLulu-RkVjmc-A2kfHD_c5",
    "seit": 1798052221.3939562,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": ".",
@@ -14816,12 +14816,14 @@
    "views": 315,
    "score": 23.333333333333332,
    "erstellt": "2026-12-23T15:39:04Z",
-   "aktualisiert": 1798052249.2324576,
+   "aktualisiert": 1798052452.8422787,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MoistGenerousCurryShadyLulu-RkVjmc-A2kfHD_c5.mp4",
    "dauer": 16.405,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
@@ -16832,6 +16834,13 @@
    "ts": 1798051016.5759187,
    "ok": true,
    "id": "6b2c14be33bf98afa2f6a646"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoistGenerousCurryShadyLulu-RkVjmc-A2kfHD_c5",
+   "ts": 1798052452.8422594,
+   "ok": true,
+   "id": "6b2c1a5a071dcb71b3722745"
   }
  ],
  "hype": {},
