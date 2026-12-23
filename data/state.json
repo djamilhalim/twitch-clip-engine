@@ -14814,7 +14814,7 @@
    "views": 266,
    "score": 15.647058823529411,
    "erstellt": "2026-12-22T22:59:35Z",
-   "aktualisiert": 1798062429.6363745,
+   "aktualisiert": 1798063634.5469291,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU.mp4",
    "dauer": 17.92,
    "layout": "blur",
@@ -14824,7 +14824,7 @@
    "yt_titel": "Die Reaction Time OHNE | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU.mp4",
-   "fehlversuche": 1
+   "fehlversuche": 2
   },
   "HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i": {
    "id": "HonorableBreakableWoodpeckerPartyTime-f0XqeFdUDygooK9i",
@@ -16835,6 +16835,13 @@
    "ziel": "buffer_tiktok",
    "clip": "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
    "ts": 1798062429.6363654,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "LazySpeedyChamoisWoofer-qNpLrkTrTp2rRxsU",
+   "ts": 1798063634.5469208,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
