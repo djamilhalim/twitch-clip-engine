@@ -14136,7 +14136,7 @@
   "TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H": {
    "id": "TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H",
    "seit": 1798105787.7397897,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14144,7 +14144,7 @@
    "views": 220,
    "score": 8.0,
    "erstellt": "2026-12-23T22:44:24Z",
-   "aktualisiert": 1798105876.6746724,
+   "aktualisiert": 1798149780.8970156,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14153,7 +14153,8 @@
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H.mp4",
+   "fehler": "zu alt"
   },
   "RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q": {
    "id": "RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q",
@@ -14182,7 +14183,7 @@
   "DrabElatedScallionFeelsBadMan-HrlY9iwL1gHCq9Z_": {
    "id": "DrabElatedScallionFeelsBadMan-HrlY9iwL1gHCq9Z_",
    "seit": 1798105949.0963976,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "hugo",
@@ -14190,7 +14191,7 @@
    "views": 149,
    "score": 7.641025641025641,
    "erstellt": "2026-12-23T19:14:48Z",
-   "aktualisiert": 1798106058.929736,
+   "aktualisiert": 1798149780.8970213,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DrabElatedScallionFeelsBadMan-HrlY9iwL1gHCq9Z_.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14199,7 +14200,8 @@
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DrabElatedScallionFeelsBadMan-HrlY9iwL1gHCq9Z_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DrabElatedScallionFeelsBadMan-HrlY9iwL1gHCq9Z_.mp4",
+   "fehler": "zu alt"
   },
   "RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi": {
    "id": "RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi",
@@ -14680,7 +14682,7 @@
    "views": 883,
    "score": 160.54545454545453,
    "erstellt": "2026-12-24T13:12:37Z",
-   "aktualisiert": 1798148577.2600684,
+   "aktualisiert": 1798149781.888904,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14690,7 +14692,7 @@
    "yt_titel": "Fröhliche Weihnachten! Random Squads ne Freude machen! !ESN !Wolt !Nobomi !Prep… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc.mp4",
-   "fehlversuche": 1
+   "fehlversuche": 2
   },
   "IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU": {
    "id": "IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU",
@@ -16744,6 +16746,13 @@
    "ziel": "buffer_tiktok",
    "clip": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
    "ts": 1798148577.2600594,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
+   "ts": 1798149781.8888958,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
