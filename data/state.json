@@ -14847,6 +14847,74 @@
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy.mp4"
+  },
+  "SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9": {
+   "id": "SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9",
+   "seit": 1798132386.128616,
+   "status": "gepostet",
+   "streamer": "xrohat",
+   "quelle": "fokus",
+   "titel": "eli streamt auf netflix??",
+   "url": "https://www.twitch.tv/xrohat/clip/SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9",
+   "views": 91,
+   "score": 7.583333333333333,
+   "erstellt": "2026-12-23T14:12:44Z",
+   "aktualisiert": 1798132517.5775485,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9.mp4",
+   "dauer": 24.192,
+   "layout": "blur",
+   "transkript": "Er ist heute Abend auf Netflix live? Nein oder? Elite!",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Eli streamt auf netflix?? 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Eli streamt auf netflix?? | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9.mp4"
+  },
+  "GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq": {
+   "id": "GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq",
+   "seit": 1798132411.4968214,
+   "status": "warteschlange",
+   "streamer": "xrohat",
+   "quelle": "fokus",
+   "titel": "mert",
+   "url": "https://www.twitch.tv/xrohat/clip/GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq",
+   "views": 89,
+   "score": 7.416666666666667,
+   "erstellt": "2026-12-23T23:02:20Z",
+   "aktualisiert": 1798132473.911155,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "Boah, ich sag doch noch, ich hab nichts mehr überschielst. Bruder. auch meine Mutter türkischen Volkes. Die armen Land, die armen Land. Die mussten wir tanken in letzter Zeit haben. Boah, Jungs, ich kann nicht mehr Haar. Ich kann nicht mehr Haar. Boah.",
+   "gepostet_auf": [],
+   "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
+   "broadcaster_name": "xRohat",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq.mp4"
+  },
+  "AdorableShinySharkNononoCat-mqbb322PC16twSJ1": {
+   "id": "AdorableShinySharkNononoCat-mqbb322PC16twSJ1",
+   "seit": 1798132473.9225528,
+   "status": "warteschlange",
+   "streamer": "mertabimula",
+   "quelle": "fokus",
+   "titel": "schlafen",
+   "url": "https://www.twitch.tv/mertabimula/clip/AdorableShinySharkNononoCat-mqbb322PC16twSJ1",
+   "views": 211,
+   "score": 7.4035087719298245,
+   "erstellt": "2026-12-23T22:41:48Z",
+   "aktualisiert": 1798132503.670232,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AdorableShinySharkNononoCat-mqbb322PC16twSJ1.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | mertabimula #shorts",
+   "broadcaster_name": "mertabimula",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AdorableShinySharkNononoCat-mqbb322PC16twSJ1.mp4"
   }
  },
  "posts": [
@@ -16858,6 +16926,13 @@
    "ts": 1798127474.8644774,
    "ok": true,
    "id": "6b2d3f6861e424a9f8a040c4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9",
+   "ts": 1798132517.5775342,
+   "ok": true,
+   "id": "6b2d531a9b795f9a8db2a8ea"
   }
  ],
  "hype": {},
