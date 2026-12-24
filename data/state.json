@@ -14185,7 +14185,7 @@
   "SmilingSillyRutabagaDansGame-JVVzpegCrUL6w4cZ": {
    "id": "SmilingSillyRutabagaDansGame-JVVzpegCrUL6w4cZ",
    "seit": 1798026866.3915,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "o7 Maus",
@@ -14193,7 +14193,7 @@
    "views": 177,
    "score": 18.63157894736842,
    "erstellt": "2026-12-22T22:25:17Z",
-   "aktualisiert": 1798026930.2459338,
+   "aktualisiert": 1798071163.5113704,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SmilingSillyRutabagaDansGame-JVVzpegCrUL6w4cZ.mp4",
    "dauer": 22.677,
    "layout": "blur",
@@ -14202,7 +14202,8 @@
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SmilingSillyRutabagaDansGame-JVVzpegCrUL6w4cZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SmilingSillyRutabagaDansGame-JVVzpegCrUL6w4cZ.mp4",
+   "fehler": "zu alt"
   },
   "AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz": {
    "id": "AbstruseCulturedAlbatrossFloof-GnEIdw7rjueaHorz",
@@ -14255,7 +14256,7 @@
   "ExquisiteStrongJaguarEleGiggle-F19uigm9tn0mPzD2": {
    "id": "ExquisiteStrongJaguarEleGiggle-F19uigm9tn0mPzD2",
    "seit": 1798027043.5625277,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ist Alibou Mahé der schlechteste Spieler von allen bei diesem Turnier",
@@ -14263,7 +14264,7 @@
    "views": 41,
    "score": 10.25,
    "erstellt": "2026-12-22T22:19:52Z",
-   "aktualisiert": 1798027105.421127,
+   "aktualisiert": 1798071163.511375,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ExquisiteStrongJaguarEleGiggle-F19uigm9tn0mPzD2.mp4",
    "dauer": 38.741,
    "layout": "blur",
@@ -14272,7 +14273,8 @@
    "caption": "Ist Alibou Mahé der schlechteste Spieler von allen bei diesem Turnier 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ist Alibou Mahé der schlechteste Spieler von allen bei diesem Turnier | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ExquisiteStrongJaguarEleGiggle-F19uigm9tn0mPzD2.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ExquisiteStrongJaguarEleGiggle-F19uigm9tn0mPzD2.mp4",
+   "fehler": "zu alt"
   },
   "VastMoralChimpanzeeHassaanChop-7ydGfaux-09a4uAB": {
    "id": "VastMoralChimpanzeeHassaanChop-7ydGfaux-09a4uAB",
