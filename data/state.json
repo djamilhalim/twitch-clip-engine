@@ -14807,7 +14807,7 @@
   "ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk": {
    "id": "ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk",
    "seit": 1798087230.9949787,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Pokemonkarten Wert Voraussagung für 2031",
@@ -14815,12 +14815,14 @@
    "views": 73,
    "score": 13.272727272727273,
    "erstellt": "2026-12-23T18:31:18Z",
-   "aktualisiert": 1798087314.7968564,
+   "aktualisiert": 1798098310.1780407,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Pokemonkarten Wert Voraussagung für 2031 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Pokemonkarten Wert Voraussagung für 2031 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16880,6 +16882,13 @@
    "ts": 1798092235.9288492,
    "ok": true,
    "id": "6b2cb5ca2880381f193977ea"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk",
+   "ts": 1798098310.1780262,
+   "ok": true,
+   "id": "6b2ccd7bfbf01ead73fa6de1"
   }
  ],
  "hype": {},
