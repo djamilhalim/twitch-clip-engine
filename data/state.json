@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4",
    "fehler": "zu alt"
   },
-  "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48": {
-   "id": "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48",
-   "seit": 1796926586.7477822,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "sos auf der 3",
-   "url": "https://www.twitch.tv/papaplatte/clip/CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48",
-   "views": 65,
-   "score": 6.5,
-   "erstellt": "2026-12-08T19:22:10Z",
-   "aktualisiert": 1796926782.1245556,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48.mp4",
-   "dauer": 40.213,
-   "layout": "blur",
-   "transkript": "hat das Spiel aufgehört zu spielen. Goat it. Ach krass. Okay, was hab ich hier? Du warst dabei, bei was war ich dabei?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Sos auf der 3 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sos auf der 3 | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48.mp4"
-  },
   "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC": {
    "id": "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC",
    "seit": 1796926654.2774422,
@@ -14848,16 +14824,33 @@
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AdorableShinySharkNononoCat-mqbb322PC16twSJ1.mp4"
+  },
+  "RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2": {
+   "id": "RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2",
+   "seit": 1798137415.7047586,
+   "status": "gepostet",
+   "streamer": "alibumayetv",
+   "quelle": "fokus",
+   "titel": "jjj",
+   "url": "https://www.twitch.tv/alibumayetv/clip/RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2",
+   "views": 7,
+   "score": 1.4,
+   "erstellt": "2026-12-22T20:37:36Z",
+   "aktualisiert": 1798137523.3920877,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "her, wir müssen auf dieses Ding sprinten, auf dieses Trampolin. dann? Kannst du das mal machen? Einfach drauf rennen. Und dann verstecken wir uns hier in diesem Haus. Wo bist du denn? In der Zone drin oder außerhalb? Ja, Richtung Zone, Richtung Zone. Warte mal, wo bist du? Ich bin weiter links, kannst du nach links kommen? Ich sterbe gleich. Sind die Leute? Ja, ich bin tot. Ich bin mitgeschossen. Oh mein Gott. Ach, Scheiße. auch tot? Ja, ja. wir sind ich Engelke, ah, danke. Hä, was das gerade von dir? Du hast richtig Textkohl zu geben. Ja, okay, nee, sorry, war meiner. Die Kohl waren kacke sag ich Ja, war meiner, sorry. Man wusste gar nicht, wo man hin soll. Naja, verstehe. gut dann, viel Glück nächste Runde, Bro. Ja, danke.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
+   "broadcaster_name": "AliBumayeTV",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48",
-   "ts": 1796926782.1245406,
-   "ok": true,
-   "id": "6b1aed337e13a012529d6a26"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC",
@@ -16866,6 +16859,13 @@
    "ts": 1798136211.3713064,
    "ok": true,
    "id": "6b2d618961e424a9f8ad4278"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RepleteSincereSwanVoteYea-Sm3C0dZkj-xYHct2",
+   "ts": 1798137523.392073,
+   "ok": true,
+   "id": "6b2d66a917c09749fe128d0a"
   }
  ],
  "hype": {},
