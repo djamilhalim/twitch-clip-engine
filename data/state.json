@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx.mp4",
    "fehler": "zu alt"
   },
-  "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3": {
-   "id": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
-   "seit": 1796894901.5985405,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "azad",
-   "url": "https://www.twitch.tv/alibumayetv/clip/JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
-   "views": 265,
-   "score": 9.464285714285714,
-   "erstellt": "2026-12-08T15:44:52Z",
-   "aktualisiert": 1796898816.9420865,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3.mp4",
-   "dauer": 35.2,
-   "layout": "blur",
-   "transkript": "von Napalm mit den Sturrmasten, den richtigen Pitbulls, nicht diese Crack Pitbulls, sondern die guten kopierten, fetten Pitbulls. Dieses Militante mit den Fahnen und so, das auch daraus ist, auch auch entstanden. Das war eigentlich, das ist der erste Urvater von uns allen eigentlich. sage, habe ich auch schon tausendmal erzählt, kann ich noch mal erzählen. War der erste Deutschrapper, wo es nicht peinlich war? Ja, safe. Legende. Ich würde schaff 'n, zu 'n.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3.mp4"
-  },
   "SpicyCrispyUdonRaccAttack-YRHlHaduys2CjS5M": {
    "id": "SpicyCrispyUdonRaccAttack-YRHlHaduys2CjS5M",
    "seit": 1796894956.9740489,
@@ -14897,7 +14873,7 @@
   "RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q": {
    "id": "RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q",
    "seit": 1798105876.6946726,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli&willi shem island",
@@ -14905,12 +14881,14 @@
    "views": 154,
    "score": 7.897435897435898,
    "erstellt": "2026-12-23T19:59:23Z",
-   "aktualisiert": 1798105949.0763745,
+   "aktualisiert": 1798108572.9331863,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q.mp4",
    "dauer": 39.957,
    "layout": "blur",
    "transkript": "sag euch mal eine Sache! auch so. Guck mal die Augen. Was ist passiert? Ich dachte ist peinlich nach gestern. Aber jemand hat sie übertroffen. Er fängt mit an. Alter. Bruder kann kannst die irisch Ansprache wahr nicht so gut, dass er halb ist. Batista. Bruder kann sein Erzünder gleich Batista Bruder kann platzen. Er ist tot einfach nach diesem Das kann.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli&willi shem island 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli&willi shem island | marli #shorts",
    "broadcaster_name": "marli",
@@ -14962,13 +14940,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
-   "ts": 1796898816.9420724,
-   "ok": true,
-   "id": "6b1a7ff6971a0e44b3df1fe8"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BrainySucculentNarwhalRuleFive-4-IxkV5TH1r4boHd",
@@ -16970,6 +16941,13 @@
    "ts": 1798103380.206936,
    "ok": true,
    "id": "6b2ce152fbf01ead730103c1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RefinedSquareChickenFailFish-XUvyyco9sp4GL4-Q",
+   "ts": 1798108572.9331713,
+   "ok": true,
+   "id": "6b2cf5922880381f194df04e"
   }
  ],
  "hype": {},
