@@ -277,30 +277,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF.mp4"
   },
-  "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4": {
-   "id": "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4",
-   "seit": 1796912791.3256497,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "DWA",
-   "url": "https://www.twitch.tv/xrohat/clip/FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4",
-   "views": 55,
-   "score": 7.857142857142857,
-   "erstellt": "2026-12-08T18:44:43Z",
-   "aktualisiert": 1796914176.7751212,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "jemand hat gerade 4000 geschrieben, vielleicht ist noch nicht aktualisiert. Sollen wir direkt Insta -Reinfolgen an TikTok Ja Leute, checkt alle Philokazablanke Instagram und TikTok, er macht mir mein Tattoo. der das reinschreiben kann. Andy Mott, könnt ihr den Link von Philokazablanke seinen Dings reinschicken? Von seinen TikTok und Instagram? Guck mal bitte, was Montee mir geschickt hat. Montee schickt mir ein Bild und schreibt dazu, bald so bei ihm. dann dieses Bild schufen. Ey Bruder, das ist wirklich crazy. Wenn man erstmal versteht, Digger, dann hat das Sinn. Ja, aber jedes Tattoo mein Körper gesammelt. Auf ersten Blick denkt man sich, was hat der da, was soll das, Digger? Aber jetzt stellen wir vor, Digger, du erklärst den Leuten das, dann checken die. Weißt du, ich mein? Wenn Digger es gibt, es gibt keinen, der das genau so macht. gibt keinen, man.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4.mp4"
-  },
   "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu": {
    "id": "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu",
    "seit": 1796912863.0345683,
@@ -14827,13 +14803,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FlirtyPatientNigiriRalpherZ-YSRdYtWn6bwYbel4",
-   "ts": 1796914176.7751071,
-   "ok": true,
-   "id": "6b1abbffd24bc3f47c23c8be"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MotionlessHotCasettePeoplesChamp-IpAU-3o0Bn0JXT6j",
