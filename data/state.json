@@ -1,28 +1,5 @@
 {
  "clips": {
-  "RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc": {
-   "id": "RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc",
-   "seit": 1796856293.8720098,
-   "status": "verworfen",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "trymacs – Chat-Moment in Put Out the Sun",
-   "url": "https://www.twitch.tv/trymacs/clip/RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc",
-   "views": 33,
-   "score": 13.2,
-   "erstellt": "2026-12-09T15:14:34Z",
-   "aktualisiert": 1796900019.8375127,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Wo hatte ich mein Auto? Sehr gut gebalanced. hier wahrscheinlich. Wie viele Leute denken jetzt wirklich, dass das Sonne ist? Das macht mich das Einzige, dass ich ein bisschen sauer macht. Das ist das unlogischste Game. Weil ist leises aussieht jetzt, viele Kinder denken, das ist die Sonne. Einfach ein Planet aus Lava. Das fakt mich halt ab, dass das jetzt einige Leute einfach denken werden. Vielleicht sind wir auch einfach nur riesig.",
-   "gepostet_auf": [],
-   "caption": "Trymacs – Chat-Moment in Put Out the Sun 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs – Chat-Moment in Put Out the Sun | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RelatedFurtiveDotterelOSfrog-SYfq-K47bmijzjlc.mp4",
-   "fehler": "zu alt"
-  },
   "SmokyOpenGooseCharlieBitMe-ZAROxCYI3PIB1jrm": {
    "id": "SmokyOpenGooseCharlieBitMe-ZAROxCYI3PIB1jrm",
    "seit": 1796857656.2005284,
@@ -14468,7 +14445,7 @@
   "SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD": {
    "id": "SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD",
    "seit": 1798066045.2697027,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Komplette Firma Teamchemie",
@@ -14476,7 +14453,7 @@
    "views": 249,
    "score": 16.06451612903226,
    "erstellt": "2026-12-23T01:06:42Z",
-   "aktualisiert": 1798066159.5426953,
+   "aktualisiert": 1798109776.1156187,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD.mp4",
    "dauer": 48.966667,
    "layout": "blur",
@@ -14486,7 +14463,8 @@
    "yt_titel": "Komplette Firma Teamchemie | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SneakyJoyousCattlePanicVis-OkY39s6AxzzGiATD.mp4",
-   "fehlversuche": 1
+   "fehlversuche": 1,
+   "fehler": "zu alt"
   },
   "PunchyFaintEggplantTBTacoRight-svCxZLJSTPph8Fkv": {
    "id": "PunchyFaintEggplantTBTacoRight-svCxZLJSTPph8Fkv",
