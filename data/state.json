@@ -14804,7 +14804,7 @@
   "GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq": {
    "id": "GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq",
    "seit": 1798132411.4968214,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "mert",
@@ -14812,12 +14812,14 @@
    "views": 89,
    "score": 7.416666666666667,
    "erstellt": "2026-12-23T23:02:20Z",
-   "aktualisiert": 1798132473.911155,
+   "aktualisiert": 1798136211.371322,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Boah, ich sag doch noch, ich hab nichts mehr überschielst. Bruder. auch meine Mutter türkischen Volkes. Die armen Land, die armen Land. Die mussten wir tanken in letzter Zeit haben. Boah, Jungs, ich kann nicht mehr Haar. Ich kann nicht mehr Haar. Boah.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16857,6 +16859,13 @@
    "ts": 1798133793.1626377,
    "ok": true,
    "id": "6b2d58169b795f9a8db462bd"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GlutenFreeWildPuffinJebaited-h5WQd-1jBa_b_7iq",
+   "ts": 1798136211.3713064,
+   "ok": true,
+   "id": "6b2d618961e424a9f8ad4278"
   }
  ],
  "hype": {},
