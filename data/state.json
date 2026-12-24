@@ -14716,7 +14716,7 @@
   "SullenBetterCobblerPeteZarollTie-9Uotxnc4FBdHhyJH": {
    "id": "SullenBetterCobblerPeteZarollTie-9Uotxnc4FBdHhyJH",
    "seit": 1798117549.887867,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hahaha",
@@ -14724,12 +14724,14 @@
    "views": 95,
    "score": 6.129032258064516,
    "erstellt": "2026-12-23T14:00:28Z",
-   "aktualisiert": 1798117620.302535,
+   "aktualisiert": 1798122650.5103612,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SullenBetterCobblerPeteZarollTie-9Uotxnc4FBdHhyJH.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16833,6 +16835,13 @@
    "ts": 1798121434.394237,
    "ok": true,
    "id": "6b2d27cfcf4001168b80bd32"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SullenBetterCobblerPeteZarollTie-9Uotxnc4FBdHhyJH",
+   "ts": 1798122650.5103452,
+   "ok": true,
+   "id": "6b2d2c90ff9810dc9c1d03c8"
   }
  ],
  "hype": {},
