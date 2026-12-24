@@ -230,30 +230,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CheerfulBenevolentClipsmomKevinTurtle-hGf6QoV4alkIfG4P.mp4",
    "fehler": "zu alt"
   },
-  "IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF": {
-   "id": "IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF",
-   "seit": 1796912720.9630606,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Eli Rohat Nachrivht an frauen",
-   "url": "https://www.twitch.tv/eliasn97/clip/IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF",
-   "views": 43,
-   "score": 8.6,
-   "erstellt": "2026-12-08T23:01:22Z",
-   "aktualisiert": 1796929218.2672186,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "mal, klipp das mal, Bruder. An alle Mädels da draußen. Ich schwöre, schaut mal bisschen mehr Twitch bei so weiblichen Schümerinnen. Es gibt eigentlich wirklich viele weibliche Schümerinnen, die machen gute Content und so. Die haben immer so 80, 90 Prozent weibliche männliche Zuschauer. Egal, wenn mehr Frauen Twitch gucken würden, das wäre so krass für die. Frauen geben auch so viel Geld aus. Jedes Mal, wenn ich sehe, was die sich bestellen und so. Kaufkraft von Frauen ist so hoch bei so verschiedenen Dingen. Die sind da am Start. Wie oft Melina hier Sachen bestellt, auch schon vorher, bevor Kohle da war und so. Die sind sehr da,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Eli Rohat Nachrivht an frauen 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Eli Rohat Nachrivht an frauen | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF.mp4"
-  },
   "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu": {
    "id": "FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu",
    "seit": 1796912863.0345683,
@@ -14644,7 +14620,7 @@
   "ClearFinePenguinMikeHogu-TjEMRvzXqZmorrBL": {
    "id": "ClearFinePenguinMikeHogu-TjEMRvzXqZmorrBL",
    "seit": 1798118949.6889515,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "SidneyEweka · Live-Moment",
@@ -14652,12 +14628,14 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-23T19:00:32Z",
-   "aktualisiert": 1798119003.574142,
+   "aktualisiert": 1798139942.5005314,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ClearFinePenguinMikeHogu-TjEMRvzXqZmorrBL.mp4",
    "dauer": 45.0,
    "layout": "blur",
    "transkript": "will nicht ich geb's dir noch mal zurückkommen, ich hab aber zwei Latte. Wir gehen rein, letzte Challenge. Fünf Bälle vom Torhüter, liegen, Abschluss, du bist zwei hast drei Macht, nein. Mach einen Tor. Allein zwei Tore zu machen ist schon schwer. Das ist schon Erwirft mal, manchmal spielt er am Komm. Nein, Andi. ist eigentlich Minus. Rutscher. wegfliegt. ein Minus. Rutscher. Rutscher.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka · Live-Moment 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka · Live-Moment | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14827,13 +14805,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF",
-   "ts": 1796929218.2672024,
-   "ok": true,
-   "id": "6b1af6b5852692b83dffbf47"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA",
@@ -16835,6 +16806,13 @@
    "ts": 1798137523.392073,
    "ok": true,
    "id": "6b2d66a917c09749fe128d0a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ClearFinePenguinMikeHogu-TjEMRvzXqZmorrBL",
+   "ts": 1798139942.500516,
+   "ok": true,
+   "id": "6b2d701c799bc4be8f336269"
   }
  ],
  "hype": {},
