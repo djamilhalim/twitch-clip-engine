@@ -300,30 +300,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FantasticHelpfulLeopardNotLikeThis-OVGwdm57uyEClCvu.mp4",
    "fehler": "zu alt"
   },
-  "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv": {
-   "id": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
-   "seit": 1796912928.4305851,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "marli2",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
-   "views": 20,
-   "score": 5.714285714285714,
-   "erstellt": "2026-12-09T14:46:24Z",
-   "aktualisiert": 1796924178.0934582,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv.mp4",
-   "dauer": 34.969002,
-   "layout": "blur",
-   "transkript": "Warte hier meine lieben der friede und die sind dieses ein und an alle die dieses video sehen und zwar möchte ich noch mal was über mali sagen Guckt euch das selbst an wie krank und wie dämonisch das ist komplett unter mk sieht ihr das mein lieber mali doch noch mal müssen ihr möchte noch mal mit ihr reden über die ganzen rittuale erwidrigungs rittuale Dings auch elio und so und auch allerdings auch war auch hier schon",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv.mp4"
-  },
   "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA": {
    "id": "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA",
    "seit": 1796915519.5738912,
@@ -14873,7 +14849,7 @@
   "AdorableShinySharkNononoCat-mqbb322PC16twSJ1": {
    "id": "AdorableShinySharkNononoCat-mqbb322PC16twSJ1",
    "seit": 1798132473.9225528,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "schlafen",
@@ -14881,12 +14857,14 @@
    "views": 211,
    "score": 7.4035087719298245,
    "erstellt": "2026-12-23T22:41:48Z",
-   "aktualisiert": 1798132503.670232,
+   "aktualisiert": 1798133793.162654,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AdorableShinySharkNononoCat-mqbb322PC16twSJ1.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14894,13 +14872,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
-   "ts": 1796924178.0934432,
-   "ok": true,
-   "id": "6b1ae307d8ebe6dfeac3116b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CleanAgreeableDonutShadyLulu-t_Px3lssOPqUMm48",
@@ -16902,6 +16873,13 @@
    "ts": 1798132517.5775342,
    "ok": true,
    "id": "6b2d531a9b795f9a8db2a8ea"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AdorableShinySharkNononoCat-mqbb322PC16twSJ1",
+   "ts": 1798133793.1626377,
+   "ok": true,
+   "id": "6b2d58169b795f9a8db462bd"
   }
  ],
  "hype": {},
