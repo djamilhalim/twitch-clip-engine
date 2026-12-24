@@ -14234,7 +14234,7 @@
   "SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz": {
    "id": "SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz",
    "seit": 1798087187.2092867,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "mert dteht auf",
@@ -14242,7 +14242,7 @@
    "views": 178,
    "score": 16.181818181818183,
    "erstellt": "2026-12-23T22:59:59Z",
-   "aktualisiert": 1798087230.978822,
+   "aktualisiert": 1798131181.8725243,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14251,7 +14251,8 @@
    "caption": "Mert dteht auf 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert dteht auf | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz.mp4",
+   "fehler": "zu alt"
   },
   "ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk": {
    "id": "ExcitedBigSproutWoofer-p1BrbOfh2YEj7Jvk",
@@ -14280,7 +14281,7 @@
   "ResilientEnergeticEagleOSkomodo-9L4JnFGzi5betzYL": {
    "id": "ResilientEnergeticEagleOSkomodo-9L4JnFGzi5betzYL",
    "seit": 1798087314.8129387,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Shem Coach küsst Rohat",
@@ -14288,7 +14289,7 @@
    "views": 143,
    "score": 13.0,
    "erstellt": "2026-12-23T15:06:05Z",
-   "aktualisiert": 1798087337.1198597,
+   "aktualisiert": 1798131181.8725274,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ResilientEnergeticEagleOSkomodo-9L4JnFGzi5betzYL.mp4",
    "dauer": 12.3123,
    "layout": "blur",
@@ -14297,12 +14298,13 @@
    "caption": "Shem Coach küsst Rohat 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Shem Coach küsst Rohat | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ResilientEnergeticEagleOSkomodo-9L4JnFGzi5betzYL.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ResilientEnergeticEagleOSkomodo-9L4JnFGzi5betzYL.mp4",
+   "fehler": "zu alt"
   },
   "DeadPlayfulOstrichDBstyle-zQ74kkndunIplJfM": {
    "id": "DeadPlayfulOstrichDBstyle-zQ74kkndunIplJfM",
    "seit": 1798087337.13583,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "hahahahahha",
@@ -14310,7 +14312,7 @@
    "views": 349,
    "score": 12.925925925925926,
    "erstellt": "2026-12-23T22:43:37Z",
-   "aktualisiert": 1798087420.746617,
+   "aktualisiert": 1798131181.8725293,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DeadPlayfulOstrichDBstyle-zQ74kkndunIplJfM.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14319,7 +14321,8 @@
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DeadPlayfulOstrichDBstyle-zQ74kkndunIplJfM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DeadPlayfulOstrichDBstyle-zQ74kkndunIplJfM.mp4",
+   "fehler": "zu alt"
   },
   "PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__": {
    "id": "PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__",
