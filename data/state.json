@@ -1,28 +1,5 @@
 {
  "clips": {
-  "AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k": {
-   "id": "AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k",
-   "seit": 1796821213.0103514,
-   "status": "verworfen",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "RayRapani",
-   "url": "https://www.twitch.tv/xrohat/clip/AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k",
-   "views": 85,
-   "score": 8.947368421052632,
-   "erstellt": "2026-12-08T22:28:15Z",
-   "aktualisiert": 1796865379.6313314,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "Clip gesehen von Glekmeyer, wo er mit einem Typen, der auch so streamt, aber es funktioniert nicht so ganz gesprochen hat und er hat ihn so nach Tipps gefragt und ich schwöre es ist auch so, Bro wenn du was du machst, gut machst über einen längeren Zeitraum lasse so ein Jahr, zwei Jahre, wenn es wirklich gut ist, dann wird es auch funktionieren",
-   "gepostet_auf": [],
-   "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmericanTameWalletMVGame-CJWTJkf3N-GVyu1k.mp4",
-   "fehler": "zu alt"
-  },
   "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8": {
    "id": "TameVictoriousWolverineHeyGuys-cPPztZeR3WWtoFJ8",
    "seit": 1796822637.7944667,
@@ -14327,7 +14304,7 @@
   "StormyAthleticAnteaterAllenHuhu-YlquKctmEUs52-hf": {
    "id": "StormyAthleticAnteaterAllenHuhu-YlquKctmEUs52-hf",
    "seit": 1798030851.5806339,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "der GOTY",
@@ -14335,7 +14312,7 @@
    "views": 305,
    "score": 8.356164383561644,
    "erstellt": "2026-12-22T20:59:21Z",
-   "aktualisiert": 1798030885.470432,
+   "aktualisiert": 1798075155.5364547,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_StormyAthleticAnteaterAllenHuhu-YlquKctmEUs52-hf.mp4",
    "dauer": 19.35,
    "layout": "blur",
@@ -14344,12 +14321,13 @@
    "caption": "Der GOTY 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der GOTY | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_StormyAthleticAnteaterAllenHuhu-YlquKctmEUs52-hf.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_StormyAthleticAnteaterAllenHuhu-YlquKctmEUs52-hf.mp4",
+   "fehler": "zu alt"
   },
   "OddVainFennelOhMyDog-O92Dm_kwr3RWtpFu": {
    "id": "OddVainFennelOhMyDog-O92Dm_kwr3RWtpFu",
    "seit": 1798030885.4900734,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "warum er brille auf hatte",
@@ -14357,7 +14335,7 @@
    "views": 104,
    "score": 8.32,
    "erstellt": "2026-12-22T16:01:53Z",
-   "aktualisiert": 1798030938.6891587,
+   "aktualisiert": 1798075155.5364585,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_OddVainFennelOhMyDog-O92Dm_kwr3RWtpFu.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14366,7 +14344,8 @@
    "caption": "Warum er brille auf hatte 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Warum er brille auf hatte | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OddVainFennelOhMyDog-O92Dm_kwr3RWtpFu.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OddVainFennelOhMyDog-O92Dm_kwr3RWtpFu.mp4",
+   "fehler": "zu alt"
   },
   "CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc": {
    "id": "CuriousPiliableBeaverBloodTrail-Lcq38J4VEW9rvNfc",
