@@ -14716,7 +14716,7 @@
   "AntediluvianFairHippoAMPTropPunch-VQ54Ukw7_1mCTl_E": {
    "id": "AntediluvianFairHippoAMPTropPunch-VQ54Ukw7_1mCTl_E",
    "seit": 1798118837.0215843,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli isst richtig süüüüßß wie ne maus",
@@ -14724,12 +14724,14 @@
    "views": 113,
    "score": 5.380952380952381,
    "erstellt": "2026-12-23T20:40:14Z",
-   "aktualisiert": 1798118876.6857362,
+   "aktualisiert": 1798127474.864493,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AntediluvianFairHippoAMPTropPunch-VQ54Ukw7_1mCTl_E.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Ja, aber er chillt doch gerade ganz groß. Küst mich. Aber warte! Ich fühle es groß. Aber die Maus erst mal. gibt doch einfach meinen Dance. Left Dance, Left Dance, Left Dance! Schascha, schascha, schascha! Leute, das geht los hier. Wir holen euch ab. Dance, Left Dance, Left Dance! da wird umgelegt, aber vor Bild ein direkter Einstieg.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli isst richtig süüüßß wie ne maus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli isst richtig süüüßß wie ne maus | marli #shorts",
    "broadcaster_name": "marli",
@@ -16811,6 +16813,13 @@
    "ts": 1798122650.5103452,
    "ok": true,
    "id": "6b2d2c90ff9810dc9c1d03c8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AntediluvianFairHippoAMPTropPunch-VQ54Ukw7_1mCTl_E",
+   "ts": 1798127474.8644774,
+   "ok": true,
+   "id": "6b2d3f6861e424a9f8a040c4"
   }
  ],
  "hype": {},
