@@ -14719,7 +14719,7 @@
   "PlausibleFrozenDonutDxAbomb-hTBJfYyUnLEIGEln": {
    "id": "PlausibleFrozenDonutDxAbomb-hTBJfYyUnLEIGEln",
    "seit": 1798072368.6868699,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Mert Clip",
@@ -14727,12 +14727,14 @@
    "views": 481,
    "score": 45.80952380952381,
    "erstellt": "2026-12-23T22:59:10Z",
-   "aktualisiert": 1798072476.6095529,
+   "aktualisiert": 1798092235.9288638,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PlausibleFrozenDonutDxAbomb-hTBJfYyUnLEIGEln.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "war... hoffe, er liegt seine Nummer. Ich hoffe, er liegt seine Nummer. Ich hoffe, er liegt seinen Arschloch. mal, komm mal. Ah. mal. ein Pferd. Wir hatten ein Pferd.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert Clip 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert Clip | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16902,6 +16904,13 @@
    "ts": 1798067553.9961958,
    "ok": true,
    "id": "6b2c5557f4651c6202bf0c88"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlausibleFrozenDonutDxAbomb-hTBJfYyUnLEIGEln",
+   "ts": 1798092235.9288492,
+   "ok": true,
+   "id": "6b2cb5ca2880381f193977ea"
   }
  ],
  "hype": {},
