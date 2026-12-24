@@ -14897,7 +14897,7 @@
   "TameHelplessYogurtCharlieBitMe-A6fv0jaBnTo2foGq": {
    "id": "TameHelplessYogurtCharlieBitMe-A6fv0jaBnTo2foGq",
    "seit": 1798112313.3160665,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "mert wacht auf",
@@ -14905,12 +14905,14 @@
    "views": 118,
    "score": 7.375,
    "erstellt": "2026-12-23T23:00:14Z",
-   "aktualisiert": 1798112432.5678072,
+   "aktualisiert": 1798113781.9549403,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TameHelplessYogurtCharlieBitMe-A6fv0jaBnTo2foGq.mp4",
    "dauer": 60.00995,
    "layout": "blur",
    "transkript": "auch zu. ist das Barroa so? ist ja… komm, komm… Handy. Komm, sein Handy. Komm, sein Handy. hoffe er seine Nummer. Ich hoffe er libt seine Nummer. Ich hoffe er libt seine Nummer. Ich hoffe er libt seine Haarschlag. Ja, ich ich hoffe er libt seine Haarschlag. weg! hoffe er wird gewandt. Schau mal die Penner! Er sieht wirklich aus wie ein Penner. Komm mal, mal, komm mal! Mehr Mutter! Stoppen! wird gewandt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert wacht auf 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert wacht auf | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16948,6 +16950,13 @@
    "ts": 1798108572.9331713,
    "ok": true,
    "id": "6b2cf5922880381f194df04e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TameHelplessYogurtCharlieBitMe-A6fv0jaBnTo2foGq",
+   "ts": 1798113781.9549253,
+   "ok": true,
+   "id": "6b2d09ebb187c1e57cbbc1e9"
   }
  ],
  "hype": {},
