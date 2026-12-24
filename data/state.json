@@ -14781,6 +14781,29 @@
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul.mp4"
+  },
+  "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS": {
+   "id": "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
+   "seit": 1798152313.9873602,
+   "status": "warteschlange",
+   "streamer": "trymacs",
+   "quelle": "fokus",
+   "titel": "Fröhliche Weihnachten! Random Squads ne Freude machen! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
+   "url": "https://www.twitch.tv/trymacs/clip/BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
+   "views": 296,
+   "score": 53.81818181818182,
+   "erstellt": "2026-12-24T12:47:43Z",
+   "aktualisiert": 1798152411.727858,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BitterIronicDolphinUWot-mZMKuv3sGR73UKmS.mp4",
+   "dauer": 60.01,
+   "layout": "blur",
+   "transkript": "Frohe Weihnachten! schön! Ich bin mal hier. Oh, bei mir, bei mir! die Kranze im Büro. Geht alles gar nicht mehr. Wie ist die, habe ich? Ja, was Name? Okay, ja, nicht so gut. Los, Trimax. bin der echte. habe ihn. Wo quittet man Game? ist das?",
+   "gepostet_auf": [],
+   "caption": "Fröhliche Weihnachten! Random Squads ne Freude machen! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Fröhliche Weihnachten! Random Squads ne Freude machen! !ESN !Wolt !Nobomi !Prep… | Trymacs #shorts",
+   "broadcaster_name": "Trymacs",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BitterIronicDolphinUWot-mZMKuv3sGR73UKmS.mp4",
+   "fehlversuche": 1
   }
  },
  "posts": [
@@ -16804,6 +16827,13 @@
    "ziel": "buffer_tiktok",
    "clip": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
    "ts": 1798151110.3528235,
+   "ok": false,
+   "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
+   "ts": 1798152411.7278504,
    "ok": false,
    "info": "You have already scheduled the maximum number of video posts TikTok allows in a day (15). Please consider scheduling this post for another day."
   }
