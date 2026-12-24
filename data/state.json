@@ -300,30 +300,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpookyIcySnakeChocolateRain-VXE9utQZ4sjVOC5p.mp4",
    "fehler": "zu alt"
   },
-  "BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_": {
-   "id": "BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_",
-   "seit": 1796906443.4503953,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "o7",
-   "url": "https://www.twitch.tv/papaplatte/clip/BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_",
-   "views": 66,
-   "score": 6.6,
-   "erstellt": "2026-12-08T17:46:02Z",
-   "aktualisiert": 1796906497.1898785,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_.mp4",
-   "dauer": 8.32,
-   "layout": "blur",
-   "transkript": "der schalke Tabellenplatz. Kracht da? Dann den auch einmal einblenden. Sehr gut, liebe Grüße, ich wünsche euch weiterhin viel Erfolg, Leute.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_.mp4"
-  },
   "StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g": {
    "id": "StrangeDeliciousPuffinCharlietheUnicorn-Ex84rgHBE5994G-g",
    "seit": 1796906455.8255782,
@@ -14401,7 +14377,7 @@
   "PeppyCrispyBasenjiDancingBanana-LXiXiftAvJvdklMQ": {
    "id": "PeppyCrispyBasenjiDancingBanana-LXiXiftAvJvdklMQ",
    "seit": 1798072476.6248982,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "SCHLAFLIED FÜR OPA",
@@ -14409,7 +14385,7 @@
    "views": 422,
    "score": 20.095238095238095,
    "erstellt": "2026-12-23T22:41:22Z",
-   "aktualisiert": 1798072519.5087357,
+   "aktualisiert": 1798116189.35148,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PeppyCrispyBasenjiDancingBanana-LXiXiftAvJvdklMQ.mp4",
    "dauer": 34.154,
    "layout": "blur",
@@ -14418,12 +14394,13 @@
    "caption": "SCHLAFLIED FÜR OPA 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SCHLAFLIED FÜR OPA | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PeppyCrispyBasenjiDancingBanana-LXiXiftAvJvdklMQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PeppyCrispyBasenjiDancingBanana-LXiXiftAvJvdklMQ.mp4",
+   "fehler": "zu alt"
   },
   "HelplessDirtyStrawberryEagleEye-3kYGl13eL9tunVQT": {
    "id": "HelplessDirtyStrawberryEagleEye-3kYGl13eL9tunVQT",
    "seit": 1798072519.5258157,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "top 5",
@@ -14431,7 +14408,7 @@
    "views": 73,
    "score": 16.22222222222222,
    "erstellt": "2026-12-23T19:28:42Z",
-   "aktualisiert": 1798072562.386272,
+   "aktualisiert": 1798116189.351484,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_HelplessDirtyStrawberryEagleEye-3kYGl13eL9tunVQT.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14440,12 +14417,13 @@
    "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HelplessDirtyStrawberryEagleEye-3kYGl13eL9tunVQT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_HelplessDirtyStrawberryEagleEye-3kYGl13eL9tunVQT.mp4",
+   "fehler": "zu alt"
   },
   "FaithfulResourcefulChoughFailFish-bHRNfMFXxQdWn_qB": {
    "id": "FaithfulResourcefulChoughFailFish-bHRNfMFXxQdWn_qB",
    "seit": 1798072562.401651,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "mert off",
@@ -14453,7 +14431,7 @@
    "views": 249,
    "score": 11.857142857142858,
    "erstellt": "2026-12-23T23:00:55Z",
-   "aktualisiert": 1798072694.4201655,
+   "aktualisiert": 1798116189.3514867,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FaithfulResourcefulChoughFailFish-bHRNfMFXxQdWn_qB.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14462,7 +14440,8 @@
    "caption": "Mert off 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert off | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FaithfulResourcefulChoughFailFish-bHRNfMFXxQdWn_qB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FaithfulResourcefulChoughFailFish-bHRNfMFXxQdWn_qB.mp4",
+   "fehler": "zu alt"
   },
   "SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz": {
    "id": "SmellySaltyWatercressKeyboardCat-GQeYPMREyMNXfIhz",
@@ -14715,7 +14694,7 @@
   "RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi": {
    "id": "RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi",
    "seit": 1798106058.9498386,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "WIN CHALLENGE MIT DEN JUNGS 🤬🔥 |  !iconleague  !lyora !eligella !gaming !uncut  !clips",
@@ -14723,12 +14702,14 @@
    "views": 185,
    "score": 7.115384615384615,
    "erstellt": "2026-12-23T13:45:49Z",
-   "aktualisiert": 1798106154.7388937,
+   "aktualisiert": 1798116201.3226087,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Was ist mit Netflix? Blah, blah. Fragen sind so schnell, ich bin voll überfordert. Ich hoffe, dass gleich wieder kommt, weil meine Pfanne ist an. Und ich erhitze gerade Öl und ich rieche schon, dass es hier anbrennt. Sorry, bin wieder da. Ich musste kurz die Pfanne retten. Gleich Feueralarmen ist hier noch in der alten Wohnung. Das war aber auch so dumm gemacht, weil es war eine offene Küche. glaube, so 3 Meter von der Küche entfernt war oben der Feuermelder. Es ist ja klar, dass der mal angeht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "WIN CHALLENGE MIT DEN JUNGS 🤬🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "WIN CHALLENGE MIT DEN JUNGS 🤬🔥 | !iconleague !lyora !eligella !gaming !uncut !… | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14826,13 +14807,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BreakableEnergeticWebBIRB-7Xp70HfcagWmCjf_",
-   "ts": 1796906497.1898644,
-   "ok": true,
-   "id": "6b1a9dff0cf73148a3785861"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SpookyHeartlessEagleGingerPower-IaSGvTC8i7nZXcnY",
@@ -16834,6 +16808,13 @@
    "ts": 1798113781.9549253,
    "ok": true,
    "id": "6b2d09ebb187c1e57cbbc1e9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RacyIgnorantHerbsResidentSleeper-o37FGe5DBsMrxmRi",
+   "ts": 1798116201.3225942,
+   "ok": true,
+   "id": "6b2d135f19ced2050ab5511b"
   }
  ],
  "hype": {},
