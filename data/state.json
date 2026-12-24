@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4",
    "fehler": "zu alt"
   },
-  "IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7": {
-   "id": "IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7",
-   "seit": 1796926707.3175306,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "MARLI RAIDET FATIH 🙌🏽❤️❤️❤️ 2nd TIME",
-   "url": "https://www.twitch.tv/marli/clip/IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7",
-   "views": 14,
-   "score": 2.5454545454545454,
-   "erstellt": "2026-12-10T13:00:13Z",
-   "aktualisiert": 1796932856.5554736,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7.mp4",
-   "dauer": 34.283333,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "MARLI RAIDET FATIH 🙌🏽❤️❤️❤️ 2nd TIME 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "MARLI RAIDET FATIH 🙌🏽❤️❤️❤️ 2nd TIME | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7.mp4"
-  },
   "SourDifficultMoonTwitchRaid-3mq5yWGOVZ8V50Ys": {
    "id": "SourDifficultMoonTwitchRaid-3mq5yWGOVZ8V50Ys",
    "seit": 1796935264.988304,
@@ -14160,7 +14136,7 @@
   "PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__": {
    "id": "PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__",
    "seit": 1798099514.4374564,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "glurak",
@@ -14168,7 +14144,7 @@
    "views": 62,
    "score": 10.333333333333334,
    "erstellt": "2026-12-23T19:42:06Z",
-   "aktualisiert": 1798099573.9893265,
+   "aktualisiert": 1798143566.512991,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__.mp4",
    "dauer": 32.883333,
    "layout": "blur",
@@ -14177,7 +14153,8 @@
    "caption": "Trymacs rastet komplett aus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs rastet komplett aus | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PoliteSaltyAmazonPRChase-sVe6kfKowME7VB__.mp4",
+   "fehler": "zu alt"
   },
   "WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t": {
    "id": "WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t",
@@ -14206,7 +14183,7 @@
   "VastSpineyGrassBrokeBack-DZK2BMPHxiN1_Equ": {
    "id": "VastSpineyGrassBrokeBack-DZK2BMPHxiN1_Equ",
    "seit": 1798099595.9966109,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Nasip",
@@ -14214,7 +14191,7 @@
    "views": 151,
    "score": 10.066666666666666,
    "erstellt": "2026-12-23T18:57:10Z",
-   "aktualisiert": 1798099702.7724323,
+   "aktualisiert": 1798143566.512996,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_VastSpineyGrassBrokeBack-DZK2BMPHxiN1_Equ.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14223,12 +14200,13 @@
    "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_VastSpineyGrassBrokeBack-DZK2BMPHxiN1_Equ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_VastSpineyGrassBrokeBack-DZK2BMPHxiN1_Equ.mp4",
+   "fehler": "zu alt"
   },
   "FineCarefulFungusHeyGuys-AoXw8kXyyp4i9vcR": {
    "id": "FineCarefulFungusHeyGuys-AoXw8kXyyp4i9vcR",
    "seit": 1798099702.7930272,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "\"ICH KANN IHN HOLEN\" unser goty....",
@@ -14236,7 +14214,7 @@
    "views": 206,
    "score": 8.956521739130435,
    "erstellt": "2026-12-23T20:00:06Z",
-   "aktualisiert": 1798099767.3576918,
+   "aktualisiert": 1798143566.512998,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FineCarefulFungusHeyGuys-AoXw8kXyyp4i9vcR.mp4",
    "dauer": 36.288,
    "layout": "blur",
@@ -14245,7 +14223,8 @@
    "caption": "\"ICH KANN IHN HOLEN\" unser goty... 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "\"ICH KANN IHN HOLEN\" unser goty... | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FineCarefulFungusHeyGuys-AoXw8kXyyp4i9vcR.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FineCarefulFungusHeyGuys-AoXw8kXyyp4i9vcR.mp4",
+   "fehler": "zu alt"
   },
   "TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H": {
    "id": "TawdrySuccessfulSalamanderDuDudu-MUS6V4fI5lJlmG0H",
@@ -14554,7 +14533,7 @@
   "OilyHelpfulBearYouDontSay-oFfbpORRkOHaDy-q": {
    "id": "OilyHelpfulBearYouDontSay-oFfbpORRkOHaDy-q",
    "seit": 1798118876.705688,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ggg",
@@ -14562,12 +14541,14 @@
    "views": 146,
    "score": 4.9491525423728815,
    "erstellt": "2026-12-23T13:46:55Z",
-   "aktualisiert": 1798118911.693232,
+   "aktualisiert": 1798143578.659532,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_OilyHelpfulBearYouDontSay-oFfbpORRkOHaDy-q.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "besser und jetzt bin ich auch schon bei Staffel 3. Ja. ist nicht mehr hier. Danke Chat. ist wieder da. Toll. Habt alle einen schönen Tag. Feiert morgen schön. Lass mal den großen Herrscher ran. Großer Herrscher am Meister. Großer Herrscher am Meister, Eddie Gello. So. Hallo und herzlich willkommen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht eliasn97 da?! 😂 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht eliasn97 da?! 😂 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -14783,13 +14764,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7",
-   "ts": 1796932856.5554569,
-   "ok": true,
-   "id": "6b1b04ee625585b8a1cb6267"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SourDifficultMoonTwitchRaid-3mq5yWGOVZ8V50Ys",
@@ -16791,6 +16765,13 @@
    "ts": 1798141158.2519999,
    "ok": true,
    "id": "6b2d74db9b795f9a8dbe99fa"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "OilyHelpfulBearYouDontSay-oFfbpORRkOHaDy-q",
+   "ts": 1798143578.6595147,
+   "ok": true,
+   "id": "6b2d7e50799bc4be8f3938c3"
   }
  ],
  "hype": {},
