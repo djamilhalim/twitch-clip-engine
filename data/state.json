@@ -324,30 +324,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AbstemiousRacyPeanutChefFrank-S7Ula_KSYUR1L7gl.mp4",
    "fehler": "zu alt"
   },
-  "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC": {
-   "id": "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC",
-   "seit": 1796926654.2774422,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": ".",
-   "url": "https://www.twitch.tv/marli/clip/PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC",
-   "views": 19,
-   "score": 3.4545454545454546,
-   "erstellt": "2026-12-10T08:15:20Z",
-   "aktualisiert": 1796927997.8050663,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "wollte ich ausgerichtet sagen. Christian Bauer? Ja. Der UFU361 -Fan ist. Ich kenne Christian Bauer nicht. Weißt du, wer Christian Bauer ist? Max hat gemacht mit ihm. Damit ihn habe ich mal ähm, damals getroffen, das war... Ja. und 24. Ja, ich verfolge dich schon seit langem, deshalb weiß ich das. Aber kann möglich sein, dass du ihn getrunken hast?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli rastet komplett aus | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC.mp4"
-  },
   "IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7": {
    "id": "IgnorantComfortableGnatKappaRoss-jTL02Xdy7lKn2Oz7",
    "seit": 1796926707.3175306,
@@ -14851,13 +14827,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PoorDelightfulMochaDuDudu-iv1szz_sBKc6rJjC",
-   "ts": 1796927997.8050508,
-   "ok": true,
-   "id": "6b1af1f37542fe63e3b847a9"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "IntelligentHorribleCheeseBCouch-NKKrtbhLP47Da0FF",
