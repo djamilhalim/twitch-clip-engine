@@ -324,30 +324,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv.mp4"
   },
-  "PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5": {
-   "id": "PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5",
-   "seit": 1796915446.310356,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "mert seine wurstt",
-   "url": "https://www.twitch.tv/mertabimula/clip/PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5",
-   "views": 30,
-   "score": 5.454545454545454,
-   "erstellt": "2026-12-08T17:38:19Z",
-   "aktualisiert": 1796922961.8841605,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Kilometern von der Produktion, darf nicht mal, die haben ein Patent, die haben das gepachtet, darf keine andere Fleischproduktionsfirma sein.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Mert seine wurstt 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Mert seine wurstt | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5.mp4"
-  },
   "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA": {
    "id": "PricklyBlushingCarrotKappaPride-x5-QATheCMx72sJA",
    "seit": 1796915519.5738912,
@@ -14918,13 +14894,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PerfectPlumpBorkBibleThump-AyS0GD1g2xot7va5",
-   "ts": 1796922961.8841448,
-   "ok": true,
-   "id": "6b1ade47e5045ca2c2931483"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CrazySparklingWaspBatChest-1w24Dmf70RvL5oLv",
