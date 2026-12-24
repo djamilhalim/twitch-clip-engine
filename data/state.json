@@ -14353,7 +14353,7 @@
   "BrainyDoubtfulFerretStrawBeary-WnGZzrVmlzvH_QA-": {
    "id": "BrainyDoubtfulFerretStrawBeary-WnGZzrVmlzvH_QA-",
    "seit": 1798042186.270499,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "gute",
@@ -14361,7 +14361,7 @@
    "views": 72,
    "score": 6.545454545454546,
    "erstellt": "2026-12-22T16:13:03Z",
-   "aktualisiert": 1798042267.7336512,
+   "aktualisiert": 1798085982.627416,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BrainyDoubtfulFerretStrawBeary-WnGZzrVmlzvH_QA-.mp4",
    "dauer": 51.518133,
    "layout": "blur",
@@ -14370,12 +14370,13 @@
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BrainyDoubtfulFerretStrawBeary-WnGZzrVmlzvH_QA-.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BrainyDoubtfulFerretStrawBeary-WnGZzrVmlzvH_QA-.mp4",
+   "fehler": "zu alt"
   },
   "JollyWiseDogeDoggo-JCoyvTBD7GP7frnm": {
    "id": "JollyWiseDogeDoggo-JCoyvTBD7GP7frnm",
    "seit": 1798042267.7532997,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dawda",
@@ -14383,7 +14384,7 @@
    "views": 152,
    "score": 5.527272727272727,
    "erstellt": "2026-12-22T17:56:52Z",
-   "aktualisiert": 1798042362.3468547,
+   "aktualisiert": 1798085982.6274195,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_JollyWiseDogeDoggo-JCoyvTBD7GP7frnm.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14392,12 +14393,13 @@
    "caption": "Damit hat xRohat nicht gerechnet 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat xRohat nicht gerechnet | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_JollyWiseDogeDoggo-JCoyvTBD7GP7frnm.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_JollyWiseDogeDoggo-JCoyvTBD7GP7frnm.mp4",
+   "fehler": "zu alt"
   },
   "FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD": {
    "id": "FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD",
    "seit": 1798042362.366824,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali 2026",
@@ -14405,7 +14407,7 @@
    "views": 17,
    "score": 3.4,
    "erstellt": "2026-12-21T19:50:27Z",
-   "aktualisiert": 1798042457.9013424,
+   "aktualisiert": 1798085982.6274214,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14414,7 +14416,8 @@
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FrailBlushingWaffleRedCoat-dw10Y1DvsucMV9pD.mp4",
+   "fehler": "zu alt"
   },
   "CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy": {
    "id": "CreativeShakingCrocodileAMPTropPunch-NYnAdE1GQ3GN4Nfy",
