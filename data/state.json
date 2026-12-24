@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ViscousMiniatureCourgetteTakeNRG-VJf6z_K1LenuF_gw.mp4",
    "fehler": "zu alt"
   },
-  "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb": {
-   "id": "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb",
-   "seit": 1796881533.6666398,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "tattoo",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb",
-   "views": 28,
-   "score": 8.0,
-   "erstellt": "2026-12-09T13:57:33Z",
-   "aktualisiert": 1796893697.4303002,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb.mp4",
-   "dauer": 35.183333,
-   "layout": "blur",
-   "transkript": "doch nicht gesicht seine sind schon tot diese aufheiz und so silhouette von selber aber warum ist diesmal sogar reversed sonst ist es immer in der Mitte ist es weiß und dann außen rum mit chartierung einfach gearbeitet und auf stürm macht er andersrum so ein fetten schwarzen balken einfach aber warte ist noch nicht alles digga oh mein god",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb.mp4"
-  },
   "BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx": {
    "id": "BlindingTangentialDinosaurNotATK-kdT5sTcK18EnxtRx",
    "seit": 1796881591.9863107,
@@ -14423,7 +14399,7 @@
   "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp": {
    "id": "VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp",
    "seit": 1798059695.7433753,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "XXL BRUCHPARTY X REACTIONS",
@@ -14431,7 +14407,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-23T19:28:13Z",
-   "aktualisiert": 1798061103.796689,
+   "aktualisiert": 1798103377.1504729,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp.mp4",
    "dauer": 45.0,
    "layout": "blur",
@@ -14441,12 +14417,13 @@
    "yt_titel": "XXL BRUCHPARTY X REACTIONS | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_VibrantHelplessPassionfruitPunchTrees-ZXxJOh9v86HdiAgp.mp4",
-   "fehlversuche": 2
+   "fehlversuche": 2,
+   "fehler": "zu alt"
   },
   "CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO": {
    "id": "CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO",
    "seit": 1798059762.1772847,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali",
@@ -14454,7 +14431,7 @@
    "views": 10,
    "score": 0.26666666666666666,
    "erstellt": "2026-12-22T19:56:43Z",
-   "aktualisiert": 1798059853.0845478,
+   "aktualisiert": 1798103377.1504781,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14463,7 +14440,8 @@
    "caption": "Was macht AliBumayeTV da?! 😂 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht AliBumayeTV da?! 😂 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CheerfulPopularLocustTheRinger-RXTntIbjbFx58oYO.mp4",
+   "fehler": "zu alt"
   },
   "ThirstyTardyCrabsPeoplesChamp-lfchwLCUeyUDeiLY": {
    "id": "ThirstyTardyCrabsPeoplesChamp-lfchwLCUeyUDeiLY",
@@ -14850,7 +14828,7 @@
   "WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t": {
    "id": "WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t",
    "seit": 1798099574.0092754,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "HAHAHAH",
@@ -14858,12 +14836,14 @@
    "views": 277,
    "score": 10.25925925925926,
    "erstellt": "2026-12-23T13:05:52Z",
-   "aktualisiert": 1798099595.9769557,
+   "aktualisiert": 1798103380.2069511,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t.mp4",
    "dauer": 12.202,
    "layout": "blur",
    "transkript": "kann auch machen rein diesen der fahrt doch sogar gebannt dieser schwanz macht den rein den peach auf gar",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14915,13 +14895,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SullenBlazingHamburgerGOWSkull-eTPd_oEk8YL49FMb",
-   "ts": 1796893697.430284,
-   "ok": true,
-   "id": "6b1a6c00ededef7c06ee6fbb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "JoyousHardDumplingsSSSsss-1-Lzwn2UP93Gfse3",
@@ -16923,6 +16896,13 @@
    "ts": 1798098310.1780262,
    "ok": true,
    "id": "6b2ccd7bfbf01ead73fa6de1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WealthyGleamingDolphinBudBlast-B4TUVp6CNR9jLO1t",
+   "ts": 1798103380.206936,
+   "ok": true,
+   "id": "6b2ce152fbf01ead730103c1"
   }
  ],
  "hype": {},
