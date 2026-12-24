@@ -14328,7 +14328,7 @@
   "SpotlessGracefulSageOptimizePrime-bU3JyzpyP__Fz72u": {
    "id": "SpotlessGracefulSageOptimizePrime-bU3JyzpyP__Fz72u",
    "seit": 1798037117.7322407,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14336,7 +14336,7 @@
    "views": 96,
    "score": 7.68,
    "erstellt": "2026-12-22T14:52:12Z",
-   "aktualisiert": 1798037200.9002998,
+   "aktualisiert": 1798081169.8728456,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_SpotlessGracefulSageOptimizePrime-bU3JyzpyP__Fz72u.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14345,7 +14345,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpotlessGracefulSageOptimizePrime-bU3JyzpyP__Fz72u.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_SpotlessGracefulSageOptimizePrime-bU3JyzpyP__Fz72u.mp4",
+   "fehler": "zu alt"
   },
   "BrainyIgnorantClipzNononoCat-Olgze75xNC5M18aV": {
    "id": "BrainyIgnorantClipzNononoCat-Olgze75xNC5M18aV",
