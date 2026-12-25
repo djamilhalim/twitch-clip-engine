@@ -14761,7 +14761,7 @@
   "TardyCheerfulSalsifyDatSheffy-bGIOYqGCPIUc183F": {
    "id": "TardyCheerfulSalsifyDatSheffy-bGIOYqGCPIUc183F",
    "seit": 1798172315.4884927,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach paddel cup",
@@ -14769,12 +14769,14 @@
    "views": 117,
    "score": 14.625,
    "erstellt": "2026-12-24T19:38:17Z",
-   "aktualisiert": 1798172394.4423313,
+   "aktualisiert": 1798184501.039115,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TardyCheerfulSalsifyDatSheffy-bGIOYqGCPIUc183F.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "bitte Leichschläger. Die sagen ja, Leichschläger. Leider müsste die danach zurückgeben. Ich sage, alles gut. Ich brauche kein Leichschläger. Ich habe meinen eigenen Schläger dabei. Ich meinen eigenen Schläger. Die sagen ja, eigenes Schläger. Aber ist er von Adidas? Ich sage nein. sagen ja, du darfst nicht mit Spielen. Ich lege mein Paddelschläger hin. Ich Leichschläger.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Coach paddel cup 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach paddel cup | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16862,6 +16864,13 @@
    "ts": 1798178483.3168766,
    "ok": true,
    "id": "6b2e06a820526577bb382bc0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TardyCheerfulSalsifyDatSheffy-bGIOYqGCPIUc183F",
+   "ts": 1798184501.0390995,
+   "ok": true,
+   "id": "6b2e1e331444d0e1aa3347ba"
   }
  ],
  "hype": {},
