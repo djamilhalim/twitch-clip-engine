@@ -14761,7 +14761,7 @@
   "TrappedJoyousAdminOSfrog-EuO95-4pHPU5M0ny": {
    "id": "TrappedJoyousAdminOSfrog-EuO95-4pHPU5M0ny",
    "seit": 1798211383.874785,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14769,12 +14769,14 @@
    "views": 169,
    "score": 5.827586206896552,
    "erstellt": "2026-12-24T19:08:47Z",
-   "aktualisiert": 1798211472.8030784,
+   "aktualisiert": 1798218970.9801977,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_TrappedJoyousAdminOSfrog-EuO95-4pHPU5M0ny.mp4",
    "dauer": 49.898,
    "layout": "blur",
    "transkript": "Motsgeschenke! Warte mal, was haben wir jetzt alles?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16862,6 +16864,13 @@
    "ts": 1798214154.4676065,
    "ok": true,
    "id": "6b2e920073b72b98a4baf635"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TrappedJoyousAdminOSfrog-EuO95-4pHPU5M0ny",
+   "ts": 1798218970.980183,
+   "ok": true,
+   "id": "6b2ea4d91190b2fe84abf586"
   }
  ],
  "hype": {},
