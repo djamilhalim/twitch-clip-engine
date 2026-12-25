@@ -14759,7 +14759,7 @@
   "AltruisticFreezingConsoleAMPEnergyCherry-3kCGLhfrxYsukyCI": {
    "id": "AltruisticFreezingConsoleAMPEnergyCherry-3kCGLhfrxYsukyCI",
    "seit": 1798211330.5787659,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "jjj",
@@ -14767,12 +14767,14 @@
    "views": 54,
    "score": 6.0,
    "erstellt": "2026-12-24T19:37:36Z",
-   "aktualisiert": 1798211383.8546455,
+   "aktualisiert": 1798214154.4676213,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AltruisticFreezingConsoleAMPEnergyCherry-3kCGLhfrxYsukyCI.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Was für Urlaub, Urlaub sage ich, mein Trip.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -16882,6 +16884,13 @@
    "ts": 1798210126.444161,
    "ok": true,
    "id": "6b2e82441190b2fe849f68f8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AltruisticFreezingConsoleAMPEnergyCherry-3kCGLhfrxYsukyCI",
+   "ts": 1798214154.4676065,
+   "ok": true,
+   "id": "6b2e920073b72b98a4baf635"
   }
  ],
  "hype": {},
