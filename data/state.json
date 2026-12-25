@@ -1,28 +1,5 @@
 {
  "clips": {
-  "OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1": {
-   "id": "OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1",
-   "seit": 1796935321.6128964,
-   "status": "verworfen",
-   "streamer": "trymacs",
-   "quelle": "community",
-   "titel": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco",
-   "url": "https://www.twitch.tv/trymacs/clip/OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1",
-   "views": 10,
-   "score": 0.12,
-   "erstellt": "2026-12-10T18:02:16Z",
-   "aktualisiert": 1796979152.891633,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1.mp4",
-   "dauer": 44.01,
-   "layout": "blur",
-   "transkript": "das Set 2, das da? Ich digga, das wusst ich nicht, dass ich, das ist die erste Base Set 2 Karte, die ich hab. Oh, alles edition, ne? Alles first edition. Das verfickter Schatz. Warum sind die hier, warum ist hier...",
-   "gepostet_auf": [],
-   "caption": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi !Prepmymeal !Loco 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "6.000€ Fusion Strike Special Opening! | !blue !shop !dolly | !ESN !Wolt !Nobomi… | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_OriginalLazyLemurRedCoat-mMFa8me2jXGXXNc1.mp4",
-   "fehler": "zu alt"
-  },
   "AmericanEvilMageANELE-D1xiuULZp6tkyezr": {
    "id": "AmericanEvilMageANELE-D1xiuULZp6tkyezr",
    "seit": 1796936606.25625,
@@ -14829,7 +14806,7 @@
   "RelievedAgitatedCrabKappaClaus-myVsJssG-iM-Yu1b": {
    "id": "RelievedAgitatedCrabKappaClaus-myVsJssG-iM-Yu1b",
    "seit": 1798185780.9917438,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "mit bellen?",
@@ -14837,12 +14814,14 @@
    "views": 121,
    "score": 10.083333333333334,
    "erstellt": "2026-12-24T15:36:32Z",
-   "aktualisiert": 1798185846.7985806,
+   "aktualisiert": 1798189554.7442527,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RelievedAgitatedCrabKappaClaus-myVsJssG-iM-Yu1b.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "zu Hause richtig am ist ja richtig kalma habe ich das gestern auch schon gesagt bellen ach du scheiße ach du scheiße bellen das müssen wir sofort klären einmal",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mit bellen? 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mit bellen? | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16930,6 +16909,13 @@
    "ts": 1798184501.0390995,
    "ok": true,
    "id": "6b2e1e331444d0e1aa3347ba"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RelievedAgitatedCrabKappaClaus-myVsJssG-iM-Yu1b",
+   "ts": 1798189554.7442389,
+   "ok": true,
+   "id": "6b2e31e81190b2fe84851ea6"
   }
  ],
  "hype": {},
