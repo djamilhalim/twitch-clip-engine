@@ -14235,7 +14235,7 @@
   "InexpensiveEnjoyableSushiWutFace-Yg7WJHxcNjxsYibo": {
    "id": "InexpensiveEnjoyableSushiWutFace-Yg7WJHxcNjxsYibo",
    "seit": 1798172394.4562435,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Kroko explodiert auf Klo",
@@ -14243,7 +14243,7 @@
    "views": 122,
    "score": 11.619047619047619,
    "erstellt": "2026-12-24T23:48:42Z",
-   "aktualisiert": 1798172433.9923036,
+   "aktualisiert": 1798216561.5945427,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_InexpensiveEnjoyableSushiWutFace-Yg7WJHxcNjxsYibo.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14252,12 +14252,13 @@
    "caption": "Kroko explodiert auf Klo 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kroko explodiert auf Klo | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_InexpensiveEnjoyableSushiWutFace-Yg7WJHxcNjxsYibo.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_InexpensiveEnjoyableSushiWutFace-Yg7WJHxcNjxsYibo.mp4",
+   "fehler": "zu alt"
   },
   "PiliableCoweringVultureDeIlluminati-BWAgSTePbRFyLcR_": {
    "id": "PiliableCoweringVultureDeIlluminati-BWAgSTePbRFyLcR_",
    "seit": 1798172434.006064,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Deine Frau hat zu 100% Recht",
@@ -14265,7 +14266,7 @@
    "views": 28,
    "score": 11.2,
    "erstellt": "2026-12-24T22:54:00Z",
-   "aktualisiert": 1798172457.539068,
+   "aktualisiert": 1798216561.594547,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PiliableCoweringVultureDeIlluminati-BWAgSTePbRFyLcR_.mp4",
    "dauer": 16.366667,
    "layout": "blur",
@@ -14274,7 +14275,8 @@
    "caption": "Deine Frau hat zu 100% Recht 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Deine Frau hat zu 100% Recht | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PiliableCoweringVultureDeIlluminati-BWAgSTePbRFyLcR_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PiliableCoweringVultureDeIlluminati-BWAgSTePbRFyLcR_.mp4",
+   "fehler": "zu alt"
   },
   "PiercingAdventurousApeKippa-2pg8r3QAp-bQZ4us": {
    "id": "PiercingAdventurousApeKippa-2pg8r3QAp-bQZ4us",
