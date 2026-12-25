@@ -14643,7 +14643,7 @@
   "IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc": {
    "id": "IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc",
    "seit": 1798204018.4238288,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ahhahaha",
@@ -14651,12 +14651,14 @@
    "views": 85,
    "score": 5.862068965517241,
    "erstellt": "2026-12-23T22:59:06Z",
-   "aktualisiert": 1798204071.7025902,
+   "aktualisiert": 1798223944.1097715,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc.mp4",
    "dauer": 22.357,
    "layout": "blur",
    "transkript": "Coach guckt ihn auch gerade zu. Ist der Roa also? Komm mal. Es war... mal, komm mal, komm mal. Komm mal, komm mal. Komm mal Handy, komm mal sein Handy. Komm mal.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16840,6 +16842,13 @@
    "ts": 1798222728.0180314,
    "ok": true,
    "id": "6b2eb37d9150bd720a59012d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc",
+   "ts": 1798223944.1097572,
+   "ok": true,
+   "id": "6b2eb83d6a8dfd2bf7e341fe"
   }
  ],
  "hype": {},
