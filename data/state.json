@@ -14761,7 +14761,7 @@
   "ReliableInterestingDaikonBCWarrior-a8WR85HDJuZ4DASj": {
    "id": "ReliableInterestingDaikonBCWarrior-a8WR85HDJuZ4DASj",
    "seit": 1798172293.9426303,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Seine Frau ist abgehauen, er macht sich darüber Gedanken, ob er 6.000 Follower hat",
@@ -14769,12 +14769,14 @@
    "views": 43,
    "score": 17.2,
    "erstellt": "2026-12-24T22:53:59Z",
-   "aktualisiert": 1798172315.474461,
+   "aktualisiert": 1798178483.3168914,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ReliableInterestingDaikonBCWarrior-a8WR85HDJuZ4DASj.mp4",
    "dauer": 12.266,
    "layout": "blur",
    "transkript": "kann man nicht ernst Der Typ hat einen kompletten Dachschaden. Seine Frau ist abgeholt, er macht sich darüber Gedanken, ob er Follower setzt. Seid ihr dumm, dass ihr mich fragt, ob ich das ernst meine? Bitte geh raus, kommen die wieder...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Seine Frau ist abgehauen, er macht sich darüber Gedanken, ob er 6.000 Follower hat 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Seine Frau ist abgehauen, er macht sich darüber Gedanken, ob er 6.000 Follo… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -16884,6 +16886,13 @@
    "ts": 1798153862.04026,
    "ok": true,
    "id": "6b2da684bc1a406ff0cca8c7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ReliableInterestingDaikonBCWarrior-a8WR85HDJuZ4DASj",
+   "ts": 1798178483.3168766,
+   "ok": true,
+   "id": "6b2e06a820526577bb382bc0"
   }
  ],
  "hype": {},
