@@ -14378,7 +14378,7 @@
   "ThankfulResourcefulPterodactylAMPTropPunch-2m_3zk_8rlokvvL7": {
    "id": "ThankfulResourcefulPterodactylAMPTropPunch-2m_3zk_8rlokvvL7",
    "seit": 1798153667.1711447,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "ok",
@@ -14386,7 +14386,7 @@
    "views": 211,
    "score": 38.36363636363637,
    "erstellt": "2026-12-24T14:52:56Z",
-   "aktualisiert": 1798153717.4779906,
+   "aktualisiert": 1798197165.0867972,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ThankfulResourcefulPterodactylAMPTropPunch-2m_3zk_8rlokvvL7.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14395,12 +14395,13 @@
    "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ThankfulResourcefulPterodactylAMPTropPunch-2m_3zk_8rlokvvL7.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ThankfulResourcefulPterodactylAMPTropPunch-2m_3zk_8rlokvvL7.mp4",
+   "fehler": "zu alt"
   },
   "AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil": {
    "id": "AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil",
    "seit": 1798153717.4949968,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "nice hairs",
@@ -14408,7 +14409,7 @@
    "views": 71,
    "score": 12.909090909090908,
    "erstellt": "2026-12-24T20:23:34Z",
-   "aktualisiert": 1798153763.0428689,
+   "aktualisiert": 1798197165.0868025,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14417,12 +14418,13 @@
    "caption": "Nice hairs 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Nice hairs | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil.mp4",
+   "fehler": "zu alt"
   },
   "BloodyBadPheasantJebaited-OL0afTcrZ0C0eUmS": {
    "id": "BloodyBadPheasantJebaited-OL0afTcrZ0C0eUmS",
    "seit": 1798153763.0588217,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "niklas",
@@ -14430,7 +14432,7 @@
    "views": 103,
    "score": 9.80952380952381,
    "erstellt": "2026-12-23T19:13:50Z",
-   "aktualisiert": 1798153832.0298238,
+   "aktualisiert": 1798197165.0868053,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BloodyBadPheasantJebaited-OL0afTcrZ0C0eUmS.mp4",
    "dauer": 42.304,
    "layout": "blur",
@@ -14439,12 +14441,13 @@
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BloodyBadPheasantJebaited-OL0afTcrZ0C0eUmS.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BloodyBadPheasantJebaited-OL0afTcrZ0C0eUmS.mp4",
+   "fehler": "zu alt"
   },
   "HelpfulToughSandpiperPartyTime-uXRwsKT34o_fbXgZ": {
    "id": "HelpfulToughSandpiperPartyTime-uXRwsKT34o_fbXgZ",
    "seit": 1798153832.0457325,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Kleine EliSchrecko🤣",
@@ -14452,7 +14455,7 @@
    "views": 156,
    "score": 9.75,
    "erstellt": "2026-12-23T01:28:30Z",
-   "aktualisiert": 1798153860.002233,
+   "aktualisiert": 1798197165.0868068,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HelpfulToughSandpiperPartyTime-uXRwsKT34o_fbXgZ.mp4",
    "dauer": 16.981,
    "layout": "blur",
@@ -14461,7 +14464,8 @@
    "caption": "Kleine EliSchrecko🤣 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kleine EliSchrecko🤣 | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HelpfulToughSandpiperPartyTime-uXRwsKT34o_fbXgZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HelpfulToughSandpiperPartyTime-uXRwsKT34o_fbXgZ.mp4",
+   "fehler": "zu alt"
   },
   "OpenPeppyJaguarCurseLit-8Eg5FLQmPHR9Ej3W": {
    "id": "OpenPeppyJaguarCurseLit-8Eg5FLQmPHR9Ej3W",
