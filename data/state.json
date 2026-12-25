@@ -14807,7 +14807,7 @@
   "BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO": {
    "id": "BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO",
    "seit": 1798199957.1540887,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "1",
@@ -14815,12 +14815,14 @@
    "views": 104,
    "score": 7.172413793103448,
    "erstellt": "2026-12-23T13:52:59Z",
-   "aktualisiert": 1798200018.460264,
+   "aktualisiert": 1798202620.2263606,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO.mp4",
    "dauer": 35.52,
    "layout": "blur",
    "transkript": "das ist der Disrespect. Tür offen gelassen! Ich verstehe an die Frauenwelt, ich möchte nicht, dass ich auf Twitter lande. Aber, was ist bei euch los? Ob es die Schwester ist, die Mutter, die Freundin. Warum lasst ihr immer die Tür auf? Tür zu, mach die Tür zu. Sie zeigt mir Stinkefinger. Tür zu! mal, genau. mach ich das nicht. Mach, okay, dann schrei ich richtig. Weißt du was? Wo ist mein Megaphone? Genau. Tür schauen. auf die Tür schauen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -16908,6 +16910,13 @@
    "ts": 1798200201.358651,
    "ok": true,
    "id": "6b2e5b7e2b0a871074cb990f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO",
+   "ts": 1798202620.2263443,
+   "ok": true,
+   "id": "6b2e64f22b0a871074cf126e"
   }
  ],
  "hype": {},
