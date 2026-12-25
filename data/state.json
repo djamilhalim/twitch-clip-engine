@@ -235,30 +235,6 @@
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM.mp4"
   },
-  "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy": {
-   "id": "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
-   "seit": 1796995474.4753582,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "iii",
-   "url": "https://www.twitch.tv/xrohat/clip/FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
-   "views": 61,
-   "score": 9.384615384615385,
-   "erstellt": "2026-12-10T19:27:16Z",
-   "aktualisiert": 1796999939.5305567,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "bin ich müde? Ach, Mali. Boah, hat er erst mal krass? Die -Gi -Oh -Time -Rule verändert sich. Die englische FVQ -Seite hat dazu einen zweisaitigen Bericht geschrieben. Bruder, wie gut sieht das aus? Hilfe! Bruder, mit diesem Auge. Hey.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy.mp4"
-  },
   "IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE": {
    "id": "IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE",
    "seit": 1796995537.0700965,
@@ -14715,7 +14691,7 @@
   "PlacidEnticingHerbsThunBeast-FOlWNpETwoVq7r2r": {
    "id": "PlacidEnticingHerbsThunBeast-FOlWNpETwoVq7r2r",
    "seit": 1798203878.3019075,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "quassem",
@@ -14723,12 +14699,14 @@
    "views": 59,
    "score": 6.2105263157894735,
    "erstellt": "2026-12-23T15:40:54Z",
-   "aktualisiert": 1798203964.1433496,
+   "aktualisiert": 1798210126.4441957,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PlacidEnticingHerbsThunBeast-FOlWNpETwoVq7r2r.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Okay, ich bin gespannt sieben kenne die Produzenten sehr korrekte die",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -14780,13 +14758,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
-   "ts": 1796999939.5305407,
-   "ok": true,
-   "id": "6b1c0b024ecfa2391e1c92ef"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
@@ -16816,6 +16787,13 @@
    "ts": 1798207708.3888655,
    "ok": true,
    "id": "6b2e78db1190b2fe849c6d2c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlacidEnticingHerbsThunBeast-FOlWNpETwoVq7r2r",
+   "ts": 1798210126.444161,
+   "ok": true,
+   "id": "6b2e82441190b2fe849f68f8"
   }
  ],
  "hype": {},
