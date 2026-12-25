@@ -163,30 +163,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ.mp4"
   },
-  "CogentBloodyTapirFloof-rfUNd8eFM02Kha6t": {
-   "id": "CogentBloodyTapirFloof-rfUNd8eFM02Kha6t",
-   "seit": 1796992893.655773,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "1 s",
-   "url": "https://www.twitch.tv/coachlim/clip/CogentBloodyTapirFloof-rfUNd8eFM02Kha6t",
-   "views": 79,
-   "score": 8.31578947368421,
-   "erstellt": "2026-12-10T20:38:31Z",
-   "aktualisiert": 1797010806.7105327,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CogentBloodyTapirFloof-rfUNd8eFM02Kha6t.mp4",
-   "dauer": 57.841117,
-   "layout": "blur",
-   "transkript": "eigentlich unter diese T -Shirt... Was ganz Verdorbenes. Da verbirgt sich was ganz Verdorbenes. Ich trage immer L eigentlich. Ich trage immer L eigentlich. Ich trage immer... Ich trage immer L eigentlich, Chat. Sehr gute T -Shirts. Ich gesehen, die haben auch so... Lungsglief und so. Die haben auch so Lungsglief und so. Die haben ganz, ganz verrückte Sachen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CogentBloodyTapirFloof-rfUNd8eFM02Kha6t.mp4"
-  },
   "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM": {
    "id": "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM",
    "seit": 1796992955.557051,
@@ -14850,13 +14826,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CogentBloodyTapirFloof-rfUNd8eFM02Kha6t",
-   "ts": 1797010806.7105153,
-   "ok": true,
-   "id": "6b1c356c8f298016c653d5de"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ",
