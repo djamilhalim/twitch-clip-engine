@@ -305,30 +305,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0.mp4",
    "fehler": "zu alt"
   },
-  "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS": {
-   "id": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
-   "seit": 1796997193.6945994,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "duft",
-   "url": "https://www.twitch.tv/eliasn97/clip/ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
-   "views": 64,
-   "score": 11.636363636363637,
-   "erstellt": "2026-12-10T18:02:17Z",
-   "aktualisiert": 1797004764.7986019,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "CR7 Ronaldo habe schon echt viel von CR7 geschenkt bekommen Lego Sachen auch immer gut Minecraft Uno Minecraft Uno Aber ich muss dazu sagen ein paar Sachen kommen noch Dann habe ich hier ein teures Ding, wollte es eigentlich nicht haben Ich sage jedes mal die sollen mir keine teuren Sachen kaufen ja, wir haben ein paar Füben geschenkt bekommen, ein sehr teures ich auch noch nicht Symphonie von Louis Vuitton aber eher ein Sommerduft, nehme ich mit nach Spanien Na ja, ist sehr gut Sieht reich aus, ja, der ist schon gut Aber Chat, die Flasche kostet 500 Euro, also Preisleistung loslassen Ich sage jedes sollen mir nicht so teure Sachen geben Ja Medina hat es mir geschenkt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS.mp4"
-  },
   "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq": {
    "id": "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq",
    "seit": 1796997383.5992353,
@@ -14848,13 +14824,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS",
-   "ts": 1797004764.7985866,
-   "ok": true,
-   "id": "6b1c1dd2a005c256b6fc72ec"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DarkAffluentLEDPRChase-YbvNKb5ZT-9qPDnm",
