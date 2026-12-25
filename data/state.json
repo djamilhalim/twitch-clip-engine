@@ -14331,7 +14331,7 @@
   "BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt": {
    "id": "BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt",
    "seit": 1798150985.4439096,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "@niklaswilson und @marli wollen sich küssen",
@@ -14339,7 +14339,7 @@
    "views": 128,
    "score": 12.19047619047619,
    "erstellt": "2026-12-23T19:46:36Z",
-   "aktualisiert": 1798151037.7169,
+   "aktualisiert": 1798194416.6058595,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14348,12 +14348,13 @@
    "caption": "@niklaswilson und @marli wollen sich küssen 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "@niklaswilson und @marli wollen sich küssen | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt.mp4",
+   "fehler": "zu alt"
   },
   "BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul": {
    "id": "BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul",
    "seit": 1798151037.7355382,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "gn8 2.0",
@@ -14361,7 +14362,7 @@
    "views": 191,
    "score": 6.945454545454545,
    "erstellt": "2026-12-23T22:40:18Z",
-   "aktualisiert": 1798151109.5637326,
+   "aktualisiert": 1798194416.605868,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14370,7 +14371,8 @@
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BloodyLitigiousGiraffeBloodTrail-vP32JgO8r-4Puyul.mp4",
+   "fehler": "zu alt"
   },
   "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS": {
    "id": "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
