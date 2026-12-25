@@ -14284,7 +14284,7 @@
   "ObedientTsunderePhoneBuddhaBar-WWwCGV8pOwVLjpsa": {
    "id": "ObedientTsunderePhoneBuddhaBar-WWwCGV8pOwVLjpsa",
    "seit": 1798128678.866884,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "369",
@@ -14292,7 +14292,7 @@
    "views": 5,
    "score": 0.6666666666666666,
    "erstellt": "2026-12-22T21:42:59Z",
-   "aktualisiert": 1798128706.6373715,
+   "aktualisiert": 1798172223.1002467,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ObedientTsunderePhoneBuddhaBar-WWwCGV8pOwVLjpsa.mp4",
    "dauer": 23.85,
    "layout": "blur",
@@ -14301,12 +14301,13 @@
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ObedientTsunderePhoneBuddhaBar-WWwCGV8pOwVLjpsa.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ObedientTsunderePhoneBuddhaBar-WWwCGV8pOwVLjpsa.mp4",
+   "fehler": "zu alt"
   },
   "DaintyBetterCardJKanStyle-g3ZSe3IKCjV5lgbk": {
    "id": "DaintyBetterCardJKanStyle-g3ZSe3IKCjV5lgbk",
    "seit": 1798128706.648582,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "44747474",
@@ -14314,7 +14315,7 @@
    "views": 5,
    "score": 0.6666666666666666,
    "erstellt": "2026-12-22T21:33:28Z",
-   "aktualisiert": 1798128739.5669615,
+   "aktualisiert": 1798172223.1002507,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DaintyBetterCardJKanStyle-g3ZSe3IKCjV5lgbk.mp4",
    "dauer": 30.698,
    "layout": "blur",
@@ -14323,12 +14324,13 @@
    "caption": "Das war knapp… 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DaintyBetterCardJKanStyle-g3ZSe3IKCjV5lgbk.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DaintyBetterCardJKanStyle-g3ZSe3IKCjV5lgbk.mp4",
+   "fehler": "zu alt"
   },
   "CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy": {
    "id": "CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy",
    "seit": 1798128739.578901,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "aimbot",
@@ -14336,7 +14338,7 @@
    "views": 5,
    "score": 0.6666666666666666,
    "erstellt": "2026-12-22T21:24:11Z",
-   "aktualisiert": 1798128775.6102653,
+   "aktualisiert": 1798172223.1002526,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14345,7 +14347,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CourteousRacyRhinocerosPMSTwin-EBb235gH6vFJrncy.mp4",
+   "fehler": "zu alt"
   },
   "SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9": {
    "id": "SeductiveTriangularOilCopyThis-CG2h_b8FQYKHuLt9",
