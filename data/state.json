@@ -161,30 +161,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PopularBreakableSquirrelCorgiDerp-x3t_8u40GUIo_zpQ.mp4",
    "fehler": "zu alt"
   },
-  "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8": {
-   "id": "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
-   "seit": 1797021871.3642297,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "schlägerei",
-   "url": "https://www.twitch.tv/coachlim/clip/BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
-   "views": 175,
-   "score": 18.42105263157895,
-   "erstellt": "2026-12-10T22:00:35Z",
-   "aktualisiert": 1797025631.7294436,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8.mp4",
-   "dauer": 51.785067,
-   "layout": "blur",
-   "transkript": "Ja, bleib unten! Bleib unten, du! Bleib unten! Warte, warte, Kochi, spott mir! Warte, warte, lass mich! Lass mich! Lass mich! Ja!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8.mp4"
-  },
   "SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W": {
    "id": "SillyCrowdedTitanOptimizePrime-Hbw8zhx6_SviSJ6W",
    "seit": 1797021964.1235905,
@@ -14762,7 +14738,7 @@
   "HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky": {
    "id": "HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky",
    "seit": 1798231457.1512122,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "sadawda",
@@ -14770,12 +14746,14 @@
    "views": 58,
    "score": 7.733333333333333,
    "erstellt": "2026-12-24T20:06:17Z",
-   "aktualisiert": 1798231501.0640776,
+   "aktualisiert": 1798235301.6149511,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "geb dir mal einen guten Platz.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim rastet komplett aus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim rastet komplett aus | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14827,13 +14805,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BreakableMotionlessGarlicRiPepperonis-wBfiuD0zFtlb3dA8",
-   "ts": 1797025631.729426,
-   "ok": true,
-   "id": "6b1c6f55a005c256b615230c"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SillyBoredRadicchioTBTacoRight--EZ-bJOAVWFwKLdj",
@@ -16863,6 +16834,13 @@
    "ts": 1798228923.0723853,
    "ok": true,
    "id": "6b2ecbb02b0a871074f3c1c3"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky",
+   "ts": 1798235301.614936,
+   "ok": true,
+   "id": "6b2ee49b6a8dfd2bf7f24ce8"
   }
  ],
  "hype": {},
