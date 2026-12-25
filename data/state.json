@@ -353,30 +353,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ArborealRoundChimpanzeeDoggo-H8BZQyXD_5HfC5TS.mp4"
   },
-  "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-": {
-   "id": "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-",
-   "seit": 1796997290.1623473,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "schlafparalyse",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-",
-   "views": 38,
-   "score": 8.444444444444445,
-   "erstellt": "2026-12-09T13:53:55Z",
-   "aktualisiert": 1796998732.5064065,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "bin ich wieder ins Bett gegangen. Und war dann aber wach. Ich bin dann kurz pissen gegangen und getrunken in echt, weil ich hatte Angst, dass es in echt ist. Dann habe ich mich wieder hingelegt und nach 2 Sekunden, ich merke so, ich lieg so auf Bauch. Ich merke in echt auf einmal meinen Zahlen macht wirklich so, dann war ich kurz in Schlafparalyse. Ich lieg so, ich gucke, ich kann meinen Arm nicht bewegen. Ich atme so ruhig. ich bewege einfach Arm. Ich gucke ich war gefangen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "SidneyEweka kann nicht mehr 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "SidneyEweka kann nicht mehr | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-.mp4"
-  },
   "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq": {
    "id": "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq",
    "seit": 1796997383.5992353,
@@ -14804,13 +14780,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PricklyHungryDelicataResidentSleeper-eJzSzc7gDxFT6jS-",
-   "ts": 1796998732.5063903,
-   "ok": true,
-   "id": "6b1c064236ed946992541d24"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FancyInexpensiveCrabPicoMause-OvsGoGmYD6u4mLTy",
