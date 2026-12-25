@@ -1,28 +1,5 @@
 {
  "clips": {
-  "AmericanEvilMageANELE-D1xiuULZp6tkyezr": {
-   "id": "AmericanEvilMageANELE-D1xiuULZp6tkyezr",
-   "seit": 1796936606.25625,
-   "status": "verworfen",
-   "streamer": "trymacs",
-   "quelle": "community",
-   "titel": "Endlich das MEW",
-   "url": "https://www.twitch.tv/trymacs/clip/AmericanEvilMageANELE-D1xiuULZp6tkyezr",
-   "views": 11,
-   "score": 0.148,
-   "erstellt": "2026-12-10T18:41:33Z",
-   "aktualisiert": 1796980356.056643,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AmericanEvilMageANELE-D1xiuULZp6tkyezr.mp4",
-   "dauer": 21.994,
-   "layout": "blur",
-   "transkript": "das ist sehr geil. Ja, wer auf jeden Fall Big Hit den in Reverse Holo zu ziehen. Miloetta, Reverse Holo. Oh mein Gott! Wie geil! So oft geöffnet! Im 30 -jährigen Jubiläum!",
-   "gepostet_auf": [],
-   "caption": "Endlich das MEW 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Endlich das MEW | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AmericanEvilMageANELE-D1xiuULZp6tkyezr.mp4",
-   "fehler": "zu alt"
-  },
   "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF": {
    "id": "LachrymoseDignifiedScorpionPicoMause-tPGWDy8eXwPeLHUF",
    "seit": 1796939493.9409382,
@@ -298,30 +275,6 @@
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_RelatedObservantEmuFunRun-QWuBd5bEsA6qame-.mp4",
    "fehler": "zu alt"
-  },
-  "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-": {
-   "id": "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-",
-   "seit": 1796976441.768161,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "fib",
-   "url": "https://www.twitch.tv/coachlim/clip/InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-",
-   "views": 230,
-   "score": 24.210526315789473,
-   "erstellt": "2026-12-10T20:41:08Z",
-   "aktualisiert": 1796980368.1947036,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "machen kann. Wo habt ihr gesehen? Phoebe macht drei Klimtzüge mit 10 Kilo würde mich kaputt schlagen. Die die ist breiter als Rohart. nicht macht Backflips aus Stand und so. hat Split. Triathlet. Ich sag der Rohart hat die damals zurückgehalten. 100%. Die hat Potenzialen. die hat Potenzialen bekommen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-.mp4"
   },
   "ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP": {
    "id": "ZanyAcceptableMangetoutKippa-1WDlLDuWMWRZxaSP",
@@ -14873,13 +14826,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InquisitiveLachrymoseBatterySquadGoals-EeVWctCOVnBc6nm-",
-   "ts": 1796980368.1946886,
-   "ok": true,
-   "id": "6b1bbe85fed779e34348e66a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TenderReliableBeaverOhMyDog-rRBOudfXumhUBLGd",
