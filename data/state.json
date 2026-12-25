@@ -186,30 +186,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_IncredulousLachrymoseCiderTF2John-Pr5L9TznC_svXACE.mp4",
    "fehler": "zu alt"
   },
-  "BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i": {
-   "id": "BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i",
-   "seit": 1796995602.8848956,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Just Chatting clip at 52m11s",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i",
-   "views": 22,
-   "score": 4.888888888888889,
-   "erstellt": "2026-12-10T19:21:50Z",
-   "aktualisiert": 1797015660.2579157,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "Seid ihr ready? Ich glaube, glaube, ich glaube, wir sind noch nicht ready. Sub, Chat auch aus. Nein, nein, aber ich hab, ich, komm, okay, warte, ich hab noch vor. Leute! Marley! Ich möchte mit ihr ein machen, bei mir in Dortmund, okay? Ich hab in Lotho 9 Millionen! 9 Millionen, ich war Penner! Ich war Penner! Und jetzt, ich...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Just Chatting clip at 52m11s 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Just Chatting clip at 52m11s | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i.mp4"
-  },
   "SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0": {
    "id": "SuperFlirtyTarsierDoritosChip-oM7UeLTJ3akd-lr0",
    "seit": 1796995635.6515212,
@@ -14779,16 +14755,33 @@
    "yt_titel": "Live Ohne Grund | !dc !spotify !youtube !shirt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ZanyRacyReindeerPhilosoraptor-biw3KIB7BF8x9UTW.mp4"
+  },
+  "TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej": {
+   "id": "TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej",
+   "seit": 1798226353.1085064,
+   "status": "gepostet",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "Weihnachtsgeschenk",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej",
+   "views": 5,
+   "score": 2.0,
+   "erstellt": "2026-12-25T18:17:56Z",
+   "aktualisiert": 1798226407.5849433,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej.mp4",
+   "dauer": 30.0,
+   "layout": "blur",
+   "transkript": "macht er? Geile Ausbeute. Oben zwei LFG und ein Tread. Geld, neue Maus und eine neue grüne Tasse. Nein. Ich habe eine neue Tasse! Guck, Logitech G Pro Superlight. Irgendgeiles Keyboard, zwei Monitorer, da bin ich. Geld. Was ist das? ist Vapes. Was ist das? er Vapes bekommen? Ich habe genau die gleichen Maus.",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlazingHelplessChimpanzeeM4xHeh-ZPu3hqvCj8NdXm-i",
-   "ts": 1797015660.2578986,
-   "ok": true,
-   "id": "6b1c4861a005c256b609a56a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM",
@@ -16818,6 +16811,13 @@
    "ts": 1798223944.1097572,
    "ok": true,
    "id": "6b2eb83d6a8dfd2bf7e341fe"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej",
+   "ts": 1798226407.5849295,
+   "ok": true,
+   "id": "6b2ec1dd1190b2fe84b67ed1"
   }
  ],
  "hype": {},
