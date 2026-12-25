@@ -14424,7 +14424,7 @@
   "IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU": {
    "id": "IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU",
    "seit": 1798144836.1850135,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "gute",
@@ -14432,7 +14432,7 @@
    "views": 62,
    "score": 8.266666666666667,
    "erstellt": "2026-12-23T22:59:48Z",
-   "aktualisiert": 1798144921.4352412,
+   "aktualisiert": 1798188338.9189582,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14441,12 +14441,13 @@
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IcyCoweringThymeChocolateRain-NALQehQkWo9Z5SsU.mp4",
+   "fehler": "zu alt"
   },
   "ArtisticWimpyTaroBloodTrail-iFPGpkVQOVrVAk-1": {
    "id": "ArtisticWimpyTaroBloodTrail-iFPGpkVQOVrVAk-1",
    "seit": 1798144921.4517071,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "wow beste freude ever xdddd",
@@ -14454,7 +14455,7 @@
    "views": 161,
    "score": 7.666666666666667,
    "erstellt": "2026-12-24T01:03:22Z",
-   "aktualisiert": 1798144966.173588,
+   "aktualisiert": 1798188338.9189618,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ArtisticWimpyTaroBloodTrail-iFPGpkVQOVrVAk-1.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14463,7 +14464,8 @@
    "caption": "Wow beste freude ever xddd 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wow beste freude ever xddd | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ArtisticWimpyTaroBloodTrail-iFPGpkVQOVrVAk-1.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ArtisticWimpyTaroBloodTrail-iFPGpkVQOVrVAk-1.mp4",
+   "fehler": "zu alt"
   },
   "BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt": {
    "id": "BoredTawdryPizzaMVGame-QapqhSsTxUXutKXt",
