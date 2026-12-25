@@ -14441,7 +14441,7 @@
   "ObservantHeadstrongLapwingNerfBlueBlaster-WW0MLTNu0EMWUmI-": {
    "id": "ObservantHeadstrongLapwingNerfBlueBlaster-WW0MLTNu0EMWUmI-",
    "seit": 1798195620.9508448,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "rohat",
@@ -14449,12 +14449,14 @@
    "views": 150,
    "score": 10.714285714285714,
    "erstellt": "2026-12-25T02:57:24Z",
-   "aktualisiert": 1798195679.0264218,
+   "aktualisiert": 1798207708.388881,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ObservantHeadstrongLapwingNerfBlueBlaster-WW0MLTNu0EMWUmI-.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "ist mach ich's nicht. ISLAM! nein, ich glaub's nicht. Nein! Ich hab alles gesehen. Ich hab alles gesehen, ja. Abu -Goku -Son! Streamsniped uns an der Heilig -Abend!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -16838,6 +16840,13 @@
    "ts": 1798206502.1560397,
    "ok": true,
    "id": "6b2e741b9150bd720a42bc1b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ObservantHeadstrongLapwingNerfBlueBlaster-WW0MLTNu0EMWUmI-",
+   "ts": 1798207708.3888655,
+   "ok": true,
+   "id": "6b2e78db1190b2fe849c6d2c"
   }
  ],
  "hype": {},
