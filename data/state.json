@@ -14231,7 +14231,7 @@
   "DifficultEncouragingEmuKlappa-aJ4eRuhlqXg9Fgau": {
    "id": "DifficultEncouragingEmuKlappa-aJ4eRuhlqXg9Fgau",
    "seit": 1798199860.3491573,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "n",
@@ -14239,7 +14239,7 @@
    "views": 54,
    "score": 9.818181818181818,
    "erstellt": "2026-12-24T10:07:29Z",
-   "aktualisiert": 1798199957.133586,
+   "aktualisiert": 1798243130.5745544,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DifficultEncouragingEmuKlappa-aJ4eRuhlqXg9Fgau.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14248,7 +14248,8 @@
    "caption": "Trymacs eskaliert komplett 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs eskaliert komplett | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DifficultEncouragingEmuKlappa-aJ4eRuhlqXg9Fgau.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DifficultEncouragingEmuKlappa-aJ4eRuhlqXg9Fgau.mp4",
+   "fehler": "zu alt"
   },
   "BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO": {
    "id": "BlazingOddDinosaurJonCarnage-M3KgQ_0VJ4NE6wKO",
