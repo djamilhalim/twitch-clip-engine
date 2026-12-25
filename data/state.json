@@ -14779,6 +14779,30 @@
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TalentedPlausibleMeatloafDuDudu-_8dFalXu_5US8_ej.mp4"
+  },
+  "BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01": {
+   "id": "BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01",
+   "seit": 1798227611.316371,
+   "status": "gepostet",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "Sidneys Lieblingsfilme im Schnelldurchlauf",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01",
+   "views": 5,
+   "score": 2.0,
+   "erstellt": "2026-12-25T01:14:36Z",
+   "aktualisiert": 1798227707.1711547,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "sehr diverse. Und der Pokémon Film mit Celebie. Erhör ich mir als Kind ausgeliehen bei Videotaun. Die zeitlose Begegnung. Mit Syrcune. Star Wars, noch nie Star Wars geguckt. Serien. Normale Serien. Boah, das Ding ist, man vergisst bestimmt viele. Serien, was mit...",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Sidneys Lieblingsfilme im Schnelldurchlauf 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Sidneys Lieblingsfilme im Schnelldurchlauf | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01.mp4"
   }
  },
  "posts": [
@@ -16818,6 +16842,13 @@
    "ts": 1798226407.5849295,
    "ok": true,
    "id": "6b2ec1dd1190b2fe84b67ed1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlitheBillowingPenguinHeyGirl-BJ0rC6xT7wyQvU01",
+   "ts": 1798227707.1711419,
+   "ok": true,
+   "id": "6b2ec6f01190b2fe84b83319"
   }
  ],
  "hype": {},
