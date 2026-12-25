@@ -139,30 +139,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HelplessIgnorantWaffleCharlieBitMe-uy4B-dzY5ML_70HQ.mp4",
    "fehler": "zu alt"
   },
-  "KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ": {
-   "id": "KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ",
-   "seit": 1796992846.776552,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "clipfarm?",
-   "url": "https://www.twitch.tv/eliasn97/clip/KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ",
-   "views": 77,
-   "score": 12.833333333333334,
-   "erstellt": "2026-12-10T22:01:35Z",
-   "aktualisiert": 1797012023.4094357,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ.mp4",
-   "dauer": 43.733,
-   "layout": "blur",
-   "transkript": "Die gehen nach dem Stream offline, machen TikTok Swipe. Das erste was sie machen wenn sie online sind, also wach sind, TikTok. Die ganze Zeit.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ.mp4"
-  },
   "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM": {
    "id": "SpikyHappyKoalaCharlietheUnicorn-C7m9-2Eorcx1AMhM",
    "seit": 1796992955.557051,
@@ -14781,7 +14757,7 @@
   "RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9": {
    "id": "RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9",
    "seit": 1798220174.9527352,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "abu",
@@ -14789,12 +14765,14 @@
    "views": 363,
    "score": 23.419354838709676,
    "erstellt": "2026-12-25T03:03:50Z",
-   "aktualisiert": 1798220257.2176414,
+   "aktualisiert": 1798222728.018047,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Abu ruft mich an. Abu! Abu! Ich wurde um 4 Uhr morgens gerade ge von Islam sofort hoch, macht sein PC aus. Ich scheiße. Schwöre bei Gott. ist Bruder, Abu, ha! Ich habe ihn gesehen vor 2 Stunden, ich habe gesagt, ich werde deinen Vater anrufen, damit du Bescheid weißt. Dann er ist offline gegangen, er hat sich offline gestellt. morgens, er ist wieder in Lobby gejoint. Ja, weil ich dumm bin, wenn Kinder dich zu Wort wirklich nehmen. Ich meine in einmal geschlafen. wenn du keinen Zeitlimpf du hast was verkackt. Bist du noch wach? Ja, Bruder, er ist in Lobby, Bruder. Er ist in Lobby am Warten, wie eine Hyäne, Bruder, bis ich in Reinsuche. Ja, aber da hat er die ganze keinen PC mehr, wenn er das füßt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14826,13 +14804,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "KindHandsomeHabaneroArsonNoSexy-LiFloGgAeK--afuZ",
-   "ts": 1797012023.40942,
-   "ok": true,
-   "id": "6b1c3a33f0acc85badd5f4f6"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RefinedAgileWitchAMPTropPunch-Eop-mBU1DJOOYOtq",
@@ -16862,6 +16833,13 @@
    "ts": 1798220309.326821,
    "ok": true,
    "id": "6b2eaa0b3b7750b7eaa41699"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9",
+   "ts": 1798222728.0180314,
+   "ok": true,
+   "id": "6b2eb37d9150bd720a59012d"
   }
  ],
  "hype": {},
