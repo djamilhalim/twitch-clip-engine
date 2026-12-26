@@ -303,30 +303,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MistyBlitheAlligatorPeteZaroll-R494sVqwcUKmuFIi.mp4",
    "fehler": "zu alt"
   },
-  "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW": {
-   "id": "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
-   "seit": 1797085994.48507,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ali Crashout!",
-   "url": "https://www.twitch.tv/alibumayetv/clip/SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
-   "views": 43,
-   "score": 7.818181818181818,
-   "erstellt": "2026-12-11T17:03:48Z",
-   "aktualisiert": 1797099498.9910705,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW.mp4",
-   "dauer": 12.36235,
-   "layout": "blur",
-   "transkript": "Heftig, du bist Platin schätzt du? 19 oder so. Nein, 22. Ja? Darf ich raten bei dir? Ja. 52. Ich bin doch aber 5 Jahre junger jetzt",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ali Crashout! 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ali Crashout! | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW.mp4"
-  },
   "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg": {
    "id": "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg",
    "seit": 1797101910.374783,
@@ -14919,7 +14895,7 @@
   "CleanExquisiteMomCharlietheUnicorn-YzriqudcBap7zlN6": {
    "id": "CleanExquisiteMomCharlietheUnicorn-YzriqudcBap7zlN6",
    "seit": 1798301793.562198,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "3",
@@ -14927,12 +14903,14 @@
    "views": 69,
    "score": 3.0,
    "erstellt": "2026-12-24T20:55:33Z",
-   "aktualisiert": 1798301882.9802487,
+   "aktualisiert": 1798309129.6467984,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CleanExquisiteMomCharlietheUnicorn-YzriqudcBap7zlN6.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Das was mit deinem Kind passiert? Nee Ich muss so hart reden Chat, weil nur wenn ich so hart rede, checkt ihr die Realität wie deep es ist. Wenn ich diese Wörter nicht sage, dann denkt ihr nicht an sowas. Ich sage das extra, ich möchte es nicht sagen, aber ich möchte nur euch mitfühlen, warum mein Gedanke so hart ist, weil ich weiß wie es in der Schule abgehen wird. Das wird in der Schule so sein. tut nur das Kind leid. wenn du keine Kinder hast, mach doch was du willst, ne? Aber habt doch bisschen Respekt vor deinen Kindern. Dass die nicht gemobbt werden oder so. Oder zeig im Internet nicht, dass du Kinder hast, dass die sagen können, im stimmsten Fall, das ist gar nicht meine Mutter. So weißt du was meine, so geil. Aber dadurch, dass du zeigen, du Kind zeigst und sonstiges, Ahnung kannst du ja dein Kind gar nicht mehr schützen oder oder das Kind kann sich nicht mehr schützen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14940,13 +14918,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
-   "ts": 1797099498.991054,
-   "ok": true,
-   "id": "6b1d8fe0e4127730e1781c55"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
@@ -16976,6 +16947,13 @@
    "ts": 1798306711.5882163,
    "ok": true,
    "id": "6b2ffb969150bd720ac949f9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CleanExquisiteMomCharlietheUnicorn-YzriqudcBap7zlN6",
+   "ts": 1798309129.646783,
+   "ok": true,
+   "id": "6b3004ffb240e18b870e7f38"
   }
  ],
  "hype": {},
