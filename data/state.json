@@ -14699,7 +14699,7 @@
   "AssiduousAbnegateTaroLeeroyJenkins-KS4ilZLtovLfpOJf": {
    "id": "AssiduousAbnegateTaroLeeroyJenkins-KS4ilZLtovLfpOJf",
    "seit": 1798240235.8567085,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "N  Wort",
@@ -14707,12 +14707,14 @@
    "views": 103,
    "score": 18.727272727272727,
    "erstellt": "2026-12-25T18:49:15Z",
-   "aktualisiert": 1798240287.7059906,
+   "aktualisiert": 1798265189.1730385,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AssiduousAbnegateTaroLeeroyJenkins-KS4ilZLtovLfpOJf.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Lebe in USA by the way flex college my niggas Das ist so männlich so männliche dings aber dann auch tanga halt weil Geheimte scenes magst halt auch bisschen so",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
@@ -16954,6 +16956,13 @@
    "ts": 1798240352.105892,
    "ok": true,
    "id": "6b2ef85e9150bd720a708ab8"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AssiduousAbnegateTaroLeeroyJenkins-KS4ilZLtovLfpOJf",
+   "ts": 1798265189.1730103,
+   "ok": true,
+   "id": "6b2f595a6a8dfd2bf7169733"
   }
  ],
  "hype": {},
