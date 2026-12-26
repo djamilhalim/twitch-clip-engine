@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PricklyLovelyWalrusWholeWheat-8B7Q6WfSrOyWmbNc.mp4",
    "fehler": "zu alt"
   },
-  "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU": {
-   "id": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
-   "seit": 1797075413.1892805,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "trymacs zieht speziall card",
-   "url": "https://www.twitch.tv/trymacs/clip/BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
-   "views": 35,
-   "score": 14.0,
-   "erstellt": "2026-12-11T14:08:21Z",
-   "aktualisiert": 1797100706.692834,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs zieht speziall card 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs zieht speziall card | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU.mp4"
-  },
   "BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q": {
    "id": "BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q",
    "seit": 1797075535.9013212,
@@ -14325,7 +14301,7 @@
   "PrettyBlindingMushroomOneHand-e6ZucjNpUc8_Hl4h": {
    "id": "PrettyBlindingMushroomOneHand-e6ZucjNpUc8_Hl4h",
    "seit": 1798266488.0104809,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "hugo coach",
@@ -14333,7 +14309,7 @@
    "views": 186,
    "score": 10.941176470588236,
    "erstellt": "2026-12-24T15:42:09Z",
-   "aktualisiert": 1798266567.5303617,
+   "aktualisiert": 1798310333.2914107,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PrettyBlindingMushroomOneHand-e6ZucjNpUc8_Hl4h.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14342,12 +14318,13 @@
    "caption": "Hugo coach 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hugo coach | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PrettyBlindingMushroomOneHand-e6ZucjNpUc8_Hl4h.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PrettyBlindingMushroomOneHand-e6ZucjNpUc8_Hl4h.mp4",
+   "fehler": "zu alt"
   },
   "PowerfulPowerfulPterodactylKappaPride-c109G-XlIpPho3yW": {
    "id": "PowerfulPowerfulPterodactylKappaPride-c109G-XlIpPho3yW",
    "seit": 1798266567.5465238,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ich möchte gebannt bleiben, lieber",
@@ -14355,7 +14332,7 @@
    "views": 24,
    "score": 9.6,
    "erstellt": "2026-12-26T00:17:03Z",
-   "aktualisiert": 1798266606.3357556,
+   "aktualisiert": 1798310333.2914155,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PowerfulPowerfulPterodactylKappaPride-c109G-XlIpPho3yW.mp4",
    "dauer": 27.05,
    "layout": "blur",
@@ -14364,7 +14341,8 @@
    "caption": "Ich möchte gebannt bleiben, lieber 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich möchte gebannt bleiben, lieber | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PowerfulPowerfulPterodactylKappaPride-c109G-XlIpPho3yW.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PowerfulPowerfulPterodactylKappaPride-c109G-XlIpPho3yW.mp4",
+   "fehler": "zu alt"
   },
   "BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3": {
    "id": "BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3",
@@ -14667,7 +14645,7 @@
   "AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD": {
    "id": "AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD",
    "seit": 1798290213.8246863,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Eli bekommt LF",
@@ -14675,12 +14653,14 @@
    "views": 128,
    "score": 6.2439024390243905,
    "erstellt": "2026-12-25T16:48:24Z",
-   "aktualisiert": 1798290270.2295206,
+   "aktualisiert": 1798310345.5723298,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD.mp4",
    "dauer": 44.074,
    "layout": "blur",
    "transkript": "Was ist das für Geräusche, Mann? Alter. Die gerade Gitarre in Ägypten, nach Röhm. Der hat mein Kopf gefickt. jetzt bin ich Also, Jungs, soll ich euch kurz das Spiel erklären? Ja, mach mal. Wie kann ich diese Truppe wegmachen? Spiel kannst du wieder, Coach. Spiel kann ich ich bin nicht ein Profitin. Hab ich schon durchgespielt. bin ein Variety -Streamer, mein Du hast es durchgespielt? Ey, du musst das wirklich am Rucksack haben. nehmen. Jungs, was ist das da oben? 0 von 23 .000 Siegel? Müsst du wieder 23 .000 Siegelsteine machen? Ja, ja. Ich sag jetzt, wir sitzen hier ungefähr 4 -5 Stunden dran. Nein, niemals 4 -5 Stunden. Doch, doch, doch, doch, doch, besser. machen nicht diese Gold.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Eli bekommt LF 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli bekommt LF | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14918,13 +14898,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlindingEntertainingAntelopeOMGScoots-tkgCPLFbixqeFNvU",
-   "ts": 1797100706.6928194,
-   "ok": true,
-   "id": "6b1d94a06424bceeb231b7eb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
@@ -16954,6 +16927,13 @@
    "ts": 1798309129.646783,
    "ok": true,
    "id": "6b3004ffb240e18b870e7f38"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD",
+   "ts": 1798310345.5723138,
+   "ok": true,
+   "id": "6b3009bf9150bd720acee0bd"
   }
  ],
  "hype": {},
