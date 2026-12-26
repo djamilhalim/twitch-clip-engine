@@ -162,30 +162,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_KawaiiPoisedCobblerSMOrc-Jb-zd47AHp8Mjc1d.mp4"
   },
-  "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp": {
-   "id": "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
-   "seit": 1797076870.808245,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "hab zwei weiße väter und checke nicht",
-   "url": "https://www.twitch.tv/coachlim/clip/BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
-   "views": 38,
-   "score": 8.444444444444445,
-   "erstellt": "2026-12-10T21:30:58Z",
-   "aktualisiert": 1797104367.9552968,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp.mp4",
-   "dauer": 14.57,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Hab zwei weiße väter und checke nicht 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Hab zwei weiße väter und checke nicht | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp.mp4"
-  },
   "MoldyConcernedWombatRedCoat-_cb54tCiNmL3zoys": {
    "id": "MoldyConcernedWombatRedCoat-_cb54tCiNmL3zoys",
    "seit": 1797076892.6862245,
@@ -14875,7 +14851,7 @@
   "ColdAveragePhoneOSfrog-_K1b6qm-yWc4GLBw": {
    "id": "ColdAveragePhoneOSfrog-_K1b6qm-yWc4GLBw",
    "seit": 1798311549.8895628,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": ".",
@@ -14883,12 +14859,14 @@
    "views": 108,
    "score": 8.64,
    "erstellt": "2026-12-25T16:18:43Z",
-   "aktualisiert": 1798311634.2239962,
+   "aktualisiert": 1798314309.6785686,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ColdAveragePhoneOSfrog-_K1b6qm-yWc4GLBw.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ja, aber Regel, es ist verboten, zu machen. Boah, ich weiß gar nicht. Ich werde bis zum Ende für zu kämpfen, ich das. Ich werde bis zum Ende kämpfen, auch, dass er nicht in wird. so ich eine Ruhe geben, eine Ruhe, Ja, jetzt, kein Problem. Eine Ruhe, ohne jetzt, ohne jetzt vor einigen zu sehen, bitte.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -14964,13 +14942,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
-   "ts": 1797104367.9552803,
-   "ok": true,
-   "id": "6b1da2e5e4127730e17cd5e0"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "KawaiiPoisedCobblerSMOrc-Jb-zd47AHp8Mjc1d",
@@ -17000,6 +16971,13 @@
    "ts": 1798311847.9137337,
    "ok": true,
    "id": "6b300f9d3b7750b7ea1e6776"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ColdAveragePhoneOSfrog-_K1b6qm-yWc4GLBw",
+   "ts": 1798314309.678556,
+   "ok": true,
+   "id": "6b30193be8f6f9c9e7706621"
   }
  ],
  "hype": {},
