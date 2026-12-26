@@ -14563,7 +14563,7 @@
   "DeterminedSuaveBibimbapYouDontSay-s-dFl6239_LFndqW": {
    "id": "DeterminedSuaveBibimbapYouDontSay-s-dFl6239_LFndqW",
    "seit": 1798231501.0798984,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali wieder alte zeit",
@@ -14571,7 +14571,7 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-24T18:40:03Z",
-   "aktualisiert": 1798231533.2471275,
+   "aktualisiert": 1798275116.7619574,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DeterminedSuaveBibimbapYouDontSay-s-dFl6239_LFndqW.mp4",
    "dauer": 21.653,
    "layout": "blur",
@@ -14580,7 +14580,8 @@
    "caption": "Ali wieder alte zeit 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali wieder alte zeit | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DeterminedSuaveBibimbapYouDontSay-s-dFl6239_LFndqW.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DeterminedSuaveBibimbapYouDontSay-s-dFl6239_LFndqW.mp4",
+   "fehler": "zu alt"
   },
   "CharmingBoxyBaconPoooound-qEvjFOudH5KDjGay": {
    "id": "CharmingBoxyBaconPoooound-qEvjFOudH5KDjGay",
