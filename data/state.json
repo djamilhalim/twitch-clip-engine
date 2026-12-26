@@ -14720,7 +14720,7 @@
   "PrettiestCrepuscularDadPRChase-ds9x5A3Ahlcxe4vm": {
    "id": "PrettiestCrepuscularDadPRChase-ds9x5A3Ahlcxe4vm",
    "seit": 1798285061.5165539,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "s",
@@ -14728,12 +14728,14 @@
    "views": 93,
    "score": 9.789473684210526,
    "erstellt": "2026-12-25T20:15:00Z",
-   "aktualisiert": 1798285101.9616005,
+   "aktualisiert": 1798294299.8640158,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PrettiestCrepuscularDadPRChase-ds9x5A3Ahlcxe4vm.mp4",
    "dauer": 35.101733,
    "layout": "blur",
    "transkript": "Wie schlau, schätzt du dich ein so allgemeine Fragen hin? Also allgemein würde ich schon so 9 bis 8 sagen. 9 bis 8, 9 bis 10 heißt das, was für 9 bis 8, du Junkie. Also 8 bis 9. wie viele Bundesländer Deutschland? 16. Das war's, das war's. 16. Das war's. Tamam, das war's, das war's. Vorbei, Tamam, ich hab schon losgelassen. Ich hab schon losgelassen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17067,6 +17069,13 @@
    "ts": 1798291832.1487093,
    "ok": true,
    "id": "6b2fc16d6a8dfd2bf73af6d9"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PrettiestCrepuscularDadPRChase-ds9x5A3Ahlcxe4vm",
+   "ts": 1798294299.8640003,
+   "ok": true,
+   "id": "6b2fcb116a8dfd2bf73ec815"
   }
  ],
  "hype": {},
