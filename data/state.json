@@ -14422,7 +14422,7 @@
   "PlacidAmericanScorpionOSkomodo-E1ZUgtXGLaxspm6z": {
    "id": "PlacidAmericanScorpionOSkomodo-E1ZUgtXGLaxspm6z",
    "seit": 1798211572.2021363,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "haah",
@@ -14430,7 +14430,7 @@
    "views": 78,
    "score": 2.689655172413793,
    "erstellt": "2026-12-24T23:46:36Z",
-   "aktualisiert": 1798211679.0126877,
+   "aktualisiert": 1798255552.2775743,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PlacidAmericanScorpionOSkomodo-E1ZUgtXGLaxspm6z.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14439,7 +14439,8 @@
    "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PlacidAmericanScorpionOSkomodo-E1ZUgtXGLaxspm6z.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_PlacidAmericanScorpionOSkomodo-E1ZUgtXGLaxspm6z.mp4",
+   "fehler": "zu alt"
   },
   "RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9": {
    "id": "RockyEntertainingGuanacoGivePLZ-a8tsEtcstCaGokR9",
