@@ -375,30 +375,6 @@
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6.mp4"
   },
-  "PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz": {
-   "id": "PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz",
-   "seit": 1797086065.935196,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "hola",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz",
-   "views": 21,
-   "score": 4.666666666666667,
-   "erstellt": "2026-12-11T14:11:24Z",
-   "aktualisiert": 1797086134.4395924,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "hast Brauch ich dich du ich jetzt... Fisch dich! Im Herzen Perfekt Skript. Körper getrennt. Der war krank, kann ich sagen. Zweimal gegen dich gespielt, zweimal gewonnen. Sag mal, muss ich mich jetzt wieder qualifizieren? 19 ,24. nein. Ich würde immer gehen, das Schießen. Du hast dich schon qualifiziert brauchen mal unglaublichsten Verstöckel. Er hat ja so oder so geworden. Das macht nicht fest. Aber ich sage es immer wieder, schlagen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz.mp4"
-  },
   "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ": {
    "id": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
    "seit": 1797096981.9970546,
@@ -14942,13 +14918,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PuzzledRealCattleCorgiDerp-0MFT4cYZeNLPTnhz",
-   "ts": 1797086134.439577,
-   "ok": true,
-   "id": "6b1d5bacbc9ba00e326f8eb7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PricklyAmorphousTermiteCmonBruh-LU8tIuJ80Kg1Yv3F",
