@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FamousMiniatureLapwingDendiFace-AIUem67OUgxnAQGz.mp4",
    "fehler": "zu alt"
   },
-  "MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7": {
-   "id": "MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7",
-   "seit": 1797030756.511454,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "wichtig",
-   "url": "https://www.twitch.tv/alibumayetv/clip/MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7",
-   "views": 170,
-   "score": 34.0,
-   "erstellt": "2026-12-11T18:03:40Z",
-   "aktualisiert": 1797061743.8674834,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Ich habe aber noch zwei Tickets. könnt ihr heute Abend, wenn dieses -Video von dem Stream kommt, gewinnen. Kommentiert einfach, was nett ist. Abonniert den YouTube -Kanal. Da verlos ich in den Kommentaren nochmal zwei Tickets. Genau. Und den Merch noch. Merchartikel haben wir noch. Die größte Reinschreiben und Datum vielleicht die zu gehen wollen. die Kommentare rein. Die größte und Datum bei den Tickets, Genau.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "AliBumayeTV kann nicht mehr 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "AliBumayeTV kann nicht mehr | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7.mp4"
-  },
   "SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx": {
    "id": "SavageOriginalVultureKeepo-MF3fyS7kZAZtF3qx",
    "seit": 1797030863.2850008,
@@ -14986,13 +14962,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MushyFunnyYogurtKappaRoss-mI1fWtIcegm-d2B7",
-   "ts": 1797061743.86747,
-   "ok": true,
-   "id": "6b1cfc65669944ad5fbedd86"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AnimatedPeppyFriesEagleEye-SEa9XKFrm_IoUMSM",
