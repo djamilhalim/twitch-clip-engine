@@ -1,28 +1,5 @@
 {
  "clips": {
-  "DependableHelpfulQueleaTheTarFu-MEjIHNE6vId87LuP": {
-   "id": "DependableHelpfulQueleaTheTarFu-MEjIHNE6vId87LuP",
-   "seit": 1797032431.2572076,
-   "status": "verworfen",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Minden mentioned",
-   "url": "https://www.twitch.tv/alibumayetv/clip/DependableHelpfulQueleaTheTarFu-MEjIHNE6vId87LuP",
-   "views": 69,
-   "score": 13.8,
-   "erstellt": "2026-12-11T17:14:45Z",
-   "aktualisiert": 1797077013.1367905,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_DependableHelpfulQueleaTheTarFu-MEjIHNE6vId87LuP.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "heißt er? Jason. Auch aus Bielefeld? Minden. Mega gerade, Minden ist echt so eine Mega City. Massiv schreibt, ist ein ähri, ähri. Nein, er hat nicht geschrieben. Er hat geschrieben, your best brothers. Nein, danach, hier. Deno ist ein ähri, nein, Massiv sagt nicht so,",
-   "gepostet_auf": [],
-   "caption": "Minden mentioned 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Minden mentioned | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DependableHelpfulQueleaTheTarFu-MEjIHNE6vId87LuP.mp4",
-   "fehler": "zu alt"
-  },
   "PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5": {
    "id": "PleasantDistinctMochaBleedPurple-BOpQNSh5tsUSlgD5",
    "seit": 1797041051.1791613,
@@ -160,30 +137,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ProductiveCogentPlumSuperVinlin-tx9T8zqtaoPCz3vA.mp4",
    "fehler": "zu alt"
-  },
-  "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI": {
-   "id": "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI",
-   "seit": 1797072879.6908982,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "test",
-   "url": "https://www.twitch.tv/xrohat/clip/HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI",
-   "views": 62,
-   "score": 8.266666666666667,
-   "erstellt": "2026-12-11T17:24:10Z",
-   "aktualisiert": 1797077025.6561267,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "ich mich von vorne ist oder von der anderen Seite geht auch nicht. Guck mal so geradeaus in die Kamera. Ich hab auch von vorne. Straight up. Das geht nicht. Das kommt nur selber sofort. Das ist schon sehr schlimm. Mann. nicht. Leck, was hast du eigentlich schon gestern? Ich bin auf jeden Fall immer mehr von der Seite. Das ist ein Kollege. Ja, ist ein Kollege einfach. Oh, geile Geschichte. Hallo.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI.mp4"
   },
   "EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx": {
    "id": "EnjoyableCautiousSlothUWot-dzT_rGQNnq6__Gqx",
@@ -14964,13 +14917,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI",
-   "ts": 1797077025.6561124,
-   "ok": true,
-   "id": "6b1d3817bc9ba00e3263844d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ObliqueSolidArugulaPipeHype-HB4yCMaYRe7Tx1oQ",
