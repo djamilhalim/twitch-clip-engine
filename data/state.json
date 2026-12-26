@@ -327,30 +327,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW.mp4"
   },
-  "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6": {
-   "id": "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6",
-   "seit": 1797086018.481404,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "Interpol most wanted guy",
-   "url": "https://www.twitch.tv/xrohat/clip/LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6",
-   "views": 43,
-   "score": 5.375,
-   "erstellt": "2026-12-10T17:33:10Z",
-   "aktualisiert": 1797095777.666034,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6.mp4",
-   "dauer": 33.642,
-   "layout": "blur",
-   "transkript": "Mächtig im tiefsten Archiv Bruder Interpol most wanted top 10 Liste Er hat Pläne Bruder sieben Sterne suche alles ja",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Interpol most wanted guy 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Interpol most wanted guy | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6.mp4"
-  },
   "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ": {
    "id": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
    "seit": 1797096981.9970546,
@@ -14897,7 +14873,7 @@
   "PhilanthropicCallousGiraffeSoBayed-EGLHFTlVxjoVfx4b": {
    "id": "PhilanthropicCallousGiraffeSoBayed-EGLHFTlVxjoVfx4b",
    "seit": 1798301538.6247013,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "1",
@@ -14905,12 +14881,14 @@
    "views": 83,
    "score": 3.608695652173913,
    "erstellt": "2026-12-24T19:11:31Z",
-   "aktualisiert": 1798301606.1768618,
+   "aktualisiert": 1798305504.3416548,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PhilanthropicCallousGiraffeSoBayed-EGLHFTlVxjoVfx4b.mp4",
    "dauer": 45.418,
    "layout": "blur",
    "transkript": "Okay, das ist... Du bist doch troll. Was bist du denn, Digger, für ein Kind? Ömer! Was ist das, Digger? Räucherstäbchen? Digger, nimmst doch Lambo, Was macht... Was ist das, Bruder? Du perverser Bastard, meinst du das ernst? Was, was ist das? Whiskey? Bruder, trollst du? Meinst du das ernst?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -14984,13 +14962,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LovelyInspiringWoodpeckerPanicVis-Vh47Ndfcy9-rvNn6",
-   "ts": 1797095777.6660168,
-   "ok": true,
-   "id": "6b1d8157669944ad5fe7aaa3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
@@ -17020,6 +16991,13 @@
    "ts": 1798300334.7185237,
    "ok": true,
    "id": "6b2fe2a43b7750b7ea0cd39f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PhilanthropicCallousGiraffeSoBayed-EGLHFTlVxjoVfx4b",
+   "ts": 1798305504.3416405,
+   "ok": true,
+   "id": "6b2ff6d5eecc05c0d3971ff1"
   }
  ],
  "hype": {},
