@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AmazingCrepuscularPeanutPupper-nSUx0knG9Aahxs_q.mp4",
    "fehler": "zu alt"
   },
-  "RenownedResilientJamWutFace-gzfoq452uWwdCyYg": {
-   "id": "RenownedResilientJamWutFace-gzfoq452uWwdCyYg",
-   "seit": 1797062982.07776,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "das nervt",
-   "url": "https://www.twitch.tv/trymacs/clip/RenownedResilientJamWutFace-gzfoq452uWwdCyYg",
-   "views": 62,
-   "score": 24.8,
-   "erstellt": "2026-12-11T19:45:32Z",
-   "aktualisiert": 1797071623.3312116,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RenownedResilientJamWutFace-gzfoq452uWwdCyYg.mp4",
-   "dauer": 51.2,
-   "layout": "blur",
-   "transkript": "ist auch gut. Ich will jetzt hier nicht, dass es Kult -Duell in der ersten Liga haben, auf einmal ist 5 -1 Schalke. Das wollen wir nicht. Das wäre nicht so kultig. ein schönes 2 -2 wollen wir.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das nervt 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das nervt | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RenownedResilientJamWutFace-gzfoq452uWwdCyYg.mp4"
-  },
   "FunCoyWebMVGame-l0M7ARV4sHENJZeK": {
    "id": "FunCoyWebMVGame-l0M7ARV4sHENJZeK",
    "seit": 1797063046.581841,
@@ -14831,7 +14807,7 @@
   "CleanYawningPigMrDestructoid-HvX5rG1bDopN4KWZ": {
    "id": "CleanYawningPigMrDestructoid-HvX5rG1bDopN4KWZ",
    "seit": 1798266426.8099105,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "clip",
@@ -14839,12 +14815,14 @@
    "views": 105,
    "score": 13.125,
    "erstellt": "2026-12-25T22:42:42Z",
-   "aktualisiert": 1798266487.994266,
+   "aktualisiert": 1798281342.0756907,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CleanYawningPigMrDestructoid-HvX5rG1bDopN4KWZ.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Aber Alter, bist du ein älter? Ja, weiter, mal weiter, mal weiter. alt, und Klavierspieler und singe. Ich mach' euch Foto Ich bin Bisse verrückt, aber nicht mehr. ist ein Akzent, die Gart. aber blöd. Mein Name ist bei mir Programm und ich suche einen Mann, der eine Frau will, die nicht nur beim Blasen in den Mund ganz Hey, Leute, was kannst du seid ein Matchmagnet. Und wenn euch das Ganze gefällt oder auch wenn nicht,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -14986,13 +14964,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RenownedResilientJamWutFace-gzfoq452uWwdCyYg",
-   "ts": 1797071623.331196,
-   "ok": true,
-   "id": "6b1d22fde4127730e155bd80"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HorribleSuaveTardigradeNomNom-MGM7u6mhr7qS-6QI",
@@ -17022,6 +16993,13 @@
    "ts": 1798276526.1547856,
    "ok": true,
    "id": "6b2f85a33b7750b7eaeb700f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CleanYawningPigMrDestructoid-HvX5rG1bDopN4KWZ",
+   "ts": 1798281342.0756767,
+   "ok": true,
+   "id": "6b2f987c2b0a871074365285"
   }
  ],
  "hype": {},
