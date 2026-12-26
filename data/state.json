@@ -14493,7 +14493,7 @@
   "NaiveHelpfulEyeballDoubleRainbow-0rqIfDMmTsOK6PvJ": {
    "id": "NaiveHelpfulEyeballDoubleRainbow-0rqIfDMmTsOK6PvJ",
    "seit": 1798230126.7461994,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "g taste geht auf ali",
@@ -14501,7 +14501,7 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-24T20:56:59Z",
-   "aktualisiert": 1798230171.8892634,
+   "aktualisiert": 1798273913.5113738,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_NaiveHelpfulEyeballDoubleRainbow-0rqIfDMmTsOK6PvJ.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14510,12 +14510,13 @@
    "caption": "G taste geht auf ali 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "G taste geht auf ali | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_NaiveHelpfulEyeballDoubleRainbow-0rqIfDMmTsOK6PvJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_NaiveHelpfulEyeballDoubleRainbow-0rqIfDMmTsOK6PvJ.mp4",
+   "fehler": "zu alt"
   },
   "HelpfulAverageCaterpillarCharlieBitMe-8qPIR_9Pz1t_o5yK": {
    "id": "HelpfulAverageCaterpillarCharlieBitMe-8qPIR_9Pz1t_o5yK",
    "seit": 1798230171.9053674,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sidney rated mein geschenk",
@@ -14523,7 +14524,7 @@
    "views": 6,
    "score": 2.4,
    "erstellt": "2026-12-25T18:11:59Z",
-   "aktualisiert": 1798230253.613633,
+   "aktualisiert": 1798273913.5113788,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_HelpfulAverageCaterpillarCharlieBitMe-8qPIR_9Pz1t_o5yK.mp4",
    "dauer": 60.011995,
    "layout": "blur",
@@ -14532,7 +14533,8 @@
    "caption": "Sidney rated mein geschenk 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney rated mein geschenk | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelpfulAverageCaterpillarCharlieBitMe-8qPIR_9Pz1t_o5yK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_HelpfulAverageCaterpillarCharlieBitMe-8qPIR_9Pz1t_o5yK.mp4",
+   "fehler": "zu alt"
   },
   "HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky": {
    "id": "HelpfulAnnoyingMetalShadyLulu-jj21thu74l5Khoky",
