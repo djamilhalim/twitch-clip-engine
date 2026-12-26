@@ -14372,7 +14372,7 @@
   "TemperedVainGarageOneHand-msyGcacYqzE7Rzi8": {
    "id": "TemperedVainGarageOneHand-msyGcacYqzE7Rzi8",
    "seit": 1798203964.1694808,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "net hetero?",
@@ -14380,7 +14380,7 @@
    "views": 57,
    "score": 6.0,
    "erstellt": "2026-12-23T19:46:02Z",
-   "aktualisiert": 1798204018.4038599,
+   "aktualisiert": 1798248285.7104378,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_TemperedVainGarageOneHand-msyGcacYqzE7Rzi8.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14389,7 +14389,8 @@
    "caption": "Net hetero? 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Net hetero? | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TemperedVainGarageOneHand-msyGcacYqzE7Rzi8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_TemperedVainGarageOneHand-msyGcacYqzE7Rzi8.mp4",
+   "fehler": "zu alt"
   },
   "IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc": {
    "id": "IncredulousAwkwardHerbsPJSalt-adNOO0vCQHglZsBc",
