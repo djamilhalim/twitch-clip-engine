@@ -327,30 +327,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW.mp4"
   },
-  "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ": {
-   "id": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
-   "seit": 1797096981.9970546,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "komplett verschetzt",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
-   "views": 18,
-   "score": 3.0,
-   "erstellt": "2026-12-11T16:29:52Z",
-   "aktualisiert": 1797097041.621353,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "für ein Rochen, Bruder? Riese...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Komplett verschetzt 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Komplett verschetzt | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ.mp4"
-  },
   "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg": {
    "id": "TsundereCulturedPartridgeSquadGoals-2A5kfVokjhbTbDqg",
    "seit": 1797101910.374783,
@@ -14897,7 +14873,7 @@
   "FrigidBoldCheetahHumbleLife-QYTjpaigJ6IWeXL8": {
    "id": "FrigidBoldCheetahHumbleLife-QYTjpaigJ6IWeXL8",
    "seit": 1798301606.194551,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Sidney iPhone Duo 8",
@@ -14905,12 +14881,14 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-25T14:11:11Z",
-   "aktualisiert": 1798301700.711488,
+   "aktualisiert": 1798306711.5882316,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_FrigidBoldCheetahHumbleLife-QYTjpaigJ6IWeXL8.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Mit dem ich mir vorstellen, dass man damit aufchillig ist so 2 in 1, da kannst du auch so -Videos gucken. Damit könnte ich mir das vorstellen, weil das so geht, das ist handlich groß. Ich glaube das bockt. hat doch eher iPad, aber ja. Also ich zum Beispiel, aber hat ja nicht jeder. Ja, also das ist bis jetzt nach einem Tag mein Feedback. Ich glaube, ich habe es heute erst eingestellt.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sidney iPhone Duo 8 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney iPhone Duo 8 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -14962,13 +14940,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CallousSavoryFloofEagleEye-FIVu8S4zshHc6CzJ",
-   "ts": 1797097041.6213365,
-   "ok": true,
-   "id": "6b1d8647e4127730e174de20"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SucculentAlluringNightingalePicoMause-eV5w2cefnSQO10NW",
@@ -16998,6 +16969,13 @@
    "ts": 1798305504.3416405,
    "ok": true,
    "id": "6b2ff6d5eecc05c0d3971ff1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FrigidBoldCheetahHumbleLife-QYTjpaigJ6IWeXL8",
+   "ts": 1798306711.5882163,
+   "ok": true,
+   "id": "6b2ffb969150bd720ac949f9"
   }
  ],
  "hype": {},
