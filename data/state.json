@@ -14897,7 +14897,7 @@
   "SquareGoldenKoupreyAMPEnergy-ZR7hUEklyZWeFa4V": {
    "id": "SquareGoldenKoupreyAMPEnergy-ZR7hUEklyZWeFa4V",
    "seit": 1798266393.726986,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Die Geschichte ist faul",
@@ -14905,12 +14905,14 @@
    "views": 33,
    "score": 13.2,
    "erstellt": "2026-12-26T00:17:39Z",
-   "aktualisiert": 1798266426.793628,
+   "aktualisiert": 1798270219.2965431,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SquareGoldenKoupreyAMPEnergy-ZR7hUEklyZWeFa4V.mp4",
    "dauer": 21.15,
    "layout": "blur",
    "transkript": "Manchmal es Krieger, aber irgendwas stimmt nicht. Die Geschichte ist faul. Das war einfach nur so ein ADS -Führer von ihm. Tessi hat mit privaten Geschritte meinte, der verarscht uns alle. Tessi hat geschworen, dass der uns alle verarscht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Die Geschichte ist faul 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Die Geschichte ist faul | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17020,6 +17022,13 @@
    "ts": 1798265189.1730103,
    "ok": true,
    "id": "6b2f595a6a8dfd2bf7169733"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SquareGoldenKoupreyAMPEnergy-ZR7hUEklyZWeFa4V",
+   "ts": 1798270219.2965276,
+   "ok": true,
+   "id": "6b2f6d0920526577bbae86ee"
   }
  ],
  "hype": {},
