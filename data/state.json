@@ -14277,7 +14277,7 @@
   "CrispyAmusedCrocodileCopyThis-zAs3pRf_bJ6cBxiV": {
    "id": "CrispyAmusedCrocodileCopyThis-zAs3pRf_bJ6cBxiV",
    "seit": 1798285101.9753926,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "iphone",
@@ -14285,7 +14285,7 @@
    "views": 77,
    "score": 8.105263157894736,
    "erstellt": "2026-12-25T18:26:12Z",
-   "aktualisiert": 1798285139.105986,
+   "aktualisiert": 1798329165.632521,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CrispyAmusedCrocodileCopyThis-zAs3pRf_bJ6cBxiV.mp4",
    "dauer": 29.909,
    "layout": "blur",
@@ -14294,7 +14294,8 @@
    "caption": "Damit hat marli nicht gerechnet 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat marli nicht gerechnet | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrispyAmusedCrocodileCopyThis-zAs3pRf_bJ6cBxiV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CrispyAmusedCrocodileCopyThis-zAs3pRf_bJ6cBxiV.mp4",
+   "fehler": "zu alt"
   },
   "EnjoyableTawdryGrouseSpicyBoy-2AYpfDP6tk_QdhsQ": {
    "id": "EnjoyableTawdryGrouseSpicyBoy-2AYpfDP6tk_QdhsQ",
