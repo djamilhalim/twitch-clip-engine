@@ -14278,7 +14278,7 @@
   "ArborealSlickLionM4xHeh-dA6bdcUCHfdyGRlV": {
    "id": "ArborealSlickLionM4xHeh-dA6bdcUCHfdyGRlV",
    "seit": 1798200018.4804218,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "drzjtzrdjt6r",
@@ -14286,7 +14286,7 @@
    "views": 38,
    "score": 6.909090909090909,
    "erstellt": "2026-12-24T19:52:28Z",
-   "aktualisiert": 1798200099.9920638,
+   "aktualisiert": 1798244333.4310784,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ArborealSlickLionM4xHeh-dA6bdcUCHfdyGRlV.mp4",
    "dauer": 45.482,
    "layout": "blur",
@@ -14295,12 +14295,13 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ArborealSlickLionM4xHeh-dA6bdcUCHfdyGRlV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ArborealSlickLionM4xHeh-dA6bdcUCHfdyGRlV.mp4",
+   "fehler": "zu alt"
   },
   "DistinctBombasticWolfBrokeBack-JFmKuXrmWMGEexpg": {
    "id": "DistinctBombasticWolfBrokeBack-JFmKuXrmWMGEexpg",
    "seit": 1798200100.0121262,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "ein klarer fall von seine freunde lügen in an🥀",
@@ -14308,7 +14309,7 @@
    "views": 59,
    "score": 6.2105263157894735,
    "erstellt": "2026-12-23T16:06:12Z",
-   "aktualisiert": 1798200189.0869932,
+   "aktualisiert": 1798244333.4310844,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DistinctBombasticWolfBrokeBack-JFmKuXrmWMGEexpg.mp4",
    "dauer": 57.578,
    "layout": "blur",
@@ -14317,7 +14318,8 @@
    "caption": "Ein klarer fall von seine freunde lügen in an🥀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ein klarer fall von seine freunde lügen in an🥀 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DistinctBombasticWolfBrokeBack-JFmKuXrmWMGEexpg.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DistinctBombasticWolfBrokeBack-JFmKuXrmWMGEexpg.mp4",
+   "fehler": "zu alt"
   },
   "NaiveModernKoalaBigBrother-2ldTvrhMKNykQw6R": {
    "id": "NaiveModernKoalaBigBrother-2ldTvrhMKNykQw6R",
