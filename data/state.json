@@ -14899,7 +14899,7 @@
   "PrettyZealousEggplantTTours-4Xm-WFGmzXBXrhlN": {
    "id": "PrettyZealousEggplantTTours-4Xm-WFGmzXBXrhlN",
    "seit": 1798311671.9405046,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "s",
@@ -14907,12 +14907,14 @@
    "views": 50,
    "score": 2.1739130434782608,
    "erstellt": "2026-12-24T21:05:53Z",
-   "aktualisiert": 1798311755.930318,
+   "aktualisiert": 1798315525.9151897,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_PrettyZealousEggplantTTours-4Xm-WFGmzXBXrhlN.mp4",
    "dauer": 60.007,
    "layout": "blur",
    "transkript": "In diesem Fall möchte die Akademie diese Preise gerne zurücknehmen. Aha, jetzt wollt ihr euch alle entschuldigen, ne? Und genau das sind diese Leute, die dann auch alle auf einen Finger, auf eine Person gezeigt haben, hackgenommen haben, fast die Blutern in Händen hatten. Und jetzt entschuldigen die sich alle, ne? Bei Anise Duck. Ja, ich habe mir das Thema mal, ich habe mich mal darüber schlau gemacht, Leute. Von jemanden, der ein aktiver Fan war, von Anise Duck. ich kannte das Thema nicht. Angeblich gab es ein Missverständnis, man wollte sie canceln lassen, richtig canceln lassen von genau dieser Bubble. Und da war auch Reef dabei und die ganze Bubble. Und die wollten Anise wirklich zu Tode canceln, ne? Und das haben die auch geschafft, weit, dass Anise Duck sogar Selbstmord Gedanken hatte. Und dann ein YouTuber gab es da. Ich habe gerade Gänsehaut beim Reden, das ist echt eine richtig Bruder. Ein YouTuber, ein YouTuber gab es da, der hat sozusagen die Offenbarung über.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -16978,6 +16980,13 @@
    "ts": 1798314309.678556,
    "ok": true,
    "id": "6b30193be8f6f9c9e7706621"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PrettyZealousEggplantTTours-4Xm-WFGmzXBXrhlN",
+   "ts": 1798315525.9151733,
+   "ok": true,
+   "id": "6b301dfbe8f6f9c9e771ed6d"
   }
  ],
  "hype": {},
