@@ -232,30 +232,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DistinctFurtiveBulgogiTheThing-TRR9gKMTwQ5cRuEG.mp4",
    "fehler": "zu alt"
   },
-  "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z": {
-   "id": "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
-   "seit": 1797082076.655688,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "dwadaw",
-   "url": "https://www.twitch.tv/marli/clip/MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
-   "views": 126,
-   "score": 5.142857142857143,
-   "erstellt": "2026-12-10T18:49:37Z",
-   "aktualisiert": 1797103152.4964976,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_MistyHelplessCurryYee--XmaDKB1I_zh-W4Z.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "VFITI Wemthais, Leute, der neue Wemthais Drop ist jetzt, okay? Und mit Spinning -Dings auch so genial, Bruder! Das ist so genial, Bruder! Das ist so genial, Bruder! Scoop, Scoop, Scoopa! Okay. Okay, okay, okay.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli eskaliert komplett | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MistyHelplessCurryYee--XmaDKB1I_zh-W4Z.mp4"
-  },
   "MistyBlitheAlligatorPeteZaroll-R494sVqwcUKmuFIi": {
    "id": "MistyBlitheAlligatorPeteZaroll-R494sVqwcUKmuFIi",
    "seit": 1797082213.6397376,
@@ -14988,13 +14964,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "MistyHelplessCurryYee--XmaDKB1I_zh-W4Z",
-   "ts": 1797103152.4964786,
-   "ok": true,
-   "id": "6b1d9e25466ad54a07872ec7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BillowingEnergeticMagpieBIRB-zQPcPN70_rrv9HNp",
