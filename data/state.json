@@ -14229,7 +14229,7 @@
   "BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3": {
    "id": "BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3",
    "seit": 1798276320.7285507,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Manchmal sinken Boote. Und andere springen runter.",
@@ -14237,7 +14237,7 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-26T00:16:58Z",
-   "aktualisiert": 1798276356.1906505,
+   "aktualisiert": 1798320338.2423015,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3.mp4",
    "dauer": 26.733333,
    "layout": "blur",
@@ -14246,12 +14246,13 @@
    "caption": "Manchmal sinken Boote. Und andere springen runter. 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Manchmal sinken Boote. Und andere springen runter. | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BraveBreakableSpindleSoBayed-3rEetyUhOvH6-od3.mp4",
+   "fehler": "zu alt"
   },
   "PrettyCautiousGorillaShazBotstix-4j79hCIkRmo8W7L4": {
    "id": "PrettyCautiousGorillaShazBotstix-4j79hCIkRmo8W7L4",
    "seit": 1798276356.2042477,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "good boy",
@@ -14259,7 +14260,7 @@
    "views": 31,
    "score": 12.4,
    "erstellt": "2026-12-25T20:18:19Z",
-   "aktualisiert": 1798276408.5967674,
+   "aktualisiert": 1798320338.242306,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PrettyCautiousGorillaShazBotstix-4j79hCIkRmo8W7L4.mp4",
    "dauer": 46.316667,
    "layout": "blur",
@@ -14268,12 +14269,13 @@
    "caption": "Good boy 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Good boy | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PrettyCautiousGorillaShazBotstix-4j79hCIkRmo8W7L4.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PrettyCautiousGorillaShazBotstix-4j79hCIkRmo8W7L4.mp4",
+   "fehler": "zu alt"
   },
   "SweetPleasantPlumberDendiFace-mR_9xkzdyeDnScSD": {
    "id": "SweetPleasantPlumberDendiFace-mR_9xkzdyeDnScSD",
    "seit": 1798276408.6154268,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "willy",
@@ -14281,7 +14283,7 @@
    "views": 73,
    "score": 8.588235294117647,
    "erstellt": "2026-12-25T17:46:20Z",
-   "aktualisiert": 1798276469.763472,
+   "aktualisiert": 1798320338.242309,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SweetPleasantPlumberDendiFace-mR_9xkzdyeDnScSD.mp4",
    "dauer": 49.75,
    "layout": "blur",
@@ -14290,7 +14292,8 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SweetPleasantPlumberDendiFace-mR_9xkzdyeDnScSD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SweetPleasantPlumberDendiFace-mR_9xkzdyeDnScSD.mp4",
+   "fehler": "zu alt"
   },
   "ToughCaringCarabeefSquadGoals-vXeOVGiRNC3XDkYm": {
    "id": "ToughCaringCarabeefSquadGoals-vXeOVGiRNC3XDkYm",
