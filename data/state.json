@@ -14829,7 +14829,7 @@
   "ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE": {
    "id": "ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE",
    "seit": 1798291617.48208,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Ich zeige den Jungs die Magie der Incremental Games! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -14837,12 +14837,14 @@
    "views": 52,
    "score": 8.666666666666666,
    "erstellt": "2026-12-25T14:57:51Z",
-   "aktualisiert": 1798291687.708905,
+   "aktualisiert": 1798300334.718539,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Ja, Chessie ist super. Radon Chessie. 19 .000 Zuschauer, ich hab gleich drauf geachtet. Das ist ja Höllenviel. Leute, ihr müsst auch Weihnachts -Sachen machen. Es ist 16 Uhr. Erster Weihnachtsfeiertag. Ihr müsst euch jetzt duschen und ein Händ bügeln und nochmal irgendwie ein Geschenk für die Tante einpacken oder so. Ihr müsst die Wohnung sauber machen, sonst Verwandte gleich. Ihr müsst einmal putzen. Spülmaschine ausräumen. Ihr müsst jetzt die Spülmaschine ausräumen. Ok, dann schicke ich euch rüber zu Chessie.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich zeige den Jungs die Magie der Incremental Games! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich zeige den Jungs die Magie der Incremental Games! !ESN !Wolt !Nobomi !Prepmy… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -16954,6 +16956,13 @@
    "ts": 1798295510.6031885,
    "ok": true,
    "id": "6b2fcfd1b240e18b87f969b2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE",
+   "ts": 1798300334.7185237,
+   "ok": true,
+   "id": "6b2fe2a43b7750b7ea0cd39f"
   }
  ],
  "hype": {},
