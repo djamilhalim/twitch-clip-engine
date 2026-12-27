@@ -14325,7 +14325,7 @@
   "MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z": {
    "id": "MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z",
    "seit": 1798290184.9428468,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "oh man",
@@ -14333,7 +14333,7 @@
    "views": 53,
    "score": 8.833333333333334,
    "erstellt": "2026-12-25T16:30:26Z",
-   "aktualisiert": 1798290213.811195,
+   "aktualisiert": 1798334208.1185825,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z.mp4",
    "dauer": 21.333,
    "layout": "blur",
@@ -14342,7 +14342,8 @@
    "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z.mp4",
+   "fehler": "zu alt"
   },
   "AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD": {
    "id": "AltruisticShakingBatPhilosoraptor-y4cmbjtI1x4hRpdD",
@@ -14371,7 +14372,7 @@
   "TallWittyDeerAllenHuhu-AD901Rfi2hhU8usj": {
    "id": "TallWittyDeerAllenHuhu-AD901Rfi2hhU8usj",
    "seit": 1798290270.2429316,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "(2) streamsnIper haben kein şeref",
@@ -14379,7 +14380,7 @@
    "views": 122,
    "score": 5.951219512195122,
    "erstellt": "2026-12-25T01:31:05Z",
-   "aktualisiert": 1798290342.569906,
+   "aktualisiert": 1798334208.1185875,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_TallWittyDeerAllenHuhu-AD901Rfi2hhU8usj.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14388,12 +14389,13 @@
    "caption": "(2) streamsnIper haben kein şeref 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "(2) streamsnIper haben kein şeref | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TallWittyDeerAllenHuhu-AD901Rfi2hhU8usj.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TallWittyDeerAllenHuhu-AD901Rfi2hhU8usj.mp4",
+   "fehler": "zu alt"
   },
   "CorrectAggressiveGoatBigBrother-0obpCcRyd3At8CRQ": {
    "id": "CorrectAggressiveGoatBigBrother-0obpCcRyd3At8CRQ",
    "seit": 1798290342.5833774,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach roastet mcky tv",
@@ -14401,7 +14403,7 @@
    "views": 61,
    "score": 5.809523809523809,
    "erstellt": "2026-12-25T10:10:29Z",
-   "aktualisiert": 1798290401.0948856,
+   "aktualisiert": 1798334208.11859,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CorrectAggressiveGoatBigBrother-0obpCcRyd3At8CRQ.mp4",
    "dauer": 51.242,
    "layout": "blur",
@@ -14410,7 +14412,8 @@
    "caption": "Coach roastet mcky tv 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach roastet mcky tv | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CorrectAggressiveGoatBigBrother-0obpCcRyd3At8CRQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CorrectAggressiveGoatBigBrother-0obpCcRyd3At8CRQ.mp4",
+   "fehler": "zu alt"
   },
   "ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE": {
    "id": "ObservantSpicyGrouseGOWSkull-VpzhTHf4QKUye7RE",
