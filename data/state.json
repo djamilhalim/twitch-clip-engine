@@ -234,30 +234,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I.mp4",
    "fehler": "zu alt"
   },
-  "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7": {
-   "id": "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
-   "seit": 1797168883.491869,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "GTA VI STORY 20% Chapter II",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
-   "views": 16,
-   "score": 2.4615384615384617,
-   "erstellt": "2026-12-11T17:37:38Z",
-   "aktualisiert": 1797183669.443468,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "GTA VI STORY 20% Chapter II 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "GTA VI STORY 20% Chapter II | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7.mp4"
-  },
   "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp": {
    "id": "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp",
    "seit": 1797168914.5776217,
@@ -15033,13 +15009,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
-   "ts": 1797183669.4434512,
-   "ok": true,
-   "id": "6b1ed8aba50980c69c647a4e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
