@@ -1,28 +1,5 @@
 {
  "clips": {
-  "BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q": {
-   "id": "BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q",
-   "seit": 1797075535.9013212,
-   "status": "verworfen",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "ked",
-   "url": "https://www.twitch.tv/xrohat/clip/BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q",
-   "views": 43,
-   "score": 5.733333333333333,
-   "erstellt": "2026-12-10T16:54:37Z",
-   "aktualisiert": 1797119634.2623456,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "ist. Als der Stream dann aus war, habe ich ihn direkt zur Rede gestellt und gefragt, was die Scheiße soll, warum er so eine Scheiße über mich redet in seinem Stream vor 1000 Zuschauern, dass er meinen Können anzweifelt. Wohl jeder weiß, der auf meiner Seite einmal war und sich meine Werke angeschaut hat, dass meine Arbeit wirklich für Qualität steht. Ich jahrelang erfahren bin in meinem Job. Und um Himmels Willen nie im Leben ein Kunden unglücklich aus meinem Laden gehen lassen würde. Er hatte dann gesagt, nee, er hat es nicht so aufgefasst, dass er mich irgendwie... die Augenbrauen jetzt wird ernst.",
-   "gepostet_auf": [],
-   "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BashfulSquareGoshawkSeemsGood-EcTWAOe0MVOMFV-q.mp4",
-   "fehler": "zu alt"
-  },
   "MoldyConcernedWombatRedCoat-_cb54tCiNmL3zoys": {
    "id": "MoldyConcernedWombatRedCoat-_cb54tCiNmL3zoys",
    "seit": 1797076892.6862245,
@@ -14348,7 +14325,7 @@
   "MoistDullLaptopGrammarKing-_FYozmJqdxyE-y01": {
    "id": "MoistDullLaptopGrammarKing-_FYozmJqdxyE-y01",
    "seit": 1798286451.619358,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "larimar entstehung",
@@ -14356,7 +14333,7 @@
    "views": 83,
    "score": 7.904761904761905,
    "erstellt": "2026-12-25T19:09:07Z",
-   "aktualisiert": 1798286524.0951383,
+   "aktualisiert": 1798330369.5263894,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_MoistDullLaptopGrammarKing-_FYozmJqdxyE-y01.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14365,12 +14342,13 @@
    "caption": "Larimar entstehung 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Larimar entstehung | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_MoistDullLaptopGrammarKing-_FYozmJqdxyE-y01.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_MoistDullLaptopGrammarKing-_FYozmJqdxyE-y01.mp4",
+   "fehler": "zu alt"
   },
   "PleasantSillyMetalTakeNRG-umrRc3ZbGSX3aQyM": {
    "id": "PleasantSillyMetalTakeNRG-umrRc3ZbGSX3aQyM",
    "seit": 1798286524.1089656,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "wie bitte",
@@ -14378,7 +14356,7 @@
    "views": 63,
    "score": 6.3,
    "erstellt": "2026-12-25T19:29:27Z",
-   "aktualisiert": 1798286558.2847357,
+   "aktualisiert": 1798330369.5263922,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PleasantSillyMetalTakeNRG-umrRc3ZbGSX3aQyM.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14387,7 +14365,8 @@
    "caption": "Wie bitte 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wie bitte | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PleasantSillyMetalTakeNRG-umrRc3ZbGSX3aQyM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PleasantSillyMetalTakeNRG-umrRc3ZbGSX3aQyM.mp4",
+   "fehler": "zu alt"
   },
   "MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z": {
    "id": "MuddyGleamingMetalHassanChop-CBee_me21u4rzy1z",
