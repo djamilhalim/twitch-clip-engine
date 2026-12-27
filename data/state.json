@@ -14346,7 +14346,7 @@
   "HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8": {
    "id": "HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8",
    "seit": 1798352467.6300247,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ali sauer",
@@ -14354,7 +14354,7 @@
    "views": 115,
    "score": 10.454545454545455,
    "erstellt": "2026-12-26T22:15:48Z",
-   "aktualisiert": 1798352568.4275148,
+   "aktualisiert": 1798396587.4821858,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8.mp4",
    "dauer": 40.597,
    "layout": "blur",
@@ -14363,12 +14363,13 @@
    "caption": "Ali sauer 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali sauer | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8.mp4",
+   "fehler": "zu alt"
   },
   "SecretiveShortPartridgeAllenHuhu-01mxEeYrjU-OmDt9": {
    "id": "SecretiveShortPartridgeAllenHuhu-01mxEeYrjU-OmDt9",
    "seit": 1798352568.4474404,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ali will coachlim packen",
@@ -14376,7 +14377,7 @@
    "views": 85,
    "score": 7.7272727272727275,
    "erstellt": "2026-12-26T21:13:16Z",
-   "aktualisiert": 1798352686.400427,
+   "aktualisiert": 1798396587.4821908,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SecretiveShortPartridgeAllenHuhu-01mxEeYrjU-OmDt9.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14385,7 +14386,8 @@
    "caption": "Ali will coachlim packen 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali will coachlim packen | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SecretiveShortPartridgeAllenHuhu-01mxEeYrjU-OmDt9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SecretiveShortPartridgeAllenHuhu-01mxEeYrjU-OmDt9.mp4",
+   "fehler": "zu alt"
   },
   "CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74": {
    "id": "CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74",
@@ -14944,7 +14946,7 @@
   "CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW": {
    "id": "CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW",
    "seit": 1798387988.4462304,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "geschenk",
@@ -14952,12 +14954,14 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-25T18:21:58Z",
-   "aktualisiert": 1798388056.1849415,
+   "aktualisiert": 1798396599.670365,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "ist auch nicht Dragon Ball. Was war das für Special Wie heißen die? Ich bin nicht da drinnen bei Adidas. Sie hatten aber auch mal Dragon Ball -Schur. Ich weiß nicht, ob es einer von ihnen sein soll. Ich kenne ihn nicht von Dragon Ball. war das, stimmt. Aber geiler Colorway. Dann haben wir Hansa Rostock. Boah, tschüss, Bruder. Da haben wir einen Mann, der bald in der Kurve steht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka eskaliert komplett 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka eskaliert komplett | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -17023,6 +17027,13 @@
    "ts": 1798395384.7133372,
    "ok": true,
    "id": "6b3155f77b4f623d928be338"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW",
+   "ts": 1798396599.6703506,
+   "ok": true,
+   "id": "6b315aad099bea9d032591cf"
   }
  ],
  "hype": {},
