@@ -14562,7 +14562,7 @@
   "YummyBovineBorkDatSheffy-4zbGvB309Vdq_PRS": {
    "id": "YummyBovineBorkDatSheffy-4zbGvB309Vdq_PRS",
    "seit": 1798321598.7387166,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali spuckt wie ein schwein",
@@ -14570,7 +14570,7 @@
    "views": 20,
    "score": 8.0,
    "erstellt": "2026-12-26T21:01:20Z",
-   "aktualisiert": 1798321611.6082783,
+   "aktualisiert": 1798364974.0793128,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_YummyBovineBorkDatSheffy-4zbGvB309Vdq_PRS.mp4",
    "dauer": 8.375033,
    "layout": "blur",
@@ -14579,12 +14579,13 @@
    "caption": "Ali spuckt wie ein schwein 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali spuckt wie ein schwein | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_YummyBovineBorkDatSheffy-4zbGvB309Vdq_PRS.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_YummyBovineBorkDatSheffy-4zbGvB309Vdq_PRS.mp4",
+   "fehler": "zu alt"
   },
   "AwkwardPunchySowChocolateRain-LHx6V3krEpWn-r-M": {
    "id": "AwkwardPunchySowChocolateRain-LHx6V3krEpWn-r-M",
    "seit": 1798321611.6233497,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Wir brauchen den laden  spass shurros",
@@ -14592,7 +14593,7 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-26T21:27:42Z",
-   "aktualisiert": 1798321655.483933,
+   "aktualisiert": 1798364974.0793173,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AwkwardPunchySowChocolateRain-LHx6V3krEpWn-r-M.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14601,12 +14602,13 @@
    "caption": "Wir brauchen den laden spass shurros 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wir brauchen den laden spass shurros | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardPunchySowChocolateRain-LHx6V3krEpWn-r-M.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AwkwardPunchySowChocolateRain-LHx6V3krEpWn-r-M.mp4",
+   "fehler": "zu alt"
   },
   "DiligentCovertEmuPipeHype-jU3vj9M6uGBnpaFz": {
    "id": "DiligentCovertEmuPipeHype-jU3vj9M6uGBnpaFz",
    "seit": 1798321655.4994605,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Kongstar-Mütze bringt ihn zur Weißglut",
@@ -14614,7 +14616,7 @@
    "views": 30,
    "score": 1.0714285714285714,
    "erstellt": "2026-12-26T01:19:09Z",
-   "aktualisiert": 1798321730.0239182,
+   "aktualisiert": 1798364974.0793192,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_DiligentCovertEmuPipeHype-jU3vj9M6uGBnpaFz.mp4",
    "dauer": 56.149,
    "layout": "blur",
@@ -14623,7 +14625,8 @@
    "caption": "Kongstar-Mütze bringt ihn zur Weißglut 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Kongstar-Mütze bringt ihn zur Weißglut | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_DiligentCovertEmuPipeHype-jU3vj9M6uGBnpaFz.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_DiligentCovertEmuPipeHype-jU3vj9M6uGBnpaFz.mp4",
+   "fehler": "zu alt"
   },
   "TenderMoldyOcelotWutFace-CCCMyQn9MEI7nmSC": {
    "id": "TenderMoldyOcelotWutFace-CCCMyQn9MEI7nmSC",
