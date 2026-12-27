@@ -15012,7 +15012,7 @@
   "BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x": {
    "id": "BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x",
    "seit": 1798397932.8507018,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Mert spuckt wasserfall",
@@ -15020,12 +15020,14 @@
    "views": 97,
    "score": 10.210526315789474,
    "erstellt": "2026-12-27T18:37:07Z",
-   "aktualisiert": 1798397976.5979817,
+   "aktualisiert": 1798400406.7397497,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "fertig. Bruder, guck mal bitte, wie ich aussehe. Zauber? was hast du gesagt? Sieh mal, das ist ganz meinem Gesicht. Oh mein Gott. Bruder, mein ganzes Mund, alles Schwarzbrüber. schöste. lange Döne wie meine Autos Bruder, ich schöste. Ich sage dir damit, Pirm Markplatz, Arlanistikchen, du bist der Kingland. Wir heben das natürlich gleich auf. Aber krank, ich wusste gar nicht, dass du viel...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Mert spuckt wasserfall 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Mert spuckt wasserfall | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -17069,6 +17071,13 @@
    "ts": 1798399191.6881497,
    "ok": true,
    "id": "6b3164cd4276e63d63aa3d5e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x",
+   "ts": 1798400406.739715,
+   "ok": true,
+   "id": "6b31698c463a1e367886f2fd"
   }
  ],
  "hype": {},
