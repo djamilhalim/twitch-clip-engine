@@ -327,30 +327,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SquareMildDotterelFeelsBadMan-tQp1Jdb1tDgTKS5I.mp4",
    "fehler": "zu alt"
   },
-  "BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6": {
-   "id": "BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6",
-   "seit": 1797168852.2337394,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "+100€ für mich, danke Kevin <3",
-   "url": "https://www.twitch.tv/papaplatte/clip/BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6",
-   "views": 31,
-   "score": 2.5833333333333335,
-   "erstellt": "2026-12-12T21:36:41Z",
-   "aktualisiert": 1797169012.200024,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6.mp4",
-   "dauer": 23.808,
-   "layout": "blur",
-   "transkript": "ist dort oben. hab liegt Wer hat's? Wir haben Wir haben's! Let's fucking go! Wir der Digger, du auch! Holy shit! Let's fucking go! Wollen wir noch eins machen?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "+100€ für mich, danke Kevin <3 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "+100€ für mich, danke Kevin <3 | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6.mp4"
-  },
   "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7": {
    "id": "ExquisiteFaithfulDurianKeepo-9m28VaDbp18pgSv7",
    "seit": 1797168883.491869,
@@ -14491,7 +14467,7 @@
   "SpikyVibrantGnatSpicyBoy-9zcb-g3jm83MwL5v": {
    "id": "SpikyVibrantGnatSpicyBoy-9zcb-g3jm83MwL5v",
    "seit": 1798335412.8003774,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Der frisst uns beide",
@@ -14499,7 +14475,7 @@
    "views": 57,
    "score": 16.285714285714285,
    "erstellt": "2026-12-26T23:13:32Z",
-   "aktualisiert": 1798335446.4961612,
+   "aktualisiert": 1798379187.9888499,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SpikyVibrantGnatSpicyBoy-9zcb-g3jm83MwL5v.mp4",
    "dauer": 17.28,
    "layout": "blur",
@@ -14508,12 +14484,13 @@
    "caption": "Der frisst uns beide 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der frisst uns beide | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SpikyVibrantGnatSpicyBoy-9zcb-g3jm83MwL5v.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SpikyVibrantGnatSpicyBoy-9zcb-g3jm83MwL5v.mp4",
+   "fehler": "zu alt"
   },
   "VastPunchyZebraTinyFace-NAN2_KE7h_w0xIKq": {
    "id": "VastPunchyZebraTinyFace-NAN2_KE7h_w0xIKq",
    "seit": 1798335446.5162761,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "But Germany, football better than Holland",
@@ -14521,7 +14498,7 @@
    "views": 49,
    "score": 14.0,
    "erstellt": "2026-12-26T23:14:16Z",
-   "aktualisiert": 1798335503.4071376,
+   "aktualisiert": 1798379187.9888535,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_VastPunchyZebraTinyFace-NAN2_KE7h_w0xIKq.mp4",
    "dauer": 32.256,
    "layout": "blur",
@@ -14530,12 +14507,13 @@
    "caption": "But Germany, football better than Holland 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "But Germany, football better than Holland | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_VastPunchyZebraTinyFace-NAN2_KE7h_w0xIKq.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_VastPunchyZebraTinyFace-NAN2_KE7h_w0xIKq.mp4",
+   "fehler": "zu alt"
   },
   "ArbitrarySquareSharkHumbleLife-bcch-1zXiMu1Zum9": {
    "id": "ArbitrarySquareSharkHumbleLife-bcch-1zXiMu1Zum9",
    "seit": 1798335503.4275048,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Do you want to check my age?",
@@ -14543,7 +14521,7 @@
    "views": 38,
    "score": 10.857142857142858,
    "erstellt": "2026-12-26T23:13:54Z",
-   "aktualisiert": 1798335549.0034778,
+   "aktualisiert": 1798379187.9888551,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ArbitrarySquareSharkHumbleLife-bcch-1zXiMu1Zum9.mp4",
    "dauer": 27.744383,
    "layout": "blur",
@@ -14552,12 +14530,13 @@
    "caption": "Do you want to check my age? 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Do you want to check my age? | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ArbitrarySquareSharkHumbleLife-bcch-1zXiMu1Zum9.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ArbitrarySquareSharkHumbleLife-bcch-1zXiMu1Zum9.mp4",
+   "fehler": "zu alt"
   },
   "RelatedAnimatedFriseeArgieB8-Vfo9sC0N5UJjezty": {
    "id": "RelatedAnimatedFriseeArgieB8-Vfo9sC0N5UJjezty",
    "seit": 1798335549.0222335,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "3000vs63k",
@@ -14565,7 +14544,7 @@
    "views": 41,
    "score": 10.25,
    "erstellt": "2026-12-25T16:08:25Z",
-   "aktualisiert": 1798335619.1518412,
+   "aktualisiert": 1798379187.988856,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_RelatedAnimatedFriseeArgieB8-Vfo9sC0N5UJjezty.mp4",
    "dauer": 45.674,
    "layout": "blur",
@@ -14574,7 +14553,8 @@
    "caption": "Damit hat Trymacs nicht gerechnet 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat Trymacs nicht gerechnet | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RelatedAnimatedFriseeArgieB8-Vfo9sC0N5UJjezty.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_RelatedAnimatedFriseeArgieB8-Vfo9sC0N5UJjezty.mp4",
+   "fehler": "zu alt"
   },
   "HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8": {
    "id": "HardPoorSalsifyTriHard-L-XKW5lAlvshVmG8",
@@ -14987,7 +14967,7 @@
   "GrotesqueSpinelessOysterM4xHeh-_6YVUfnGnmCiw3Ux": {
    "id": "GrotesqueSpinelessOysterM4xHeh-_6YVUfnGnmCiw3Ux",
    "seit": 1798377841.431015,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Sidney iPhone Duo 5",
@@ -14995,12 +14975,14 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-25T13:52:53Z",
-   "aktualisiert": 1798377914.1377149,
+   "aktualisiert": 1798379200.0551045,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_GrotesqueSpinelessOysterM4xHeh-_6YVUfnGnmCiw3Ux.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "ist iPhone gleich, jedes ist geil. Aber ich dachte mir, komm mal für einen neuen Wind, was Neues, einfach mal ausprobieren. Und es sieht lustig aus. Und du kannst manche Apps in so voll geilen Formaten benutzen. KickBass, geht das zum Beispiel? KickBass zum Beispiel so. Das ist Wack. kannst so machen, dann kannst du aber diese groß machen, eigentlich ähnlich wie beim iPad. Na, KickBass so.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sidney iPhone Duo 5 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sidney iPhone Duo 5 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15030,13 +15012,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlueUnusualGarlicTBTacoRight-W73kY9Xs0gWdZNG6",
-   "ts": 1797169012.2000098,
-   "ok": true,
-   "id": "6b1e9f7257640054287eb22e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CrypticInquisitiveTurnipKevinTurtle-ne0kOt4MbTk7BVHm",
@@ -17066,6 +17041,13 @@
    "ts": 1798376545.308191,
    "ok": true,
    "id": "6b310c5bcd21efd2628e8814"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GrotesqueSpinelessOysterM4xHeh-_6YVUfnGnmCiw3Ux",
+   "ts": 1798379200.0550902,
+   "ok": true,
+   "id": "6b3116b57b4f623d92716ff2"
   }
  ],
  "hype": {},
