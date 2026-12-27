@@ -46,30 +46,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ModernVivaciousPuppyShazBotstix-WHWo5pYVaLrVYHiq.mp4",
    "fehler": "zu alt"
   },
-  "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj": {
-   "id": "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj",
-   "seit": 1797161146.8013735,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "ich bin in der ahäüüü",
-   "url": "https://www.twitch.tv/trymacs/clip/LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj",
-   "views": 31,
-   "score": 8.857142857142858,
-   "erstellt": "2026-12-11T22:17:33Z",
-   "aktualisiert": 1797188522.2505476,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj.mp4",
-   "dauer": 10.24,
-   "layout": "blur",
-   "transkript": "macht da .O .E. Scheiße. Inzackl! Jungs, pass auf! ich bin",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ich bin in der ahäüüü 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ich bin in der ahäüüü | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj.mp4"
-  },
   "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb": {
    "id": "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb",
    "seit": 1797161228.5024927,
@@ -14968,7 +14944,7 @@
   "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6": {
    "id": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
    "seit": 1798397803.3203578,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "Deniz wird von Mert verarscht",
@@ -14976,12 +14952,14 @@
    "views": 144,
    "score": 15.157894736842104,
    "erstellt": "2026-12-27T18:18:38Z",
-   "aktualisiert": 1798397847.0012727,
+   "aktualisiert": 1798399191.6881652,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Ja siehst du und vielleicht wollen die Leute einfach mal wissen wie das von drinnen aussieht Digger So sieht das von drinnen aus ist ich noch ein dritten schmeiße dir mal vor dass es so ist wenn du raufkommst dass es platzt wie bei knallerbsen habe eine kugel verstockt sind welche kommt wir gehen",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Deniz wird von Mert verarscht 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Deniz wird von Mert verarscht | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -15055,13 +15033,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj",
-   "ts": 1797188522.250532,
-   "ok": true,
-   "id": "6b1eeb9f576400542895d347"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InterestingDepressedMeerkatPicoMause-zyBadwp9ss_7V5rp",
@@ -17091,6 +17062,13 @@
    "ts": 1798396599.6703506,
    "ok": true,
    "id": "6b315aad099bea9d032591cf"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
+   "ts": 1798399191.6881497,
+   "ok": true,
+   "id": "6b3164cd4276e63d63aa3d5e"
   }
  ],
  "hype": {},
