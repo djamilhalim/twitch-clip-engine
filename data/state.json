@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SingleSlickWafflePastaThat-aL--LjVWBwQmOuUW.mp4",
    "fehler": "zu alt"
   },
-  "SassyDreamyMochaSMOrc--Ri60dVf4shdUEre": {
-   "id": "SassyDreamyMochaSMOrc--Ri60dVf4shdUEre",
-   "seit": 1797126853.1846807,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "wie bist denn du am fliegen!?",
-   "url": "https://www.twitch.tv/trymacs/clip/SassyDreamyMochaSMOrc--Ri60dVf4shdUEre",
-   "views": 43,
-   "score": 17.2,
-   "erstellt": "2026-12-12T20:21:31Z",
-   "aktualisiert": 1797147620.9950573,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SassyDreamyMochaSMOrc--Ri60dVf4shdUEre.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Ich bin in der Bauchkanone, du bist der Pilot gerade. was ist das? Oioioi, wie bist du? Fliegen! ey, ey, ey, ey. Ey, ey, ey, ey. the fuck? Ihr sitzt hier zu zweit drin. Hallo? Bro, bro, bro, bro, bro, bro. Ey, warte mal, warte mal, warte mal, warte mal. Das ist unmöglich zu steuern, das Ding. Lass kurz an, ich steige aus. Was machst du? Okay, okay, weißt du was? Steig ein und probier das Ding zu fliegen und ich geh' in die Kanone.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Wie bist denn du am fliegen!? 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Wie bist denn du am fliegen!? | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SassyDreamyMochaSMOrc--Ri60dVf4shdUEre.mp4"
-  },
   "LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa": {
    "id": "LovelyGrotesqueManateeThunBeast-emGBMY2s--Qu6zJa",
    "seit": 1797126924.7748954,
@@ -15056,7 +15032,7 @@
   "CarefulStrongPorpoiseShazBotstix-S3RLaMT87fa-Ecj3": {
    "id": "CarefulStrongPorpoiseShazBotstix-S3RLaMT87fa-Ecj3",
    "seit": 1798352735.341691,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach Lim 25.12. 20:30",
@@ -15064,12 +15040,14 @@
    "views": 68,
    "score": 7.157894736842105,
    "erstellt": "2026-12-25T19:30:04Z",
-   "aktualisiert": 1798352881.1426344,
+   "aktualisiert": 1798357753.044041,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CarefulStrongPorpoiseShazBotstix-S3RLaMT87fa-Ecj3.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "aus ein von Koni schwanz, was passiert dir? Er hat einfach diese Stattierung, was Koni unbedingt Bruder.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15077,13 +15055,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SassyDreamyMochaSMOrc--Ri60dVf4shdUEre",
-   "ts": 1797147620.9950435,
-   "ok": true,
-   "id": "6b1e4bda576400542862478a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
@@ -17113,6 +17084,13 @@
    "ts": 1798351263.2909074,
    "ok": true,
    "id": "6b30a996c0bef71c69145830"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CarefulStrongPorpoiseShazBotstix-S3RLaMT87fa-Ecj3",
+   "ts": 1798357753.0440264,
+   "ok": true,
+   "id": "6b30c2eeb240e18b874ece1a"
   }
  ],
  "hype": {},
