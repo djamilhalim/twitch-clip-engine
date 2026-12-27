@@ -14991,7 +14991,7 @@
   "AggressiveSparklyRhinocerosTheRinger-ct00YXkD4g_s3qgB": {
    "id": "AggressiveSparklyRhinocerosTheRinger-ct00YXkD4g_s3qgB",
    "seit": 1798366177.9573793,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Hairs",
@@ -14999,12 +14999,14 @@
    "views": 35,
    "score": 8.75,
    "erstellt": "2026-12-25T15:55:33Z",
-   "aktualisiert": 1798366224.7286189,
+   "aktualisiert": 1798367619.6991637,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AggressiveSparklyRhinocerosTheRinger-ct00YXkD4g_s3qgB.mp4",
    "dauer": 34.24,
    "layout": "blur",
    "transkript": "Mitbekommen dass sein meme nice herrs danke international gegangen ist international check man auch gar nicht ist auch grammatikalisch falsch Ich habe es nur aus einem chat vorgelesen es gibt im englischen nicht herrs haare es gibt nur ha gibt es gar nicht ja Juventus und so krieg das immer nicht mit",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs rastet komplett aus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs rastet komplett aus | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -17114,6 +17116,13 @@
    "ts": 1798362569.0509462,
    "ok": true,
    "id": "6b30d5c7bdeb1936449f73ae"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AggressiveSparklyRhinocerosTheRinger-ct00YXkD4g_s3qgB",
+   "ts": 1798367619.6991463,
+   "ok": true,
+   "id": "6b30e9793e18cd5004a0b66a"
   }
  ],
  "hype": {},
