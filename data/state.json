@@ -329,30 +329,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT.mp4"
   },
-  "InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP": {
-   "id": "InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP",
-   "seit": 1797172692.3210437,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "2",
-   "url": "https://www.twitch.tv/trymacs/clip/InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP",
-   "views": 32,
-   "score": 9.142857142857142,
-   "erstellt": "2026-12-12T21:40:19Z",
-   "aktualisiert": 1797172772.5004628,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP.mp4",
-   "dauer": 28.266667,
-   "layout": "blur",
-   "transkript": "250 Euro in einer PSA 10 das ist keine 10 Das Aber sie ist nur gebogen alle Ränder sind gut in der guten Presse Chef Stroh drei pressen zu Hause der ist Karten restaurierer wenn das einer kriegt dann er ist die schief die kann stehen die Karte kann von alleine stehen Gebogen ist nicht so schlimm. Okay der ganze Chat sagt die Gebogen",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht Trymacs da?! 😂 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht Trymacs da?! 😂 | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP.mp4"
-  },
   "InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt": {
    "id": "InquisitivePiliableElkPartyTime-OybF8mS58GnYjwPt",
    "seit": 1797172725.3356411,
@@ -15011,13 +14987,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InventiveTriumphantNeanderthalDatBoi-2E80-addpmDactaP",
-   "ts": 1797172772.5004478,
-   "ok": true,
-   "id": "6b1eae1a2efac0defc21e9c2"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SmokyAgreeableKathyBatChest-Mr38ACzK7ibHxTNT",
