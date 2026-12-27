@@ -14740,7 +14740,7 @@
   "ProtectivePlumpPigeonPupper-waN_jDdHVvRxYdsp": {
    "id": "ProtectivePlumpPigeonPupper-waN_jDdHVvRxYdsp",
    "seit": 1798376333.5908782,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Couseng unterwegs",
@@ -14748,12 +14748,14 @@
    "views": 92,
    "score": 7.076923076923077,
    "erstellt": "2026-12-26T22:36:03Z",
-   "aktualisiert": 1798376398.331291,
+   "aktualisiert": 1798386663.1707277,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ProtectivePlumpPigeonPupper-waN_jDdHVvRxYdsp.mp4",
    "dauer": 52.672,
    "layout": "blur",
    "transkript": "wem bist du denn? Mit Freundin. Freundin? Ja, da kommst du rein. Kommst du rein? Ja, mit Frau ja. geht Warum willst du alleine feiern gehen, wenn jemand dabei hast? ich schon kommst du mit dir. Dann kommst du ja auch rein. Dann check das mal ab und dann... mal. Geräte Raffi.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Couseng unterwegs 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Couseng unterwegs | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17023,6 +17025,13 @@
    "ts": 1798381849.3910472,
    "ok": true,
    "id": "6b31210e7b4f623d9275b064"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProtectivePlumpPigeonPupper-waN_jDdHVvRxYdsp",
+   "ts": 1798386663.1707172,
+   "ok": true,
+   "id": "6b3133e5becfa982018387bf"
   }
  ],
  "hype": {},
