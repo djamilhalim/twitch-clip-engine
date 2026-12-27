@@ -70,30 +70,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_LongNimbleHamsterDxAbomb-15AO6j-dQ-6VebVj.mp4"
   },
-  "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa": {
-   "id": "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
-   "seit": 1797161161.74653,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "a",
-   "url": "https://www.twitch.tv/coachlim/clip/TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
-   "views": 18,
-   "score": 6.0,
-   "erstellt": "2026-12-11T21:06:34Z",
-   "aktualisiert": 1797184886.536242,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "jetzt, ich bin Millionär, ich bin Millionär geworden. Leute, ich habe immer auf Kürch gespuckt, gespuckt in Dortmund. heute, wenn ich alle volle Fotos. Alle volle Fotos mit mir. Ich habe geschmuckt. gesichter, abgeschmackt,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa.mp4"
-  },
   "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb": {
    "id": "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb",
    "seit": 1797161228.5024927,
@@ -14692,7 +14668,7 @@
   "TangibleSpineyPuffinDoggo-okrF-FaFfvXJCa18": {
    "id": "TangibleSpineyPuffinDoggo-okrF-FaFfvXJCa18",
    "seit": 1798376398.346477,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "duft aus Story",
@@ -14700,12 +14676,14 @@
    "views": 97,
    "score": 6.258064516129032,
    "erstellt": "2026-12-25T18:12:04Z",
-   "aktualisiert": 1798376466.3535125,
+   "aktualisiert": 1798395384.713352,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_TangibleSpineyPuffinDoggo-okrF-FaFfvXJCa18.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Feindlicher Plattform, sehr guten Tast aus, sehr guten Tast aus, sehr guten Tast aus. Sehr guten Tast aus. Duft aus meiner Story ist der hier. Jump Kiss Me. Kidonistik, irgendwas. Christian Clive, Clive Christian. Christian Clive, Clive Christian. Für viele der Lieblingsduft, ne? Ganz, ganz viele. Der ist auch superklasse. Aber ich bin bei dem aus, muss ich sagen, da schäpert's auch noch mal richtig rein. Flasche, 50 Milliliter, 50, 500, ganz vergessen. den ich mir auch geholt. Out of the der ist aber neu. So zwei verschiedene. Sehen genau gleich aus, sind aber zwei verschiedene. Na ja, aber die hab ich schon ein bisschen länger. für 55, Richie, Paul, Flo, für die Subs. noch am Schlafen, nein. -Serie schon reingeluschat?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Duft aus Story 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Duft aus Story | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15009,13 +14987,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TriangularEndearingSquirrelItsBoshyTime-obWy2NFNpQOf2pHa",
-   "ts": 1797184886.5362167,
-   "ok": true,
-   "id": "6b1edd6b409ff9579885c00e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK",
@@ -17045,6 +17016,13 @@
    "ts": 1798392927.1669734,
    "ok": true,
    "id": "6b314c54099bea9d031f2b86"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TangibleSpineyPuffinDoggo-okrF-FaFfvXJCa18",
+   "ts": 1798395384.7133372,
+   "ok": true,
+   "id": "6b3155f77b4f623d928be338"
   }
  ],
  "hype": {},
