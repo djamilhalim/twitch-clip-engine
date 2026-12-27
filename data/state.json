@@ -14874,7 +14874,7 @@
   "SucculentGiantAmazonTheTarFu-gTu86rZ-fdGiQos5": {
    "id": "SucculentGiantAmazonTheTarFu-gTu86rZ-fdGiQos5",
    "seit": 1798397847.0176523,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Schüsse?",
@@ -14882,12 +14882,14 @@
    "views": 134,
    "score": 14.88888888888889,
    "erstellt": "2026-12-26T13:21:44Z",
-   "aktualisiert": 1798397876.2226233,
+   "aktualisiert": 1798407735.2937844,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SucculentGiantAmazonTheTarFu-gTu86rZ-fdGiQos5.mp4",
    "dauer": 19.26925,
    "layout": "blur",
    "transkript": "Schießen die? Hörte das? Ist das Schüsse? das Schüsse? Boah, leck mich doch am Arsch, ey. Ah, das ist nur so. Ja, Feuerwerk.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17023,6 +17025,13 @@
    "ts": 1798401705.8484604,
    "ok": true,
    "id": "6b316e9f65381f754b58b428"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SucculentGiantAmazonTheTarFu-gTu86rZ-fdGiQos5",
+   "ts": 1798407735.2937698,
+   "ok": true,
+   "id": "6b31862ccd21efd262c119b8"
   }
  ],
  "hype": {},
