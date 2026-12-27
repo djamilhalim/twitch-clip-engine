@@ -69,30 +69,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FrailPrettiestBananaMVGame-axFFxNweslZfjxSb.mp4",
    "fehler": "zu alt"
   },
-  "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K": {
-   "id": "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K",
-   "seit": 1797162552.4889293,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "redo spielt ball",
-   "url": "https://www.twitch.tv/marli/clip/FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K",
-   "views": 161,
-   "score": 6.44,
-   "erstellt": "2026-12-12T19:24:34Z",
-   "aktualisiert": 1797192159.205006,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "mal, klären. nein, nein. erstmal dribbeln. Äthianish Ding. Alter, der ist auf dem Punkt. kann nehmen. Guck mal hier, das schon was ist hier los? Scheiße, ja! Schere. wir den Pusten mal spielen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Redo spielt ball 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Redo spielt ball | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K.mp4"
-  },
   "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3": {
    "id": "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3",
    "seit": 1797162588.609205,
@@ -15057,13 +15033,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FrailDepressedBurritoResidentSleeper-86mG3HWI_t1abm8K",
-   "ts": 1797192159.2049894,
-   "ok": true,
-   "id": "6b1ef9d44e5641fbcce1cd69"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy",
