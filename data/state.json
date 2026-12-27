@@ -138,30 +138,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
    "fehler": "zu alt"
   },
-  "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy": {
-   "id": "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy",
-   "seit": 1797195856.9640174,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Graue Masse ist der Alltag vieler Männer und in Deutschland ist großer Männerüberschuss",
-   "url": "https://www.twitch.tv/alibumayetv/clip/FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy",
-   "views": 31,
-   "score": 6.888888888888889,
-   "erstellt": "2026-12-13T11:58:02Z",
-   "aktualisiert": 1797198378.3699872,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy.mp4",
-   "dauer": 21.7,
-   "layout": "blur",
-   "transkript": "Bevor ich Musikgeschäft ein bisschen Job bin ich in der grauen Masse untergegangen. es ist jetzt nicht so, dass eine Frau jemals auf meine Richtung geguckt hat. habe mal meine Richtung geatmet. Aber dann, du weißt doch, man ist neben Rapper und man ist so Manager und dies und das, die ganze unterwegs. Auf einmal bekommt man ein bisschen Farbe.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Graue Masse ist der Alltag vieler Männer und in Deutschland ist großer Männerüberschuss 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Graue Masse ist der Alltag vieler Männer und in Deutschland ist großer Männ… | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy.mp4"
-  },
   "AnimatedBlatantPancakeTheThing-7QuUAPUmkZZvDtZV": {
    "id": "AnimatedBlatantPancakeTheThing-7QuUAPUmkZZvDtZV",
    "seit": 1797198293.127527,
@@ -14989,13 +14965,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FreezingSpicyFlyAllenHuhu-arYMberMmwCoXSDy",
-   "ts": 1797198378.3699713,
-   "ok": true,
-   "id": "6b1f1220cc218f1d97cd9576"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE",
