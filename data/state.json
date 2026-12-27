@@ -253,30 +253,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DirtyDiligentDillDoggo-ycVHNLXa5HUk5K1Y.mp4",
    "fehler": "zu alt"
   },
-  "AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE": {
-   "id": "AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE",
-   "seit": 1797203409.9972467,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "e",
-   "url": "https://www.twitch.tv/eliasn97/clip/AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE",
-   "views": 173,
-   "score": 15.043478260869565,
-   "erstellt": "2026-12-13T18:36:38Z",
-   "aktualisiert": 1797203596.8376827,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE.mp4",
-   "dauer": 49.557,
-   "layout": "blur",
-   "transkript": "Hallo! Na? Wie geht's dir? Sehr gut. Selbst? Der erste. Der erste Bundechat. Ich bin der erste hier. Wahnsinn. Zamex kommt auch gleich. Voll. bist du gekommen. Geil. Er sollte eigentlich Chat morgen kommen, aber er hat einen Flug mit umsteigen genommen, damit er heute schon da ist. Und das dir hoch am besser. Oh ja, gut. Und deswegen kriegst du auch mal ein Schlafzimmer. Ja, hab ich schon gehört. Aber heute noch nicht morgen erst. ja, kannst du dir im Bett auch so. ich schon. Geil. du? Aber willst du überhaupt da im Schlafzimmer sein? Also ich find's cool. Du hast ein eigenes Bett. Du hast ein richtig geiles Bad. Klar. Ja, geil. Also, Medina meint auch, ich soll dir das... Du bist der einzige, der wo sie sagt, okay, dann geht sie mit. Machen das? Ja, ich mach das. Max, sie ist das dritte Mal hier. Krass. ist schon eine Legende tatsächlich. Ja.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE.mp4"
-  },
   "WildCourteousHippoFutureMan-7samVi8SdeWvCCfG": {
    "id": "WildCourteousHippoFutureMan-7samVi8SdeWvCCfG",
    "seit": 1797203474.4946697,
@@ -15124,13 +15100,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AntediluvianStormyAlfalfaOpieOP-CtR_cTectNgvCGYE",
-   "ts": 1797203596.837667,
-   "ok": true,
-   "id": "6b1f2682bee0e9daae0c2ae4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
