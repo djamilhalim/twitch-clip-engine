@@ -14760,7 +14760,7 @@
   "AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8": {
    "id": "AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8",
    "seit": 1798377748.8382726,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "ulne coach russland",
@@ -14768,12 +14768,14 @@
    "views": 55,
    "score": 5.7894736842105265,
    "erstellt": "2026-12-25T20:56:57Z",
-   "aktualisiert": 1798377781.8385017,
+   "aktualisiert": 1798392927.1669877,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8.mp4",
    "dauer": 28.161467,
    "layout": "blur",
    "transkript": "Lass mal. Ich wollte sagen, ich hätte gesagt, dass wir Russland, Sowjetunion... Russland und Sowjetunion ist das gleiche damals, Geber so, in der hast du mich da mal laden! mein Vater hätte besser geantwortet, laden! du mein Kopf Mach, me, das give me!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ulne coach russland 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ulne coach russland | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17067,6 +17069,13 @@
    "ts": 1798391712.0037363,
    "ok": true,
    "id": "6b314795463a1e36787898de"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8",
+   "ts": 1798392927.1669734,
+   "ok": true,
+   "id": "6b314c54099bea9d031f2b86"
   }
  ],
  "hype": {},
