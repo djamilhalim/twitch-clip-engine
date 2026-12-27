@@ -14858,7 +14858,7 @@
   "ExcitedTsundereYakinikuNononoCat-CU5ZF3zDRTVaxQgC": {
    "id": "ExcitedTsundereYakinikuNononoCat-CU5ZF3zDRTVaxQgC",
    "seit": 1798331574.0989985,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "vorbildfunktion",
@@ -14866,12 +14866,14 @@
    "views": 198,
    "score": 15.23076923076923,
    "erstellt": "2026-12-26T21:36:06Z",
-   "aktualisiert": 1798331609.7661884,
+   "aktualisiert": 1798351263.2909238,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ExcitedTsundereYakinikuNononoCat-CU5ZF3zDRTVaxQgC.mp4",
    "dauer": 23.509,
    "layout": "blur",
    "transkript": "war abends. ist voll klar. Nein. Natürlich machen wir das nicht. Ich weiß nicht, was in die Mülleimer ist. Sehr klar. Also so viel Zeit muss sein. An alle Kinder, die das haben, alle jungen Leute, don't do this at home. Es gibt hier von der Stadt immer Mülleimer.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17069,6 +17071,13 @@
    "ts": 1798326758.650033,
    "ok": true,
    "id": "6b3049dc3b7750b7ea34dc57"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ExcitedTsundereYakinikuNononoCat-CU5ZF3zDRTVaxQgC",
+   "ts": 1798351263.2909074,
+   "ok": true,
+   "id": "6b30a996c0bef71c69145830"
   }
  ],
  "hype": {},
