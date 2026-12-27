@@ -14298,7 +14298,7 @@
   "StrangeSpeedyPassionfruitLeeroyJenkins-aGYXCOLThYgjcWb4": {
    "id": "StrangeSpeedyPassionfruitLeeroyJenkins-aGYXCOLThYgjcWb4",
    "seit": 1798366224.7446506,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Niklas Wilson Fuß",
@@ -14306,7 +14306,7 @@
    "views": 78,
    "score": 7.8,
    "erstellt": "2026-12-25T18:23:04Z",
-   "aktualisiert": 1798366276.6670892,
+   "aktualisiert": 1798410141.6650996,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_StrangeSpeedyPassionfruitLeeroyJenkins-aGYXCOLThYgjcWb4.mp4",
    "dauer": 11.95,
    "layout": "blur",
@@ -14315,12 +14315,13 @@
    "caption": "Niklas Wilson Fuß 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niklas Wilson Fuß | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_StrangeSpeedyPassionfruitLeeroyJenkins-aGYXCOLThYgjcWb4.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_StrangeSpeedyPassionfruitLeeroyJenkins-aGYXCOLThYgjcWb4.mp4",
+   "fehler": "zu alt"
   },
   "SuaveEndearingSrirachaPastaThat-w-RqP_fC1O9lZTos": {
    "id": "SuaveEndearingSrirachaPastaThat-w-RqP_fC1O9lZTos",
    "seit": 1798366276.6828892,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "f",
@@ -14328,7 +14329,7 @@
    "views": 75,
    "score": 7.5,
    "erstellt": "2026-12-25T17:52:48Z",
-   "aktualisiert": 1798366361.965697,
+   "aktualisiert": 1798410141.6651032,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_SuaveEndearingSrirachaPastaThat-w-RqP_fC1O9lZTos.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14337,12 +14338,13 @@
    "caption": "Was macht marli da?! 😂 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht marli da?! 😂 | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SuaveEndearingSrirachaPastaThat-w-RqP_fC1O9lZTos.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_SuaveEndearingSrirachaPastaThat-w-RqP_fC1O9lZTos.mp4",
+   "fehler": "zu alt"
   },
   "ExcitedPunchyPeppermintNomNom-YeQZZES_fpOC_yPC": {
    "id": "ExcitedPunchyPeppermintNomNom-YeQZZES_fpOC_yPC",
    "seit": 1798366361.9818525,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Just Chatting clip at 2h22m27s",
@@ -14350,7 +14352,7 @@
    "views": 108,
    "score": 6.967741935483871,
    "erstellt": "2026-12-25T20:23:35Z",
-   "aktualisiert": 1798366404.0104203,
+   "aktualisiert": 1798410141.6651049,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ExcitedPunchyPeppermintNomNom-YeQZZES_fpOC_yPC.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14359,7 +14361,8 @@
    "caption": "Just Chatting clip at 2h22m27s 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Just Chatting clip at 2h22m27s | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ExcitedPunchyPeppermintNomNom-YeQZZES_fpOC_yPC.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_ExcitedPunchyPeppermintNomNom-YeQZZES_fpOC_yPC.mp4",
+   "fehler": "zu alt"
   },
   "TangibleIronicUdonMingLee-xTjjtjXb4tGq4iTZ": {
    "id": "TangibleIronicUdonMingLee-xTjjtjXb4tGq4iTZ",
