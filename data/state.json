@@ -299,30 +299,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_EasySmoothDiamondNinjaGrumpy-LXPaLDY_RtZ4vOju.mp4",
    "fehler": "zu alt"
   },
-  "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ": {
-   "id": "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
-   "seit": 1797151232.0216074,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "deep talk haha",
-   "url": "https://www.twitch.tv/alibumayetv/clip/FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
-   "views": 40,
-   "score": 7.2727272727272725,
-   "erstellt": "2026-12-11T17:31:02Z",
-   "aktualisiert": 1797152644.4931028,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Deep talk haha 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Deep talk haha | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ.mp4"
-  },
   "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU": {
    "id": "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU",
    "seit": 1797151268.7246344,
@@ -14964,7 +14940,7 @@
   "CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74": {
    "id": "CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74",
    "seit": 1798352686.42053,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Talks mit meiner Schwester 🔥 |  !iconleague  !lyora !eligella !gaming !uncut  !clips",
@@ -14972,12 +14948,14 @@
    "views": 111,
    "score": 7.161290322580645,
    "erstellt": "2026-12-25T18:43:41Z",
-   "aktualisiert": 1798352735.32234,
+   "aktualisiert": 1798362569.0509603,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Äh, Mbappi, nee, das glaub ich schon den ich denke, Kopf gerade. Du kennst Kian Mbappi nicht. Gestern. ja nicht äh... Nee, warte, Mbappi, Mbappi, Mutter, die sagen, die Mutter von Mbappi sieht aus wie ich. Nein. Echt jetzt. Ey, ich wirst doch... Nein, nein, nein. Ey, ey! Mach mal die Brille Nein. Oh, doch da. Hier, ein bisschen. Ja doch, ich kenn den.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Talks mit meiner Schwester 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Talks mit meiner Schwester 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15009,13 +14987,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FancyHappyStingrayTBTacoRight-K4eWs3Gl8Nua-0dZ",
-   "ts": 1797152644.4930878,
-   "ok": true,
-   "id": "6b1e5f7a4e5641fbccb06f3d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DignifiedHonestSoymilkGingerPower-OHGNH1PSM6TvNygU",
@@ -17045,6 +17016,13 @@
    "ts": 1798357753.0440264,
    "ok": true,
    "id": "6b30c2eeb240e18b874ece1a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CourageousNiceSandpiperKlappa-DZ-kIHr0am9Dh-74",
+   "ts": 1798362569.0509462,
+   "ok": true,
+   "id": "6b30d5c7bdeb1936449f73ae"
   }
  ],
  "hype": {},
