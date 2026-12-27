@@ -210,30 +210,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FrailPrettiestBananaMVGame-axFFxNweslZfjxSb.mp4",
    "fehler": "zu alt"
   },
-  "TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo": {
-   "id": "TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo",
-   "seit": 1797162463.7939916,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "OHNE",
-   "url": "https://www.twitch.tv/eliasn97/clip/TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo",
-   "views": 84,
-   "score": 12.0,
-   "erstellt": "2026-12-11T18:23:33Z",
-   "aktualisiert": 1797164029.4279685,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo.mp4",
-   "dauer": 13.888,
-   "layout": "blur",
-   "transkript": "Ich werde jetzt erstmal auf zwei und dann gehe ich in diese verschissene ring mod rein die leute die nicht wissen was es ist ist das schwerste was man als gamer machen kann es ist völlig unrealistisch dass ich das überhaupt weil ich so viel zu tun habe",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo.mp4"
-  },
   "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK": {
    "id": "SilkySpeedyHawkCoolStoryBro-9--Ly_C7wxyHJZCK",
    "seit": 1797162482.5040488,
@@ -14852,7 +14828,7 @@
   "HilariousEagerCiderGingerPower-LATTivwD7ScwSyDC": {
    "id": "HilariousEagerCiderGingerPower-LATTivwD7ScwSyDC",
    "seit": 1798371294.1683161,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "balotelli 12/13 trikot zu weihnachten",
@@ -14860,12 +14836,14 @@
    "views": 72,
    "score": 7.2,
    "erstellt": "2026-12-25T18:19:02Z",
-   "aktualisiert": 1798371333.8586838,
+   "aktualisiert": 1798373900.5205793,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_HilariousEagerCiderGingerPower-LATTivwD7ScwSyDC.mp4",
    "dauer": 26.901,
    "layout": "blur",
    "transkript": "Boah mit Premier League Patches Sehr krass sehr krass Erste Dings wo ich sagen würde Boah diese hätte ich auch gerne hat er noch bekommen ein Treki Panda bei Louis Vuitton Tasche MacBook",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Balotelli 12/13 trikot zu weihnachten 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Balotelli 12/13 trikot zu weihnachten | marli #shorts",
    "broadcaster_name": "marli",
@@ -14917,13 +14895,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "TastyVenomousBurritoSeemsGood-53mlvK6pekIc9tKo",
-   "ts": 1797164029.4279537,
-   "ok": true,
-   "id": "6b1e8bf32efac0defc152e9c"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "EnchantingConsiderateBunnySSSsss-Vts0xdZTEMLH9H1z",
@@ -16953,6 +16924,13 @@
    "ts": 1798367619.6991463,
    "ok": true,
    "id": "6b30e9793e18cd5004a0b66a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HilariousEagerCiderGingerPower-LATTivwD7ScwSyDC",
+   "ts": 1798373900.5205617,
+   "ok": true,
+   "id": "6b310202099bea9d03005cd9"
   }
  ],
  "hype": {},
