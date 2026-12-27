@@ -1,28 +1,5 @@
 {
  "clips": {
-  "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb": {
-   "id": "FrailPrettiestBananaMVGame-axFFxNweslZfjxSb",
-   "seit": 1797161228.5024927,
-   "status": "verworfen",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "was war nochmal die Frage",
-   "url": "https://www.twitch.tv/coachlim/clip/FrailPrettiestBananaMVGame-axFFxNweslZfjxSb",
-   "views": 14,
-   "score": 4.666666666666667,
-   "erstellt": "2026-12-12T10:43:13Z",
-   "aktualisiert": 1797205025.52253,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_FrailPrettiestBananaMVGame-axFFxNweslZfjxSb.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "ähm, ja... Was war doch mal die Frage? Ohne, ist er weiter oder nicht? Also der lacht sich die Zeit, behe, komisch, der lacht sich am Ja, aber findest du das süß oder nicht? Erfindet dich sehr lustig, ja. Süß?",
-   "gepostet_auf": [],
-   "caption": "Was war nochmal die Frage 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was war nochmal die Frage | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_FrailPrettiestBananaMVGame-axFFxNweslZfjxSb.mp4",
-   "fehler": "zu alt"
-  },
   "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3": {
    "id": "SparklingFastPheasantPhilosoraptor-85SL4Pg7KcKwMh-3",
    "seit": 1797162588.609205,
@@ -14391,7 +14368,7 @@
   "AcceptableDrabCucumberSmoocherZ-yQu1Jk76btIK-tiT": {
    "id": "AcceptableDrabCucumberSmoocherZ-yQu1Jk76btIK-tiT",
    "seit": 1798371333.8748226,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli",
@@ -14399,7 +14376,7 @@
    "views": 69,
    "score": 6.9,
    "erstellt": "2026-12-25T18:06:21Z",
-   "aktualisiert": 1798371376.563288,
+   "aktualisiert": 1798415544.6145444,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AcceptableDrabCucumberSmoocherZ-yQu1Jk76btIK-tiT.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14408,12 +14385,13 @@
    "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli eskaliert komplett | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AcceptableDrabCucumberSmoocherZ-yQu1Jk76btIK-tiT.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AcceptableDrabCucumberSmoocherZ-yQu1Jk76btIK-tiT.mp4",
+   "fehler": "zu alt"
   },
   "SavoryTubularAsparagusGrammarKing-L5q7oZGFUDR25bzX": {
    "id": "SavoryTubularAsparagusGrammarKing-L5q7oZGFUDR25bzX",
    "seit": 1798371376.5794609,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "djdjdbb",
@@ -14421,7 +14399,7 @@
    "views": 61,
    "score": 6.421052631578948,
    "erstellt": "2026-12-25T20:15:22Z",
-   "aktualisiert": 1798371444.8203459,
+   "aktualisiert": 1798415544.6145499,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SavoryTubularAsparagusGrammarKing-L5q7oZGFUDR25bzX.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14430,7 +14408,8 @@
    "caption": "coachlim eskaliert komplett 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim eskaliert komplett | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SavoryTubularAsparagusGrammarKing-L5q7oZGFUDR25bzX.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_SavoryTubularAsparagusGrammarKing-L5q7oZGFUDR25bzX.mp4",
+   "fehler": "zu alt"
   },
   "AnimatedArborealKuduKevinTurtle-iwgC_mT8-0cuJpQ8": {
    "id": "AnimatedArborealKuduKevinTurtle-iwgC_mT8-0cuJpQ8",
