@@ -235,30 +235,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc.mp4",
    "fehler": "zu alt"
   },
-  "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7": {
-   "id": "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
-   "seit": 1797253369.5578742,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Comeback",
-   "url": "https://www.twitch.tv/marli/clip/PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
-   "views": 135,
-   "score": 5.74468085106383,
-   "erstellt": "2026-12-12T19:07:43Z",
-   "aktualisiert": 1797263369.2301607,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7.mp4",
-   "dauer": 31.765,
-   "layout": "blur",
-   "transkript": "Er hat gesagt, er mag es und ich bin ein. Mein Körper gehört nicht mehr mir und macht was er will. Das ist gut, um sich ficken lassen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli kann nicht mehr | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7.mp4"
-  },
   "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_": {
    "id": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
    "seit": 1797253472.9722009,
@@ -15084,7 +15060,7 @@
   "ColorfulSavageAsteriskGOWSkull-mlxEMwj3uu5SQRNS": {
    "id": "ColorfulSavageAsteriskGOWSkull-mlxEMwj3uu5SQRNS",
    "seit": 1798470380.4137049,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Put out the sun mit @niklaswilson @coachlim @jussef |  !iconleague  !lyora !eligella !gaming !uncut !clips",
@@ -15092,12 +15068,14 @@
    "views": 133,
    "score": 14.0,
    "erstellt": "2026-12-28T01:12:45Z",
-   "aktualisiert": 1798470452.4835496,
+   "aktualisiert": 1798473088.1749468,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ColorfulSavageAsteriskGOWSkull-mlxEMwj3uu5SQRNS.mp4",
    "dauer": 44.01,
    "layout": "blur",
    "transkript": "Guck mal, guck mal, wo gelandet ist. Mach die ganze Zeit, mach die ganze Zeit. das auf Grün gemacht? klar. Okay, hey Jungs, ja doch Hey, mein Bruder. muss unbedingt schlafen, Chad. Okay, 2 Uhr 12, ich wünsche euch noch schönen... Weiß nicht, warum einen Tag? haben aber noch Freie, ne? Na ja, gute Nacht, Chad. Ich wünsche euch nur das Beste. Schlaft schön, träumt was Schönes. Wir sehen uns morgen wieder mit einem YouTube -Video und Stream. Danke an alle Leute, die bis hier in am Start waren. Gute Nacht, schön, was Schönes.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Put out the sun mit @niklaswilson @coachlim @jussef | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Put out the sun mit @niklaswilson @coachlim @jussef | !iconleague !lyora !elig… | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15171,13 +15149,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PoorSecretiveWrenchWholeWheat-YKcPq8HrPV6zaBB7",
-   "ts": 1797263369.2301452,
-   "ok": true,
-   "id": "6b200ffe97e5a10744e84e49"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD",
@@ -17207,6 +17178,13 @@
    "ts": 1798469175.7204242,
    "ok": true,
    "id": "6b32762d9b9383d4d124a2b1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ColorfulSavageAsteriskGOWSkull-mlxEMwj3uu5SQRNS",
+   "ts": 1798473088.1749296,
+   "ok": true,
+   "id": "6b32857526472f34b8646fb4"
   }
  ],
  "hype": {},
