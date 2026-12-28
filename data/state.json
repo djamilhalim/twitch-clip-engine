@@ -211,30 +211,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ColdArbitraryLocustPogChamp-Tgprj2asqAV8EnOh.mp4",
    "fehler": "zu alt"
   },
-  "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS": {
-   "id": "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
-   "seit": 1797247972.2471743,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "esn",
-   "url": "https://www.twitch.tv/eliasn97/clip/BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
-   "views": 2265,
-   "score": 78.10344827586206,
-   "erstellt": "2026-12-13T19:59:12Z",
-   "aktualisiert": 1797249745.4329584,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS.mp4",
-   "dauer": 34.837,
-   "layout": "blur",
-   "transkript": "Hoodies. ESN ist Partner der Villa. Geil. Hauptpartner der Villa. Wir haben eigenen Code sogar, ne? Code Twitch ist der schon aktiv. Ab morgen. Morgen ist entweder über Code oder Code Twitch. Da werden zehn Bestellungen am Tag umsonst rausgehen. Random mit dem Code. heißt, wenn ihr für und 300 Euro was bestellt oder auch für 50, macht keinen Unterschied. Bestellungen gehen umsonst raus. 10 Stück Tag. Und Spartheit,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 kann nicht mehr 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 kann nicht mehr | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS.mp4"
-  },
   "RelentlessDarlingScorpionHeyGirl-cjGjWAgsbT_ZlbxD": {
    "id": "RelentlessDarlingScorpionHeyGirl-cjGjWAgsbT_ZlbxD",
    "seit": 1797248034.6869717,
@@ -14991,7 +14967,7 @@
   "ExquisiteSlipperySmoothieTwitchRaid-Uv6drQ6bUoC12dIz": {
    "id": "ExquisiteSlipperySmoothieTwitchRaid-Uv6drQ6bUoC12dIz",
    "seit": 1798457576.8944983,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "try",
@@ -14999,12 +14975,14 @@
    "views": 179,
    "score": 29.833333333333332,
    "erstellt": "2026-12-27T01:05:29Z",
-   "aktualisiert": 1798457703.140023,
+   "aktualisiert": 1798460305.4736326,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ExquisiteSlipperySmoothieTwitchRaid-Uv6drQ6bUoC12dIz.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "der sei ja noch noch müder aus als ich es in der erinnerung hatte mal das ist unbearbeitet vor allem man sieht ja das man sieht ja hier so ist mit auf mali drauf aber danach hat so die erwartung dass das jetzt echter klipp von dem komfort ungefähr ungefähr so aussieht dass man so aussieht",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15078,13 +15056,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlatantProductiveAardvarkPrimeMe-a6O1y1c3JEoK86vS",
-   "ts": 1797249745.4329412,
-   "ok": true,
-   "id": "6b1fdac64acf43767ca90c53"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TenaciousRacyRedpandaSquadGoals-GKFn57Ywb0NduS36",
@@ -17114,6 +17085,13 @@
    "ts": 1798454902.7898228,
    "ok": true,
    "id": "6b323e6c566862e1b5c2b4d7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ExquisiteSlipperySmoothieTwitchRaid-Uv6drQ6bUoC12dIz",
+   "ts": 1798460305.4736152,
+   "ok": true,
+   "id": "6b3253902947d604205c7e3e"
   }
  ],
  "hype": {},
