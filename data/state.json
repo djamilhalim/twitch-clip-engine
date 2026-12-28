@@ -15035,7 +15035,7 @@
   "WimpySillyClintKevinTurtle-TSwy769WGUwYTRLD": {
    "id": "WimpySillyClintKevinTurtle-TSwy769WGUwYTRLD",
    "seit": 1798473158.5958416,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "uhhun",
@@ -15043,12 +15043,14 @@
    "views": 23,
    "score": 5.75,
    "erstellt": "2026-12-27T21:29:56Z",
-   "aktualisiert": 1798473198.4190845,
+   "aktualisiert": 1798488107.6757367,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WimpySillyClintKevinTurtle-TSwy769WGUwYTRLD.mp4",
    "dauer": 30.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17230,6 +17232,13 @@
    "ts": 1798486892.5541103,
    "ok": true,
    "id": "6b32bb629efd29bb4733fd0d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WimpySillyClintKevinTurtle-TSwy769WGUwYTRLD",
+   "ts": 1798488107.6757212,
+   "ok": true,
+   "id": "6b32c021342c77b8814df0a0"
   }
  ],
  "hype": {},
