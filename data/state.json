@@ -1,29 +1,5 @@
 {
  "clips": {
-  "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj": {
-   "id": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
-   "seit": 1797240356.5326252,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "ahahahhaa",
-   "url": "https://www.twitch.tv/xrohat/clip/RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
-   "views": 37,
-   "score": 12.333333333333334,
-   "erstellt": "2026-12-13T22:06:26Z",
-   "aktualisiert": 1797271931.398331,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "Du checkst nicht. Das ist Mortadella Wurst, Butter und Brot. Ist das in der dicke Scheibe? Sind die selber geschnitten? der doppelte Stack genommen. Der hat zwei Stacks genommen. Ich meine hier, das hier ist eine Scheibe und das eine Scheibe. Das und das. Aber allgemein von der dicke her ist sie ein bisschen dick. Nein, das kommt dir nur so vor, weil du hier diese siehst. Hier siehst du das, weißt du? ist doppelte Schicht. Nein, ich guck hier, Bruder. Hier weiß ich doppelt, eins, zwei. Ich guck hier nur das hier. Und das hier sieht mir ein bisschen dick aus, als normal aus der Packung. Ich würde gerne wissen vom Ding her. Aber ja, es ist ganz einfaches Brot, aber das macht, was es soll, einfach lecker. hat Schwein noch dazu geschrieben. hat geschrieben, das kann ich nicht bewerten.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj.mp4"
-  },
   "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU": {
    "id": "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU",
    "seit": 1797240444.7798178,
@@ -15104,7 +15080,7 @@
   "RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2": {
    "id": "RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2",
    "seit": 1798473139.075594,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "BOOOOOOOOOOM",
@@ -15112,12 +15088,14 @@
    "views": 184,
    "score": 5.935483870967742,
    "erstellt": "2026-12-27T18:53:19Z",
-   "aktualisiert": 1798473158.5736036,
+   "aktualisiert": 1798481772.0702329,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2.mp4",
    "dauer": 12.128783,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht mertabimula da?! 😂 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht mertabimula da?! 😂 | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -15193,13 +15171,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
-   "ts": 1797271931.3983169,
-   "ok": true,
-   "id": "6b203171328c08138e48d157"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv",
@@ -17229,6 +17200,13 @@
    "ts": 1798479354.5189378,
    "ok": true,
    "id": "6b329df0342c77b8813f2a32"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2",
+   "ts": 1798481772.0702155,
+   "ok": true,
+   "id": "6b32a761fc98c37142436b0d"
   }
  ],
  "hype": {},
