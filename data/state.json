@@ -14923,7 +14923,7 @@
   "MoldyNeighborlyWebWTRuck-lxQWu4P1V7bdY5TC": {
    "id": "MoldyNeighborlyWebWTRuck-lxQWu4P1V7bdY5TC",
    "seit": 1798456305.5784554,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "engster",
@@ -14931,12 +14931,14 @@
    "views": 87,
    "score": 10.235294117647058,
    "erstellt": "2026-12-27T06:20:35Z",
-   "aktualisiert": 1798456338.2210581,
+   "aktualisiert": 1798461521.2478356,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MoldyNeighborlyWebWTRuck-lxQWu4P1V7bdY5TC.mp4",
    "dauer": 17.734383,
    "layout": "blur",
    "transkript": "bin dein engster Fan. hat uns gefickt mit Ja, ja. Ich kann nichts machen. Ich kann nichts machen. Hier ist der Chef. kann ich nichts machen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17092,6 +17094,13 @@
    "ts": 1798460305.4736152,
    "ok": true,
    "id": "6b3253902947d604205c7e3e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoldyNeighborlyWebWTRuck-lxQWu4P1V7bdY5TC",
+   "ts": 1798461521.2478175,
+   "ok": true,
+   "id": "6b3258472947d604205eb384"
   }
  ],
  "hype": {},
