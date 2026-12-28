@@ -14559,7 +14559,7 @@
   "CloudyIcyStarOpieOP-Uc1tWPE4Y_oQkqi_": {
    "id": "CloudyIcyStarOpieOP-Uc1tWPE4Y_oQkqi_",
    "seit": 1798380523.1216538,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Eine grosse Rede lass es sein",
@@ -14567,7 +14567,7 @@
    "views": 20,
    "score": 5.0,
    "erstellt": "2026-12-26T21:07:31Z",
-   "aktualisiert": 1798380559.5474849,
+   "aktualisiert": 1798424235.5498023,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CloudyIcyStarOpieOP-Uc1tWPE4Y_oQkqi_.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14576,12 +14576,13 @@
    "caption": "Eine grosse Rede lass es sein 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eine grosse Rede lass es sein | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CloudyIcyStarOpieOP-Uc1tWPE4Y_oQkqi_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CloudyIcyStarOpieOP-Uc1tWPE4Y_oQkqi_.mp4",
+   "fehler": "zu alt"
   },
   "CrunchyRoundGarageWutFace-qZdbefCImhwpLrho": {
    "id": "CrunchyRoundGarageWutFace-qZdbefCImhwpLrho",
    "seit": 1798380559.5605783,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "gfh",
@@ -14589,7 +14590,7 @@
    "views": 17,
    "score": 4.25,
    "erstellt": "2026-12-26T22:15:50Z",
-   "aktualisiert": 1798380621.7579389,
+   "aktualisiert": 1798424235.5498066,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CrunchyRoundGarageWutFace-qZdbefCImhwpLrho.mp4",
    "dauer": 45.12,
    "layout": "blur",
@@ -14598,7 +14599,8 @@
    "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CrunchyRoundGarageWutFace-qZdbefCImhwpLrho.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CrunchyRoundGarageWutFace-qZdbefCImhwpLrho.mp4",
+   "fehler": "zu alt"
   },
   "AgileAmazingVanillaWutFace-Csrr4Dah2JH1Y48D": {
    "id": "AgileAmazingVanillaWutFace-Csrr4Dah2JH1Y48D",
