@@ -1,28 +1,5 @@
 {
  "clips": {
-  "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU": {
-   "id": "PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU",
-   "seit": 1797240444.7798178,
-   "status": "verworfen",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "dhshwj",
-   "url": "https://www.twitch.tv/xrohat/clip/PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU",
-   "views": 31,
-   "score": 10.333333333333334,
-   "erstellt": "2026-12-13T20:58:09Z",
-   "aktualisiert": 1797284074.087529,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Was macht xRohat da?! 😂 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht xRohat da?! 😂 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PolishedSassyPorcupineHumbleLife-Xtnflu6YR1I1A_uU.mp4",
-   "fehler": "zu alt"
-  },
   "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x": {
    "id": "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x",
    "seit": 1797244186.7999432,
@@ -91,30 +68,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ManlySingleChickpeaFloof-gWOUHfPDRVdvx4dO.mp4",
    "fehler": "zu alt"
-  },
-  "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM": {
-   "id": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
-   "seit": 1797249566.0709796,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "verrückt",
-   "url": "https://www.twitch.tv/marli/clip/AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
-   "views": 128,
-   "score": 5.565217391304348,
-   "erstellt": "2026-12-12T21:18:35Z",
-   "aktualisiert": 1797284086.342413,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM.mp4",
-   "dauer": 57.759,
-   "layout": "blur",
-   "transkript": "Also es macht auch schon was mit dir auf jeden Fall. ja. Aber ja. Ich bin ein bisschen speziell. Ich habe mir auch schon ein Stück von meinem Ohr abschneiden lassen. Das nächste Ohr kommt auch ab. Ich will noch ein Finger von mir amputieren. ist das, was du hast? ist denn, abschneiden lassen? Ja, ich habe mir so ein Stück raus schneiden lassen. Und den Bodel hier runter. Ich habe das an meine Community in ein Gewinnspiel verlos. Da gab es zwei glückliche Gewinner. gab einen Ohr zum Gewinnen? Ja, richtig. Per Anwalt. Ich habe alles abgeklärt und so, dass ich da nicht in den Schulitäten und so reinkomme. jetzt ich mir kommt das Ohr hier noch ab. Vielleicht auch eventuell komplett. Ich weiß noch nicht, wie man eine Reise, wo die hingeht. Wie komplettes Ohr? Ja, kann ich mir gut vorstellen jeden Fall. Ich wollte auch meine Nase vorne kappen. Da habe ich eine Abstimmung gehabt bei Instagram. Aber da hat die gesagt, ich soll das nicht machen. Also ich würde jetzt noch Relo Mali machen würde ",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli rastet komplett aus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli rastet komplett aus | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM.mp4"
   },
   "FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc": {
    "id": "FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc",
@@ -15173,7 +15126,7 @@
   "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP": {
    "id": "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP",
    "seit": 1798489311.3769681,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ERL",
@@ -15181,12 +15134,14 @@
    "views": 85,
    "score": 8.947368421052632,
    "erstellt": "2026-12-27T19:18:43Z",
-   "aktualisiert": 1798489367.1408548,
+   "aktualisiert": 1798494232.5182915,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP.mp4",
    "dauer": 39.808,
    "layout": "blur",
    "transkript": "was ich jetzt sage, meckern auf hohem Niveau, wir haben jedes einzelne Spiel gewonnen. Aber es fakt mich ab. Es fakt mich ab. Immer zwei, drei, eins. Wenn man immer so gewinnt, warum sollte man sich beschweren? Alles schön und gut. Aber wir haben so oft knapp gewonnen und es ist fahrlässig. Das ist so wie russisch -rullett. Und es hat immer geklappt. Es ist ja nicht so, dass wir zwölf Spiele haben und wir haben zwölf mal alle weggeknallt. Sondern vor diesen zwölf waren locker fünf, sechs, sieben Spiele wirklich richtig knapp. Und irgendwann geht es nach hinten los und ich würde mir einfach wünschen, dass wir eine zweite Formation drauf haben. Gar nicht eine dritte. Eine zweite. Vier, zwei, drei, eins und noch eine. Auf Chilich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15194,13 +15149,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
-   "ts": 1797284086.342398,
-   "ok": true,
-   "id": "6b2060ec8e94aac05a3e0e14"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LazyScaryFoxSmoocherZ-UqUMFqgCifLLlY6i",
@@ -17230,6 +17178,13 @@
    "ts": 1798488107.6757212,
    "ok": true,
    "id": "6b32c021342c77b8814df0a0"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP",
+   "ts": 1798494232.5182772,
+   "ok": true,
+   "id": "6b32d80e342c77b8815801ec"
   }
  ],
  "hype": {},
