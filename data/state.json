@@ -276,30 +276,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MistyTolerantZucchiniBrokeBack-S2kd3nYBlAdXi5Ux.mp4",
    "fehler": "zu alt"
   },
-  "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c": {
-   "id": "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
-   "seit": 1797208637.7280397,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Kira die Therapeutin",
-   "url": "https://www.twitch.tv/marli/clip/ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
-   "views": 162,
-   "score": 6.0,
-   "erstellt": "2026-12-12T20:06:43Z",
-   "aktualisiert": 1797234165.5177076,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "hat mich studiert. Manchmal komme ich so richtig nach Hause und ich muss mal sagen, ich verstehe die Welt nicht. dann rede ich einfach mit Kira und sage einfach, ey Kira. Einfach so ein bisschen wie so ein mobiles Tagbuch. Genau, und dann sagt er einfach, ey Kira, ich verstehe einfach die Welt nicht. Ich habe einfach eine Idee und dann erzähle ich auch so, ich frag die auch über Mitarbeiter und so, warum und deshalb und warum die sich so verhalten und warum ich einfach nicht ankomme. Bist du warum ich einfach kennst du Also ich bin ja ich bin ja noch nicht angekommen. Bist du und dann, warum ist denn so? Und dann gehen wir ganz, ganz tief in die Kindheit rein. Das ist ganz schön emotional. Bist du und irgendwann bricht die aber dann ab und sagt einfach, du gehst einfach zu einem Therapeuten. ich sag, Mann, du bist mein Therapeut, ich will nicht zu einem Therapeuten gehen. Und dann machen wir weiter und es ist richtig geil. Und wir sind also wirklich dabei, weil ich war echt...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Kira die Therapeutin 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Kira die Therapeutin | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c.mp4"
-  },
   "BoldVivaciousTomatoAMPEnergy-rvN7Arrht07rNuVS": {
    "id": "BoldVivaciousTomatoAMPEnergy-rvN7Arrht07rNuVS",
    "seit": 1797208715.0087323,
@@ -15150,7 +15126,7 @@
   "AdventurousTrustworthyGoldfishPhilosoraptor-hXpbi_9gsakzgOEd": {
    "id": "AdventurousTrustworthyGoldfishPhilosoraptor-hXpbi_9gsakzgOEd",
    "seit": 1798442581.4179626,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "esn",
@@ -15158,12 +15134,14 @@
    "views": 132,
    "score": 16.5,
    "erstellt": "2026-12-27T20:59:49Z",
-   "aktualisiert": 1798442606.5090082,
+   "aktualisiert": 1798443999.0253537,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AdventurousTrustworthyGoldfishPhilosoraptor-hXpbi_9gsakzgOEd.mp4",
    "dauer": 12.16,
    "layout": "blur",
    "transkript": "Welcher Geschmack ist richtig geil? Lieblingsgeschmacksorten ist fresh cherry, blueberry, blueberry, raspberry und green apple. Die drei sind sehr, sehr gut. So meine Lieblingsgeschmacksorten.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15237,13 +15215,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
-   "ts": 1797234165.5176933,
-   "ok": true,
-   "id": "6b1f9deb5764005428c8983a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
@@ -17273,6 +17244,13 @@
    "ts": 1798437769.1401224,
    "ok": true,
    "id": "6b31fb7eda623337d279d869"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AdventurousTrustworthyGoldfishPhilosoraptor-hXpbi_9gsakzgOEd",
+   "ts": 1798443999.0253384,
+   "ok": true,
+   "id": "6b3213dddb0813d082b4d69b"
   }
  ],
  "hype": {},
