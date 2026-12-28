@@ -47,30 +47,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AffluentPolishedLegTriHard-XjPU78068x9HkMYC.mp4"
   },
-  "BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7": {
-   "id": "BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7",
-   "seit": 1797244157.883165,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "ali",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7",
-   "views": 23,
-   "score": 5.111111111111111,
-   "erstellt": "2026-12-13T11:59:21Z",
-   "aktualisiert": 1797275566.2765133,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7.mp4",
-   "dauer": 19.221,
-   "layout": "blur",
-   "transkript": "hat gestern, ja, hab ich gesehen. Er hat einfach gestern Dings gemacht aus dem Swim. Einfach online Shop hat einfach gemacht. Eri. Wie viele sind da? Also...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7.mp4"
-  },
   "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x": {
    "id": "SpikyEsteemedCroissantFailFish-Y5zBfxFGikalls3x",
    "seit": 1797244186.7999432,
@@ -15239,13 +15215,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7",
-   "ts": 1797275566.2765021,
-   "ok": true,
-   "id": "6b203fa422b5db086d40bf5c"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AffluentPolishedLegTriHard-XjPU78068x9HkMYC",
