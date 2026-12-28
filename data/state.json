@@ -14417,7 +14417,7 @@
   "RamshackleCutePangolinGOWSkull-gROgy-Fkcruxc8WV": {
    "id": "RamshackleCutePangolinGOWSkull-gROgy-Fkcruxc8WV",
    "seit": 1798376466.3668876,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Reactions & Talks 🔥 |  !iconleague  !lyora !eligella !gaming !uncut  !clips",
@@ -14425,7 +14425,7 @@
    "views": 95,
    "score": 6.129032258064516,
    "erstellt": "2026-12-25T18:06:29Z",
-   "aktualisiert": 1798376537.278097,
+   "aktualisiert": 1798420357.1980648,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RamshackleCutePangolinGOWSkull-gROgy-Fkcruxc8WV.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14434,7 +14434,8 @@
    "caption": "Reactions & Talks 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Reactions & Talks 🔥 | !iconleague !lyora !eligella !gaming !uncut !clips | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RamshackleCutePangolinGOWSkull-gROgy-Fkcruxc8WV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RamshackleCutePangolinGOWSkull-gROgy-Fkcruxc8WV.mp4",
+   "fehler": "zu alt"
   },
   "AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8": {
    "id": "AntsyTenaciousPhoneTheTarFu-oTDB_RV8gerUfWL8",
