@@ -14723,7 +14723,7 @@
   "PrettiestResourcefulBunnyEleGiggle-tt3glah4m_IyTUec": {
    "id": "PrettiestResourcefulBunnyEleGiggle-tt3glah4m_IyTUec",
    "seit": 1798397876.23884,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Gewonnen und sofort gelöscht",
@@ -14731,7 +14731,7 @@
    "views": 94,
    "score": 10.444444444444445,
    "erstellt": "2026-12-26T23:29:41Z",
-   "aktualisiert": 1798397932.8345926,
+   "aktualisiert": 1798441376.7872202,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PrettiestResourcefulBunnyEleGiggle-tt3glah4m_IyTUec.mp4",
    "dauer": 40.006633,
    "layout": "blur",
@@ -14740,7 +14740,8 @@
    "caption": "Gewonnen und sofort gelöscht 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Gewonnen und sofort gelöscht | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PrettiestResourcefulBunnyEleGiggle-tt3glah4m_IyTUec.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PrettiestResourcefulBunnyEleGiggle-tt3glah4m_IyTUec.mp4",
+   "fehler": "zu alt"
   },
   "BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x": {
    "id": "BlightedArbitraryHareNomNom-ohggFHKYB0jlcV1x",
