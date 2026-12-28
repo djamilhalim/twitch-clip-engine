@@ -282,30 +282,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_RelievedAnnoyingBoarLitty--BmVzPqgmOE9zyoN.mp4",
    "fehler": "zu alt"
   },
-  "ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD": {
-   "id": "ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD",
-   "seit": 1797258462.0540366,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "a",
-   "url": "https://www.twitch.tv/coachlim/clip/ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD",
-   "views": 12,
-   "score": 1.8461538461538463,
-   "erstellt": "2026-12-13T15:54:34Z",
-   "aktualisiert": 1797268210.6222522,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "spätestens Sonntag wieder Chat. Oder Montag, ich weiß gar nicht ob ich Sonntag oder nicht. Aber war ein sehr geiler Stream, danke für Ihre Liebe. Ich liebe euch alle meine Piraten. Ich halt euch auf den laufenden mit Stories der... Wir sehen uns übertruhend",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD.mp4"
-  },
   "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10": {
    "id": "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10",
    "seit": 1797262116.6508718,
@@ -15194,7 +15170,7 @@
   "PoorBlitheNewtRaccAttack-S5BTj0BNs0d1dEbZ": {
    "id": "PoorBlitheNewtRaccAttack-S5BTj0BNs0d1dEbZ",
    "seit": 1798473198.4357748,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "sid Essenschcekcer",
@@ -15202,12 +15178,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-28T14:35:56Z",
-   "aktualisiert": 1798473282.2894099,
+   "aktualisiert": 1798478139.1724544,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_PoorBlitheNewtRaccAttack-S5BTj0BNs0d1dEbZ.mp4",
    "dauer": 60.019002,
    "layout": "blur",
    "transkript": "Herzlich willkommen! haben die die Interviews gesehen von den ersten Checkern? zu diesem neuen Foodvideo Name ist Sebastian Schulz und ich komme aus Schonungen bei Schweinfurt redet er? Mein Name ist Max Schradin und ich komme aus Frankfurt Ich bin Sidney Friede und ich komme gebürtig aus Berlin 6x6x9 Mein Name ist Rapper Boss 2 .0 Und mein Name ist Annette und ich komme aus Zalber, Hasford ihr auch TikTok -Videos Tanzvideos? hat mal eins gemacht ich habe ja noch ein Managed und da ich ein Video ausgenommen Und da hast du getan? Ja, genau Magarrita Magarrita hast du getanzt? Ja Was ist denn Magarrita -Tanzen? Magarena Magarena Magarena Magarrita Willst du nochmal einen Trinkspruch? Hauptmarsang Lass ich sage OP -Song damals im Kinderdisco man so kennt, das, ich war so Majorca",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sid Essenschcekcer 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sid Essenschcekcer | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15237,13 +15215,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ProductiveFreezingRatDxAbomb-dXt6OTSzhByaDTCD",
-   "ts": 1797268210.622238,
-   "ok": true,
-   "id": "6b2022f14ffc4a8bbcdf2b0d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
@@ -17273,6 +17244,13 @@
    "ts": 1798473088.1749296,
    "ok": true,
    "id": "6b32857526472f34b8646fb4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PoorBlitheNewtRaccAttack-S5BTj0BNs0d1dEbZ",
+   "ts": 1798478139.172439,
+   "ok": true,
+   "id": "6b32993961da62bb5d1c0b3c"
   }
  ],
  "hype": {},
