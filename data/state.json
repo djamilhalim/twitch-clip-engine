@@ -14629,7 +14629,7 @@
   "SavoryStrongDaikon4Head-2t81DKp67rtaTtVv": {
    "id": "SavoryStrongDaikon4Head-2t81DKp67rtaTtVv",
    "seit": 1798387938.698091,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "So hat Sidney früher gezockt Teil 2",
@@ -14637,7 +14637,7 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-26T23:10:21Z",
-   "aktualisiert": 1798387988.4332318,
+   "aktualisiert": 1798431699.626746,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SavoryStrongDaikon4Head-2t81DKp67rtaTtVv.mp4",
    "dauer": 41.006009,
    "layout": "blur",
@@ -14646,7 +14646,8 @@
    "caption": "So hat Sidney früher gezockt Teil 2 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "So hat Sidney früher gezockt Teil 2 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SavoryStrongDaikon4Head-2t81DKp67rtaTtVv.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SavoryStrongDaikon4Head-2t81DKp67rtaTtVv.mp4",
+   "fehler": "zu alt"
   },
   "CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW": {
    "id": "CloudyGenerousOcelotKappaClaus-p7Axp-I3u4jfgGeW",
@@ -14675,7 +14676,7 @@
   "SpookyArborealPorpoisePRChase-Pe7cNopxESP97_j7": {
    "id": "SpookyArborealPorpoisePRChase-Pe7cNopxESP97_j7",
    "seit": 1798388056.1981523,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "Hallo? Bin ich gemutet?",
@@ -14683,7 +14684,7 @@
    "views": 30,
    "score": 0.8823529411764706,
    "erstellt": "2026-12-26T11:48:34Z",
-   "aktualisiert": 1798388093.029682,
+   "aktualisiert": 1798431699.6267502,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_SpookyArborealPorpoisePRChase-Pe7cNopxESP97_j7.mp4",
    "dauer": 31.338,
    "layout": "blur",
@@ -14692,7 +14693,8 @@
    "caption": "Hallo? Bin ich gemutet? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hallo? Bin ich gemutet? | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_SpookyArborealPorpoisePRChase-Pe7cNopxESP97_j7.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_SpookyArborealPorpoisePRChase-Pe7cNopxESP97_j7.mp4",
+   "fehler": "zu alt"
   },
   "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6": {
    "id": "GenerousReliableDogeHotPokket-1M6s82k5ILagjGI6",
