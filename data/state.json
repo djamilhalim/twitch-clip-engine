@@ -1,28 +1,5 @@
 {
  "clips": {
-  "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV": {
-   "id": "CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV",
-   "seit": 1797195770.6893663,
-   "status": "verworfen",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "d",
-   "url": "https://www.twitch.tv/coachlim/clip/CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV",
-   "views": 20,
-   "score": 2.857142857142857,
-   "erstellt": "2026-12-12T21:26:13Z",
-   "aktualisiert": 1797239022.2821984,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
-   "dauer": 17.578,
-   "layout": "blur",
-   "transkript": "Also dann Deutschland sucht die Latina, würd ich machen bei Discord? ja, Latina! Puff Streamer, ne? Ja, ja, nein, nein Coach, ich glaube, du würdest da gut passen. ich würd passen oder? Willst du eine Prostisone? nee, mal, komm mal!",
-   "gepostet_auf": [],
-   "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CourteousAbstrusePresidentTTours-FKLV-9eRJ7FPLCgV.mp4",
-   "fehler": "zu alt"
-  },
   "AnimatedBlatantPancakeTheThing-7QuUAPUmkZZvDtZV": {
    "id": "AnimatedBlatantPancakeTheThing-7QuUAPUmkZZvDtZV",
    "seit": 1797198293.127527,
@@ -298,30 +275,6 @@
    "broadcaster_name": "marli",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BoldVivaciousTomatoAMPEnergy-rvN7Arrht07rNuVS.mp4",
    "fehler": "zu alt"
-  },
-  "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B": {
-   "id": "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
-   "seit": 1797208754.9191465,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "uu",
-   "url": "https://www.twitch.tv/mertabimula/clip/FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
-   "views": 14,
-   "score": 5.6,
-   "erstellt": "2026-12-13T22:22:34Z",
-   "aktualisiert": 1797239035.8542416,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B.mp4"
   },
   "InterestingScrumptiousDumplingsHoneyBadger-9tjz7d4DcbjggONs": {
    "id": "InterestingScrumptiousDumplingsHoneyBadger-9tjz7d4DcbjggONs",
@@ -15151,7 +15104,7 @@
   "EvilBetterMuleWoofer-cA_VNpA1It7g73lJ": {
    "id": "EvilBetterMuleWoofer-cA_VNpA1It7g73lJ",
    "seit": 1798442606.529414,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Vorteil wäre, dass sie dann Deutsch lernt",
@@ -15159,12 +15112,14 @@
    "views": 50,
    "score": 12.5,
    "erstellt": "2026-12-28T00:11:09Z",
-   "aktualisiert": 1798442647.7889478,
+   "aktualisiert": 1798448821.9682562,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_EvilBetterMuleWoofer-cA_VNpA1It7g73lJ.mp4",
    "dauer": 24.833333,
    "layout": "blur",
    "transkript": "Oder deine Frau fängt auch mit RP an. Vorteil wäre, dass sie dann Deutsch lernt. Nachteil wäre, du wärst ein Aber das war auch eine Möglichkeit. du willst RP spielen? dann lernt sie auch Deutsch. Dafür hat die für die Ausweichen hat es schon gelungen, dass du renkommst. Passt, Hacker. Sie will RP spielen? Nein.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Vorteil wäre, dass sie dann Deutsch lernt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Vorteil wäre, dass sie dann Deutsch lernt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15216,13 +15171,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "FriendlyPerfectWerewolfPeteZarollTie-ewzZXlY9rLHfJ42B",
-   "ts": 1797239035.8542247,
-   "ok": true,
-   "id": "6b1fb0f1409ff95798c2a666"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PatientImportantPangolinOSkomodo-AkaQGuv98MyfNA1W",
@@ -17252,6 +17200,13 @@
    "ts": 1798443999.0253384,
    "ok": true,
    "id": "6b3213dddb0813d082b4d69b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "EvilBetterMuleWoofer-cA_VNpA1It7g73lJ",
+   "ts": 1798448821.9682415,
+   "ok": true,
+   "id": "6b3226ab71989f39880b13f3"
   }
  ],
  "hype": {},
