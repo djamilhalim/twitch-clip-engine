@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_JazzyPlayfulRutabagaJKanStyle-JSgoBX4jokvkjLEM.mp4",
    "fehler": "zu alt"
   },
-  "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr": {
-   "id": "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
-   "seit": 1797278022.0885518,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Direkt brand",
-   "url": "https://www.twitch.tv/coachlim/clip/DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
-   "views": 17,
-   "score": 6.8,
-   "erstellt": "2026-12-14T19:17:35Z",
-   "aktualisiert": 1797279260.1535497,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr.mp4",
-   "dauer": 18.645,
-   "layout": "blur",
-   "transkript": "Lass mich mal kurz landen. So, Rabattcode, Coach. Wattema? Wattema, Wattema, Wattema.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Direkt brand 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Direkt brand | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr.mp4"
-  },
   "SquareShortKangarooLitFam-CWih2THBQlEs4ytq": {
    "id": "SquareShortKangarooLitFam-CWih2THBQlEs4ytq",
    "seit": 1797285290.2243168,
@@ -15193,16 +15169,31 @@
    "yt_titel": "🦖 GEILER MANN MACHT GEILE SACHEN 🦖 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF.mp4"
+  },
+  "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP": {
+   "id": "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP",
+   "seit": 1798489311.3769681,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "ERL",
+   "url": "https://www.twitch.tv/eliasn97/clip/HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP",
+   "views": 85,
+   "score": 8.947368421052632,
+   "erstellt": "2026-12-27T19:18:43Z",
+   "aktualisiert": 1798489367.1408548,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP.mp4",
+   "dauer": 39.808,
+   "layout": "blur",
+   "transkript": "was ich jetzt sage, meckern auf hohem Niveau, wir haben jedes einzelne Spiel gewonnen. Aber es fakt mich ab. Es fakt mich ab. Immer zwei, drei, eins. Wenn man immer so gewinnt, warum sollte man sich beschweren? Alles schön und gut. Aber wir haben so oft knapp gewonnen und es ist fahrlässig. Das ist so wie russisch -rullett. Und es hat immer geklappt. Es ist ja nicht so, dass wir zwölf Spiele haben und wir haben zwölf mal alle weggeknallt. Sondern vor diesen zwölf waren locker fünf, sechs, sieben Spiele wirklich richtig knapp. Und irgendwann geht es nach hinten los und ich würde mir einfach wünschen, dass wir eine zweite Formation drauf haben. Gar nicht eine dritte. Eine zweite. Vier, zwei, drei, eins und noch eine. Auf Chilich.",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DependablePrettyPuppySuperVinlin-8-0MjWLqMeIaiIIr",
-   "ts": 1797279260.1535327,
-   "ok": true,
-   "id": "6b204e111555530ac513ac72"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
