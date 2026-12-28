@@ -1,29 +1,5 @@
 {
  "clips": {
-  "RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q": {
-   "id": "RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q",
-   "seit": 1797240282.241128,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "djjejw",
-   "url": "https://www.twitch.tv/xrohat/clip/RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q",
-   "views": 41,
-   "score": 13.666666666666666,
-   "erstellt": "2026-12-13T20:54:16Z",
-   "aktualisiert": 1797257258.7079024,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q.mp4",
-   "dauer": 48.565183,
-   "layout": "blur",
-   "transkript": "Die Leute, die übrig bleiben, die bleiben. Die bleiben dann in der Make -It -Meam -Lobby. Und wir werden die ersten zwei Runden nur Jokes über die Leute machen, die abgesagt haben. So, das ist krass. Und jetzt sag ab. Und jetzt sag nächstes Mal ab. Sag nächstes Mal ab, Make -It -Meam. Das ist krass.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q.mp4"
-  },
   "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj": {
    "id": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
    "seit": 1797240356.5326252,
@@ -15125,13 +15101,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RefinedToughSardinePartyTime-y5sF8TCpQ7zSne3Q",
-   "ts": 1797257258.707888,
-   "ok": true,
-   "id": "6b1ff8220341c2c04f34720a"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AmazingPlacidKangarooCclamChamp-CKxJpEo33GYl8eUU",
