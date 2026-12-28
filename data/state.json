@@ -235,30 +235,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_FurryBillowingFlyChefFrank-hQDH9XiWMuFm1PHc.mp4",
    "fehler": "zu alt"
   },
-  "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_": {
-   "id": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
-   "seit": 1797253472.9722009,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "anscheinend unendlich scheiße...",
-   "url": "https://www.twitch.tv/papaplatte/clip/StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
-   "views": 36,
-   "score": 2.25,
-   "erstellt": "2026-12-12T19:52:17Z",
-   "aktualisiert": 1797269510.9332209,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_.mp4",
-   "dauer": 15.872,
-   "layout": "blur",
-   "transkript": "sind Team Eliminier. Oh, geil! Die waren anscheinend scheiße, checkt ihr? Club noch Ist nicht mein Tag heute. Scheiße auf.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Anscheinend unendlich scheiße... 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Anscheinend unendlich scheiße... | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_.mp4"
-  },
   "RelievedAnnoyingBoarLitty--BmVzPqgmOE9zyoN": {
    "id": "RelievedAnnoyingBoarLitty--BmVzPqgmOE9zyoN",
    "seit": 1797253504.701453,
@@ -15060,7 +15036,7 @@
   "DignifiedIcyLobsterPunchTrees-Se_Fhipd09A5bkYQ": {
    "id": "DignifiedIcyLobsterPunchTrees-Se_Fhipd09A5bkYQ",
    "seit": 1798470452.5029974,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "uln",
@@ -15068,12 +15044,14 @@
    "views": 90,
    "score": 10.588235294117647,
    "erstellt": "2026-12-27T12:28:12Z",
-   "aktualisiert": 1798470517.6564069,
+   "aktualisiert": 1798479354.5189526,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DignifiedIcyLobsterPunchTrees-Se_Fhipd09A5bkYQ.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Also allgemein würde ich schon so 9 bis 8 sagen. 9 bis 8, 9 bis 10 heißt es, was für 9 bis 8, du Junkie. bis 9. wie viele Bundesländer 16. Das war das war es. 16! Das war es. Tamamm, das war es, das war es. ist vorbei, Tamamm, ich habe schon losgelassen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15215,13 +15193,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "StrongBetterCrabStrawBeary-uWlgZhsrg7Yp1hv_",
-   "ts": 1797269510.9332068,
-   "ok": true,
-   "id": "6b2028051014cb15cf4a0a82"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RenownedEagerSquirrelSuperVinlin-r8Nyv0Rqv4rWh4sj",
@@ -17251,6 +17222,13 @@
    "ts": 1798478139.172439,
    "ok": true,
    "id": "6b32993961da62bb5d1c0b3c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DignifiedIcyLobsterPunchTrees-Se_Fhipd09A5bkYQ",
+   "ts": 1798479354.5189378,
+   "ok": true,
+   "id": "6b329df0342c77b8813f2a32"
   }
  ],
  "hype": {},
