@@ -207,30 +207,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RudeAbstruseEmuMcaT-L-U00X6IkVEa3t8h.mp4",
    "fehler": "zu alt"
   },
-  "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j": {
-   "id": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
-   "seit": 1797204801.6167393,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "wowi",
-   "url": "https://www.twitch.tv/trymacs/clip/NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
-   "views": 32,
-   "score": 12.8,
-   "erstellt": "2026-12-12T23:17:35Z",
-   "aktualisiert": 1797228138.515319,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j.mp4",
-   "dauer": 53.12,
-   "layout": "blur",
-   "transkript": "spirit link Es ist vorbei Es ist wirklich also leute wir haben glumander glutex glurak und charizard spirit link in einem booster Was ist das ich glaube sogar fairy ist potenzie",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs kann nicht mehr 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs kann nicht mehr | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j.mp4"
-  },
   "SlickSleepyParrotAMPTropPunch-VnhrgvQuJQ4v4uho": {
    "id": "SlickSleepyParrotAMPTropPunch-VnhrgvQuJQ4v4uho",
    "seit": 1797204869.6033163,
@@ -14995,7 +14971,7 @@
   "PuzzledRespectfulBoarSwiftRage-a3D_EeFzi7nmrlm7": {
    "id": "PuzzledRespectfulBoarSwiftRage-a3D_EeFzi7nmrlm7",
    "seit": 1798421561.8997736,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "aha",
@@ -15003,12 +14979,14 @@
    "views": 507,
    "score": 84.5,
    "erstellt": "2026-12-27T21:18:34Z",
-   "aktualisiert": 1798421648.845173,
+   "aktualisiert": 1798437769.1401384,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PuzzledRespectfulBoarSwiftRage-a3D_EeFzi7nmrlm7.mp4",
    "dauer": 52.67,
    "layout": "blur",
    "transkript": "Okay, Nova haben wir noch nicht gehört. ist dass er loyal ist, dass er intelligent ist und dass er weiß, einfach, was Ja, also... er einfach weiß... traurig. schwitze! Wir haben verbrochen, Sorry, sorry. Du hast eine sehr ansteckende Lache. gesagt, mein Bester. Ey, ich jetzt poppen lassen? Weil es haben ja zwei gepoppt, eigentlich kann man ja...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15170,13 +15148,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NeighborlyEasyHeronLeeroyJenkins-hpmFrs1NQEDz238j",
-   "ts": 1797228138.5153046,
-   "ok": true,
-   "id": "6b1f86605f81751efe4fb1b4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ToughRoughParrotPogChamp-7KjBTc2XjGPVnn_c",
@@ -17206,6 +17177,13 @@
    "ts": 1798413065.2692988,
    "ok": true,
    "id": "6b319afe31208f43e1bd7587"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PuzzledRespectfulBoarSwiftRage-a3D_EeFzi7nmrlm7",
+   "ts": 1798437769.1401224,
+   "ok": true,
+   "id": "6b31fb7eda623337d279d869"
   }
  ],
  "hype": {},
