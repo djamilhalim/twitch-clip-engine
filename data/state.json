@@ -14770,7 +14770,7 @@
   "EsteemedFilthyLatteHoneyBadger-An34uqCeC2MZH8ch": {
    "id": "EsteemedFilthyLatteHoneyBadger-An34uqCeC2MZH8ch",
    "seit": 1798401650.7504628,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "MERT ZÜNDET LUNTE FALSCH",
@@ -14778,7 +14778,7 @@
    "views": 204,
    "score": 14.068965517241379,
    "erstellt": "2026-12-27T19:05:03Z",
-   "aktualisiert": 1798401693.6933653,
+   "aktualisiert": 1798445202.26561,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_EsteemedFilthyLatteHoneyBadger-An34uqCeC2MZH8ch.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14787,7 +14787,8 @@
    "caption": "MERT ZÜNDET LUNTE FALSCH 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "MERT ZÜNDET LUNTE FALSCH | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EsteemedFilthyLatteHoneyBadger-An34uqCeC2MZH8ch.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_EsteemedFilthyLatteHoneyBadger-An34uqCeC2MZH8ch.mp4",
+   "fehler": "zu alt"
   },
   "OriginalDeafOrcaRitzMitz-h84HSf94KQyvN5Bb": {
    "id": "OriginalDeafOrcaRitzMitz-h84HSf94KQyvN5Bb",
