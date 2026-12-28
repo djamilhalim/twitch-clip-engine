@@ -140,30 +140,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ManlySingleChickpeaFloof-gWOUHfPDRVdvx4dO.mp4",
    "fehler": "zu alt"
   },
-  "LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv": {
-   "id": "LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv",
-   "seit": 1797249514.9478939,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "kk",
-   "url": "https://www.twitch.tv/marli/clip/LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv",
-   "views": 147,
-   "score": 6.391304347826087,
-   "erstellt": "2026-12-12T19:08:36Z",
-   "aktualisiert": 1797273147.4111414,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "guck mal jetzt hier. Halt mal an die heute, wa? Alter, du bist ja riesig.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "marli eskaliert komplett 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "marli eskaliert komplett | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv.mp4"
-  },
   "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM": {
    "id": "AntediluvianSilkyMelonWOOP-e16_kpAPviJnH9WM",
    "seit": 1797249566.0709796,
@@ -14966,7 +14942,7 @@
   "MoralHonestRhinocerosGingerPower-UX873pyOkjdxFXuS": {
    "id": "MoralHonestRhinocerosGingerPower-UX873pyOkjdxFXuS",
    "seit": 1798466691.2624822,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "dadw",
@@ -14974,12 +14950,14 @@
    "views": 57,
    "score": 8.76923076923077,
    "erstellt": "2026-12-26T22:08:22Z",
-   "aktualisiert": 1798466742.0469046,
+   "aktualisiert": 1798482978.9929645,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_MoralHonestRhinocerosGingerPower-UX873pyOkjdxFXuS.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Machen wir gleich so, wenn du Die Damen, das ich erstmal rein. die brauch ich Ausweis, bitte. Ja, Ausweis. so ist. schön. Ja, aber einmal kurz Ausweis. hat aber Haar. Ja, ist echt, alle klar. Gut, viel Spaß beim Besten. 2002, Waller, der sah aus wie 30, Der sah aus wie mein Onkel.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15171,13 +15149,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LivelyResoluteGoshawkVoteNay-mlBnmO6eqDecReKv",
-   "ts": 1797273147.4111278,
-   "ok": true,
-   "id": "6b2036305c4880fc6d76e976"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BlatantAgilePhoneHeyGirl-ft_N0wIKP1sCHWs7",
@@ -17207,6 +17178,13 @@
    "ts": 1798481772.0702155,
    "ok": true,
    "id": "6b32a761fc98c37142436b0d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "MoralHonestRhinocerosGingerPower-UX873pyOkjdxFXuS",
+   "ts": 1798482978.9929512,
+   "ok": true,
+   "id": "6b32ac21342c77b881456fa8"
   }
  ],
  "hype": {},
