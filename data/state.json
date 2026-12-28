@@ -14537,7 +14537,7 @@
   "BombasticBoxyDadHotPokket-eXWwo7nGYP0nT7FV": {
    "id": "BombasticBoxyDadHotPokket-eXWwo7nGYP0nT7FV",
    "seit": 1798421648.865525,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Neue tolle Incremental Games! Danach XXL Prismatic Opening Jagd nach dem God Pack! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -14545,7 +14545,7 @@
    "views": 186,
    "score": 33.81818181818182,
    "erstellt": "2026-12-27T18:45:08Z",
-   "aktualisiert": 1798421676.2992048,
+   "aktualisiert": 1798465350.7624865,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_BombasticBoxyDadHotPokket-eXWwo7nGYP0nT7FV.mp4",
    "dauer": 15.018,
    "layout": "blur",
@@ -14554,12 +14554,13 @@
    "caption": "Neue tolle Incremental Games! Danach XXL Prismatic Opening Jagd nach dem God Pack! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Neue tolle Incremental Games! Danach XXL Prismatic Opening Jagd nach dem God Pa… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BombasticBoxyDadHotPokket-eXWwo7nGYP0nT7FV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_BombasticBoxyDadHotPokket-eXWwo7nGYP0nT7FV.mp4",
+   "fehler": "zu alt"
   },
   "ConcernedBoldPuddingOSkomodo-fePFwXusZy9dAEHw": {
    "id": "ConcernedBoldPuddingOSkomodo-fePFwXusZy9dAEHw",
    "seit": 1798421676.3196895,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach und sinan wie real und barca",
@@ -14567,7 +14568,7 @@
    "views": 139,
    "score": 23.166666666666668,
    "erstellt": "2026-12-27T19:27:14Z",
-   "aktualisiert": 1798421740.4785955,
+   "aktualisiert": 1798465350.7624917,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ConcernedBoldPuddingOSkomodo-fePFwXusZy9dAEHw.mp4",
    "dauer": 39.773067,
    "layout": "blur",
@@ -14576,12 +14577,13 @@
    "caption": "Coach und sinan wie real und barca 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Coach und sinan wie real und barca | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ConcernedBoldPuddingOSkomodo-fePFwXusZy9dAEHw.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ConcernedBoldPuddingOSkomodo-fePFwXusZy9dAEHw.mp4",
+   "fehler": "zu alt"
   },
   "SilkyAwkwardBibimbapTakeNRG-hEKq03fODVF3UAyQ": {
    "id": "SilkyAwkwardBibimbapTakeNRG-hEKq03fODVF3UAyQ",
    "seit": 1798421740.499015,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "sound",
@@ -14589,7 +14591,7 @@
    "views": 127,
    "score": 23.09090909090909,
    "erstellt": "2026-12-27T14:16:48Z",
-   "aktualisiert": 1798421829.4012783,
+   "aktualisiert": 1798465350.7624936,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SilkyAwkwardBibimbapTakeNRG-hEKq03fODVF3UAyQ.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14598,7 +14600,8 @@
    "caption": "Trymacs rastet komplett aus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs rastet komplett aus | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SilkyAwkwardBibimbapTakeNRG-hEKq03fODVF3UAyQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SilkyAwkwardBibimbapTakeNRG-hEKq03fODVF3UAyQ.mp4",
+   "fehler": "zu alt"
   },
   "LovelyBlazingReindeerNomNom-dfUwJPCPbihi_OrW": {
    "id": "LovelyBlazingReindeerNomNom-dfUwJPCPbihi_OrW",
@@ -14899,7 +14902,7 @@
   "InventiveSaltyMacaroniDAESuppy--rDBQef5ClfETD7p": {
    "id": "InventiveSaltyMacaroniDAESuppy--rDBQef5ClfETD7p",
    "seit": 1798457703.15894,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "er",
@@ -14907,12 +14910,14 @@
    "views": 40,
    "score": 16.0,
    "erstellt": "2026-12-26T13:46:37Z",
-   "aktualisiert": 1798457763.9045403,
+   "aktualisiert": 1798465354.0805924,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_InventiveSaltyMacaroniDAESuppy--rDBQef5ClfETD7p.mp4",
    "dauer": 40.533,
    "layout": "blur",
    "transkript": "ist Schweizer, Ja, aber warum macht er Countryrap oder auf Englisch? Alter.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -17090,6 +17095,13 @@
    "ts": 1798462942.599349,
    "ok": true,
    "id": "6b325dd4f6a868c2c9365c71"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "InventiveSaltyMacaroniDAESuppy--rDBQef5ClfETD7p",
+   "ts": 1798465354.080576,
+   "ok": true,
+   "id": "6b326748ceb6a7ba67e82bda"
   }
  ],
  "hype": {},
