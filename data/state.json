@@ -255,30 +255,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau.mp4",
    "fehler": "zu alt"
   },
-  "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3": {
-   "id": "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
-   "seit": 1797339909.000274,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "gg",
-   "url": "https://www.twitch.tv/alibumayetv/clip/BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
-   "views": 17,
-   "score": 6.8,
-   "erstellt": "2026-12-14T18:55:36Z",
-   "aktualisiert": 1797356166.7442899,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3.mp4",
-   "dauer": 60.0,
-   "layout": "blur",
-   "transkript": "Was sagst du Kony? Kony Kebony. erster bin ich Fan. Offiziell kann ich jetzt auch nicht sagen. Ich bin offiziell Fan von Kony Kebony. Warum? Warum? Er ist einfach so in sich selber drinne. Er kackt einfach auf alles und macht das was er feiert. Und das muss erstmal jemand machen. Ihn juckt gar nichts, er macht. Kopftattoo, ich will machen, er macht, er zieht das auch durch. Ich weiß, ich weiß, der ist kacke, keine Frage. Aber er hat es gemacht, Bruder. Ich finde er ist auch ein gut aussehender junger Mann. Er hat das gar nicht nötig, aber das weiß er auch selber. Aber ich finde ihn lustig. Ich guck mir seine Clips, wenn ich irgendwo sehe, guck mir die auch immer alle an. Also er unterhält mich, sagen wir mal so, er unterhält mich.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3.mp4"
-  },
   "DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR": {
    "id": "DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR",
    "seit": 1797339973.938119,
@@ -15200,7 +15176,7 @@
   "SpoopyAnimatedSnailChocolateRain-YBwODJ0lIDg5fWv-": {
    "id": "SpoopyAnimatedSnailChocolateRain-YBwODJ0lIDg5fWv-",
    "seit": 1798560219.2077942,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "hjj",
@@ -15208,12 +15184,14 @@
    "views": 72,
    "score": 5.333333333333333,
    "erstellt": "2026-12-28T19:53:27Z",
-   "aktualisiert": 1798560265.584135,
+   "aktualisiert": 1798566585.727533,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SpoopyAnimatedSnailChocolateRain-YBwODJ0lIDg5fWv-.mp4",
    "dauer": 42.176,
    "layout": "blur",
    "transkript": "Tschüss, Bruder! well, in Bruder! Was die man wegglippslammest, ist ganze? Tschüss! geht spagatmuyo. Spagatmuyo! Bruder! tamam! Hins, Ich check erst jetzt, Bruder! Ich check erst jetzt, Bruder, meine Mutter.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15353,13 +15331,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BelovedRamshackleTapirRalpherZ-3OP8nqpxslEndXH3",
-   "ts": 1797356166.7442758,
-   "ok": true,
-   "id": "6b217a85a45bfade28665d98"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d",
@@ -17389,6 +17360,13 @@
    "ts": 1798564165.857568,
    "ok": true,
    "id": "6b33e93b2a68e87cc66d02fa"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SpoopyAnimatedSnailChocolateRain-YBwODJ0lIDg5fWv-",
+   "ts": 1798566585.7275178,
+   "ok": true,
+   "id": "6b33f2af816c717eb7396717"
   }
  ],
  "hype": {},
