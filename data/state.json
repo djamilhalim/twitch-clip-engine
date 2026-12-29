@@ -138,30 +138,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FrozenBoldCoyotePoooound-kn_rZh-o7n1Gfwbh.mp4",
    "fehler": "zu alt"
   },
-  "SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y": {
-   "id": "SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y",
-   "seit": 1797337335.865939,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "0",
-   "url": "https://www.twitch.tv/xrohat/clip/SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y",
-   "views": 39,
-   "score": 8.666666666666666,
-   "erstellt": "2026-12-13T16:56:32Z",
-   "aktualisiert": 1797370781.8443866,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Agliet Bruder würde das aussehen er es weglasern lassen würde man würde immer noch sehen wird immer noch beschissen aussehen oder es lange bis ganz weg ist muss voll oft lasern Egal er soll machen Bruder Er soll machen Er soll machen",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y.mp4"
-  },
   "AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau": {
    "id": "AliveBlazingThymePastaThat-DQqhXAhb8_hq_jau",
    "seit": 1797339846.1791012,
@@ -15288,13 +15264,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y",
-   "ts": 1797370781.8443723,
-   "ok": true,
-   "id": "6b21b393f937fbcbddc8d0dc"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PoisedPiliableBeaverNotATK-B5b2I6CvAnkc7h3Z",
