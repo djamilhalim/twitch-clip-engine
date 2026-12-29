@@ -14839,7 +14839,7 @@
   "TrappedPopularFennelLitFam-tmUKwnbPYgZRsa9A": {
    "id": "TrappedPopularFennelLitFam-tmUKwnbPYgZRsa9A",
    "seit": 1798484295.3420053,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Bohr",
@@ -14847,7 +14847,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-28T16:39:55Z",
-   "aktualisiert": 1798484370.259192,
+   "aktualisiert": 1798527519.9037957,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TrappedPopularFennelLitFam-tmUKwnbPYgZRsa9A.mp4",
    "dauer": 52.011995,
    "layout": "blur",
@@ -14856,7 +14856,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TrappedPopularFennelLitFam-tmUKwnbPYgZRsa9A.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TrappedPopularFennelLitFam-tmUKwnbPYgZRsa9A.mp4",
+   "fehler": "zu alt"
   },
   "LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF": {
    "id": "LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF",
