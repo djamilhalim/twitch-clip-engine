@@ -15265,7 +15265,7 @@
   "HelpfulSourElephantKippa-ekTMPByGQXIepQki": {
    "id": "HelpfulSourElephantKippa-ekTMPByGQXIepQki",
    "seit": 1798529950.2289174,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "coach",
@@ -15273,12 +15273,14 @@
    "views": 112,
    "score": 8.0,
    "erstellt": "2026-12-28T19:48:18Z",
-   "aktualisiert": 1798530032.6159146,
+   "aktualisiert": 1798535018.2183487,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HelpfulSourElephantKippa-ekTMPByGQXIepQki.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -17366,6 +17368,13 @@
    "ts": 1798530148.6926212,
    "ok": true,
    "id": "6b33645a7cf40506c885a540"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HelpfulSourElephantKippa-ekTMPByGQXIepQki",
+   "ts": 1798535018.2183344,
+   "ok": true,
+   "id": "6b3377615a6ad1030a36e10a"
   }
  ],
  "hype": {},
