@@ -14928,7 +14928,7 @@
   "SucculentCourageousRutabagaFeelsBadMan-FjzrP4heOALKxbQO": {
    "id": "SucculentCourageousRutabagaFeelsBadMan-FjzrP4heOALKxbQO",
    "seit": 1798547309.4273818,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Yeah, interesting, very interesting.",
@@ -14936,12 +14936,14 @@
    "views": 73,
    "score": 20.857142857142858,
    "erstellt": "2026-12-28T23:37:31Z",
-   "aktualisiert": 1798547345.3967981,
+   "aktualisiert": 1798564165.8575833,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SucculentCourageousRutabagaFeelsBadMan-FjzrP4heOALKxbQO.mp4",
    "dauer": 24.2,
    "layout": "blur",
    "transkript": "denke, es hat auch viel zu tun mit der Gesundheit, weil wir Gesundheitskarten haben. Wir haben die Toiletten, das bedeutet, dass du musst, was Ich hatte einen vorher, und er hatte ein Problem mit Explosivdiarrhea. Ja, interessant, sehr interessant. Es scheint, dass du Explosivdiarrhea vielleicht in Zukunft.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Yeah, interesting, very interesting. 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Yeah, interesting, very interesting. | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17411,6 +17413,13 @@
    "ts": 1798560402.8594093,
    "ok": true,
    "id": "6b33da88131484acae0b11a2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SucculentCourageousRutabagaFeelsBadMan-FjzrP4heOALKxbQO",
+   "ts": 1798564165.857568,
+   "ok": true,
+   "id": "6b33e93b2a68e87cc66d02fa"
   }
  ],
  "hype": {},
