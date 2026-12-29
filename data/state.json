@@ -208,30 +208,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4",
    "fehler": "zu alt"
   },
-  "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU": {
-   "id": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
-   "seit": 1797351132.1542675,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Rohat verlosung vergessen",
-   "url": "https://www.twitch.tv/marli/clip/BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
-   "views": 26,
-   "score": 2.736842105263158,
-   "erstellt": "2026-12-14T13:34:32Z",
-   "aktualisiert": 1797365956.0450873,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU.mp4",
-   "dauer": 56.576,
-   "layout": "blur",
-   "transkript": "jetzt hör mir mal zu. Waller, weil ich diese vergessen habe, Waller, er hat mir auch leid, weil ich diese vergessen habe, ich muss die jetzt holen und die hat 900 Euro jetzt gekostet, statt 500 Euro. Aber das Discord geht zu will der mir, der Schwanz? Keine Ahnung, also die wird noch zugeschickt. Er sagt, er kontaktieren, hohat und so, ich hab Kato geschrieben, er bellt sich nicht mehr. Oh, hat Kato... schön, mein Bruder. Hat die gerade? Kato kümmert sich immer mal alles.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Rohat verlosung vergessen 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Rohat verlosung vergessen | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU.mp4"
-  },
   "ReliableAlluringQueleaRickroll-kRvh-ob0Ev61ai4S": {
    "id": "ReliableAlluringQueleaRickroll-kRvh-ob0Ev61ai4S",
    "seit": 1797351197.394378,
@@ -15285,16 +15261,31 @@
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ.mp4"
+  },
+  "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr": {
+   "id": "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr",
+   "seit": 1798576476.2913172,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "neue handy",
+   "url": "https://www.twitch.tv/coachlim/clip/AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr",
+   "views": 74,
+   "score": 7.7894736842105265,
+   "erstellt": "2026-12-28T19:55:06Z",
+   "aktualisiert": 1798576523.494806,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr.mp4",
+   "dauer": 29.996633,
+   "layout": "blur",
+   "transkript": "jetzt Mosch, man! Ab jetzt komm' ich Mr. Mosch, HES! HÄH? PONOS IN FIERKA OLEK LAND! Ohohohooi! PONOS IN FIERKA HÄH! So budda, so! So!",
+   "gepostet_auf": [],
+   "caption": "Neue handy 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Neue handy | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
-   "ts": 1797365956.0450735,
-   "ok": true,
-   "id": "6b21a0b99f30ec2de90b181b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SweetCogentTardigradeCharlietheUnicorn-sIaMrT82c9hDvr_y",
