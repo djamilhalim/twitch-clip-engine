@@ -15154,7 +15154,7 @@
   "FlirtyEnthusiasticCatKAPOW-ScwGfXO_RY44tmu8": {
    "id": "FlirtyEnthusiasticCatKAPOW-ScwGfXO_RY44tmu8",
    "seit": 1798560153.11068,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "weihnachten",
@@ -15162,12 +15162,14 @@
    "views": 58,
    "score": 7.25,
    "erstellt": "2026-12-29T07:51:37Z",
-   "aktualisiert": 1798560219.19521,
+   "aktualisiert": 1798567797.7731428,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FlirtyEnthusiasticCatKAPOW-ScwGfXO_RY44tmu8.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "die war Todesoffiziell. Ja, wir hatten ja eh jeden...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -17367,6 +17369,13 @@
    "ts": 1798566585.7275178,
    "ok": true,
    "id": "6b33f2af816c717eb7396717"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FlirtyEnthusiasticCatKAPOW-ScwGfXO_RY44tmu8",
+   "ts": 1798567797.773128,
+   "ok": true,
+   "id": "6b33f76f83506ddadddaf86f"
   }
  ],
  "hype": {},
