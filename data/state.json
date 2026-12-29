@@ -302,30 +302,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_MushyPunchyThymePanicBasket-MueuowbeA9HNd6PB.mp4",
    "fehler": "zu alt"
   },
-  "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR": {
-   "id": "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
-   "seit": 1797359836.8292835,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "1",
-   "url": "https://www.twitch.tv/mertabimula/clip/BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
-   "views": 31,
-   "score": 3.6470588235294117,
-   "erstellt": "2026-12-14T20:15:45Z",
-   "aktualisiert": 1797362328.992157,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR.mp4",
-   "dauer": 44.983333,
-   "layout": "blur",
-   "transkript": "Jibbit, tschüch, Bruder, ja. Kaputtet gefickt, gefickt. Affe mit Schwanz im Kopf, mehr nicht. Wunder?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR.mp4"
-  },
   "PuzzledOptimisticNarwhalCurseLit-UAoKRA2e6G6Ji6YJ": {
    "id": "PuzzledOptimisticNarwhalCurseLit-UAoKRA2e6G6Ji6YJ",
    "seit": 1797374476.3714473,
@@ -15266,7 +15242,7 @@
   "BumblingBadPeanutMVGame-s3vtg3ZGW-xXJY3k": {
    "id": "BumblingBadPeanutMVGame-s3vtg3ZGW-xXJY3k",
    "seit": 1798570274.4738543,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Redo",
@@ -15274,12 +15250,14 @@
    "views": 33,
    "score": 3.473684210526316,
    "erstellt": "2026-12-28T20:44:58Z",
-   "aktualisiert": 1798570301.9168005,
+   "aktualisiert": 1798572804.9498582,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BumblingBadPeanutMVGame-s3vtg3ZGW-xXJY3k.mp4",
    "dauer": 21.3,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -15331,13 +15309,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BlazingRelievedClipsmomKlappa-0sJrTztlhHRN5HOR",
-   "ts": 1797362328.992138,
-   "ok": true,
-   "id": "6b21928e8d03dfd0b223b81c"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
@@ -17374,6 +17345,13 @@
    "ts": 1798571596.6375375,
    "ok": true,
    "id": "6b340642f825697b22644792"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BumblingBadPeanutMVGame-s3vtg3ZGW-xXJY3k",
+   "ts": 1798572804.9498446,
+   "ok": true,
+   "id": "6b340b03929979eff767e5b1"
   }
  ],
  "hype": {},
