@@ -14647,7 +14647,7 @@
   "FrozenVivaciousWebOhMyDog-XYt1tE79bWJbNR3B": {
    "id": "FrozenVivaciousWebOhMyDog-XYt1tE79bWJbNR3B",
    "seit": 1798466609.4614625,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Psycho",
@@ -14655,7 +14655,7 @@
    "views": 126,
    "score": 16.8,
    "erstellt": "2026-12-27T14:43:25Z",
-   "aktualisiert": 1798466672.2575698,
+   "aktualisiert": 1798510375.7914932,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_FrozenVivaciousWebOhMyDog-XYt1tE79bWJbNR3B.mp4",
    "dauer": 39.53,
    "layout": "blur",
@@ -14664,7 +14664,8 @@
    "caption": "Trymacs rastet komplett aus 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Trymacs rastet komplett aus | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FrozenVivaciousWebOhMyDog-XYt1tE79bWJbNR3B.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FrozenVivaciousWebOhMyDog-XYt1tE79bWJbNR3B.mp4",
+   "fehler": "zu alt"
   },
   "DreamyVastDelicataHeyGuys-AzN6m5Cx-1z8GHHK": {
    "id": "DreamyVastDelicataHeyGuys-AzN6m5Cx-1z8GHHK",
