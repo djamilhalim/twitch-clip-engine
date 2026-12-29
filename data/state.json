@@ -15083,7 +15083,7 @@
   "ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up": {
    "id": "ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up",
    "seit": 1798560325.548691,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Elis Lieblingsauto",
@@ -15091,12 +15091,14 @@
    "views": 92,
    "score": 4.27906976744186,
    "erstellt": "2026-12-28T18:44:43Z",
-   "aktualisiert": 1798560390.3548307,
+   "aktualisiert": 1798575271.6174319,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Arsch. Du ist ein Rennauto, mehr oder weniger. Du kannst da verkacken. Deswegen habe ich den auch nicht geholt. Der hier zum Beispiel, der Revuel Touch der fährt sich viel entspannter als ein Pista. Sieht aber viel aggressiver aus. Das ist so wirklich ADHS -Auto, wenn du mal richtig reinfeuern möchtest, weiß ich nicht. Wenn du jetzt mal Aufmerksamkeit haben ist ehrlich so. Sound nicht mehr normal, V12, wenn du da das Ding aufmachst, klappen auf und so, dann ist da auch Ende tatsächlich. Und da ist halt das Aussehen sehr beeindruckend, sag ich mal. Und der SUV -Chat, das hier ist wirklich mein zweitliebstes Auto. Auf einer Stufe auf jeden Fall mit dem Porsche. Der Urus ist auf einer Stufe mit dem Porsche. Es ist halt wieder was anderes. Das ist ein SUV.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Elis Lieblingsauto 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Elis Lieblingsauto | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -17322,6 +17324,13 @@
    "ts": 1798572804.9498446,
    "ok": true,
    "id": "6b340b03929979eff767e5b1"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up",
+   "ts": 1798575271.6174169,
+   "ok": true,
+   "id": "6b34149d816c717eb74998b4"
   }
  ],
  "hype": {},
