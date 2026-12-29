@@ -230,30 +230,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51.mp4",
    "fehler": "zu alt"
   },
-  "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8": {
-   "id": "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8",
-   "seit": 1797337239.9347546,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "KEIN GV!",
-   "url": "https://www.twitch.tv/trymacs/clip/CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8",
-   "views": 129,
-   "score": 11.217391304347826,
-   "erstellt": "2026-12-14T14:49:36Z",
-   "aktualisiert": 1797340044.5073078,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Es darf nicht gefickt werden. Kein GV. nicht untereinander? Es gab Ausnahmen, also seine Freundin oder die Frau von mir aus, ja. Aber ich musste die Regeln aufstellen, sind nicht. Weil sind ja hier Beach Parties, ist, du ja aufpassen. Also kein GV, gut. Aber untereinander mir aus. heißt, die beiden können Ich glaube, Real Talk für den von euch beiden würde ich bezahlen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8.mp4"
-  },
   "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4": {
    "id": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
    "seit": 1797337276.2665548,
@@ -15085,7 +15061,7 @@
   "RichGiantRabbitWTRuck-dyuPpQgSTWrD-gSJ": {
    "id": "RichGiantRabbitWTRuck-dyuPpQgSTWrD-gSJ",
    "seit": 1798544820.409982,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "flasche",
@@ -15093,12 +15069,14 @@
    "views": 111,
    "score": 8.222222222222221,
    "erstellt": "2026-12-27T19:34:02Z",
-   "aktualisiert": 1798544889.2451062,
+   "aktualisiert": 1798549907.9658394,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_RichGiantRabbitWTRuck-dyuPpQgSTWrD-gSJ.mp4",
    "dauer": 42.79275,
    "layout": "blur",
    "transkript": "sich trennen, er, ich schwöre. Ich glaub, er liebt, er liebt es. Ich glaub, ich schenke ihn ein kleines Stettisfeier, Carlito, Bruder. Und dann kannst du den Wehrenstream reinstecken. Und dann musst du nur...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15194,13 +15172,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8",
-   "ts": 1797340044.5072927,
-   "ok": true,
-   "id": "6b213b81e1a1ca8c1a945f31"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BloodyWiseGorillaBrokeBack-k-DSIgHc0R3cW__h",
@@ -17230,6 +17201,13 @@
    "ts": 1798547489.6452258,
    "ok": true,
    "id": "6b33a81fbb8c93633816c4e4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RichGiantRabbitWTRuck-dyuPpQgSTWrD-gSJ",
+   "ts": 1798549907.9658248,
+   "ok": true,
+   "id": "6b33b189131484acaef7d539"
   }
  ],
  "hype": {},
