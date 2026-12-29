@@ -1,51 +1,5 @@
 {
  "clips": {
-  "AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ": {
-   "id": "AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ",
-   "seit": 1797314974.2004652,
-   "status": "verworfen",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "wofür steht das ????",
-   "url": "https://www.twitch.tv/mertabimula/clip/AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ",
-   "views": 53,
-   "score": 8.833333333333334,
-   "erstellt": "2026-12-14T19:38:14Z",
-   "aktualisiert": 1797358573.2786028,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ.mp4",
-   "dauer": 44.544,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Wofür steht das ??? 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Wofür steht das ??? | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ.mp4",
-   "fehler": "zu alt"
-  },
-  "VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4": {
-   "id": "VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4",
-   "seit": 1797315095.9900541,
-   "status": "verworfen",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Trymacs & Rumathra haben sich verändert.",
-   "url": "https://www.twitch.tv/eliasn97/clip/VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4",
-   "views": 359,
-   "score": 7.804347826086956,
-   "erstellt": "2026-12-14T20:39:56Z",
-   "aktualisiert": 1797358573.2786076,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4.mp4",
-   "dauer": 29.802,
-   "layout": "blur",
-   "transkript": "haben den Strom gerade hergestellt, Freunde. people? How many? people? How many? .000. .000, 70 .000. .000 Danke.",
-   "gepostet_auf": [],
-   "caption": "Trymacs & Rumathra haben sich verändert. 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs & Rumathra haben sich verändert. | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4.mp4",
-   "fehler": "zu alt"
-  },
   "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD": {
    "id": "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD",
    "seit": 1797330903.6028216,
@@ -277,30 +231,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4",
    "fehler": "zu alt"
-  },
-  "WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d": {
-   "id": "WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d",
-   "seit": 1797343765.1018612,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Millionäre unter sich",
-   "url": "https://www.twitch.tv/eliasn97/clip/WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d",
-   "views": 295,
-   "score": 5.221238938053097,
-   "erstellt": "2026-12-14T15:20:29Z",
-   "aktualisiert": 1797358586.524348,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d.mp4",
-   "dauer": 32.2,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Millionäre unter sich 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Millionäre unter sich | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d.mp4"
   },
   "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU": {
    "id": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
@@ -15246,7 +15176,7 @@
   "CorrectSmilingAlfalfaKappa-jeJFmY21UV4dS3Fr": {
    "id": "CorrectSmilingAlfalfaKappa-jeJFmY21UV4dS3Fr",
    "seit": 1798561607.4267755,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "wiktor",
@@ -15254,12 +15184,14 @@
    "views": 131,
    "score": 4.158730158730159,
    "erstellt": "2026-12-27T17:08:56Z",
-   "aktualisiert": 1798561643.100235,
+   "aktualisiert": 1798569018.870367,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CorrectSmilingAlfalfaKappa-jeJFmY21UV4dS3Fr.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "musst musst doch vor. Das war ein bisschen schwach, Victor. Das war doch römisch weißt du, dass war mit dem Effekt, dass runter Oder so einer ist gut. Ich sag dir ehrlich, ich würd dafür so 30 Euro bezahlen. 30 Euro Batterie, schwer, oder? mal eine Batterie 30 Euro. Das war doch richtige Batterie. Das war doch nur einmal geradeaus, oder? Das war schon, wie viel Schuss war das? 9? 10? 12? 16. Ja. Echt, 70 Euro?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -15333,13 +15265,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d",
-   "ts": 1797358586.5243344,
-   "ok": true,
-   "id": "6b2183ef93c5b5ab8e44bd01"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ShakingPlayfulCucumberAllenHuhu-oiryJtlmsEu1k2bL",
@@ -17376,6 +17301,13 @@
    "ts": 1798567797.773128,
    "ok": true,
    "id": "6b33f76f83506ddadddaf86f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CorrectSmilingAlfalfaKappa-jeJFmY21UV4dS3Fr",
+   "ts": 1798569018.8703523,
+   "ok": true,
+   "id": "6b33fc2f816c717eb73e6172"
   }
  ],
  "hype": {},
