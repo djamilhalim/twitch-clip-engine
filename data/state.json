@@ -15242,7 +15242,7 @@
   "VictoriousConfidentChinchillaTBTacoLeft-Rbzr8Ai5Ddnw3aZG": {
    "id": "VictoriousConfidentChinchillaTBTacoLeft-Rbzr8Ai5Ddnw3aZG",
    "seit": 1798570223.321377,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "HYPE 18:48",
@@ -15250,12 +15250,14 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2026-12-28T17:48:38Z",
-   "aktualisiert": 1798570274.4618325,
+   "aktualisiert": 1798571596.6375527,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_VictoriousConfidentChinchillaTBTacoLeft-Rbzr8Ai5Ddnw3aZG.mp4",
    "dauer": 45.0,
    "layout": "blur",
    "transkript": "Ja, dieses Leben, was du davor gemacht hast im Internet, gibt's nicht mehr, das verstanden. Das ist die Version für die Kamera. Jetzt hümmel mal An dieser Stelle erklärt Kianos Serkan noch ein paar Dinge über die Mitverantwortung unseres sozialen Miteinander. Und darüber, dass wir alle hinschauen müssen, um unsere Jugend zu schützen. Dabei nennt er noch einmal die wichtigsten Eckpfeiler wie Freundschaft und Selbstverantwortung oder Vernunft. Auch Enes hatte zum Thema Self -Improvement.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -17365,6 +17367,13 @@
    "ts": 1798569018.8703523,
    "ok": true,
    "id": "6b33fc2f816c717eb73e6172"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VictoriousConfidentChinchillaTBTacoLeft-Rbzr8Ai5Ddnw3aZG",
+   "ts": 1798571596.6375375,
+   "ok": true,
+   "id": "6b340642f825697b22644792"
   }
  ],
  "hype": {},
