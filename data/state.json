@@ -15265,7 +15265,7 @@
   "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr": {
    "id": "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr",
    "seit": 1798576476.2913172,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "neue handy",
@@ -15273,12 +15273,14 @@
    "views": 74,
    "score": 7.7894736842105265,
    "erstellt": "2026-12-28T19:55:06Z",
-   "aktualisiert": 1798576523.494806,
+   "aktualisiert": 1798580146.8731108,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "jetzt Mosch, man! Ab jetzt komm' ich Mr. Mosch, HES! HÄH? PONOS IN FIERKA OLEK LAND! Ohohohooi! PONOS IN FIERKA HÄH! So budda, so! So!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Neue handy 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Neue handy | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17322,6 +17324,13 @@
    "ts": 1798575271.6174169,
    "ok": true,
    "id": "6b34149d816c717eb74998b4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr",
+   "ts": 1798580146.8730948,
+   "ok": true,
+   "id": "6b3427a8ee76f8b08e28b51d"
   }
  ],
  "hype": {},
