@@ -115,30 +115,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51.mp4",
    "fehler": "zu alt"
   },
-  "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4": {
-   "id": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
-   "seit": 1797337276.2665548,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Trymacs kackt sich ein",
-   "url": "https://www.twitch.tv/trymacs/clip/AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
-   "views": 127,
-   "score": 11.043478260869565,
-   "erstellt": "2026-12-14T17:33:16Z",
-   "aktualisiert": 1797363535.6705084,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4.mp4",
-   "dauer": 11.392,
-   "layout": "blur",
-   "transkript": "Warte, lemme check. ich hab nichts. Ich einfach eh hier.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs kackt sich ein 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs kackt sich ein | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4.mp4"
-  },
   "FrozenBoldCoyotePoooound-kn_rZh-o7n1Gfwbh": {
    "id": "FrozenBoldCoyotePoooound-kn_rZh-o7n1Gfwbh",
    "seit": 1797337290.6802123,
@@ -14646,7 +14622,7 @@
   "AthleticInquisitiveKumquatNotATK-F16wreRhpYBb2dky": {
    "id": "AthleticInquisitiveKumquatNotATK-F16wreRhpYBb2dky",
    "seit": 1798530070.9535708,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "eli c",
@@ -14654,7 +14630,7 @@
    "views": 79,
    "score": 6.583333333333333,
    "erstellt": "2026-12-28T19:52:07Z",
-   "aktualisiert": 1798530136.7345018,
+   "aktualisiert": 1798574055.7807207,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AthleticInquisitiveKumquatNotATK-F16wreRhpYBb2dky.mp4",
    "dauer": 57.13,
    "layout": "blur",
@@ -14663,7 +14639,8 @@
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AthleticInquisitiveKumquatNotATK-F16wreRhpYBb2dky.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AthleticInquisitiveKumquatNotATK-F16wreRhpYBb2dky.mp4",
+   "fehler": "zu alt"
   },
   "AnnoyingStupidEyeballFrankerZ-DQLWXhxwarnvX96V": {
    "id": "AnnoyingStupidEyeballFrankerZ-DQLWXhxwarnvX96V",
@@ -15309,13 +15286,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AntsySlipperyHawkAMPEnergy-PsHyZSFDTvc81ya4",
-   "ts": 1797363535.6704917,
-   "ok": true,
-   "id": "6b21974ec91e8ca822402750"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BadPrettyAdminEagleEye-wDr3IPHQcy5U6OZU",
