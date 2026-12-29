@@ -14766,7 +14766,7 @@
   "PiercingComfortableToothKreygasm-b3p8si-AHJmXvYKb": {
    "id": "PiercingComfortableToothKreygasm-b3p8si-AHJmXvYKb",
    "seit": 1798470517.675165,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "avanberg",
@@ -14774,7 +14774,7 @@
    "views": 90,
    "score": 9.473684210526315,
    "erstellt": "2026-12-27T18:51:12Z",
-   "aktualisiert": 1798470564.0480576,
+   "aktualisiert": 1798514059.8686597,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PiercingComfortableToothKreygasm-b3p8si-AHJmXvYKb.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14783,12 +14783,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PiercingComfortableToothKreygasm-b3p8si-AHJmXvYKb.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PiercingComfortableToothKreygasm-b3p8si-AHJmXvYKb.mp4",
+   "fehler": "zu alt"
   },
   "DeafObedientRadicchioTheTarFu-qqh7ifOkQ0sscEQB": {
    "id": "DeafObedientRadicchioTheTarFu-qqh7ifOkQ0sscEQB",
    "seit": 1798470564.0669608,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "so",
@@ -14796,7 +14797,7 @@
    "views": 190,
    "score": 6.129032258064516,
    "erstellt": "2026-12-27T16:50:26Z",
-   "aktualisiert": 1798470669.1938457,
+   "aktualisiert": 1798514059.8686635,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_DeafObedientRadicchioTheTarFu-qqh7ifOkQ0sscEQB.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14805,7 +14806,8 @@
    "caption": "mertabimula eskaliert komplett 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "mertabimula eskaliert komplett | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DeafObedientRadicchioTheTarFu-qqh7ifOkQ0sscEQB.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_DeafObedientRadicchioTheTarFu-qqh7ifOkQ0sscEQB.mp4",
+   "fehler": "zu alt"
   },
   "RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2": {
    "id": "RefinedBelovedGooseMau5-mr5nKJi6r2qrNFF2",
