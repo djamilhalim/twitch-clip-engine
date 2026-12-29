@@ -302,30 +302,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_DrabKnottyChamoisPunchTrees-fobIrhOPd8yVKZDR.mp4",
    "fehler": "zu alt"
   },
-  "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt": {
-   "id": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
-   "seit": 1797343668.5137346,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "kony",
-   "url": "https://www.twitch.tv/coachlim/clip/CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
-   "views": 78,
-   "score": 8.210526315789474,
-   "erstellt": "2026-12-14T20:06:04Z",
-   "aktualisiert": 1797345036.207798,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt.mp4",
-   "dauer": 27.47745,
-   "layout": "blur",
-   "transkript": "Philo, dein Essen ist fertig. Also für heute habe ich dir... Hey, zeig mal deine Nägel. Was mit dem hier? Abgebrochen. bin tot. bin tot. Kümmer dich drum. Ich bin tot. Also heute habe ich dir Honey Barbecue Hähnchen Streifen mit Mac n Cheese gemacht. la, am Oh la, I am blind. Die haben nicht gelassen, n?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Das war knapp… | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt.mp4"
-  },
   "TalentedAstuteCheesecakeBudStar-vAFPG7GSm4xQm61J": {
    "id": "TalentedAstuteCheesecakeBudStar-vAFPG7GSm4xQm61J",
    "seit": 1797343701.3927653,
@@ -15174,7 +15150,7 @@
   "TrustworthySingleSpindleCoolStoryBro-81cgD6hQvytQSENM": {
    "id": "TrustworthySingleSpindleCoolStoryBro-81cgD6hQvytQSENM",
    "seit": 1798552668.861601,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "geil sami",
@@ -15182,12 +15158,14 @@
    "views": 95,
    "score": 10.555555555555555,
    "erstellt": "2026-12-28T22:00:53Z",
-   "aktualisiert": 1798552709.439383,
+   "aktualisiert": 1798555340.0470958,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_TrustworthySingleSpindleCoolStoryBro-81cgD6hQvytQSENM.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "time message von geil Ihr Seid alles bastade ihr wixer die mods sind richtige söhne sami Danke für dein feedback auch ein schön abend wünsche guten rutsch ins neue ja falls wir uns nicht mehr sehen",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Geil sami 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Geil sami | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15239,13 +15217,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
-   "ts": 1797345036.2077858,
-   "ok": true,
-   "id": "6b214f0a6a6b90f60dda21ae"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TalentedAstuteCheesecakeBudStar-vAFPG7GSm4xQm61J",
@@ -17275,6 +17246,13 @@
    "ts": 1798552877.059504,
    "ok": true,
    "id": "6b33bd21f825697b2242390c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TrustworthySingleSpindleCoolStoryBro-81cgD6hQvytQSENM",
+   "ts": 1798555340.0470808,
+   "ok": true,
+   "id": "6b33c6c18c7ad6599fca7683"
   }
  ],
  "hype": {},
