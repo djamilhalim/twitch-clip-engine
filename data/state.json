@@ -14553,7 +14553,7 @@
   "StrangeClearCucumberKAPOW-jpIinDowuSl2_w5t": {
    "id": "StrangeClearCucumberKAPOW-jpIinDowuSl2_w5t",
    "seit": 1798462725.7485223,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali tanzt",
@@ -14561,7 +14561,7 @@
    "views": 42,
    "score": 9.333333333333334,
    "erstellt": "2026-12-27T23:31:29Z",
-   "aktualisiert": 1798462802.1517694,
+   "aktualisiert": 1798506595.970284,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_StrangeClearCucumberKAPOW-jpIinDowuSl2_w5t.mp4",
    "dauer": 53.056,
    "layout": "blur",
@@ -14570,7 +14570,8 @@
    "caption": "Ali tanzt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali tanzt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_StrangeClearCucumberKAPOW-jpIinDowuSl2_w5t.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_StrangeClearCucumberKAPOW-jpIinDowuSl2_w5t.mp4",
+   "fehler": "zu alt"
   },
   "SpotlessPowerfulPotatoCeilingCat-YLExm74OKVFSz4XG": {
    "id": "SpotlessPowerfulPotatoCeilingCat-YLExm74OKVFSz4XG",
@@ -14599,7 +14600,7 @@
   "MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK": {
    "id": "MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK",
    "seit": 1798462844.9875565,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "umgefallen",
@@ -14607,7 +14608,7 @@
    "views": 225,
    "score": 7.377049180327869,
    "erstellt": "2026-12-27T16:42:49Z",
-   "aktualisiert": 1798462887.0532472,
+   "aktualisiert": 1798506595.9702873,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK.mp4",
    "dauer": 23.07305,
    "layout": "blur",
@@ -14616,12 +14617,13 @@
    "caption": "Damit hat mertabimula nicht gerechnet 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat mertabimula nicht gerechnet | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_MagnificentTiredPuffinCurseLit-_2PkvzV07ikk94nK.mp4",
+   "fehler": "zu alt"
   },
   "SpunkyPlumpConsoleDxCat-vqNDceqGUKRI7bOO": {
    "id": "SpunkyPlumpConsoleDxCat-vqNDceqGUKRI7bOO",
    "seit": 1798462887.0722096,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ERL",
@@ -14629,7 +14631,7 @@
    "views": 58,
    "score": 7.25,
    "erstellt": "2026-12-26T21:04:53Z",
-   "aktualisiert": 1798462923.44745,
+   "aktualisiert": 1798506595.970289,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SpunkyPlumpConsoleDxCat-vqNDceqGUKRI7bOO.mp4",
    "dauer": 21.037683,
    "layout": "blur",
@@ -14638,7 +14640,8 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpunkyPlumpConsoleDxCat-vqNDceqGUKRI7bOO.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpunkyPlumpConsoleDxCat-vqNDceqGUKRI7bOO.mp4",
+   "fehler": "zu alt"
   },
   "SweetCarelessTurnipBigBrother-o2sCNYVMTxfbOndb": {
    "id": "SweetCarelessTurnipBigBrother-o2sCNYVMTxfbOndb",
