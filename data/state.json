@@ -374,30 +374,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_WiseCredulousLarkFloof-bc7Y2qWH52fKVq7d.mp4"
   },
-  "BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN": {
-   "id": "BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN",
-   "seit": 1797343797.5922759,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "marli",
-   "url": "https://www.twitch.tv/marli/clip/BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN",
-   "views": 40,
-   "score": 4.2105263157894735,
-   "erstellt": "2026-12-14T14:04:11Z",
-   "aktualisiert": 1797343829.0590322,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN.mp4",
-   "dauer": 25.002,
-   "layout": "blur",
-   "transkript": "Okay, mach diese Scheißfilter weg, Digger. Bruder, du hast mich gefickt, Bruder! Bruder, ich wollte... Hast verdient, Digger. Bruder, du hast mir hier einfach so ein Strich gemacht, ich wollte diese Schattierung, Bruder, was hast du gemacht mit mir? Aber ist doch weg, hast du gut gelesen. Valabila, Bruder. Wie krass ist dieser Filterbuch",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN.mp4"
-  },
   "CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo": {
    "id": "CuriousCalmPidgeonFunRun-zn_cnE5C-nf0K6mo",
    "seit": 1797351065.0959811,
@@ -15263,13 +15239,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "BreakableRelentlessSandpiperStrawBeary-tWb4cQd4y3OrDpzN",
-   "ts": 1797343829.059019,
-   "ok": true,
-   "id": "6b214a53df201ff54228e463"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CuriousIronicTurtleOSsloth-qbavhc7Zli_vYprt",
