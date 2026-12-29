@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_VivaciousAlertStapleEleGiggle-RyPdOHMMLgFyW_v4.mp4",
    "fehler": "zu alt"
   },
-  "VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9": {
-   "id": "VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9",
-   "seit": 1797330867.2174633,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "max korrigiert max",
-   "url": "https://www.twitch.tv/papaplatte/clip/VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9",
-   "views": 1024,
-   "score": 17.655172413793103,
-   "erstellt": "2026-12-14T18:34:21Z",
-   "aktualisiert": 1797331000.3347635,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9.mp4",
-   "dauer": 13.3,
-   "layout": "blur",
-   "transkript": "die Kette das mal rein. Ich tue mal alles in die Kette rein. Ich kann in die Kette rein. Ich kann nicht mit euch.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Max korrigiert max 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Max korrigiert max | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9.mp4"
-  },
   "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD": {
    "id": "EndearingElegantGoatCoolCat-l4nNYvGA3rGz6oDD",
    "seit": 1797330903.6028216,
@@ -15242,7 +15218,7 @@
   "FrailCooperativeCarrotUnSane-GuvoX9Jk9CN_QbeH": {
    "id": "FrailCooperativeCarrotUnSane-GuvoX9Jk9CN_QbeH",
    "seit": 1798530032.6298175,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli über Kopfhörer",
@@ -15250,12 +15226,14 @@
    "views": 23,
    "score": 7.666666666666667,
    "erstellt": "2026-12-28T08:15:48Z",
-   "aktualisiert": 1798530070.939623,
+   "aktualisiert": 1798541044.8387876,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_FrailCooperativeCarrotUnSane-GuvoX9Jk9CN_QbeH.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "nie in echt gesehen wieder diese top kopfhörer leute die kopfhörer sind scheiße ich sage euch jetzt meine story die ist voll interessant ich war beim plukhafen kopfhörer vergessen hat mir dann die gekauft übern und noch mal scheiße ich hab sie meine schwester geschenkt und ich glaube sie sind so scheiße aus meiner schwester ich mal benutzt das sind einfach diese dior b 22 golden goose die sehen richtig scheiße aus und dieses skateboard ist",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Marli über Kopfhörer 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli über Kopfhörer | marli #shorts",
    "broadcaster_name": "marli",
@@ -15285,13 +15263,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "VenomousAgitatedSalamanderChocolateRain-66PE7sTAKF1ubui9",
-   "ts": 1797331000.3347478,
-   "ok": true,
-   "id": "6b21182e78b271d337d05944"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TriumphantLitigiousEchidnaChocolateRain-YvGahugIvHo48JOS",
@@ -17321,6 +17292,13 @@
    "ts": 1798535018.2183344,
    "ok": true,
    "id": "6b3377615a6ad1030a36e10a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FrailCooperativeCarrotUnSane-GuvoX9Jk9CN_QbeH",
+   "ts": 1798541044.8387728,
+   "ok": true,
+   "id": "6b338eeae37a0bfc402b5684"
   }
  ],
  "hype": {},
