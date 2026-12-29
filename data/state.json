@@ -1,28 +1,5 @@
 {
  "clips": {
-  "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10": {
-   "id": "LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10",
-   "seit": 1797262116.6508718,
-   "status": "verworfen",
-   "streamer": "papaplatte",
-   "quelle": "community",
-   "titel": "jo :)",
-   "url": "https://www.twitch.tv/papaplatte/clip/LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10",
-   "views": 10,
-   "score": 0.1415,
-   "erstellt": "2026-12-14T14:55:37Z",
-   "aktualisiert": 1797306483.4060962,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Niemand war bereit dafür 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LittlePopularWolfRuleFive-KZ0hIaDMpHVNEu10.mp4",
-   "fehler": "zu alt"
-  },
   "EagerClumsyPidgeonHassanChop-P_bKZ6cqtP4L8v31": {
    "id": "EagerClumsyPidgeonHassanChop-P_bKZ6cqtP4L8v31",
    "seit": 1797264573.2824469,
@@ -14884,7 +14861,7 @@
   "DiligentPoorYamFrankerZ-L8QSAfUIGoEeNOj_": {
    "id": "DiligentPoorYamFrankerZ-L8QSAfUIGoEeNOj_",
    "seit": 1798473282.305878,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "silla",
@@ -14892,7 +14869,7 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-28T14:49:07Z",
-   "aktualisiert": 1798473324.4952068,
+   "aktualisiert": 1798516680.5215259,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_DiligentPoorYamFrankerZ-L8QSAfUIGoEeNOj_.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14901,7 +14878,8 @@
    "caption": "SidneyEweka kann nicht mehr 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka kann nicht mehr | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DiligentPoorYamFrankerZ-L8QSAfUIGoEeNOj_.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_DiligentPoorYamFrankerZ-L8QSAfUIGoEeNOj_.mp4",
+   "fehler": "zu alt"
   },
   "PlayfulObeseWasabiSaltBae-waOKGWWlZ8brppLe": {
    "id": "PlayfulObeseWasabiSaltBae-waOKGWWlZ8brppLe",
