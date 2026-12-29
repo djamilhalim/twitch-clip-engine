@@ -14862,7 +14862,7 @@
   "LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF": {
    "id": "LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF",
    "seit": 1798484370.2757702,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "community",
    "titel": "🦖 GEILER MANN MACHT GEILE SACHEN 🦖",
@@ -14870,7 +14870,7 @@
    "views": 15,
    "score": 0.0475,
    "erstellt": "2026-12-28T16:28:04Z",
-   "aktualisiert": 1798484460.3038585,
+   "aktualisiert": 1798528723.4357114,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF.mp4",
    "dauer": 60.0,
    "layout": "blur",
@@ -14879,7 +14879,8 @@
    "caption": "🦖 GEILER MANN MACHT GEILE SACHEN 🦖 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "🦖 GEILER MANN MACHT GEILE SACHEN 🦖 | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_LaconicVastTaroTriHard-tIPhdZmxHUaMsQlF.mp4",
+   "fehler": "zu alt"
   },
   "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP": {
    "id": "HealthyBigGazellePipeHype-8Lnxcwt4kyn4gAvP",
