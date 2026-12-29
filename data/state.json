@@ -323,30 +323,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_AbstemiousAffluentMarjoramGivePLZ-Zra38bETpLbbzknd.mp4",
    "fehler": "zu alt"
   },
-  "RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx": {
-   "id": "RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx",
-   "seit": 1797314904.7647872,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "LATERNE",
-   "url": "https://www.twitch.tv/mertabimula/clip/RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx",
-   "views": 54,
-   "score": 9.0,
-   "erstellt": "2026-12-14T21:16:58Z",
-   "aktualisiert": 1797315160.552677,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Jason, hol die Flagge raus. Amonakumlan, wie viel Speck, Amonam. ist so dumm. ist so fett, ist gegen Laterne gelaufen, die Laterne ist schief geworden. Amonakumlan, tschüsch. Laterne ist krumm geworden, Lan. reißt du eigentlich das Sticker ab? war eine Frauenruhe.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula rastet komplett aus 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula rastet komplett aus | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx.mp4"
-  },
   "AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ": {
    "id": "AverageEntertainingSpindleRiPepperonis-aDznA261427ahSeZ",
    "seit": 1797314974.2004652,
@@ -14955,7 +14931,7 @@
   "RichPeppyTortoiseDerp-mM5_lDeX8An5vcDI": {
    "id": "RichPeppyTortoiseDerp-mM5_lDeX8An5vcDI",
    "seit": 1798499067.7790382,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "diese crowd",
@@ -14963,12 +14939,14 @@
    "views": 155,
    "score": 62.0,
    "erstellt": "2026-12-28T17:42:31Z",
-   "aktualisiert": 1798499113.2824323,
+   "aktualisiert": 1798525113.31404,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_RichPeppyTortoiseDerp-mM5_lDeX8An5vcDI.mp4",
    "dauer": 41.285011,
    "layout": "blur",
    "transkript": "Du bist zwölf, hast du gesagt, gell? war eine Hard Crowd -Ticker. mir gerade Hard Crowd. Blicke. wir haben jetzt... ganze Mal gesprochen und... Du gehst nirgendwo hin, -Name. bist zwölf, hast du gesagt, gell? Ich finde junge Mädchen voll attraktiv. Boah, was ich jetzt an den mit dir machen würde. Aber wir müssen aufpassen, wegen Polizei. Ich mag sie auch sehr. Kurze Frage, wie alt ist sie? Also, noch gesagt, sie ist zwölf. Also Alter sagt ja nicht viel. Ist ja auch nur eine Zahl. Du weißt, du die Strafe? Ja, aber Moment mal.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Diese crowd 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Diese crowd | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15284,13 +15262,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RudeTenaciousDumplingsTinyFace-TtnXWH0jE7kX-5zx",
-   "ts": 1797315160.5526624,
-   "ok": true,
-   "id": "6b20da4eb81aed2a346097fb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HungryAverageHareANELE-SFiDq7OyY5Jqsyyu",
@@ -17320,6 +17291,13 @@
    "ts": 1798499192.8720174,
    "ok": true,
    "id": "6b32eb6ef01cea63a0b79f11"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RichPeppyTortoiseDerp-mM5_lDeX8An5vcDI",
+   "ts": 1798525113.3140254,
+   "ok": true,
+   "id": "6b3350af13c76ae062239deb"
   }
  ],
  "hype": {},
