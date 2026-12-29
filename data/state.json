@@ -207,30 +207,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_EnticingExcitedBeanPJSugar-Je3jGjKQatwuL4P8.mp4",
    "fehler": "zu alt"
   },
-  "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z": {
-   "id": "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z",
-   "seit": 1797334766.6924722,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ich will ihre Dienstnummer haben",
-   "url": "https://www.twitch.tv/alibumayetv/clip/GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z",
-   "views": 32,
-   "score": 8.0,
-   "erstellt": "2026-12-14T23:57:43Z",
-   "aktualisiert": 1797338609.089325,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z.mp4",
-   "dauer": 8.333333,
-   "layout": "blur",
-   "transkript": "will Dienstnummer, Dienstnummer. kriege Dienstnummer, sofort kriege ich die, weil ich schon seit Jahren schon habe.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ich will ihre Dienstnummer haben 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ich will ihre Dienstnummer haben | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z.mp4"
-  },
   "KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51": {
    "id": "KnottyFriendlyPresidentTinyFace-BPfNwVEJ43TXJV51",
    "seit": 1797334778.0119328,
@@ -15218,13 +15194,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GrotesqueOddOxDBstyle-LUmKgJ0HC7gBot5z",
-   "ts": 1797338609.0893102,
-   "ok": true,
-   "id": "6b2135e64cf9744b83bc8170"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CarelessTalentedMonitorKappaWealth-2Yh8dY5ArQ2dTNl8",
