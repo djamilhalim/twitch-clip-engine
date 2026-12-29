@@ -14816,7 +14816,7 @@
   "AbnegateGiftedBunnyJKanStyle-J2KUywQ1pSCL9nWQ": {
    "id": "AbnegateGiftedBunnyJKanStyle-J2KUywQ1pSCL9nWQ",
    "seit": 1798499113.2938268,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "..",
@@ -14824,7 +14824,7 @@
    "views": 75,
    "score": 30.0,
    "erstellt": "2026-12-28T16:48:37Z",
-   "aktualisiert": 1798499146.168704,
+   "aktualisiert": 1798543451.7910419,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_AbnegateGiftedBunnyJKanStyle-J2KUywQ1pSCL9nWQ.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14833,12 +14833,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AbnegateGiftedBunnyJKanStyle-J2KUywQ1pSCL9nWQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_AbnegateGiftedBunnyJKanStyle-J2KUywQ1pSCL9nWQ.mp4",
+   "fehler": "zu alt"
   },
   "IncredulousRudeNeanderthalHeyGuys-44NePLhNpf4Kj_3N": {
    "id": "IncredulousRudeNeanderthalHeyGuys-44NePLhNpf4Kj_3N",
    "seit": 1798499146.1801038,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Nici hat sooo gekotzt am Frühstückstisch",
@@ -14846,7 +14847,7 @@
    "views": 115,
    "score": 15.333333333333334,
    "erstellt": "2026-12-28T13:04:35Z",
-   "aktualisiert": 1798499180.977806,
+   "aktualisiert": 1798543451.7910457,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_IncredulousRudeNeanderthalHeyGuys-44NePLhNpf4Kj_3N.mp4",
    "dauer": 32.704,
    "layout": "blur",
@@ -14855,7 +14856,8 @@
    "caption": "Nici hat sooo gekotzt am Frühstückstisch 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Nici hat sooo gekotzt am Frühstückstisch | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_IncredulousRudeNeanderthalHeyGuys-44NePLhNpf4Kj_3N.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_IncredulousRudeNeanderthalHeyGuys-44NePLhNpf4Kj_3N.mp4",
+   "fehler": "zu alt"
   },
   "FaithfulSleepySpiderSmoocherZ-P8xq3juJALNf8atn": {
    "id": "FaithfulSleepySpiderSmoocherZ-P8xq3juJALNf8atn",
