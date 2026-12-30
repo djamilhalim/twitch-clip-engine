@@ -346,30 +346,6 @@
    "broadcaster_name": "AliBumayeTV",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_BoxyEnjoyableCobraItsBoshyTime-AoywB-_hmqvIUcUS.mp4"
   },
-  "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ": {
-   "id": "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
-   "seit": 1797395791.2388153,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Mert geht crashout",
-   "url": "https://www.twitch.tv/coachlim/clip/StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
-   "views": 155,
-   "score": 10.689655172413794,
-   "erstellt": "2026-12-16T00:03:16Z",
-   "aktualisiert": 1797412706.0141838,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "Du hast mich gefickt, Bruder, heute.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Mert geht crashout 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Mert geht crashout | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ.mp4"
-  },
   "GleamingPolishedGoblinMikeHogu-1RK8OPoF1JnPECJt": {
    "id": "GleamingPolishedGoblinMikeHogu-1RK8OPoF1JnPECJt",
    "seit": 1797418821.9951885,
@@ -15357,7 +15333,7 @@
   "HelplessSlipperyHamburgerKAPOW-kvWU3vOiwvDi5IpV": {
    "id": "HelplessSlipperyHamburgerKAPOW-kvWU3vOiwvDi5IpV",
    "seit": 1798614938.68994,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Tiktok Reaction | Gleich CLASH ROYALE CUP! | !dc !insta !fgn !prepmymeal !iconic",
@@ -15365,12 +15341,14 @@
    "views": 153,
    "score": 14.571428571428571,
    "erstellt": "2026-12-29T16:50:59Z",
-   "aktualisiert": 1798615000.0357165,
+   "aktualisiert": 1798622310.4895093,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HelplessSlipperyHamburgerKAPOW-kvWU3vOiwvDi5IpV.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "sehr gut laufen, weil sonst kann es sein, es kracht. ja klar. Wir machen mal hier nebenbei einfach mal den privaten Modus, den Flugmodus an. Nee, geht ja auch nicht. Geht ja auch nicht. Ist ja klar, geht ja auch nicht. Du musst Fokus Modus reinmachen. Hast du durch Schwanze? du es richtig problemös gemacht? Ja, Chara. Ja, Chara, Ja, Charas. Schön.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Tiktok Reaction | Gleich CLASH ROYALE CUP! | !dc !insta !fgn !prepmymeal !iconic 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tiktok Reaction | Gleich CLASH ROYALE CUP! | !dc !insta !fgn !prepmymeal !iconic | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15422,13 +15400,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
-   "ts": 1797412706.0141683,
-   "ok": true,
-   "id": "6b225757434bb1a60018dfaf"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BoxyEnjoyableCobraItsBoshyTime-AoywB-_hmqvIUcUS",
@@ -17458,6 +17429,13 @@
    "ts": 1798616284.8761165,
    "ok": true,
    "id": "6b34b4d257756705bfa786fa"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HelplessSlipperyHamburgerKAPOW-kvWU3vOiwvDi5IpV",
+   "ts": 1798622310.4894948,
+   "ok": true,
+   "id": "6b34cc5c929979eff7b36c1a"
   }
  ],
  "hype": {},
