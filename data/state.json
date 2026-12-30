@@ -15222,7 +15222,7 @@
   "AttractiveHonestClipzWutFace-ZEfroFw7Fg9XxxQv": {
    "id": "AttractiveHonestClipzWutFace-ZEfroFw7Fg9XxxQv",
    "seit": 1798641218.4472349,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "wie haben die das gewonnen!!!!",
@@ -15230,12 +15230,14 @@
    "views": 58,
    "score": 11.6,
    "erstellt": "2026-12-29T17:59:10Z",
-   "aktualisiert": 1798641254.5027153,
+   "aktualisiert": 1798646338.8099961,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AttractiveHonestClipzWutFace-ZEfroFw7Fg9XxxQv.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Sachen los! Mach ich gerade die Laden bei... Ja, wir sind gefickt. Warte kurz. Setz irgendwas bitte. Oh mein Gott. Wir haben gewonnen. Sehr schnell groß. Das war knapp, aber... Dicke. Das war sehr knapp, ja, ja.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Wie haben die das gewonnen!!! 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wie haben die das gewonnen!!! | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17411,6 +17413,13 @@
    "ts": 1798641331.3221872,
    "ok": true,
    "id": "6b3516b2897ea290668b0487"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AttractiveHonestClipzWutFace-ZEfroFw7Fg9XxxQv",
+   "ts": 1798646338.8099825,
+   "ok": true,
+   "id": "6b352a381ce30ac4b7f98561"
   }
  ],
  "hype": {},
