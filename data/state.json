@@ -140,30 +140,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D.mp4",
    "fehler": "zu alt"
   },
-  "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy": {
-   "id": "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
-   "seit": 1797422754.2131577,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "erdbeben in berlin",
-   "url": "https://www.twitch.tv/xrohat/clip/KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
-   "views": 191,
-   "score": 25.466666666666665,
-   "erstellt": "2026-12-15T22:48:58Z",
-   "aktualisiert": 1797442806.7336967,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy.mp4",
-   "dauer": 12.096,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Erdbeben in berlin 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Erdbeben in berlin | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy.mp4"
-  },
   "LovelyKnottyBasenjiANELE-w9IoKd2MFsF974ws": {
    "id": "LovelyKnottyBasenjiANELE-w9IoKd2MFsF974ws",
    "seit": 1797422771.777487,
@@ -15333,7 +15309,7 @@
   "PlainHappyPepperTheTarFu-7or5urwk_hl-C18H": {
    "id": "PlainHappyPepperTheTarFu-7or5urwk_hl-C18H",
    "seit": 1798651152.1772604,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "ammos",
@@ -15341,12 +15317,14 @@
    "views": 223,
    "score": 20.272727272727273,
    "erstellt": "2026-12-29T18:53:02Z",
-   "aktualisiert": 1798651223.3958871,
+   "aktualisiert": 1798652594.1027746,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PlainHappyPepperTheTarFu-7or5urwk_hl-C18H.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Düfte und im Sommer war ja auch krass, im Sommer hat der hier alles geknallt. Ammaus im Sommer. Aber ich bin ja eh, ich mag mehr Sommer Düfte. Habe ich schon tausendmal gesagt. Das Teil im Sommer 90 Euro oder 85. ich jetzt, guck mal, ich übertreibe nicht, der ist besser als Afternoon Swim. 100 Prozent. Wenn du den neben Afternoon Swim hin spallerst, ist der besser. der kostet 200 Euro weniger. Zum Beispiel. Lagun ist auch ein absolutes Vollbrett. Das ist aber nochmal was anderes als Ammaus. Lagun war in diesem Sommer unser Sommerpaphym. Ich will diesen Sommer einen Duft rausbringen, Chat, der so Kokosnuss, riecht nicht so nach. Also ich kann es euch hier nochmal...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "eliasn97 eskaliert komplett 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "eliasn97 eskaliert komplett | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15422,13 +15400,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "KindSuspiciousRaisinOSfrog-w2HTHi-g-5YDuOfy",
-   "ts": 1797442806.7336795,
-   "ok": true,
-   "id": "6b22ccf521b7f825415b1898"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
@@ -17458,6 +17429,13 @@
    "ts": 1798651378.2461963,
    "ok": true,
    "id": "6b353de72d966fc1e3ba9d02"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlainHappyPepperTheTarFu-7or5urwk_hl-C18H",
+   "ts": 1798652594.102759,
+   "ok": true,
+   "id": "6b3542a7897ea29066a0ac4b"
   }
  ],
  "hype": {},
