@@ -325,30 +325,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR.mp4",
    "fehler": "zu alt"
   },
-  "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW": {
-   "id": "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW",
-   "seit": 1797445324.9835045,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Top 5 Rapper",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW",
-   "views": 6,
-   "score": 2.0,
-   "erstellt": "2026-12-15T20:21:56Z",
-   "aktualisiert": 1797447804.3585796,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "and good riddance. Hier von Drews. Dann take care. Bam. Von Drake. Dann the life of Pablo. Bam. Dann Von Cardi und Astro. Bam. Ganz schnell.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Top 5 Rapper 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Top 5 Rapper | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW.mp4"
-  },
   "FrozenPleasantSushiUWot-LLSFkNFUXHjHa5uD": {
    "id": "FrozenPleasantSushiUWot-LLSFkNFUXHjHa5uD",
    "seit": 1797462327.8084977,
@@ -15195,7 +15171,7 @@
   "FlaccidVastGoblinStrawBeary-J68FDdXHnkuURpJR": {
    "id": "FlaccidVastGoblinStrawBeary-J68FDdXHnkuURpJR",
    "seit": 1798642587.7446115,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "es kracht",
@@ -15203,12 +15179,14 @@
    "views": 81,
    "score": 6.75,
    "erstellt": "2026-12-29T16:53:09Z",
-   "aktualisiert": 1798642626.7564585,
+   "aktualisiert": 1798657473.7298505,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_FlaccidVastGoblinStrawBeary-J68FDdXHnkuURpJR.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Karten, zwei Karten, die du picken musst und so weiter. Und damit ihr das mitbekommt... explodiert. ich muss kurz vorzäplöschen. Ich muss kurz vorzäplöschen. muss kurz vorzäplöschen. muss kurz vorzäplöschen. Alles gut. Nicht dieb. Nicht dieb. Wir sind Paar. kein Problem. Ist gar kein Problem. Wir haben Stress, Moment. Ich kurz mein anderes iPhone kurz ausmachen. einmal bitte bannen. Akin, bitte einmal bannen. Er schreibt, ich brauche Nummer. Einmal bitte bannen. Akin, ist vorbei.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15356,13 +15334,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW",
-   "ts": 1797447804.3585634,
-   "ok": true,
-   "id": "6b22e071c1701d64949eb0fd"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "GleamingPolishedGoblinMikeHogu-1RK8OPoF1JnPECJt",
@@ -17392,6 +17363,13 @@
    "ts": 1798656264.339703,
    "ok": true,
    "id": "6b3550fd1ce30ac4b70dcce5"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "FlaccidVastGoblinStrawBeary-J68FDdXHnkuURpJR",
+   "ts": 1798657473.7298365,
+   "ok": true,
+   "id": "6b3555be1ce30ac4b7101fab"
   }
  ],
  "hype": {},
