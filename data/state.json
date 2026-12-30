@@ -14761,7 +14761,7 @@
   "OnerousRelentlessPeafowlCoolStoryBro-l7PBHn_MUWUZ9ALq": {
    "id": "OnerousRelentlessPeafowlCoolStoryBro-l7PBHn_MUWUZ9ALq",
    "seit": 1798615029.2086375,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "WWWWWWWWWWWWW | !wolt !iconic",
@@ -14769,7 +14769,7 @@
    "views": 47,
    "score": 10.444444444444445,
    "erstellt": "2026-12-29T16:12:21Z",
-   "aktualisiert": 1798615069.4816935,
+   "aktualisiert": 1798658678.782093,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_OnerousRelentlessPeafowlCoolStoryBro-l7PBHn_MUWUZ9ALq.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14778,7 +14778,8 @@
    "caption": "WWW | !wolt !iconic 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "WWW | !wolt !iconic | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_OnerousRelentlessPeafowlCoolStoryBro-l7PBHn_MUWUZ9ALq.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_OnerousRelentlessPeafowlCoolStoryBro-l7PBHn_MUWUZ9ALq.mp4",
+   "fehler": "zu alt"
   },
   "ObedientBreakableSoybeanFeelsBadMan-ouOr6OVVktvfA-7I": {
    "id": "ObedientBreakableSoybeanFeelsBadMan-ouOr6OVVktvfA-7I",
