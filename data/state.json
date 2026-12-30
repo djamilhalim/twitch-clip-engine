@@ -209,30 +209,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RelievedLivelyWormPRChase-5purtdUgNfxUlV5K.mp4",
    "fehler": "zu alt"
   },
-  "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU": {
-   "id": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
-   "seit": 1797426654.4129224,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "marli date",
-   "url": "https://www.twitch.tv/coachlim/clip/IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
-   "views": 144,
-   "score": 8.727272727272727,
-   "erstellt": "2026-12-15T20:32:27Z",
-   "aktualisiert": 1797444019.302249,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU.mp4",
-   "dauer": 29.866,
-   "layout": "blur",
-   "transkript": "ähm... Oh mein Gott. Hey man, Gina. Hey. wir geblieben, to Man, wir hatten besten Zeit. Wir hatten einen besten Zeit in Octoberfest. weißt, ich erinnere mich und Kai. schreibe dich, man. Das war man. weiß, ein klitzekleiner, Genni mir doch. Warte, ich muss jetzt hier mal kurz umstellen.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Marli date 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Marli date | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU.mp4"
-  },
   "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav": {
    "id": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
    "seit": 1797426689.969795,
@@ -15357,7 +15333,7 @@
   "ColorfulTacitLorisSwiftRage-YlabzNUVDr0mfOIx": {
    "id": "ColorfulTacitLorisSwiftRage-YlabzNUVDr0mfOIx",
    "seit": 1798651279.0790386,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Hahahah Trymacs OG #clashroyale #fyp",
@@ -15365,12 +15341,14 @@
    "views": 66,
    "score": 9.428571428571429,
    "erstellt": "2026-12-29T17:19:35Z",
-   "aktualisiert": 1798651309.5922542,
+   "aktualisiert": 1798655048.1257956,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ColorfulTacitLorisSwiftRage-YlabzNUVDr0mfOIx.mp4",
    "dauer": 24.874,
    "layout": "blur",
    "transkript": "Und mich würde bei dir, Max, interessieren, ob du eine Hose überhaupt anhast. Max, kannst du es dem Turn -Round geben? Mach mal so einen kleinen Turn -Round. Stark! Stark! Was gab es so wie viele heute, haben wir jetzt in selben Outfit wie Max. Mit oberen rum schick, aber unten rum bisschen... naja.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Hahahah Trymacs OG #clashroyale #fyp 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Hahahah Trymacs OG #clashroyale #fyp | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15400,13 +15378,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
-   "ts": 1797444019.3022335,
-   "ok": true,
-   "id": "6b22d1b05d022a505aab809b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
@@ -17436,6 +17407,13 @@
    "ts": 1798652594.102759,
    "ok": true,
    "id": "6b3542a7897ea29066a0ac4b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ColorfulTacitLorisSwiftRage-YlabzNUVDr0mfOIx",
+   "ts": 1798655048.125782,
+   "ok": true,
+   "id": "6b354c3d897ea29066a5920f"
   }
  ],
  "hype": {},
