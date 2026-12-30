@@ -1,29 +1,5 @@
 {
  "clips": {
-  "LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM": {
-   "id": "LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM",
-   "seit": 1797418870.4312816,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "marli holt sein joker raus",
-   "url": "https://www.twitch.tv/marli/clip/LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM",
-   "views": 137,
-   "score": 11.416666666666666,
-   "erstellt": "2026-12-15T19:12:13Z",
-   "aktualisiert": 1797457511.0424044,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM.mp4",
-   "dauer": 28.501,
-   "layout": "blur",
-   "transkript": "Man, weißt, wir der Aktoberfest waren, Mann, das so Spaß. Ja, Mann. Ich Jesus. Jesus. Du bist immer Du bist immer voll.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Marli holt sein joker raus 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Marli holt sein joker raus | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM.mp4"
-  },
   "HotMagnificentOysterBabyRage-Sy6PWWoHH4upl-fz": {
    "id": "HotMagnificentOysterBabyRage-Sy6PWWoHH4upl-fz",
    "seit": 1797418906.6714692,
@@ -14988,7 +14964,7 @@
   "AlertUnsightlyHyenaFutureMan-OTg3wBykoNUuPeM7": {
    "id": "AlertUnsightlyHyenaFutureMan-OTg3wBykoNUuPeM7",
    "seit": 1798637495.4848573,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "papa",
@@ -14996,12 +14972,14 @@
    "views": 249,
    "score": 8.892857142857142,
    "erstellt": "2026-12-28T20:26:21Z",
-   "aktualisiert": 1798637530.1610744,
+   "aktualisiert": 1798667193.6640575,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AlertUnsightlyHyenaFutureMan-OTg3wBykoNUuPeM7.mp4",
    "dauer": 27.183008,
    "layout": "blur",
    "transkript": "doch. warte. Ist das krank. Ja, doch, Pimmel. Du sahst damals schon aus wie ein Familienvater. Wie Holy shit. Ich stand noch im Saft, ich war jung und knackig. Ich war noch hungry. Fuck. fixst so. Arme. Scheiße, Digger.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Papaplatte kann nicht mehr 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte kann nicht mehr | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -15313,13 +15291,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM",
-   "ts": 1797457511.0423868,
-   "ok": true,
-   "id": "6b23065a95c98ae7d4a0aeeb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FrozenPleasantSushiUWot-LLSFkNFUXHjHa5uD",
@@ -17349,6 +17320,13 @@
    "ts": 1798661164.1847672,
    "ok": true,
    "id": "6b356421efeef029ca3c9039"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AlertUnsightlyHyenaFutureMan-OTg3wBykoNUuPeM7",
+   "ts": 1798667193.6640432,
+   "ok": true,
+   "id": "6b357baf1ce30ac4b7220d5b"
   }
  ],
  "hype": {},
