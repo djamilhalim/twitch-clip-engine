@@ -325,30 +325,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_TardyCrispyCocoaDxAbomb-WkF-jGHq2J8HuOrR.mp4",
    "fehler": "zu alt"
   },
-  "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc": {
-   "id": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
-   "seit": 1797445223.9653804,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "trimak ark rant",
-   "url": "https://www.twitch.tv/trymacs/clip/SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
-   "views": 184,
-   "score": 11.870967741935484,
-   "erstellt": "2026-12-16T13:28:41Z",
-   "aktualisiert": 1797446587.7316082,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc.mp4",
-   "dauer": 58.645,
-   "layout": "blur",
-   "transkript": "ja, ja. ich, was es ist. Pisser, die 8000 Stunden haben. Du musst das und das machen, das ist Meter und so. Ihr seid dann trotzdem schlechter Arkspieler, weil ihr nicht checkt. Ihr habt so wenig Ahnung von arg, dass ihr unser Level nicht checkt. Dass ihr Tipps gibt, die wir niemals umsetzen können. Und das macht euch dann wiederum zu einem ultra schlechten Arkspieler. Obwohl ihr alles könnt und 8000 Stunden habt, seid ihr zwischenmenschlich.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trimak ark rant 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trimak ark rant | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc.mp4"
-  },
   "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW": {
    "id": "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW",
    "seit": 1797445324.9835045,
@@ -15357,7 +15333,7 @@
   "SassyAggressiveBaboonNomNom-BqP06IqvoNh2YP8f": {
    "id": "SassyAggressiveBaboonNomNom-BqP06IqvoNh2YP8f",
    "seit": 1798651309.6063871,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "GERMANY SHORE FOLGE 1&2 💦👀",
@@ -15365,12 +15341,14 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-30T15:12:05Z",
-   "aktualisiert": 1798651363.58002,
+   "aktualisiert": 1798656264.3397171,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SassyAggressiveBaboonNomNom-BqP06IqvoNh2YP8f.mp4",
    "dauer": 45.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "GERMANY SHORE FOLGE 1&2 💦👀 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "GERMANY SHORE FOLGE 1&2 💦👀 | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15378,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SteamyMagnificentShallotSMOrc-KljTqEB5YwRCpvXc",
-   "ts": 1797446587.7315924,
-   "ok": true,
-   "id": "6b22dbb166d9ce9af4cf1296"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AbstemiousAmazingLobsterMikeHogu-s0CJPyqQvIfzZmfW",
@@ -17414,6 +17385,13 @@
    "ts": 1798655048.125782,
    "ok": true,
    "id": "6b354c3d897ea29066a5920f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SassyAggressiveBaboonNomNom-BqP06IqvoNh2YP8f",
+   "ts": 1798656264.339703,
+   "ok": true,
+   "id": "6b3550fd1ce30ac4b70dcce5"
   }
  ],
  "hype": {},
