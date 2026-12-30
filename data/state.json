@@ -233,30 +233,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RelievedLivelyWormPRChase-5purtdUgNfxUlV5K.mp4",
    "fehler": "zu alt"
   },
-  "ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP": {
-   "id": "ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP",
-   "seit": 1797426567.2214606,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "real life ausweichen",
-   "url": "https://www.twitch.tv/trymacs/clip/ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP",
-   "views": 218,
-   "score": 8.89795918367347,
-   "erstellt": "2026-12-15T13:20:05Z",
-   "aktualisiert": 1797428105.2003465,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP.mp4",
-   "dauer": 33.883333,
-   "layout": "blur",
-   "transkript": "150 und das ist ein allosaurus bro das ist der absolute entgegner",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Real life ausweichen 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Real life ausweichen | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP.mp4"
-  },
   "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU": {
    "id": "IntelligentSuspiciousPigPraiseIt-6L4h8TOeb2xaXVNU",
    "seit": 1797426654.4129224,
@@ -15263,13 +15239,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ObedientExcitedAxeSMOrc-F6L1LDv8QHpaZZFP",
-   "ts": 1797428105.200332,
-   "ok": true,
-   "id": "6b22937e14a35227cc72b42f"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlainTransparentToothSoBayed-_wrT1bzTx-BZBFyu",
