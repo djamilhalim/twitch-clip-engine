@@ -14601,7 +14601,7 @@
   "BusyExpensiveWalletLeeroyJenkins-dXQIbzLKfUF2do8v": {
    "id": "BusyExpensiveWalletLeeroyJenkins-dXQIbzLKfUF2do8v",
    "seit": 1798551186.465251,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "AHAHAHAH",
@@ -14609,7 +14609,7 @@
    "views": 54,
    "score": 6.352941176470588,
    "erstellt": "2026-12-27T17:13:48Z",
-   "aktualisiert": 1798551274.0228834,
+   "aktualisiert": 1798595125.889089,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BusyExpensiveWalletLeeroyJenkins-dXQIbzLKfUF2do8v.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14618,12 +14618,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BusyExpensiveWalletLeeroyJenkins-dXQIbzLKfUF2do8v.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BusyExpensiveWalletLeeroyJenkins-dXQIbzLKfUF2do8v.mp4",
+   "fehler": "zu alt"
   },
   "FairSwissOysterGrammarKing-YnzXnCwmEsC3Lsj8": {
    "id": "FairSwissOysterGrammarKing-YnzXnCwmEsC3Lsj8",
    "seit": 1798551274.0394652,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "eli rage wegen technik",
@@ -14631,7 +14632,7 @@
    "views": 117,
    "score": 6.324324324324325,
    "erstellt": "2026-12-28T18:13:12Z",
-   "aktualisiert": 1798551350.7881763,
+   "aktualisiert": 1798595125.8890936,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_FairSwissOysterGrammarKing-YnzXnCwmEsC3Lsj8.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14640,12 +14641,13 @@
    "caption": "Eli rage wegen technik 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli rage wegen technik | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FairSwissOysterGrammarKing-YnzXnCwmEsC3Lsj8.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_FairSwissOysterGrammarKing-YnzXnCwmEsC3Lsj8.mp4",
+   "fehler": "zu alt"
   },
   "ShortImportantGaragePicoMause-eA6JtlRv0DRGXvXZ": {
    "id": "ShortImportantGaragePicoMause-eA6JtlRv0DRGXvXZ",
    "seit": 1798551350.804553,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "50er Bombe Von Seite",
@@ -14653,7 +14655,7 @@
    "views": 74,
    "score": 5.92,
    "erstellt": "2026-12-29T00:31:51Z",
-   "aktualisiert": 1798551427.3319767,
+   "aktualisiert": 1798595125.889097,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ShortImportantGaragePicoMause-eA6JtlRv0DRGXvXZ.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14662,7 +14664,8 @@
    "caption": "50er Bombe Von Seite 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "50er Bombe Von Seite | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ShortImportantGaragePicoMause-eA6JtlRv0DRGXvXZ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ShortImportantGaragePicoMause-eA6JtlRv0DRGXvXZ.mp4",
+   "fehler": "zu alt"
   },
   "CrepuscularVivaciousWaterWow-hmiJ9F2OhqFp_MEO": {
    "id": "CrepuscularVivaciousWaterWow-hmiJ9F2OhqFp_MEO",
