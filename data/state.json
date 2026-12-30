@@ -14931,7 +14931,7 @@
   "ComfortableAthleticNigiriUncleNox-uXEMpdeqOh_z_hBF": {
    "id": "ComfortableAthleticNigiriUncleNox-uXEMpdeqOh_z_hBF",
    "seit": 1798570301.929845,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "dwad",
@@ -14939,7 +14939,7 @@
    "views": 26,
    "score": 0.376,
    "erstellt": "2026-12-29T16:23:23Z",
-   "aktualisiert": 1798570349.4651692,
+   "aktualisiert": 1798613664.4970818,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ComfortableAthleticNigiriUncleNox-uXEMpdeqOh_z_hBF.mp4",
    "dauer": 46.613233,
    "layout": "blur",
@@ -14948,12 +14948,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ComfortableAthleticNigiriUncleNox-uXEMpdeqOh_z_hBF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ComfortableAthleticNigiriUncleNox-uXEMpdeqOh_z_hBF.mp4",
+   "fehler": "zu alt"
   },
   "ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ": {
    "id": "ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ",
    "seit": 1798570349.4774768,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "community",
    "titel": "guteeee",
@@ -14961,7 +14962,7 @@
    "views": 23,
    "score": 0.32,
    "erstellt": "2026-12-29T16:17:10Z",
-   "aktualisiert": 1798570381.0446117,
+   "aktualisiert": 1798613664.4970877,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14970,7 +14971,8 @@
    "caption": "Das war knapp… 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #ClashRoyale #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ChillyWrongGnatOMGScoots-YUGRX_izexNmjaQJ.mp4",
+   "fehler": "zu alt"
   },
   "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr": {
    "id": "AmazingUgliestBubbleteaHeyGuys-XzioI7E2uFsDfEDr",
