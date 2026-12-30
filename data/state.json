@@ -15289,7 +15289,7 @@
   "HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t": {
    "id": "HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t",
    "seit": 1798606150.3095767,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Clip Umsatz",
@@ -15297,12 +15297,14 @@
    "views": 140,
    "score": 16.470588235294116,
    "erstellt": "2026-12-29T18:52:24Z",
-   "aktualisiert": 1798606231.9405947,
+   "aktualisiert": 1798611202.1615787,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t.mp4",
    "dauer": 60.016667,
    "layout": "blur",
    "transkript": "Also wir haben heute einen Umsatz, es ist jetzt 19 Uhr, aber heute ist ja auch... das sind schlechte... schlechte... Was heißt, es ist halt ein Tag, kein Weihnachten, kein Silvester, nichts. Wir haben 41k Umsatz. Und das ist so... ich denke mal, das wird heute noch so auf 60 gehen, abends ist es immer höher. Und das ist einfach an einem, was heute digga. Heute ist der 29 .12., es ist kein Weihnachten, wir haben kein neuen Drop, das ist wirklich krass. Heute, ja, ja, das ist ein Tag, ein Tag, gut. Aber es zeigt hier, Gesamtumsatz, heute 41 .000. Aber ich denke mal, das wird noch ein bisschen hoch gehen, auf 50, 55, 60. Das ist wirklich kranke Scheiße. Ich euch ehrlich, Liora, ist so das erfolgreichste Unternehmen in der kurzen Zeit. ist noch mal krasser als Elevate, würde ich sagen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Clip Umsatz 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Clip Umsatz | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -17412,6 +17414,13 @@
    "ts": 1798586333.5206907,
    "ok": true,
    "id": "6b343fd38c7ad6599f0016ef"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t",
+   "ts": 1798611202.1615632,
+   "ok": true,
+   "id": "6b34a0f7ee76f8b08e54b96e"
   }
  ],
  "hype": {},
