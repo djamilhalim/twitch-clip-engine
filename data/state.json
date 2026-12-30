@@ -14813,7 +14813,7 @@
   "SillyWonderfulMochaPhilosoraptor-nI_ZA_UOVWxyjVvb": {
    "id": "SillyWonderfulMochaPhilosoraptor-nI_ZA_UOVWxyjVvb",
    "seit": 1798560265.5961974,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "stroh",
@@ -14821,7 +14821,7 @@
    "views": 11,
    "score": 4.4,
    "erstellt": "2026-12-28T14:52:29Z",
-   "aktualisiert": 1798560325.536335,
+   "aktualisiert": 1798603742.7474144,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_SillyWonderfulMochaPhilosoraptor-nI_ZA_UOVWxyjVvb.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14830,7 +14830,8 @@
    "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SillyWonderfulMochaPhilosoraptor-nI_ZA_UOVWxyjVvb.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_SillyWonderfulMochaPhilosoraptor-nI_ZA_UOVWxyjVvb.mp4",
+   "fehler": "zu alt"
   },
   "ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up": {
    "id": "ResilientObeseBeaverPunchTrees-Q4UVD8KIPAAff0up",
