@@ -14696,7 +14696,7 @@
   "TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG": {
    "id": "TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG",
    "seit": 1798596331.2067816,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "var güldisch",
@@ -14704,7 +14704,7 @@
    "views": 109,
    "score": 15.571428571428571,
    "erstellt": "2026-12-29T22:09:26Z",
-   "aktualisiert": 1798596350.4808238,
+   "aktualisiert": 1798639948.193671,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG.mp4",
    "dauer": 10.005,
    "layout": "blur",
@@ -14713,12 +14713,13 @@
    "caption": "Var güldisch 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Var güldisch | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG.mp4",
+   "fehler": "zu alt"
   },
   "ViscousIncredulousCrowTebowing-Ms9k5CnN4HAiy-bD": {
    "id": "ViscousIncredulousCrowTebowing-Ms9k5CnN4HAiy-bD",
    "seit": 1798596350.4973354,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "1",
@@ -14726,7 +14727,7 @@
    "views": 89,
    "score": 13.692307692307692,
    "erstellt": "2026-12-29T19:07:33Z",
-   "aktualisiert": 1798596390.7886002,
+   "aktualisiert": 1798639948.193675,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ViscousIncredulousCrowTebowing-Ms9k5CnN4HAiy-bD.mp4",
    "dauer": 24.085,
    "layout": "blur",
@@ -14735,12 +14736,13 @@
    "caption": "marli kann nicht mehr 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "marli kann nicht mehr | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ViscousIncredulousCrowTebowing-Ms9k5CnN4HAiy-bD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ViscousIncredulousCrowTebowing-Ms9k5CnN4HAiy-bD.mp4",
+   "fehler": "zu alt"
   },
   "HeartlessCogentFriseeArgieB8-hNxo80svV9_HobGX": {
    "id": "HeartlessCogentFriseeArgieB8-hNxo80svV9_HobGX",
    "seit": 1798596390.807633,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Rohat 29.12. 17:06",
@@ -14748,7 +14750,7 @@
    "views": 52,
    "score": 13.0,
    "erstellt": "2026-12-29T16:06:04Z",
-   "aktualisiert": 1798596471.1787767,
+   "aktualisiert": 1798639948.1936767,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_HeartlessCogentFriseeArgieB8-hNxo80svV9_HobGX.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14757,12 +14759,13 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HeartlessCogentFriseeArgieB8-hNxo80svV9_HobGX.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_HeartlessCogentFriseeArgieB8-hNxo80svV9_HobGX.mp4",
+   "fehler": "zu alt"
   },
   "FineTolerantIcecreamLitty-zIbSMPTJGVgmC6Ao": {
    "id": "FineTolerantIcecreamLitty-zIbSMPTJGVgmC6Ao",
    "seit": 1798596471.1951697,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "mmm",
@@ -14770,7 +14773,7 @@
    "views": 50,
    "score": 12.5,
    "erstellt": "2026-12-29T16:18:18Z",
-   "aktualisiert": 1798596526.8024297,
+   "aktualisiert": 1798639948.1936784,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_FineTolerantIcecreamLitty-zIbSMPTJGVgmC6Ao.mp4",
    "dauer": 37.120417,
    "layout": "blur",
@@ -14779,7 +14782,8 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FineTolerantIcecreamLitty-zIbSMPTJGVgmC6Ao.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_FineTolerantIcecreamLitty-zIbSMPTJGVgmC6Ao.mp4",
+   "fehler": "zu alt"
   },
   "HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t": {
    "id": "HyperAdorableAsparagusTTours-n1vb5DBOjzBXNW_t",
@@ -15174,7 +15178,7 @@
   "ResoluteFunDootThunBeast-L9S5eHVm-_oMLT2g": {
    "id": "ResoluteFunDootThunBeast-L9S5eHVm-_oMLT2g",
    "seit": 1798637374.7101495,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali entschuldigt sich",
@@ -15182,12 +15186,14 @@
    "views": 58,
    "score": 19.333333333333332,
    "erstellt": "2026-12-28T16:28:12Z",
-   "aktualisiert": 1798637448.4922616,
+   "aktualisiert": 1798639951.2899969,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ResoluteFunDootThunBeast-L9S5eHVm-_oMLT2g.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "fand das so scheiße. Wie kannst du das wieder aufheben? Es hat schon so schön gelegen. Es hat uns schon so schön da gelegen. Es war wirklich scheiße. Warum hebst du das wieder auf? doch mal zu. Es war wirklich nicht richtig, dass ich das hingeworfen habe. ich kann auch allen Leuten... Warte mal, warte mal. Die Leute, die mich lieb haben, die auch meine Werte schätzen, für die sage ich das jetzt noch mal, das sind nicht die Werte, die ich vermitteln möchte. Und es ist auch nicht meine Art, etwas den Boden zu werfen. diese ganze rechte Szene, die mir jetzt ausdrücke, beleidige und Abschiebung und so. Diesen mir egal. Aber für die Leute, die mich respektieren und mich schätzen für meine Werte, für die Leute sage ich, das ist nicht mein Ich sage. das mache ich mir. Das war nicht gut. Das war scheiße. Basta. Darf ich mal kurz... Du weißt ja, weißt ja, ich bin Christ, ich bin Katholik. Ja. Jesus ist mein Bruder. Jesus, Jesus ist mein Hirte. Weißt du, was Jesus gesagt hat? Jesus hat gesagt, a",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ali entschuldigt sich 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali entschuldigt sich | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17275,6 +17281,13 @@
    "ts": 1798637542.0344937,
    "ok": true,
    "id": "6b3507db1ce30ac4b7e9268b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ResoluteFunDootThunBeast-L9S5eHVm-_oMLT2g",
+   "ts": 1798639951.2899818,
+   "ok": true,
+   "id": "6b35114d0ddb17bb3ee41f92"
   }
  ],
  "hype": {},
