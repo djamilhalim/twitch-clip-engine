@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_FunGenerousSoybeanBabyRage-GnlXi9JeinEeN_Md.mp4",
    "fehler": "zu alt"
   },
-  "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw": {
-   "id": "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw",
-   "seit": 1797395695.2061832,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "nummerleak",
-   "url": "https://www.twitch.tv/eliasn97/clip/GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw",
-   "views": 327,
-   "score": 11.473684210526315,
-   "erstellt": "2026-12-14T15:35:35Z",
-   "aktualisiert": 1797406676.449074,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Champs mit 1 Million Kombination. Bei ihm Royale, oder? auch -Time aufhören. Also, Direktnummer 2, würde ich auch sagen. Hochgeist, fliegt Bordwetten. Saub, auf dem Saub, auf dem Saub. hat die großen Egal, er hat Klash aufklaren. Wir hätten gerade beide Nummern Alter, das ist ja geistskranken. haben gemacht. ein Avengers -Effect, hier zu die Nummer.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw.mp4"
-  },
   "BoxyEnjoyableCobraItsBoshyTime-AoywB-_hmqvIUcUS": {
    "id": "BoxyEnjoyableCobraItsBoshyTime-AoywB-_hmqvIUcUS",
    "seit": 1797395735.260152,
@@ -15357,7 +15333,7 @@
   "RespectfulConsiderateGiraffePraiseIt-qePPGS5Fb1Tpa3Hw": {
    "id": "RespectfulConsiderateGiraffePraiseIt-qePPGS5Fb1Tpa3Hw",
    "seit": 1798614868.535685,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Müll gehört in den Mülleimer",
@@ -15365,12 +15341,14 @@
    "views": 75,
    "score": 16.666666666666668,
    "erstellt": "2026-12-29T06:52:56Z",
-   "aktualisiert": 1798614938.6731932,
+   "aktualisiert": 1798616284.8761313,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RespectfulConsiderateGiraffePraiseIt-qePPGS5Fb1Tpa3Hw.mp4",
    "dauer": 44.010633,
    "layout": "blur",
    "transkript": "gar nicht so übertrieben kalt. Ist überhaupt nicht kalt mich. Ich dachte, es wird richtig kalt. jetzt noch Ende November? Da war Arktis. voll klar? Nein. Natürlich machen wir das nicht. ich weiß, was in die Mülleimer ist. Sehr klar. Also so viel Zeit muss sein. An alle Kinder, die das haben, alle jungen Leute, don't do this at home. Es gibt hier von der Stadt immer Mülleimer. Top. Ja? meine ich sogar gerade ernst. Ich auf alle machen. Halt mich halt kurz vergessen. Nix.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Müll gehört in den Mülleimer 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Müll gehört in den Mülleimer | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15444,13 +15422,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "GloriousPricklyGaurTooSpicy-j3r-Nl5tpzUp3HUw",
-   "ts": 1797406676.4490569,
-   "ok": true,
-   "id": "6b223fcac448eb7dde96500f"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "StupidHealthyHerdBuddhaBar-6NHt6D-KH_M3kqzZ",
@@ -17480,6 +17451,13 @@
    "ts": 1798611202.1615632,
    "ok": true,
    "id": "6b34a0f7ee76f8b08e54b96e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RespectfulConsiderateGiraffePraiseIt-qePPGS5Fb1Tpa3Hw",
+   "ts": 1798616284.8761165,
+   "ok": true,
+   "id": "6b34b4d257756705bfa786fa"
   }
  ],
  "hype": {},
