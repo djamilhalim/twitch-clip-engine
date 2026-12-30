@@ -209,30 +209,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AgileMildPidgeonMrDestructoid-KhKk1rJU7Hds3QfZ.mp4",
    "fehler": "zu alt"
   },
-  "RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR": {
-   "id": "RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR",
-   "seit": 1797421479.9393477,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "er muss lustig sein",
-   "url": "https://www.twitch.tv/marli/clip/RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR",
-   "views": 122,
-   "score": 10.166666666666666,
-   "erstellt": "2026-12-15T20:25:18Z",
-   "aktualisiert": 1797425363.0168185,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR.mp4",
-   "dauer": 28.394,
-   "layout": "blur",
-   "transkript": "Hast du überhaupt einen Type? Ähm... 1 ,85, Albarna, Go Team. geht auf Cliffharm. nein, Cliffharm. Lustig. ohne zu gucken. Wie ohne zu gucken? soll ich in der Zeit machen? langweilig. Nein, Cliffharm. nicht.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Er muss lustig sein 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Er muss lustig sein | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR.mp4"
-  },
   "CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D": {
    "id": "CulturedNaiveAntFUNgineer-dyamnLtL9cyIQR8D",
    "seit": 1797421514.6046793,
@@ -14768,7 +14744,7 @@
   "CarelessClearLampPunchTrees-KOMxkozmGRtupYNF": {
    "id": "CarelessClearLampPunchTrees-KOMxkozmGRtupYNF",
    "seit": 1798592351.0224771,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "ü-ei",
@@ -14776,7 +14752,7 @@
    "views": 364,
    "score": 20.22222222222222,
    "erstellt": "2026-12-29T20:34:33Z",
-   "aktualisiert": 1798592422.4845023,
+   "aktualisiert": 1798636138.1915746,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_CarelessClearLampPunchTrees-KOMxkozmGRtupYNF.mp4",
    "dauer": 44.85,
    "layout": "blur",
@@ -14785,12 +14761,13 @@
    "caption": "Papaplatte rastet komplett aus 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Papaplatte rastet komplett aus | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CarelessClearLampPunchTrees-KOMxkozmGRtupYNF.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_CarelessClearLampPunchTrees-KOMxkozmGRtupYNF.mp4",
+   "fehler": "zu alt"
   },
   "HorribleTenuousRadicchioDBstyle-V1UH64NuyNPdYu5w": {
    "id": "HorribleTenuousRadicchioDBstyle-V1UH64NuyNPdYu5w",
    "seit": 1798592422.5018377,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "eli diktator",
@@ -14798,7 +14775,7 @@
    "views": 136,
    "score": 19.428571428571427,
    "erstellt": "2026-12-29T10:09:44Z",
-   "aktualisiert": 1798592508.7617457,
+   "aktualisiert": 1798636138.1915786,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_HorribleTenuousRadicchioDBstyle-V1UH64NuyNPdYu5w.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14807,12 +14784,13 @@
    "caption": "Eli diktator 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Eli diktator | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HorribleTenuousRadicchioDBstyle-V1UH64NuyNPdYu5w.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_HorribleTenuousRadicchioDBstyle-V1UH64NuyNPdYu5w.mp4",
+   "fehler": "zu alt"
   },
   "InexpensiveFancyClamOpieOP-PmcL-aN3NBPsDPND": {
    "id": "InexpensiveFancyClamOpieOP-PmcL-aN3NBPsDPND",
    "seit": 1798592508.7784967,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "wer will spenden?",
@@ -14820,7 +14798,7 @@
    "views": 113,
    "score": 18.833333333333332,
    "erstellt": "2026-12-29T20:22:01Z",
-   "aktualisiert": 1798592575.4901824,
+   "aktualisiert": 1798636138.1915805,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_InexpensiveFancyClamOpieOP-PmcL-aN3NBPsDPND.mp4",
    "dauer": 48.021,
    "layout": "blur",
@@ -14829,12 +14807,13 @@
    "caption": "Wer will spenden? 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wer will spenden? | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InexpensiveFancyClamOpieOP-PmcL-aN3NBPsDPND.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_InexpensiveFancyClamOpieOP-PmcL-aN3NBPsDPND.mp4",
+   "fehler": "zu alt"
   },
   "ResilientSoftGnatFreakinStinkin-FUpRMPf1dH-tngfj": {
    "id": "ResilientSoftGnatFreakinStinkin-FUpRMPf1dH-tngfj",
    "seit": 1798592575.5075579,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "rrr",
@@ -14842,7 +14821,7 @@
    "views": 34,
    "score": 13.6,
    "erstellt": "2026-12-29T20:28:41Z",
-   "aktualisiert": 1798592657.0720158,
+   "aktualisiert": 1798636138.1915824,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ResilientSoftGnatFreakinStinkin-FUpRMPf1dH-tngfj.mp4",
    "dauer": 60.002,
    "layout": "blur",
@@ -14851,7 +14830,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ResilientSoftGnatFreakinStinkin-FUpRMPf1dH-tngfj.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_ResilientSoftGnatFreakinStinkin-FUpRMPf1dH-tngfj.mp4",
+   "fehler": "zu alt"
   },
   "TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG": {
    "id": "TenaciousDeliciousEndiveHassaanChop-kDuhT14psCXZ9ApG",
@@ -15216,16 +15196,99 @@
    "yt_titel": "JGA Las Vegas | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_WildJazzyAlbatrossUWot-paOHH5fTQ6yat9y5.mp4"
+  },
+  "GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0": {
+   "id": "GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0",
+   "seit": 1798635918.0230353,
+   "status": "gepostet",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "Pin that one down",
+   "url": "https://www.twitch.tv/marli/clip/GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0",
+   "views": 88,
+   "score": 9.263157894736842,
+   "erstellt": "2026-12-29T20:39:41Z",
+   "aktualisiert": 1798636146.5740793,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "hier hier hier eine eine wird irgendwie aus der landa genommen ein haben sie pinned down die ficken ihn die stecken ihn grade batterien arsch jawoll",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Pin that one down 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Pin that one down | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0.mp4"
+  },
+  "DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU": {
+   "id": "DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU",
+   "seit": 1798635973.2774606,
+   "status": "warteschlange",
+   "streamer": "coachlim",
+   "quelle": "fokus",
+   "titel": "Coach Lim 29.12. 17:26",
+   "url": "https://www.twitch.tv/coachlim/clip/DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU",
+   "views": 93,
+   "score": 7.44,
+   "erstellt": "2026-12-29T16:26:28Z",
+   "aktualisiert": 1798636040.515601,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU.mp4",
+   "dauer": 59.993267,
+   "layout": "blur",
+   "transkript": "ja klar wir sind parat wir sind parat, ich hoffe ihr freut euch mach mal, und Chat größer hast ja black bars, schön gesagt, ne ne ne ne ne ne ne war schon, ne ne das war schon richtig so mein bester, das war schon richtig so mein bester fass mir mal da erstmal lieber nichts an, fass mir mal da lieber erstmal nichts an",
+   "gepostet_auf": [],
+   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
+   "broadcaster_name": "coachlim",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU.mp4"
+  },
+  "InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r": {
+   "id": "InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r",
+   "seit": 1798636040.5295355,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "marli dance",
+   "url": "https://www.twitch.tv/marli/clip/InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r",
+   "views": 65,
+   "score": 6.842105263157895,
+   "erstellt": "2026-12-29T19:25:17Z",
+   "aktualisiert": 1798636091.6655507,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r.mp4",
+   "dauer": 27.633333,
+   "layout": "blur",
+   "transkript": "6... Ja mach einfach, keine Ahnung. Scheiße! will nie ein großer Dancer werden. Nie ein großer Dancer werden.",
+   "gepostet_auf": [],
+   "caption": "Marli dance 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Marli dance | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r.mp4"
+  },
+  "CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI": {
+   "id": "CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI",
+   "seit": 1798636091.679286,
+   "status": "warteschlange",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "1000 Euro für böller",
+   "url": "https://www.twitch.tv/marli/clip/CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI",
+   "views": 65,
+   "score": 6.842105263157895,
+   "erstellt": "2026-12-29T19:13:02Z",
+   "aktualisiert": 1798636138.1777937,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI.mp4",
+   "dauer": 38.186,
+   "layout": "blur",
+   "transkript": "einmal alles. Fuck die Knallfröche, ich brauch nochmal 2 Packungen Knallfröche auch. Komisch bei Feuer...",
+   "gepostet_auf": [],
+   "caption": "1000 Euro für böller 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "1000 Euro für böller | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RelentlessIronicCroissantCopyThis-NlotlFGArSSN6gbR",
-   "ts": 1797425363.0168025,
-   "ok": true,
-   "id": "6b2288c846ff0d12fad64266"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "TrappedSingleSwallowDendiFace-5nCPivcqsEoAfiuJ",
@@ -17262,6 +17325,13 @@
    "ts": 1798634714.0277565,
    "ok": true,
    "id": "6b34fcce897ea290667dfabc"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "GracefulTenaciousCocoaStrawBeary-vYV1a3n8pGstCEd0",
+   "ts": 1798636146.5740645,
+   "ok": true,
+   "id": "6b35026c066df54c828017c0"
   }
  ],
  "hype": {},
