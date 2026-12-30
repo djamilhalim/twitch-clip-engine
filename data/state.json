@@ -15357,7 +15357,7 @@
   "SarcasticRepleteTaroYee-f6_o5zzRBle5dFYH": {
    "id": "SarcasticRepleteTaroYee-f6_o5zzRBle5dFYH",
    "seit": 1798615000.0524268,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "so geil wie dieses Jahr war kein Jahr bis jetzt",
@@ -15365,12 +15365,14 @@
    "views": 35,
    "score": 11.666666666666666,
    "erstellt": "2026-12-29T23:36:31Z",
-   "aktualisiert": 1798615029.191988,
+   "aktualisiert": 1798627124.5652974,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SarcasticRepleteTaroYee-f6_o5zzRBle5dFYH.mp4",
    "dauer": 19.242,
    "layout": "blur",
    "transkript": "Aber so geil wie dieses Jahr war kein Jahr bis jetzt. Kein einziges. Ich hatte so viel Spaß. Ich habe gemacht, worauf ich persönlich Bock hatte. Wenn ich etwas nicht machen wollte, Sag euch, also ich bin so glücklich.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "So geil wie dieses Jahr war kein Jahr bis jetzt 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "So geil wie dieses Jahr war kein Jahr bis jetzt | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17436,6 +17438,13 @@
    "ts": 1798622310.4894948,
    "ok": true,
    "id": "6b34cc5c929979eff7b36c1a"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SarcasticRepleteTaroYee-f6_o5zzRBle5dFYH",
+   "ts": 1798627124.5652826,
+   "ok": true,
+   "id": "6b34df33ea7c68aecb13d661"
   }
  ],
  "hype": {},
