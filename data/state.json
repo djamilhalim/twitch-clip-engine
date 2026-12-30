@@ -15196,7 +15196,7 @@
   "WildJazzyAlbatrossUWot-paOHH5fTQ6yat9y5": {
    "id": "WildJazzyAlbatrossUWot-paOHH5fTQ6yat9y5",
    "seit": 1798630925.2678614,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "JGA Las Vegas",
@@ -15204,12 +15204,14 @@
    "views": 28,
    "score": 11.2,
    "erstellt": "2026-12-29T15:35:30Z",
-   "aktualisiert": 1798631008.318585,
+   "aktualisiert": 1798634714.0277705,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_WildJazzyAlbatrossUWot-paOHH5fTQ6yat9y5.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "Moin mein Kumpel will sein, und Vegas machen, hast du paar Tipps? Boah, in Vegas, ich kenne mich ehrlich gesagt gar nicht so aus, weil das einzige was ich mache dort, ist irgendwas zu essen, meistens in out und dann gehe ich ins Casino. Also ich würde an eurer Stelle so in Caesar Palace oder Bellagio oder so ein Hotel gehen, Caesar Palace ist billiger, ist zwar fünf Sterne und so, aber ist halt, bezahlbar, ist echt nicht so teuer. Dann seid ihr in dem Hotel von Hangover, wo die halt auch gemacht haben, so für die Story, dann keine Ahnung, ich kenne mich halt nicht so aus mit Limmerbuchen und dann in Strip Club und so was, kenne ich nicht. Ich weiß nicht eure Präferenzen sind, wir sind halt Gameblower so, wir zocken gerne, da kann man sehr gut",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "JGA Las Vegas 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "JGA Las Vegas | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -17253,6 +17255,13 @@
    "ts": 1798632224.6492958,
    "ok": true,
    "id": "6b34f3166fcef7f14cf0da8c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WildJazzyAlbatrossUWot-paOHH5fTQ6yat9y5",
+   "ts": 1798634714.0277565,
+   "ok": true,
+   "id": "6b34fcce897ea290667dfabc"
   }
  ],
  "hype": {},
