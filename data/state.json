@@ -185,30 +185,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_RelievedLivelyWormPRChase-5purtdUgNfxUlV5K.mp4",
    "fehler": "zu alt"
   },
-  "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav": {
-   "id": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
-   "seit": 1797426689.969795,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "2",
-   "url": "https://www.twitch.tv/mertabimula/clip/ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
-   "views": 68,
-   "score": 7.555555555555555,
-   "erstellt": "2026-12-15T22:40:09Z",
-   "aktualisiert": 1797451431.537039,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav.mp4",
-   "dauer": 38.08,
-   "layout": "blur",
-   "transkript": "stirbt in der Licht. er sehr Das geht ab YouTube. Herzlich willkommen zu unserem neuen Video auf unseren Kanälen. Wir haben heute ein verrücktes -Date vor",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "mertabimula kann nicht mehr 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "mertabimula kann nicht mehr | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav.mp4"
-  },
   "InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT": {
    "id": "InexpensiveZealousBottleFailFish-jpEKl4FbRJv61zGT",
    "seit": 1797428033.2537236,
@@ -15104,7 +15080,7 @@
   "ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ": {
    "id": "ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ",
    "seit": 1798641282.4976597,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "2",
@@ -15112,12 +15088,14 @@
    "views": 73,
    "score": 7.3,
    "erstellt": "2026-12-29T19:37:31Z",
-   "aktualisiert": 1798641328.5496776,
+   "aktualisiert": 1798661164.1847813,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ.mp4",
    "dauer": 36.949,
    "layout": "blur",
    "transkript": "mal gefüpfen Danach habe ich ihn halt so geschrieben. Ja, okay, Digger. Ich schick dir und so. Was meint er hier? Mali, ihn noch kurz ausmitmen. Mali, für mich jetzt Malon, aber... oder du, ich weiß nicht, meine Füße bluten jeden Tag. Oder das Leben die Schule war schwer.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | marli #shorts",
    "broadcaster_name": "marli",
@@ -15335,13 +15313,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ResolutePeacefulDoveTooSpicy-v6iFxtw5N4hJXwav",
-   "ts": 1797451431.5370228,
-   "ok": true,
-   "id": "6b22eea63cd13139e9cb6133"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LuckyAbnegateOryxBibleThump-oPDkGr1Upj5gWusM",
@@ -17371,6 +17342,13 @@
    "ts": 1798659947.3364408,
    "ok": true,
    "id": "6b355f61bb0f54f22d79d79d"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ",
+   "ts": 1798661164.1847672,
+   "ok": true,
+   "id": "6b356421efeef029ca3c9039"
   }
  ],
  "hype": {},
