@@ -302,30 +302,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_FuriousExpensiveGaurBrokeBack-CrqDBXBT9Zvv72VV.mp4",
    "fehler": "zu alt"
   },
-  "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L": {
-   "id": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
-   "seit": 1797533581.4029417,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "rewi zarbex 2",
-   "url": "https://www.twitch.tv/eliasn97/clip/PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
-   "views": 220,
-   "score": 9.777777777777779,
-   "erstellt": "2026-12-16T13:06:15Z",
-   "aktualisiert": 1797534896.5697336,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "der gesagt? Wie in der Schule ist das jetzt hier? Nicht wärmen! Nicht wärmen! den Mund auf, ich rott jetzt da rein. in die Kamera und sagst Entschuldigung. Entschuldigung! Es tut mir leid. Es tut mir leid. es so nicht geht. Weil man so nicht mit Freunden redet. Weil wir nämlich Freunden sind. Weil wir nämlich Freunden sind. Weil auch Gefühle hab. Junge. Jetzt setz dich hin und fahr 'n das verfickte Gammelfleisch.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Rewi zarbex 2 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Rewi zarbex 2 | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L.mp4"
-  },
   "BusyAstuteLapwingHotPokket-IPTV-kUJxm6X0bSa": {
    "id": "BusyAstuteLapwingHotPokket-IPTV-kUJxm6X0bSa",
    "seit": 1797549370.749147,
@@ -15335,7 +15311,7 @@
   "ObedientBlightedTirePeoplesChamp-5ovgskR3LxQxkZws": {
    "id": "ObedientBlightedTirePeoplesChamp-5ovgskR3LxQxkZws",
    "seit": 1798743543.567803,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "l",
@@ -15343,12 +15319,14 @@
    "views": 47,
    "score": 5.222222222222222,
    "erstellt": "2026-12-29T21:48:37Z",
-   "aktualisiert": 1798743569.7522163,
+   "aktualisiert": 1798744786.3257189,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ObedientBlightedTirePeoplesChamp-5ovgskR3LxQxkZws.mp4",
    "dauer": 22.934,
    "layout": "blur",
    "transkript": "Ich könnte heute retiren und würde zurückgucken und sagen ey richtig geil War richtig richtig geil",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
@@ -15356,13 +15334,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
-   "ts": 1797534896.5697193,
-   "ok": true,
-   "id": "6b2434a6adff9e63dda70fb6"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
@@ -17392,6 +17363,13 @@
    "ts": 1798742302.215806,
    "ok": true,
    "id": "6b36a114897ea2906637a348"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ObedientBlightedTirePeoplesChamp-5ovgskR3LxQxkZws",
+   "ts": 1798744786.3257055,
+   "ok": true,
+   "id": "6b36aac82d966fc1e35ba015"
   }
  ],
  "hype": {},
