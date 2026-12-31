@@ -301,30 +301,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ObeseArborealYakBleedPurple-9UNS5d6V72XMTCA6.mp4",
    "fehler": "zu alt"
   },
-  "NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag": {
-   "id": "NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
-   "seit": 1797509405.8187432,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Aoste gemeinsames Essen",
-   "url": "https://www.twitch.tv/trymacs/clip/NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
-   "views": 699,
-   "score": 33.285714285714285,
-   "erstellt": "2026-12-16T21:09:49Z",
-   "aktualisiert": 1797509579.986835,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "gut gezündet, wie Seht jetzt da? ist falsch. das ist doof. glaubt ihr, wie viele Schritte haben wir? Max, die Datteln schon mal geben. Max, du Datteln schon mal geben. Ich hatte fast nur mein Handy dabei. sag Max, .000. Stunden? Schritten in den letzten 72 Stunden. Ja, 2 .000, wirklich. Ich finde, paar Mal den Klingel laufen mal...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Aoste gemeinsames Essen 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Aoste gemeinsames Essen | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag.mp4"
-  },
   "CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN": {
    "id": "CautiousHilariousSpiderKappaWealth-hyuHWDPmkhSoqeuN",
    "seit": 1797509446.2823908,
@@ -15425,13 +15401,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
-   "ts": 1797509579.986819,
-   "ok": true,
-   "id": "6b23d1c13831f3399ed74e64"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih",
