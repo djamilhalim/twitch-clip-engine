@@ -325,30 +325,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC.mp4",
    "fehler": "zu alt"
   },
-  "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP": {
-   "id": "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP",
-   "seit": 1797512161.9992626,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "trymacs rastet aus",
-   "url": "https://www.twitch.tv/papaplatte/clip/InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP",
-   "views": 768,
-   "score": 9.846153846153847,
-   "erstellt": "2026-12-16T16:09:19Z",
-   "aktualisiert": 1797513429.1668808,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP.mp4",
-   "dauer": 39.936,
-   "layout": "blur",
-   "transkript": "Alarm, Eddie! Wir Bude zu! Auf dem Boden, Schocken auf dem Boden! Ich habe einen Schocken auf dem Boden gemacht, Eddie! Kann man, Eddie! Hattest du, Eddie? Support -Knopffluss. Und hier Eddie das sagen. Ja, alles voll gemacht. Ich habe jeden Morgen hier aufgeräumt. Krass. Das ist richtige Drecksau, Max? Ja, ist Schocki, hier ist Kinderbohino. Keine Ahnung, ist ist Jetzt meinten wir Kinderbohino, auf dem Boden, auf dem Paket.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Trymacs rastet aus 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Trymacs rastet aus | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP.mp4"
-  },
   "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C": {
    "id": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
    "seit": 1797513477.551655,
@@ -15377,13 +15353,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InexpensiveMoralMooseTwitchRaid-qKQYS3SIHAtcGXbP",
-   "ts": 1797513429.1668677,
-   "ok": true,
-   "id": "6b23e0ca8d934d231935aff1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
