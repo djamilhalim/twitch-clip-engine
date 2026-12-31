@@ -184,30 +184,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z.mp4",
    "fehler": "zu alt"
   },
-  "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t": {
-   "id": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
-   "seit": 1797517332.459502,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "chat wieder",
-   "url": "https://www.twitch.tv/trymacs/clip/PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
-   "views": 187,
-   "score": 11.333333333333334,
-   "erstellt": "2026-12-16T12:56:19Z",
-   "aktualisiert": 1797543351.5212302,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Chat wieder 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Chat wieder | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t.mp4"
-  },
   "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb": {
    "id": "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb",
    "seit": 1797517485.8223226,
@@ -15105,7 +15081,7 @@
   "TangibleJollyPicklesTF2John-Y-GuYELgGZl6I_ct": {
    "id": "TangibleJollyPicklesTF2John-Y-GuYELgGZl6I_ct",
    "seit": 1798729881.4259741,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Sergen haarausfall",
@@ -15113,12 +15089,14 @@
    "views": 58,
    "score": 5.043478260869565,
    "erstellt": "2026-12-30T19:30:45Z",
-   "aktualisiert": 1798729903.6174123,
+   "aktualisiert": 1798753227.397194,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_TangibleJollyPicklesTF2John-Y-GuYELgGZl6I_ct.mp4",
    "dauer": 12.842,
    "layout": "blur",
    "transkript": "Tim geht's dir gut? Ja ja. Tim, alles gut? Scheiße. Tim? darf ich jetzt durch? da kommt Haustfall, mein Dester. Ja, es geht schon langsam los. Scheiße. Tim? Wen darf ich jetzt...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sergen haarausfall 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sergen haarausfall | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -15290,13 +15268,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
-   "ts": 1797543351.5212147,
-   "ok": true,
-   "id": "6b2455b61944729d888b8aa5"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "BusyAstuteLapwingHotPokket-IPTV-kUJxm6X0bSa",
@@ -17326,6 +17297,13 @@
    "ts": 1798748412.0227213,
    "ok": true,
    "id": "6b36b8f1897ea29066430a00"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TangibleJollyPicklesTF2John-Y-GuYELgGZl6I_ct",
+   "ts": 1798753227.3971786,
+   "ok": true,
+   "id": "6b36cbca57624d7ef76a330e"
   }
  ],
  "hype": {},
