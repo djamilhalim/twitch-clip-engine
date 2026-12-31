@@ -255,30 +255,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_DependableTenaciousSalmonPeteZaroll-egvQcsKyGsMyy_-z.mp4",
    "fehler": "zu alt"
   },
-  "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ": {
-   "id": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
-   "seit": 1797513588.739057,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "golf",
-   "url": "https://www.twitch.tv/mertabimula/clip/CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
-   "views": 83,
-   "score": 6.384615384615385,
-   "erstellt": "2026-12-15T21:42:10Z",
-   "aktualisiert": 1797522397.4815812,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ.mp4",
-   "dauer": 31.3,
-   "layout": "blur",
-   "transkript": "ist jetzt nicht sein Ernst, Bruder. Das ist nicht sein Ernst, Bruder. Bruder, was ist das? Ich gehe einmal rein, erfahrt mit BMX, jetzt fährt er mit Golfwagen. Sag mal! Ops, geht los. Walla, Jungs! Jedes Mal, wenn ich hier reinklicke, passiert ein Rage -Speed. Das ist ja...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ.mp4"
-  },
   "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t": {
    "id": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
    "seit": 1797517332.459502,
@@ -15290,7 +15266,7 @@
   "AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta": {
    "id": "AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta",
    "seit": 1798729778.4495609,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "Sydney reagiert auf Sebastian Schulz",
@@ -15298,12 +15274,14 @@
    "views": 20,
    "score": 6.666666666666667,
    "erstellt": "2026-12-30T12:39:14Z",
-   "aktualisiert": 1798729881.4092512,
+   "aktualisiert": 1798732415.9885435,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta.mp4",
    "dauer": 59.489002,
    "layout": "blur",
    "transkript": "Herzlich haben die die Interviews gesehen von den ersten Checkern? zu diesem neuen Food Video Name ist Sebastian Schulz und ich komme aus Schonungen bei Schweinfurt redet er Name ist Max Schradin und ich komme aus Frankfurt Ich bin Sidney Friede und ich komme Gebötig aus Berlin 6, 9 Mein Name ist Rapper Boss 2 .0 Und mein Name ist Annette und ich komme aus Zalber, Hasford ihr auch TikTok Tanzvideos? Ja, hat mal eins gemacht ich hab ja noch ein Managed und dann ich Video ausgenommen Und da hast du geschön genau, Macarita Macarita hast du getanzt? Ja Was ist denn Macarita tanzen? Macarena Macarena Macarena Macarita Willst du nochmal einen Dringspruch? Lasst",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Sydney reagiert auf Sebastian Schulz 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Sydney reagiert auf Sebastian Schulz | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15377,13 +15355,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
-   "ts": 1797522397.4815645,
-   "ok": true,
-   "id": "6b2403dc4185d867b42bf2af"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
@@ -17413,6 +17384,13 @@
    "ts": 1798728574.0326195,
    "ok": true,
    "id": "6b366b7c897ea290661d4a17"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta",
+   "ts": 1798732415.988528,
+   "ok": true,
+   "id": "6b367a7e5871fb99d5efc67f"
   }
  ],
  "hype": {},
