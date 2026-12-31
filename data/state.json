@@ -255,30 +255,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb.mp4",
    "fehler": "zu alt"
   },
-  "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj": {
-   "id": "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
-   "seit": 1797523741.8522744,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "sss",
-   "url": "https://www.twitch.tv/mertabimula/clip/ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
-   "views": 71,
-   "score": 5.916666666666667,
-   "erstellt": "2026-12-15T21:28:09Z",
-   "aktualisiert": 1797536115.3738246,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "brauchen mehr Mieter. Wir brauchen mehr Wohnungen. Ich brauche noch mehr. Das ist so dieses perfekte noch eins drüber. Perfekt. Und ganz an der Spitze. Die Kirche. Ganz oben drauf, die Kirche. Ist Checkst du? Elite. Amonakum. Was sein Dings dann?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Der Chat ist tot 💀 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Der Chat ist tot 💀 | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj.mp4"
-  },
   "FuriousExpensiveGaurBrokeBack-CrqDBXBT9Zvv72VV": {
    "id": "FuriousExpensiveGaurBrokeBack-CrqDBXBT9Zvv72VV",
    "seit": 1797523830.1054747,
@@ -15289,7 +15265,7 @@
   "CuteKawaiiJellyfishANELE-c2v0jlCJo1f0-Meu": {
    "id": "CuteKawaiiJellyfishANELE-c2v0jlCJo1f0-Meu",
    "seit": 1798743506.0571845,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ghjfutfui",
@@ -15297,12 +15273,14 @@
    "views": 19,
    "score": 7.6,
    "erstellt": "2026-12-29T20:07:03Z",
-   "aktualisiert": 1798743543.5556893,
+   "aktualisiert": 1798745993.0188503,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CuteKawaiiJellyfishANELE-c2v0jlCJo1f0-Meu.mp4",
    "dauer": 33.344,
    "layout": "blur",
    "transkript": "guckt die mich so an? warum wirfst du dieses Ding nicht in den Mülleimer direkt? warum wirfst du es erstmal auf dem Boden? ich sag keine Ahnung, Reflex, war dumm ich eigentlich gar nicht, keine Ahnung sagt sie, äh, okay du bist ja dumm du bist ja dumm sie dachte, irgendjemand hat mich gefühlt, ich was wegwerfe sie versteht das ja nicht alles mit so stream und so in die Platte, ich die",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat AliBumayeTV nicht gerechnet 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat AliBumayeTV nicht gerechnet | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15334,13 +15312,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "ResilientFilthyOtterSSSsss-x-eQnwfleOdXfxoj",
-   "ts": 1797536115.3738098,
-   "ok": true,
-   "id": "6b243968755da3bd20f43440"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
@@ -17370,6 +17341,13 @@
    "ts": 1798744786.3257055,
    "ok": true,
    "id": "6b36aac82d966fc1e35ba015"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuteKawaiiJellyfishANELE-c2v0jlCJo1f0-Meu",
+   "ts": 1798745993.0188355,
+   "ok": true,
+   "id": "6b36af87bb0f54f22d0cc1ec"
   }
  ],
  "hype": {},
