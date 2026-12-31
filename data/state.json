@@ -254,30 +254,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_UnusualAmericanKathyHeyGirl--VxL9yrK3lB2L2Oa.mp4",
    "fehler": "zu alt"
   },
-  "SpinelessTastyPotTTours-H6snf6RnACb4zeSk": {
-   "id": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
-   "seit": 1797511999.7369852,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Ach Kevin",
-   "url": "https://www.twitch.tv/trymacs/clip/SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
-   "views": 336,
-   "score": 16.8,
-   "erstellt": "2026-12-15T21:08:46Z",
-   "aktualisiert": 1797514856.0933127,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SpinelessTastyPotTTours-H6snf6RnACb4zeSk.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ach Kevin 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ach Kevin | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_SpinelessTastyPotTTours-H6snf6RnACb4zeSk.mp4"
-  },
   "InspiringAverageLobsterUncleNox-tmzQvSOjI21hsqTn": {
    "id": "InspiringAverageLobsterUncleNox-tmzQvSOjI21hsqTn",
    "seit": 1797512073.1663954,
@@ -14812,7 +14788,7 @@
   "BraveJollySproutItsBoshyTime-ZsAyhQniHjSoVqmk": {
    "id": "BraveJollySproutItsBoshyTime-ZsAyhQniHjSoVqmk",
    "seit": 1798681149.3166604,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "willy gönnt",
@@ -14820,7 +14796,7 @@
    "views": 148,
    "score": 14.095238095238095,
    "erstellt": "2026-12-31T00:05:56Z",
-   "aktualisiert": 1798681208.4741054,
+   "aktualisiert": 1798724742.0738273,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BraveJollySproutItsBoshyTime-ZsAyhQniHjSoVqmk.mp4",
    "dauer": 50.30025,
    "layout": "blur",
@@ -14829,12 +14805,13 @@
    "caption": "Willy gönnt 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Willy gönnt | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BraveJollySproutItsBoshyTime-ZsAyhQniHjSoVqmk.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BraveJollySproutItsBoshyTime-ZsAyhQniHjSoVqmk.mp4",
+   "fehler": "zu alt"
   },
   "TameTastyBatterySaltBae-XXSMVemRf_cSYJUw": {
    "id": "TameTastyBatterySaltBae-XXSMVemRf_cSYJUw",
    "seit": 1798681208.4881144,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "rohat Trolle ulne",
@@ -14842,7 +14819,7 @@
    "views": 125,
    "score": 13.157894736842104,
    "erstellt": "2026-12-30T19:25:27Z",
-   "aktualisiert": 1798681283.2282274,
+   "aktualisiert": 1798724742.0738308,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_TameTastyBatterySaltBae-XXSMVemRf_cSYJUw.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14851,12 +14828,13 @@
    "caption": "Rohat Trolle ulne 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rohat Trolle ulne | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TameTastyBatterySaltBae-XXSMVemRf_cSYJUw.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_TameTastyBatterySaltBae-XXSMVemRf_cSYJUw.mp4",
+   "fehler": "zu alt"
   },
   "PerfectSmellyGnatPRChase-DCZPyeTvZItYbAYd": {
    "id": "PerfectSmellyGnatPRChase-DCZPyeTvZItYbAYd",
    "seit": 1798681283.2423751,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Animus Raid",
@@ -14864,7 +14842,7 @@
    "views": 26,
    "score": 10.4,
    "erstellt": "2026-12-30T21:29:23Z",
-   "aktualisiert": 1798681306.869338,
+   "aktualisiert": 1798724742.0738332,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PerfectSmellyGnatPRChase-DCZPyeTvZItYbAYd.mp4",
    "dauer": 18.266667,
    "layout": "blur",
@@ -14873,12 +14851,13 @@
    "caption": "Animus Raid 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Animus Raid | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PerfectSmellyGnatPRChase-DCZPyeTvZItYbAYd.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PerfectSmellyGnatPRChase-DCZPyeTvZItYbAYd.mp4",
+   "fehler": "zu alt"
   },
   "BlatantFitPrariedogBigBrother-um2i449m_Y7Edw4R": {
    "id": "BlatantFitPrariedogBigBrother-um2i449m_Y7Edw4R",
    "seit": 1798681306.883626,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "willy fus",
@@ -14886,7 +14865,7 @@
    "views": 101,
    "score": 9.619047619047619,
    "erstellt": "2026-12-31T00:07:23Z",
-   "aktualisiert": 1798681374.7584906,
+   "aktualisiert": 1798724742.073835,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_BlatantFitPrariedogBigBrother-um2i449m_Y7Edw4R.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14895,7 +14874,8 @@
    "caption": "Willy fus 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Willy fus | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BlatantFitPrariedogBigBrother-um2i449m_Y7Edw4R.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_BlatantFitPrariedogBigBrother-um2i449m_Y7Edw4R.mp4",
+   "fehler": "zu alt"
   },
   "WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN": {
    "id": "WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN",
@@ -15154,7 +15134,7 @@
   "SmellyUnsightlyRhinocerosBloodTrail-5gtobUsfDvJnBuLF": {
    "id": "SmellyUnsightlyRhinocerosBloodTrail-5gtobUsfDvJnBuLF",
    "seit": 1798716999.0296972,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "chefstrobel cheren",
@@ -15162,12 +15142,14 @@
    "views": 68,
    "score": 8.5,
    "erstellt": "2026-12-30T22:38:15Z",
-   "aktualisiert": 1798717078.2261167,
+   "aktualisiert": 1798724754.0875912,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_SmellyUnsightlyRhinocerosBloodTrail-5gtobUsfDvJnBuLF.mp4",
    "dauer": 58.304,
    "layout": "blur",
    "transkript": "Weil er einen Random -Mais auf einem Andrache hatte, ne? Deswegen will ich dir Schieren schenken.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Chefstrobel cheren 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Chefstrobel cheren | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15353,13 +15335,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SpinelessTastyPotTTours-H6snf6RnACb4zeSk",
-   "ts": 1797514856.0932953,
-   "ok": true,
-   "id": "6b23e65d1f313d071a48541b"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InspiringAverageLobsterUncleNox-tmzQvSOjI21hsqTn",
@@ -17389,6 +17364,13 @@
    "ts": 1798722334.4087794,
    "ok": true,
    "id": "6b365313e2ea5b48364be5cc"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmellyUnsightlyRhinocerosBloodTrail-5gtobUsfDvJnBuLF",
+   "ts": 1798724754.0875766,
+   "ok": true,
+   "id": "6b365c871ce30ac4b77dd986"
   }
  ],
  "hype": {},
