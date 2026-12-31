@@ -15243,7 +15243,7 @@
   "PlayfulSpunkyTroutOhMyDog-1cI3H8uGLWVPUKNJ": {
    "id": "PlayfulSpunkyTroutOhMyDog-1cI3H8uGLWVPUKNJ",
    "seit": 1798686220.3975031,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "rentnertour ayman",
@@ -15251,12 +15251,14 @@
    "views": 127,
    "score": 12.7,
    "erstellt": "2026-12-30T19:16:59Z",
-   "aktualisiert": 1798686289.8536344,
+   "aktualisiert": 1798713231.412527,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_PlayfulSpunkyTroutOhMyDog-1cI3H8uGLWVPUKNJ.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "grad mit Schradin telefoniert, ne? Okay. meinte zu mir, der hat Bock, dass du bei Rentner dabei bist. aber scheiße. Ohne Spaß. Der macht bei diese Rentner Tour und der will, dass du dabei bist. Ich bei Rentner Tour? Wollte ich die Firma haben oder? Nein, Bruder. Der meinte so, der will auch so bisschen Abwechslung, die Stars links, rechts. Und der hat Bock, dass du dabei bist. Sehr gerne, sehr gerne. Natürlich. Ja, der schick ihn auch dann, die Daten und so. ich einmal bei ihm, damit er dir so alles schickt, weil er muss ja noch Reise umbauen. macht man denn so Rentner Ja, man fährt so bisschen mit dieser Auto. Mit dieser Wohnwagen? Nicht Wohnwagen. Man fährt mit diesen kleinen Autos, diesen Rentner -Autos, weißt ich meine. Ah, das, was Ali gemacht hat. Genau. Boah, das finde ich voll cool. Das finde ich voll cool. So eine Rentner Tour, ich dabei. Ja, ja, das hat ich eingeladen.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Rentnertour ayman 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Rentnertour ayman | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17436,6 +17438,13 @@
    "ts": 1798708408.6736195,
    "ok": true,
    "id": "6b361cae5871fb99d5c55b59"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "PlayfulSpunkyTroutOhMyDog-1cI3H8uGLWVPUKNJ",
+   "ts": 1798713231.4125128,
+   "ok": true,
+   "id": "6b362f85897ea2906601a942"
   }
  ],
  "hype": {},
