@@ -279,30 +279,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t.mp4"
   },
-  "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i": {
-   "id": "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i",
-   "seit": 1797517386.8192205,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "marli pass",
-   "url": "https://www.twitch.tv/marli/clip/AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i",
-   "views": 97,
-   "score": 8.083333333333334,
-   "erstellt": "2026-12-15T19:15:55Z",
-   "aktualisiert": 1797531167.8879442,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "ist so süß! Er kann sich nicht benehmen in der Schule, nicht konzentrieren. Weil er ADHS hat. Einer schreibt, welche Schuhe für den Winterbruder falsch...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Marli pass 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Marli pass | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i.mp4"
-  },
   "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb": {
    "id": "KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb",
    "seit": 1797517485.8223226,
@@ -15334,7 +15310,7 @@
   "SmokyZealousBadgerBatChest-WfBm-K9jAOJxGsL1": {
    "id": "SmokyZealousBadgerBatChest-WfBm-K9jAOJxGsL1",
    "seit": 1798738536.9813492,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": ".",
@@ -15342,12 +15318,14 @@
    "views": 262,
    "score": 14.971428571428572,
    "erstellt": "2026-12-30T19:54:05Z",
-   "aktualisiert": 1798738581.1755264,
+   "aktualisiert": 1798741086.4715364,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_SmokyZealousBadgerBatChest-WfBm-K9jAOJxGsL1.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Bruder, erst mal ein iPhone! eigentlich man freudig, Bruder! Dann freud ich doch auch! Aber Bruder, hier ist Baby -Hiltern im Land, was würdet ihr mir damit sagen, Hier ist Baby -Hiltern im Land? Was passiert hier, Bruder? Ich muss noch schenken, Über Nacht im Stream von Seite. Bruder, einfach Baby -Hiltern im Land, Warte, warte, warte, warte, wo machst du Musik?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15377,13 +15355,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AuspiciousFuriousGrassTwitchRaid-XeGcgyi15CartG8i",
-   "ts": 1797531167.887927,
-   "ok": true,
-   "id": "6b24261e32d659f724a002ac"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
@@ -17413,6 +17384,13 @@
    "ts": 1798738668.5241525,
    "ok": true,
    "id": "6b3692e25871fb99d5fc8c0e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SmokyZealousBadgerBatChest-WfBm-K9jAOJxGsL1",
+   "ts": 1798741086.4715211,
+   "ok": true,
+   "id": "6b369c5357624d7ef7541bab"
   }
  ],
  "hype": {},
