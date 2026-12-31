@@ -14811,7 +14811,7 @@
   "SpikyGoodChickenEagleEye-gPfsoSRjRQmVtBee": {
    "id": "SpikyGoodChickenEagleEye-gPfsoSRjRQmVtBee",
    "seit": 1798641254.516592,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "????",
@@ -14819,7 +14819,7 @@
    "views": 52,
    "score": 10.4,
    "erstellt": "2026-12-29T22:42:38Z",
-   "aktualisiert": 1798641282.4836068,
+   "aktualisiert": 1798684982.6758318,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SpikyGoodChickenEagleEye-gPfsoSRjRQmVtBee.mp4",
    "dauer": 24.746,
    "layout": "blur",
@@ -14828,7 +14828,8 @@
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpikyGoodChickenEagleEye-gPfsoSRjRQmVtBee.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SpikyGoodChickenEagleEye-gPfsoSRjRQmVtBee.mp4",
+   "fehler": "zu alt"
   },
   "ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ": {
    "id": "ProtectiveSpeedyKleeKreygasm-sjXyYA_jr20CqbjQ",
