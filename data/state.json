@@ -279,30 +279,6 @@
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ.mp4"
   },
-  "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc": {
-   "id": "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc",
-   "seit": 1797517279.432672,
-   "status": "gepostet",
-   "streamer": "trymacs",
-   "quelle": "fokus",
-   "titel": "Terzi tod",
-   "url": "https://www.twitch.tv/trymacs/clip/DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc",
-   "views": 262,
-   "score": 15.878787878787879,
-   "erstellt": "2026-12-16T16:40:57Z",
-   "aktualisiert": 1797518784.4786782,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Terzi tod 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Terzi tod | Trymacs #shorts",
-   "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc.mp4"
-  },
   "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t": {
    "id": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
    "seit": 1797517332.459502,
@@ -15244,7 +15220,7 @@
   "ArbitraryTolerantMushroomPrimeMe-2GNJ8bNvD8-2zrc5": {
    "id": "ArbitraryTolerantMushroomPrimeMe-2GNJ8bNvD8-2zrc5",
    "seit": 1798726037.0465233,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Einfach drüberstehen",
@@ -15252,12 +15228,14 @@
    "views": 42,
    "score": 16.8,
    "erstellt": "2026-12-30T23:27:22Z",
-   "aktualisiert": 1798726073.5805917,
+   "aktualisiert": 1798728574.0326347,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_ArbitraryTolerantMushroomPrimeMe-2GNJ8bNvD8-2zrc5.mp4",
    "dauer": 25.365,
    "layout": "blur",
    "transkript": "Und irgendwann, nach Jahren später, habe ich sie mal getroffen, da meint ey hast du eigentlich bei allem ich was ich sie gesagt habe, das ich gar nicht interessiert. Da meint sie, ja. Einfach drüber stehen. Das hat was mit mir gemacht. Ich sag, wie? Ja einfach drüber stehen. Ist doch nicht wichtig was du sagst. Was interessiert mich denn, sagt sie, was mein Ex sagt? Also bist du ja nicht mein Mann oder mein du bist mein Ex.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Einfach drüberstehen 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Einfach drüberstehen | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15309,13 +15287,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DeliciousGrotesqueAniseDancingBanana-i0XojzCHMWiqG8gc",
-   "ts": 1797518784.4786618,
-   "ok": true,
-   "id": "6b23f5bf70b907478f25bd74"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CooperativeSmoggyFungusBrokeBack-vBVi8hiDUsiT2ZvZ",
@@ -17345,6 +17316,13 @@
    "ts": 1798726164.122071,
    "ok": true,
    "id": "6b366212bb0f54f22de62337"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArbitraryTolerantMushroomPrimeMe-2GNJ8bNvD8-2zrc5",
+   "ts": 1798728574.0326195,
+   "ok": true,
+   "id": "6b366b7c897ea290661d4a17"
   }
  ],
  "hype": {},
