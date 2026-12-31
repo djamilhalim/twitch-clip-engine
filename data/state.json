@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_OutstandingArtisticTardigradeBloodTrail-B3wi7OdyrXPAacZX.mp4",
    "fehler": "zu alt"
   },
-  "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq": {
-   "id": "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
-   "seit": 1797488536.7641625,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "wtf",
-   "url": "https://www.twitch.tv/xrohat/clip/CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
-   "views": 191,
-   "score": 15.28,
-   "erstellt": "2026-12-15T20:02:58Z",
-   "aktualisiert": 1797493498.100593,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "Gtasty, Abu, 6 '5. Hört doch mal auf zu Ben, ja hallo. Ja, Konik Bonski ist dabei. Ja, ich freu mich. Coach, soll mal auf mein Discord kommen? Wo ist Coach?",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq.mp4"
-  },
   "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT": {
    "id": "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT",
    "seit": 1797488568.5187855,
@@ -15446,13 +15422,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
-   "ts": 1797493498.1005774,
-   "ok": true,
-   "id": "6b2392ef9e2b71323a239a3e"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlacidAlluringDragonflyKevinTurtle-o5rFCqU6Wrd2ZXiT",
