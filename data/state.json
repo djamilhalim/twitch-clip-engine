@@ -14645,7 +14645,7 @@
   "DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU": {
    "id": "DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU",
    "seit": 1798635973.2774606,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "Coach Lim 29.12. 17:26",
@@ -14653,7 +14653,7 @@
    "views": 93,
    "score": 7.44,
    "erstellt": "2026-12-29T16:26:28Z",
-   "aktualisiert": 1798636040.515601,
+   "aktualisiert": 1798679945.0279107,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU.mp4",
    "dauer": 59.993267,
    "layout": "blur",
@@ -14662,12 +14662,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_DarlingEncouragingWombatSMOrc-EYl8VDPE_FXOl-fU.mp4",
+   "fehler": "zu alt"
   },
   "InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r": {
    "id": "InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r",
    "seit": 1798636040.5295355,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "marli dance",
@@ -14675,7 +14676,7 @@
    "views": 65,
    "score": 6.842105263157895,
    "erstellt": "2026-12-29T19:25:17Z",
-   "aktualisiert": 1798636091.6655507,
+   "aktualisiert": 1798679945.0279136,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r.mp4",
    "dauer": 27.633333,
    "layout": "blur",
@@ -14684,12 +14685,13 @@
    "caption": "Marli dance 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli dance | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_InquisitiveSuaveAdminBatChest-5yFEXYfXJy07dY_r.mp4",
+   "fehler": "zu alt"
   },
   "CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI": {
    "id": "CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI",
    "seit": 1798636091.679286,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "1000 Euro für böller",
@@ -14697,7 +14699,7 @@
    "views": 65,
    "score": 6.842105263157895,
    "erstellt": "2026-12-29T19:13:02Z",
-   "aktualisiert": 1798636138.1777937,
+   "aktualisiert": 1798679945.0279157,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI.mp4",
    "dauer": 38.186,
    "layout": "blur",
@@ -14706,7 +14708,8 @@
    "caption": "1000 Euro für böller 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "1000 Euro für böller | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_CheerfulGleamingDeerMau5-QsWWYOlJaVOhDEbI.mp4",
+   "fehler": "zu alt"
   },
   "FuriousSpunkyMonitorPogChamp-rHQcz_0uuJH6eHDE": {
    "id": "FuriousSpunkyMonitorPogChamp-rHQcz_0uuJH6eHDE",
