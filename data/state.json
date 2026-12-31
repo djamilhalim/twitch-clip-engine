@@ -1,29 +1,5 @@
 {
  "clips": {
-  "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4": {
-   "id": "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4",
-   "seit": 1797462381.1168437,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Du gehst heute Abend mit deiner Maus aufs Konzert",
-   "url": "https://www.twitch.tv/alibumayetv/clip/PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4",
-   "views": 101,
-   "score": 40.4,
-   "erstellt": "2026-12-16T19:04:44Z",
-   "aktualisiert": 1797487331.9613452,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4.mp4",
-   "dauer": 21.94,
-   "layout": "blur",
-   "transkript": "das ist eine sehr einfache Frage. Hoho, ich bin drittig. wie sind sie? Okay. sehen und dann... Wer war das Feature auf Ohne Mein Team? Maxwell. Richtig! Herr Strichboss, du gehst heute Du gehst heute Abend mit deiner Maus... ...auf",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Du gehst heute Abend mit deiner Maus aufs Konzert 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Du gehst heute Abend mit deiner Maus aufs Konzert | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4.mp4"
-  },
   "FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh": {
    "id": "FurtiveViscousGaragePermaSmug-_qvFzsGX2Ya7D7Wh",
    "seit": 1797462417.4024093,
@@ -15291,7 +15267,7 @@
   "WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN": {
    "id": "WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN",
    "seit": 1798686186.8092897,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Nur mal so zur Information",
@@ -15299,12 +15275,14 @@
    "views": 35,
    "score": 14.0,
    "erstellt": "2026-12-30T23:27:31Z",
-   "aktualisiert": 1798686220.38351,
+   "aktualisiert": 1798697279.554119,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN.mp4",
    "dauer": 26.496,
    "layout": "blur",
    "transkript": "Indisch, Iranisch, Also ich habe mir sagen lassen, dass das Indisch, was wir hier kennen, ist eigentlich pakistanisches Essen. Das ist eigentlich die pakistanische Küche. Es gibt Indisch natürlich, aber was wir hier essen, dieses Lamb, Tikka, Chicken, Tikka, Chicken, Masabi, Vanabi, wie das alles, ich weiß nicht wie es genau heißt, das ist eigentlich pakistanisches Essen,",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Nur mal so zur Information 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Nur mal so zur Information | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -15378,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PerfectGrossAdminNerfBlueBlaster-kRFetmnbp83GCmD4",
-   "ts": 1797487331.96133,
-   "ok": true,
-   "id": "6b237ae24de1011d29feca8d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CrackyEvilCheddarAllenHuhu-jHJyI-6u0d9Sb2Yq",
@@ -17414,6 +17385,13 @@
    "ts": 1798672259.3205502,
    "ok": true,
    "id": "6b358f782d966fc1e3e124ff"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "WittyShortSoybeanPeanutButterJellyTime-iR0dzEWHBJs8vwxN",
+   "ts": 1798697279.5541046,
+   "ok": true,
+   "id": "6b35f1352d966fc1e305b7ba"
   }
  ],
  "hype": {},
