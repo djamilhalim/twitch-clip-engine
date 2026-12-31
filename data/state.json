@@ -1,28 +1,5 @@
 {
  "clips": {
-  "AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp": {
-   "id": "AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp",
-   "seit": 1797488627.706357,
-   "status": "verworfen",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Für Tiktok",
-   "url": "https://www.twitch.tv/eliasn97/clip/AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp",
-   "views": 298,
-   "score": 11.245283018867925,
-   "erstellt": "2026-12-16T12:50:10Z",
-   "aktualisiert": 1797532371.5023215,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4",
-   "dauer": 23.338,
-   "layout": "blur",
-   "transkript": "Frauen war? Frauen war? Wieso im Schlafzimmer? Ich hab Trimax Schlafzimmer gegeben. Es wäre ein bisschen asi wenn Trimax aus dem Schlafzimmer streamt und den Keller schlafen muss.",
-   "gepostet_auf": [],
-   "caption": "Für Tiktok 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Für Tiktok | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4",
-   "fehler": "zu alt"
-  },
   "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-": {
    "id": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
    "seit": 1797506858.2624562,
@@ -184,30 +161,6 @@
    "broadcaster_name": "eliasn97",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC.mp4",
    "fehler": "zu alt"
-  },
-  "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C": {
-   "id": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
-   "seit": 1797513477.551655,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "coach 2",
-   "url": "https://www.twitch.tv/coachlim/clip/HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
-   "views": 58,
-   "score": 8.923076923076923,
-   "erstellt": "2026-12-15T21:01:03Z",
-   "aktualisiert": 1797532377.1494741,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C.mp4",
-   "dauer": 29.996633,
-   "layout": "blur",
-   "transkript": "bisschen meine sportliche Seite zeigen und meine seriöse Seite. Okay, check it. die wissen. hat sich einen Kopf gemacht, Achy. danke dir. Danke, Bruder. abgeliefert. Einmal mit vielen Talenten. So, was sagst du zu Vremec? Vremec. Ja, ist korrekt. Er kann wirklich singen. kann gut singen. Der ganze Der bringt einen guten Laune. Sehr guter Typ. der macht sich müde, ne? Ja, hat sich müde gegeben. hat sich auch sehr gefreut mit dem",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Was macht coachlim da?! 😂 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Was macht coachlim da?! 😂 | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C.mp4"
   },
   "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g": {
    "id": "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g",
@@ -14762,7 +14715,7 @@
   "WonderfulHardLorisHotPokket-9lGHfWhbyleoXkpG": {
    "id": "WonderfulHardLorisHotPokket-9lGHfWhbyleoXkpG",
    "seit": 1798698561.8705518,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Ali in Gefahr...",
@@ -14770,7 +14723,7 @@
    "views": 25,
    "score": 10.0,
    "erstellt": "2026-12-29T09:01:23Z",
-   "aktualisiert": 1798698607.4869943,
+   "aktualisiert": 1798742289.9503472,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_WonderfulHardLorisHotPokket-9lGHfWhbyleoXkpG.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14779,7 +14732,8 @@
    "caption": "Ali in Gefahr... 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali in Gefahr... | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_WonderfulHardLorisHotPokket-9lGHfWhbyleoXkpG.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_WonderfulHardLorisHotPokket-9lGHfWhbyleoXkpG.mp4",
+   "fehler": "zu alt"
   },
   "ApatheticSingleSoybeanTriHard-8NjTfjlZUvTkZ7eY": {
    "id": "ApatheticSingleSoybeanTriHard-8NjTfjlZUvTkZ7eY",
@@ -14808,7 +14762,7 @@
   "AggressivePuzzledBibimbapDoritosChip-B3k1EE5w6lRRf4-H": {
    "id": "AggressivePuzzledBibimbapDoritosChip-B3k1EE5w6lRRf4-H",
    "seit": 1798698699.2644439,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "275 Millionen views",
@@ -14816,7 +14770,7 @@
    "views": 69,
    "score": 8.117647058823529,
    "erstellt": "2026-12-29T19:30:54Z",
-   "aktualisiert": 1798698761.1207213,
+   "aktualisiert": 1798742289.9503505,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_AggressivePuzzledBibimbapDoritosChip-B3k1EE5w6lRRf4-H.mp4",
    "dauer": 39.216667,
    "layout": "blur",
@@ -14825,7 +14779,8 @@
    "caption": "275 Millionen views 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "275 Millionen views | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AggressivePuzzledBibimbapDoritosChip-B3k1EE5w6lRRf4-H.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_AggressivePuzzledBibimbapDoritosChip-B3k1EE5w6lRRf4-H.mp4",
+   "fehler": "zu alt"
   },
   "ExpensiveHotTigerChefFrank-89tlyAygwkIo2f21": {
    "id": "ExpensiveHotTigerChefFrank-89tlyAygwkIo2f21",
@@ -15014,7 +14969,7 @@
   "SnappyAffluentHerbsRitzMitz-Rzs03lT6ktI-zXjL": {
    "id": "SnappyAffluentHerbsRitzMitz-Rzs03lT6ktI-zXjL",
    "seit": 1798722141.0366027,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "t2",
@@ -15022,12 +14977,14 @@
    "views": 219,
    "score": 14.129032258064516,
    "erstellt": "2026-12-30T18:14:01Z",
-   "aktualisiert": 1798722186.2437878,
+   "aktualisiert": 1798742302.2158208,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_SnappyAffluentHerbsRitzMitz-Rzs03lT6ktI-zXjL.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "ich Düsseldorf. Ich habe mir da echt viel Mühe gegeben. Ich habe mir den Arsch aufgerissen, 100%. Heißt aber nicht, dass ich nicht mehr Teil davon bin. So wie es jetzt ist, auf jeden Fall nicht. Aber da wird dann in Zukunft bisschen mehr. Wahrscheinlich morgen wird da ein bisschen darüber geredet. Eigentlich sollte auch morgen darüber geredet werden.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat eliasn97 nicht gerechnet 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat eliasn97 nicht gerechnet | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15355,13 +15312,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "HealthyPeacefulJayRitzMitz-8p9pME_YzNRAeM4C",
-   "ts": 1797532377.1494553,
-   "ok": true,
-   "id": "6b242ad5e9232525cb4ecdf9"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PolishedOnerousTaroPeteZarollTie-OhDshc-0Wf7RAp3L",
@@ -17391,6 +17341,13 @@
    "ts": 1798741086.4715211,
    "ok": true,
    "id": "6b369c5357624d7ef7541bab"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "SnappyAffluentHerbsRitzMitz-Rzs03lT6ktI-zXjL",
+   "ts": 1798742302.215806,
+   "ok": true,
+   "id": "6b36a114897ea2906637a348"
   }
  ],
  "hype": {},
