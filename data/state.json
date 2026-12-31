@@ -345,30 +345,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AgileArtisticThymeResidentSleeper-46lAw4ZNzOAqKyyp.mp4",
    "fehler": "zu alt"
   },
-  "WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo": {
-   "id": "WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo",
-   "seit": 1797488651.5739157,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "Marli geht als Duke dennis ins E date",
-   "url": "https://www.twitch.tv/marli/clip/WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo",
-   "views": 130,
-   "score": 10.833333333333334,
-   "erstellt": "2026-12-15T20:31:46Z",
-   "aktualisiert": 1797504416.269018,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo.mp4",
-   "dauer": 18.026,
-   "layout": "blur",
-   "transkript": "Ähm... mein Gott. Hey man Gina. W -when are we going to of We're at the best of time. We're at the best of time the top of the... Haha! hey!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Marli geht als Duke dennis ins E date 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Marli geht als Duke dennis ins E date | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo.mp4"
-  },
   "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih": {
    "id": "FrozenAmorphousBeaverGingerPower-pW8KYhU3u43yXuih",
    "seit": 1797506823.4607852,
@@ -15402,13 +15378,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "WimpyEasyWolverineKappa-8JmNueKFMf0eKuZo",
-   "ts": 1797504416.2690036,
-   "ok": true,
-   "id": "6b23bd968cfd9177f928bd43"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "NurturingAntsyFungusBigBrother-RHBNXkvWZnlKP3Ag",
