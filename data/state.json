@@ -15357,7 +15357,7 @@
   "RudeWonderfulFerretVoteNay-SCZ7vwOo7VnksGRJ": {
    "id": "RudeWonderfulFerretVoteNay-SCZ7vwOo7VnksGRJ",
    "seit": 1798698484.1188242,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "meisterklasse",
@@ -15365,12 +15365,14 @@
    "views": 169,
    "score": 12.518518518518519,
    "erstellt": "2026-12-30T21:36:44Z",
-   "aktualisiert": 1798698561.8536887,
+   "aktualisiert": 1798702381.152937,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_RudeWonderfulFerretVoteNay-SCZ7vwOo7VnksGRJ.mp4",
    "dauer": 59.993267,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17480,6 +17482,13 @@
    "ts": 1798697279.5541046,
    "ok": true,
    "id": "6b35f1352d966fc1e305b7ba"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "RudeWonderfulFerretVoteNay-SCZ7vwOo7VnksGRJ",
+   "ts": 1798702381.1529224,
+   "ok": true,
+   "id": "6b360522bb0f54f22dbbef9d"
   }
  ],
  "hype": {},
