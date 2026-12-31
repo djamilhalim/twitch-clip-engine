@@ -326,30 +326,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_KnottyFastIguanaLitty-Ki0-HRL9YYh6j2cb.mp4",
    "fehler": "zu alt"
   },
-  "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq": {
-   "id": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
-   "seit": 1797523601.6269255,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "kevin tod und greif auch",
-   "url": "https://www.twitch.tv/papaplatte/clip/VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
-   "views": 461,
-   "score": 7.203125,
-   "erstellt": "2026-12-15T21:00:10Z",
-   "aktualisiert": 1797527539.4586844,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq.mp4",
-   "dauer": 23.552,
-   "layout": "blur",
-   "transkript": "Bro hat erwischt bitte ich sein ernst sein ich schwöre dieser perfekte greif gekackt gekackt Jungs. I'm sorry",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Kevin tod und greif auch 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Kevin tod und greif auch | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq.mp4"
-  },
   "ColdAmazonianCakeFloof-tMKclk4XfM25YweL": {
    "id": "ColdAmazonianCakeFloof-tMKclk4XfM25YweL",
    "seit": 1797523651.1459036,
@@ -15222,7 +15198,7 @@
   "DeliciousNastyWerewolfChefFrank-iJFCMjZcmVx9fVOV": {
    "id": "DeliciousNastyWerewolfChefFrank-iJFCMjZcmVx9fVOV",
    "seit": 1798726073.5970871,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "JUMPSCARE WILLI",
@@ -15230,12 +15206,14 @@
    "views": 206,
    "score": 11.771428571428572,
    "erstellt": "2026-12-31T02:25:28Z",
-   "aktualisiert": 1798726114.3084676,
+   "aktualisiert": 1798737288.2572658,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_DeliciousNastyWerewolfChefFrank-iJFCMjZcmVx9fVOV.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Oh mein Gott, Bruder, das ist zu viel. Oh mein Gott, Bruder, bleib! Nein! Nein! nicht.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "JUMPSCARE WILLI 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "JUMPSCARE WILLI | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15355,13 +15333,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "VenomousFairPrariedogAMPEnergy-eApwB1tieL0rEkuq",
-   "ts": 1797527539.458652,
-   "ok": true,
-   "id": "6b2417e8917ccef3f2e35164"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "ColdAmazonianCakeFloof-tMKclk4XfM25YweL",
@@ -17391,6 +17362,13 @@
    "ts": 1798732415.988528,
    "ok": true,
    "id": "6b367a7e5871fb99d5efc67f"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeliciousNastyWerewolfChefFrank-iJFCMjZcmVx9fVOV",
+   "ts": 1798737288.2572515,
+   "ok": true,
+   "id": "6b368d7d1ce30ac4b795b3b2"
   }
  ],
  "hype": {},
