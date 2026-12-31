@@ -1,29 +1,5 @@
 {
  "clips": {
-  "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-": {
-   "id": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
-   "seit": 1797506858.2624562,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonMusic #Werbung",
-   "url": "https://www.twitch.tv/alibumayetv/clip/CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
-   "views": 28,
-   "score": 11.2,
-   "erstellt": "2026-12-16T17:44:57Z",
-   "aktualisiert": 1797538535.0557146,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_CreativeExcitedEggStrawBeary-M9msCr04obt8idP-.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "ist sind gefüttert. sind bisschen geballert. Warte mal, ich es jetzt. nein. komm! Willst du jibbeln? Nein, nein, nein. Nein? Nein, nein, nein. Nein, du jibbeln, Danke. ey! Wir machen ein paar Fotos. auf locker, kommt einfach. Kommt einfach.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonMusic #Werbung 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "PALMEN AUS PLASTIK PRESHOW IRL STREAM AUS DER LANXESS ARENA KÖLN I !AmazonM… | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_CreativeExcitedEggStrawBeary-M9msCr04obt8idP-.mp4"
-  },
   "PleasantSmellyClintmullinsTheRinger-ot0QyhuT--0yk9qL": {
    "id": "PleasantSmellyClintmullinsTheRinger-ot0QyhuT--0yk9qL",
    "seit": 1797506911.6798098,
@@ -15243,7 +15219,7 @@
   "YawningAltruisticSushiJonCarnage-7_2y3Ni-N3J9eCXH": {
    "id": "YawningAltruisticSushiJonCarnage-7_2y3Ni-N3J9eCXH",
    "seit": 1798738581.188075,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Little Shit Farm mit Rumathra! 20 Uhr XXL Opening! Road to Godpack!    !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -15251,12 +15227,14 @@
    "views": 39,
    "score": 4.588235294117647,
    "erstellt": "2026-12-30T17:50:32Z",
-   "aktualisiert": 1798738656.1729403,
+   "aktualisiert": 1798748412.0227363,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_YawningAltruisticSushiJonCarnage-7_2y3Ni-N3J9eCXH.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Little Shit Farm mit Rumathra! 20 Uhr XXL Opening! Road to Godpack! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Little Shit Farm mit Rumathra! 20 Uhr XXL Opening! Road to Godpack! !ESN !Wolt… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15312,13 +15290,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CreativeExcitedEggStrawBeary-M9msCr04obt8idP-",
-   "ts": 1797538535.0556993,
-   "ok": true,
-   "id": "6b2442dc27adaf6de52930b4"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PiercingDistinctKaleTinyFace-YoaOFaEjmyMds7_t",
@@ -17348,6 +17319,13 @@
    "ts": 1798745993.0188355,
    "ok": true,
    "id": "6b36af87bb0f54f22d0cc1ec"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "YawningAltruisticSushiJonCarnage-7_2y3Ni-N3J9eCXH",
+   "ts": 1798748412.0227213,
+   "ok": true,
+   "id": "6b36b8f1897ea29066430a00"
   }
  ],
  "hype": {},
