@@ -15311,7 +15311,7 @@
   "TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu": {
    "id": "TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu",
    "seit": 1798827712.812174,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "die bullen",
@@ -15319,12 +15319,14 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2027-01-01T16:54:05Z",
-   "aktualisiert": 1798827857.025916,
+   "aktualisiert": 1798832772.9414952,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu.mp4",
    "dauer": 60.0,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Die bullen 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Die bullen | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -17392,6 +17394,13 @@
    "ts": 1798830353.4698465,
    "ok": true,
    "id": "6b37f9077dc5efb273640663"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu",
+   "ts": 1798832772.941479,
+   "ok": true,
+   "id": "6b38027a392b2fb2d3e039c7"
   }
  ],
  "hype": {},
