@@ -301,30 +301,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ.mp4",
    "fehler": "zu alt"
   },
-  "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm": {
-   "id": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
-   "seit": 1797620840.2701616,
-   "status": "gepostet",
-   "streamer": "sidneyeweka",
-   "quelle": "fokus",
-   "titel": "Sidney kann nicht mehr schießen? - Verletzung",
-   "url": "https://www.twitch.tv/sidneyeweka/clip/AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
-   "views": 14,
-   "score": 2.0,
-   "erstellt": "2026-12-17T20:30:01Z",
-   "aktualisiert": 1797623328.7234626,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm.mp4",
-   "dauer": 30.0,
-   "layout": "blur",
-   "transkript": "Maus stopfen. Das Ding ist, nach meiner Verletzung, ich fühle mich nicht mehr so konfident. Und dann würde er gewinnen kann nicht tanken. würde nicht tanken gegen mich. Ich bin nicht mehr echt seit Verletzungen. Ich kann nicht mehr schießen. Jonas sagt für 53 Monate. wenn ich gegen Dann würde er so nerven, obwohl ich fühle ja trotzdem doch. Ich fühle trotzdem doch 2 -1 dann. Dann würde er auf einmal doch ...",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Sidney kann nicht mehr schießen? - Verletzung 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Sidney kann nicht mehr schießen? - Verletzung | SidneyEweka #shorts",
-   "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm.mp4"
-  },
   "ArborealMoistDuckEleGiggle-09FZnEs23kd2Gt-t": {
    "id": "ArborealMoistDuckEleGiggle-09FZnEs23kd2Gt-t",
    "seit": 1797635444.5073426,
@@ -14875,7 +14851,7 @@
   "AmorphousKathishBaguetteTakeNRG-ygo-XRKxzQvm8JLa": {
    "id": "AmorphousKathishBaguetteTakeNRG-ygo-XRKxzQvm8JLa",
    "seit": 1798805125.5711992,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "papaplatte",
    "quelle": "fokus",
    "titel": "was macht bro dahinten?",
@@ -14883,12 +14859,14 @@
    "views": 90,
    "score": 5.625,
    "erstellt": "2026-12-30T17:44:33Z",
-   "aktualisiert": 1798805148.6139345,
+   "aktualisiert": 1798834026.9066486,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_AmorphousKathishBaguetteTakeNRG-ygo-XRKxzQvm8JLa.mp4",
    "dauer": 16.863,
    "layout": "blur",
    "transkript": "kleiner Tipp kannst mal schauen ob du bei dir irgendeinen schrank so bodenträger drin hast die sind meistens fünf millimeter sind die bodenträger diese dinger die bei einem schrank so diese platten halten ist das",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Was macht bro dahinten? 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Was macht bro dahinten? | Papaplatte #shorts",
    "broadcaster_name": "Papaplatte",
@@ -15358,13 +15336,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
-   "ts": 1797623328.7234378,
-   "ok": true,
-   "id": "6b258e16e7c97fdf6b2fd1e0"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k",
@@ -17401,6 +17372,13 @@
    "ts": 1798832772.941479,
    "ok": true,
    "id": "6b38027a392b2fb2d3e039c7"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AmorphousKathishBaguetteTakeNRG-ygo-XRKxzQvm8JLa",
+   "ts": 1798834026.9066331,
+   "ok": true,
+   "id": "6b3807655491fab3505489f4"
   }
  ],
  "hype": {},
