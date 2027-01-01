@@ -15353,6 +15353,30 @@
    "yt_titel": "Die bullen | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu.mp4"
+  },
+  "ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA": {
+   "id": "ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA",
+   "seit": 1798830275.8096042,
+   "status": "gepostet",
+   "streamer": "marli",
+   "quelle": "fokus",
+   "titel": "Alte Bilder",
+   "url": "https://www.twitch.tv/marli/clip/ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA",
+   "views": 13,
+   "score": 2.888888888888889,
+   "erstellt": "2027-01-01T11:45:51Z",
+   "aktualisiert": 1798830353.469861,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA.mp4",
+   "dauer": 37.525,
+   "layout": "blur",
+   "transkript": "Ja, da war die noch gut. Da war die noch gut. Ist es nicht gut, wenn jetzt rauswechst? Nein. Oh. Wann war das? 2000... das war... Oh mein Gott, es 2023 Ende. war ehrlich. Das ist besser. Aber warte, ich steig jetzt eine, wo ich breit bin. Echt? Das warst du? Ja, natürlich bin ich das. Krass. Guck, selbe Tattoo. Decker, das ist krank. Wenn der Unterschied so verrückt ist, dass die Leute nicht glauben, dass du das bist. Aber warum gehst du nicht mehr ins Gym?",
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
+   "caption": "Alte Bilder 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Alte Bilder | marli #shorts",
+   "broadcaster_name": "marli",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA.mp4"
   }
  },
  "posts": [
@@ -17392,6 +17416,13 @@
    "ts": 1798829071.9307446,
    "ok": true,
    "id": "6b37f405392b2fb2d3d9364c"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ColorfulUglyBatImGlitch-5UX4l80KJEJX1kFA",
+   "ts": 1798830353.4698465,
+   "ok": true,
+   "id": "6b37f9077dc5efb273640663"
   }
  ],
  "hype": {},
