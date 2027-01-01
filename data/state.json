@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PowerfulJazzyBeanBudBlast-Px84wFRB-etlrUoL.mp4",
    "fehler": "zu alt"
   },
-  "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd": {
-   "id": "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
-   "seit": 1797575738.1458995,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "rohat eifi",
-   "url": "https://www.twitch.tv/coachlim/clip/PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
-   "views": 85,
-   "score": 24.285714285714285,
-   "erstellt": "2026-12-17T21:50:40Z",
-   "aktualisiert": 1797579501.1647315,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd.mp4",
-   "dauer": 49.466083,
-   "layout": "blur",
-   "transkript": "ist meine Frage, die streamen gerade so spät, ist 23 Uhr. Meinst du, der fährt noch nach Hause? bin tot. Manche erfährt noch nach Hause, nachdem die gebacken haben? Und er hat doch Herpes an Lippe. Ui. Gute Frage,",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Rohat eifi 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Rohat eifi | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd.mp4"
-  },
   "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU": {
    "id": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
    "seit": 1797575791.7363338,
@@ -15379,7 +15355,7 @@
   "BrainyCalmPheasantSmoocherZ-tOX_zCxTg4DSDKU_": {
    "id": "BrainyCalmPheasantSmoocherZ-tOX_zCxTg4DSDKU_",
    "seit": 1798785430.0065107,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "rohat",
@@ -15387,12 +15363,14 @@
    "views": 31,
    "score": 4.769230769230769,
    "erstellt": "2026-12-30T21:35:12Z",
-   "aktualisiert": 1798785479.5683265,
+   "aktualisiert": 1798789232.5953448,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BrainyCalmPheasantSmoocherZ-tOX_zCxTg4DSDKU_.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Ja, war nicht so schlecht. Okay. Okay. Ich hab hochgeschossen, oder? Ja, du hast Deckel geschossen. muss nach hinten. nochmal probieren? Ja, nochmal. Gibt nochmal. Ja, war schon...",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der Chat ist tot 💀 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | marli #shorts",
    "broadcaster_name": "marli",
@@ -15444,13 +15422,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
-   "ts": 1797579501.1647205,
-   "ok": true,
-   "id": "6b24e2eb081fd37b14ae4da3"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
@@ -17480,6 +17451,13 @@
    "ts": 1798784153.5210862,
    "ok": true,
    "id": "6b37448f85d68a419c0c5c78"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BrainyCalmPheasantSmoocherZ-tOX_zCxTg4DSDKU_",
+   "ts": 1798789232.5953271,
+   "ok": true,
+   "id": "6b3758667dc5efb273190b00"
   }
  ],
  "hype": {},
