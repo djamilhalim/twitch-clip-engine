@@ -279,30 +279,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4",
    "fehler": "zu alt"
   },
-  "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz": {
-   "id": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
-   "seit": 1797603407.0046422,
-   "status": "gepostet",
-   "streamer": "marli",
-   "quelle": "fokus",
-   "titel": "tim hahaha",
-   "url": "https://www.twitch.tv/marli/clip/DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
-   "views": 73,
-   "score": 7.684210526315789,
-   "erstellt": "2026-12-17T17:49:24Z",
-   "aktualisiert": 1797617047.8307252,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz.mp4",
-   "dauer": 19.904,
-   "layout": "blur",
-   "transkript": "nein, nein, nein, das ist Luxus -Wixeln. glaube du bist... Hey, hey, Adi auch beim Luxus -Wixeln mit auf... auf Monte -Event? Nee, ich glaube nicht, bro. Ich glaube nicht. Bro! Junge, Luxus -Wixeln ist das Beste!",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Tim hahaha 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Tim hahaha | marli #shorts",
-   "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz.mp4"
-  },
   "GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA": {
    "id": "GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA",
    "seit": 1797603435.3607476,
@@ -15377,16 +15353,53 @@
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_BlindingDiligentEggplantLeeroyJenkins-KRrRYtEqvPSjWxco.mp4"
+  },
+  "ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI": {
+   "id": "ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI",
+   "seit": 1798827658.3400564,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "vtdwa",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI",
+   "views": 9,
+   "score": 3.6,
+   "erstellt": "2027-01-01T16:44:28Z",
+   "aktualisiert": 1798827712.7912905,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI.mp4",
+   "dauer": 31.207007,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI.mp4"
+  },
+  "TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu": {
+   "id": "TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu",
+   "seit": 1798827712.812174,
+   "status": "warteschlange",
+   "streamer": "sidneyeweka",
+   "quelle": "fokus",
+   "titel": "die bullen",
+   "url": "https://www.twitch.tv/sidneyeweka/clip/TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu",
+   "views": 8,
+   "score": 3.2,
+   "erstellt": "2027-01-01T16:54:05Z",
+   "aktualisiert": 1798827857.025916,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu.mp4",
+   "dauer": 60.0,
+   "layout": "blur",
+   "transkript": "",
+   "gepostet_auf": [],
+   "caption": "Die bullen 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Die bullen | SidneyEweka #shorts",
+   "broadcaster_name": "SidneyEweka",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_TiredEmpathicPorcupineArsonNoSexy-lyH99aieykWmZYgu.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
-   "ts": 1797617047.8307016,
-   "ok": true,
-   "id": "6b25758d44cf8408dad7e87d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw",
