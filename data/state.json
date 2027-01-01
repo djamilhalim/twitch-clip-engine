@@ -279,30 +279,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4",
    "fehler": "zu alt"
   },
-  "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ": {
-   "id": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
-   "seit": 1797603311.8145406,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "iska",
-   "url": "https://www.twitch.tv/xrohat/clip/AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
-   "views": 52,
-   "score": 8.0,
-   "erstellt": "2026-12-17T19:01:33Z",
-   "aktualisiert": 1797609527.4586399,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ.mp4",
-   "dauer": 59.993267,
-   "layout": "blur",
-   "transkript": "Oder er ist Diktator Modus gerade. Guck aus Arm das ist die Aufgabe von einem Mann. Sogar Sedat ist schockiert. Ehre des Zuhause zu beschützen. Warte, warte, warte. Auch eine Frau, Ehre Zaun Schön, Ich küsst deine Meinung, aber deine Meinung kannst du gerade durchkriegen. Weil das ist die Aufgabe von einem Mann.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "xRohat kann nicht mehr 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "xRohat kann nicht mehr | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ.mp4"
-  },
   "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz": {
    "id": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
    "seit": 1797603407.0046422,
@@ -15377,16 +15353,31 @@
    "yt_titel": "Ich hab ganix gemakt | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_CuteSpunkyMilkM4xHeh-wDZKkL7u3m0yDPz3.mp4"
+  },
+  "BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM": {
+   "id": "BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM",
+   "seit": 1798820246.5935621,
+   "status": "warteschlange",
+   "streamer": "eliasn97",
+   "quelle": "fokus",
+   "titel": "clip",
+   "url": "https://www.twitch.tv/eliasn97/clip/BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM",
+   "views": 76,
+   "score": 4.903225806451613,
+   "erstellt": "2026-12-30T18:06:05Z",
+   "aktualisiert": 1798820301.404283,
+   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM.mp4",
+   "dauer": 30.016,
+   "layout": "blur",
+   "transkript": "Community Sauer. Versteht ihr das? Ganz einfaches Konstrukt. Hab geklippt. Und das passiert mit allem, was du sagst. Stimmt aber. Also, aber ich hab einen Satz gesagt, in dem ich den Burger gelobt habe, aber darauf hingewiesen hab, dass ich Pizza besser finde. Aber es wird dann geklippt. Pizza ist besser als Burger. Und das wird hochgeladen, weil das funktioniert besser.",
+   "gepostet_auf": [],
+   "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
+   "yt_titel": "Das war knapp… | eliasn97 #shorts",
+   "broadcaster_name": "eliasn97",
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM.mp4"
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
-   "ts": 1797609527.4586253,
-   "ok": true,
-   "id": "6b2558361e0027272aa50c0d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
