@@ -322,30 +322,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_PowerfulJazzyBeanBudBlast-Px84wFRB-etlrUoL.mp4",
    "fehler": "zu alt"
   },
-  "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU": {
-   "id": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
-   "seit": 1797575791.7363338,
-   "status": "gepostet",
-   "streamer": "mertabimula",
-   "quelle": "fokus",
-   "titel": "LANDUNG MLO MERT",
-   "url": "https://www.twitch.tv/mertabimula/clip/CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
-   "views": 100,
-   "score": 12.5,
-   "erstellt": "2026-12-17T20:17:36Z",
-   "aktualisiert": 1797585528.3028216,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "LANDUNG MLO MERT 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "LANDUNG MLO MERT | mertabimula #shorts",
-   "broadcaster_name": "mertabimula",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU.mp4"
-  },
   "PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN": {
    "id": "PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN",
    "seit": 1797575826.6044345,
@@ -15424,13 +15400,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "CreativeManlyLardDatSheffy-sG0Hz-21lMYTD-OU",
-   "ts": 1797585528.302807,
-   "ok": true,
-   "id": "6b24fa6eb91efb231728ee57"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM",
