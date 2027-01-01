@@ -15335,7 +15335,7 @@
   "CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3": {
    "id": "CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3",
    "seit": 1798811611.9447856,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Clash of Clans F2P Projekt",
@@ -15343,12 +15343,14 @@
    "views": 51,
    "score": 8.5,
    "erstellt": "2027-01-01T11:59:16Z",
-   "aktualisiert": 1798811683.8057113,
+   "aktualisiert": 1798812983.6281986,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "dann holen wir da 25 Streamer oder sowas ran und machen ein großes Projekt und jeder kann mit seiner Community zocken und und und wird ein Riesend Ding das ist aber jetzt im Aufbau dauert das ein bisschen länger als wenn wir einfach spontan starten wenn wir starten Es haben wir schon sehr viele Leute angeschrieben die Bock haben kriege ich da betreien 100 ich Damit es auch schon andere Leute angst, dass sie nicht dabei sind ich werde kein vergessen über die weihnachtstag aber auch keiner gearbeitet deswegen es dabei da kommt heute noch ein opening nein heute kommt kein opening aber",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Clash of Clans F2P Projekt 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Clash of Clans F2P Projekt | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -17458,6 +17460,13 @@
    "ts": 1798810407.4462779,
    "ok": true,
    "id": "6b37ab265491fab350276d84"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3",
+   "ts": 1798812983.6281836,
+   "ok": true,
+   "id": "6b37b52d4ded4d9c91f95010"
   }
  ],
  "hype": {},
