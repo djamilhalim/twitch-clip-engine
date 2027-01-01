@@ -1,28 +1,5 @@
 {
  "clips": {
-  "RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC": {
-   "id": "RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC",
-   "seit": 1797512142.9681137,
-   "status": "verworfen",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "maltawitz",
-   "url": "https://www.twitch.tv/eliasn97/clip/RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC",
-   "views": 274,
-   "score": 12.454545454545455,
-   "erstellt": "2026-12-16T16:34:42Z",
-   "aktualisiert": 1797556230.7012184,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC.mp4",
-   "dauer": 15.383333,
-   "layout": "blur",
-   "transkript": "Panne wird auch jetzt, also er ist dann schon weg. Also auch nicht mehr in diesem Land. So wie ich das verstanden habe. Also am Samstag wird Tobi durchs Spiel mit Dennis und Edis leiten. Und dann",
-   "gepostet_auf": [],
-   "caption": "Niemand war bereit dafür 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RenownedCharmingGooseArgieB8-JxAe_WcYMK949itC.mp4",
-   "fehler": "zu alt"
-  },
   "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g": {
    "id": "GrossCooperativeMangoItsBoshyTime-5eFemZADwuUt970g",
    "seit": 1797513530.3538768,
@@ -14762,7 +14739,7 @@
   "NurturingAmorphousGoatBatChest-xAzXqlbYeQgRtRdE": {
    "id": "NurturingAmorphousGoatBatChest-xAzXqlbYeQgRtRdE",
    "seit": 1798722186.260437,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "magnetisch",
@@ -14770,7 +14747,7 @@
    "views": 19,
    "score": 6.333333333333333,
    "erstellt": "2026-12-30T15:15:07Z",
-   "aktualisiert": 1798722212.033454,
+   "aktualisiert": 1798765841.7152348,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_NurturingAmorphousGoatBatChest-xAzXqlbYeQgRtRdE.mp4",
    "dauer": 16.138005,
    "layout": "blur",
@@ -14779,12 +14756,13 @@
    "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_NurturingAmorphousGoatBatChest-xAzXqlbYeQgRtRdE.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/sidneyeweka_NurturingAmorphousGoatBatChest-xAzXqlbYeQgRtRdE.mp4",
+   "fehler": "zu alt"
   },
   "GloriousCleverAlbatrossKappaRoss-Zenl-_B3bfxsZyIM": {
    "id": "GloriousCleverAlbatrossKappaRoss-Zenl-_B3bfxsZyIM",
    "seit": 1798722212.0496166,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "1",
@@ -14792,7 +14770,7 @@
    "views": 55,
    "score": 5.7894736842105265,
    "erstellt": "2026-12-29T19:09:47Z",
-   "aktualisiert": 1798722278.533223,
+   "aktualisiert": 1798765841.7152376,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_GloriousCleverAlbatrossKappaRoss-Zenl-_B3bfxsZyIM.mp4",
    "dauer": 44.629,
    "layout": "blur",
@@ -14801,12 +14779,13 @@
    "caption": "Niemand war bereit dafür 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GloriousCleverAlbatrossKappaRoss-Zenl-_B3bfxsZyIM.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_GloriousCleverAlbatrossKappaRoss-Zenl-_B3bfxsZyIM.mp4",
+   "fehler": "zu alt"
   },
   "ShyAbnegateCasetteKappa-85Fnfmce5491E6-n": {
    "id": "ShyAbnegateCasetteKappa-85Fnfmce5491E6-n",
    "seit": 1798722278.5494893,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "Die reden 3 sprachen in einem satz",
@@ -14814,7 +14793,7 @@
    "views": 57,
    "score": 5.7,
    "erstellt": "2026-12-30T17:28:52Z",
-   "aktualisiert": 1798722321.9697392,
+   "aktualisiert": 1798765841.7152402,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_ShyAbnegateCasetteKappa-85Fnfmce5491E6-n.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14823,7 +14802,8 @@
    "caption": "Die reden 3 sprachen in einem satz 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Die reden 3 sprachen in einem satz | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ShyAbnegateCasetteKappa-85Fnfmce5491E6-n.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_ShyAbnegateCasetteKappa-85Fnfmce5491E6-n.mp4",
+   "fehler": "zu alt"
   },
   "MagnificentSwissBasenjiBudBlast-jk4UvK358do10pKt": {
    "id": "MagnificentSwissBasenjiBudBlast-jk4UvK358do10pKt",
