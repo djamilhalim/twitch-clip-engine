@@ -14834,7 +14834,7 @@
   "BlitheOilyWrenchWutFace-ZF1byQFPtBJddoar": {
    "id": "BlitheOilyWrenchWutFace-ZF1byQFPtBJddoar",
    "seit": 1798726114.3253229,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "tasty nike oberteil",
@@ -14842,7 +14842,7 @@
    "views": 51,
    "score": 5.666666666666667,
    "erstellt": "2026-12-29T21:15:01Z",
-   "aktualisiert": 1798726160.9115741,
+   "aktualisiert": 1798769663.2011638,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_BlitheOilyWrenchWutFace-ZF1byQFPtBJddoar.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14851,7 +14851,8 @@
    "caption": "Tasty nike oberteil 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Tasty nike oberteil | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlitheOilyWrenchWutFace-ZF1byQFPtBJddoar.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_BlitheOilyWrenchWutFace-ZF1byQFPtBJddoar.mp4",
+   "fehler": "zu alt"
   },
   "AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta": {
    "id": "AwkwardWanderingCattleKreygasm-h1HE88RHJpj81lta",
