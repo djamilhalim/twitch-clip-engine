@@ -14882,7 +14882,7 @@
   "AthleticSucculentEyeballBibleThump--gNlDUTBH39VBYz4": {
    "id": "AthleticSucculentEyeballBibleThump--gNlDUTBH39VBYz4",
    "seit": 1798729903.634218,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Elquaria Feuerball",
@@ -14890,7 +14890,7 @@
    "views": 43,
    "score": 4.777777777777778,
    "erstellt": "2026-12-31T09:38:13Z",
-   "aktualisiert": 1798729965.6624603,
+   "aktualisiert": 1798773273.8122902,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AthleticSucculentEyeballBibleThump--gNlDUTBH39VBYz4.mp4",
    "dauer": 44.266667,
    "layout": "blur",
@@ -14899,12 +14899,13 @@
    "caption": "Elquaria Feuerball 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Elquaria Feuerball | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AthleticSucculentEyeballBibleThump--gNlDUTBH39VBYz4.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_AthleticSucculentEyeballBibleThump--gNlDUTBH39VBYz4.mp4",
+   "fehler": "zu alt"
   },
   "RefinedGoodGarlicPipeHype-ilqJvrcY3ofDzpXY": {
    "id": "RefinedGoodGarlicPipeHype-ilqJvrcY3ofDzpXY",
    "seit": 1798729965.678883,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "daw",
@@ -14912,7 +14913,7 @@
    "views": 49,
    "score": 4.260869565217392,
    "erstellt": "2026-12-30T19:28:11Z",
-   "aktualisiert": 1798730006.1425858,
+   "aktualisiert": 1798773273.8122933,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RefinedGoodGarlicPipeHype-ilqJvrcY3ofDzpXY.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14921,7 +14922,8 @@
    "caption": "xRohat eskaliert komplett 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat eskaliert komplett | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RefinedGoodGarlicPipeHype-ilqJvrcY3ofDzpXY.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RefinedGoodGarlicPipeHype-ilqJvrcY3ofDzpXY.mp4",
+   "fehler": "zu alt"
   },
   "FlirtyPopularCobblerBrainSlug-ASto7wEcliqFoPtQ": {
    "id": "FlirtyPopularCobblerBrainSlug-ASto7wEcliqFoPtQ",
