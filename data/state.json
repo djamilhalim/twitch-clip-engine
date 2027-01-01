@@ -326,30 +326,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA.mp4",
    "fehler": "zu alt"
   },
-  "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV": {
-   "id": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
-   "seit": 1797610807.3868532,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "Ich bin ein...",
-   "url": "https://www.twitch.tv/eliasn97/clip/AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
-   "views": 112,
-   "score": 7.225806451612903,
-   "erstellt": "2026-12-18T01:10:15Z",
-   "aktualisiert": 1797615831.517667,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV.mp4",
-   "dauer": 23.6,
-   "layout": "blur",
-   "transkript": "Wenn man SCRG macht und da muss man rechte Maustaste, wenn ich einen mit diesem Pyroman gekillt habe, ist das korrekt? Gut. Ich bin Hurensohn. Das ist korrekt. musst das füllen. nein, nein! nein! du hast jetzt mal die eigene Medizin bekommen, Eli. Ja, aber ich antworte manchmal nicht, weil ich nicht weiß, wie es geht.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ich bin ein... 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ich bin ein... | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV.mp4"
-  },
   "FancyVastUdonShadyLulu-VOjdmijDZylTiFyo": {
    "id": "FancyVastUdonShadyLulu-VOjdmijDZylTiFyo",
    "seit": 1797610837.960757,
@@ -15381,7 +15357,7 @@
   "BlindingDiligentEggplantLeeroyJenkins-KRrRYtEqvPSjWxco": {
    "id": "BlindingDiligentEggplantLeeroyJenkins-KRrRYtEqvPSjWxco",
    "seit": 1798825174.740448,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "bn",
@@ -15389,12 +15365,14 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2027-01-01T16:54:42Z",
-   "aktualisiert": 1798825232.8058746,
+   "aktualisiert": 1798826454.0603762,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_BlindingDiligentEggplantLeeroyJenkins-KRrRYtEqvPSjWxco.mp4",
    "dauer": 29.511995,
    "layout": "blur",
    "transkript": "Einfach Ruili vor der Polizei! Aus Versehen! Aus Versehen? Versehen! Na ja, aber irgendwie Ich glaub die haben andere Probleme, die wollen... Polizisten, darf man das sagen? Das Tierwort? Ruili machen ohne dass es vor der Polizei ist. Das stimmt allerdings auch, ja? Jungs werden wieder Jungs durchsucht, stehen an der Wand. Alter! Ja, ich glaube, ich lass es mit Ruilis. Hab ich grad das B -Wort gesagt? Oder werde ich da in der schenken? Alter, Olli! Vorsicht, da fliegt was?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "SidneyEweka rastet komplett aus 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "SidneyEweka rastet komplett aus | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15402,13 +15380,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
-   "ts": 1797615831.517643,
-   "ok": true,
-   "id": "6b2570cd44cf8408dad61edb"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DoubtfulKitschyMartenWholeWheat-1HfC9HBiuPCdyhSz",
@@ -17445,6 +17416,13 @@
    "ts": 1798825245.2300913,
    "ok": true,
    "id": "6b37e5124ded4d9c91109a16"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BlindingDiligentEggplantLeeroyJenkins-KRrRYtEqvPSjWxco",
+   "ts": 1798826454.0603597,
+   "ok": true,
+   "id": "6b37e9d3bb0f54f22d907b46"
   }
  ],
  "hype": {},
