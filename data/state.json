@@ -14759,7 +14759,7 @@
   "StupidSneakyBubbleteaSuperVinlin-Ksg5hnD45govMajr": {
    "id": "StupidSneakyBubbleteaSuperVinlin-Ksg5hnD45govMajr",
    "seit": 1798803822.3139544,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "wasn dit hier",
@@ -14767,12 +14767,14 @@
    "views": 58,
    "score": 6.105263157894737,
    "erstellt": "2026-12-31T11:42:20Z",
-   "aktualisiert": 1798803843.5675077,
+   "aktualisiert": 1798840053.112587,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_StupidSneakyBubbleteaSuperVinlin-Ksg5hnD45govMajr.mp4",
    "dauer": 16.449767,
    "layout": "blur",
    "transkript": "was ist jetzt los? Was ist denn los? was ist los? für die Jungs! du warst schon. Du weißt noch, ich liebe das über alles. Willst du? Was ist das?",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Wasn dit hier 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Wasn dit hier | xRohat #shorts",
    "broadcaster_name": "xRohat",
@@ -17348,6 +17350,13 @@
    "ts": 1798834026.9066331,
    "ok": true,
    "id": "6b3807655491fab3505489f4"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "StupidSneakyBubbleteaSuperVinlin-Ksg5hnD45govMajr",
+   "ts": 1798840053.112572,
+   "ok": true,
+   "id": "6b381eea4ded4d9c912c21a7"
   }
  ],
  "hype": {},
