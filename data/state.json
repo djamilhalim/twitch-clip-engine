@@ -303,30 +303,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_OutstandingTawdryRaisinKAPOW-VOXxi57v4evC2t5l.mp4",
    "fehler": "zu alt"
   },
-  "IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9": {
-   "id": "IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9",
-   "seit": 1797603280.7839417,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "oaja",
-   "url": "https://www.twitch.tv/coachlim/clip/IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9",
-   "views": 54,
-   "score": 15.428571428571429,
-   "erstellt": "2026-12-17T20:53:47Z",
-   "aktualisiert": 1797603494.078425,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "Warte mal, wer ist jetzt uns? Wer ist jetzt uns? Weil im Podcast wurde strinkt abgegriffen. er gesagt wurde, er gesagt wurde. Wer ist jetzt und wer ist uns? Erne, auf welcher Seite ist Malachie zu Von dieser einen Seite von diesen Menschen, die so viel hier falsch machen, aber erwähnt doch auch, dass es uns gibt. Das sind Sachen, die haben ich in den letzten Tagen erraten.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9.mp4"
-  },
   "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ": {
    "id": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
    "seit": 1797603311.8145406,
@@ -15381,7 +15357,7 @@
   "AbnegateCalmPistachioSaltBae-indvxyMmsa5rbB8C": {
    "id": "AbnegateCalmPistachioSaltBae-indvxyMmsa5rbB8C",
    "seit": 1798811720.6229749,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "willy erschreckt sich bisschen",
@@ -15389,12 +15365,14 @@
    "views": 88,
    "score": 4.756756756756757,
    "erstellt": "2026-12-31T02:26:00Z",
-   "aktualisiert": 1798811755.142019,
+   "aktualisiert": 1798814228.7187002,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_AbnegateCalmPistachioSaltBae-indvxyMmsa5rbB8C.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "Oh mein Gott Bruder, nein! Nein! Nein, niemals! Niemals, Bruder! Oh mein Gott, mein Herz! Oh mein Gott, Bruder! Oh mein Gott, niemals! Oh mein Gott, niemals, Bruder! Ich mach' Oh mein Gott!",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Willy erschreckt sich bisschen 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Willy erschreckt sich bisschen | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -15424,13 +15402,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "IcyKathishMangoEagleEye-0tqBQSuKmtF-hFH9",
-   "ts": 1797603494.078407,
-   "ok": true,
-   "id": "6b25409b920e14824b42ab22"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
@@ -17467,6 +17438,13 @@
    "ts": 1798812983.6281836,
    "ok": true,
    "id": "6b37b52d4ded4d9c91f95010"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AbnegateCalmPistachioSaltBae-indvxyMmsa5rbB8C",
+   "ts": 1798814228.7186835,
+   "ok": true,
+   "id": "6b37ba145871fb99d573f5c2"
   }
  ],
  "hype": {},
