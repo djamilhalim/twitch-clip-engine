@@ -15357,7 +15357,7 @@
   "CuteSpunkyMilkM4xHeh-wDZKkL7u3m0yDPz3": {
    "id": "CuteSpunkyMilkM4xHeh-wDZKkL7u3m0yDPz3",
    "seit": 1798811755.1562514,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "mertabimula",
    "quelle": "fokus",
    "titel": "ich hab ganix gemakt",
@@ -15365,12 +15365,14 @@
    "views": 11,
    "score": 2.0,
    "erstellt": "2026-12-31T19:54:34Z",
-   "aktualisiert": 1798811768.6475418,
+   "aktualisiert": 1798819042.9303887,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/mertabimula_CuteSpunkyMilkM4xHeh-wDZKkL7u3m0yDPz3.mp4",
    "dauer": 10.116667,
    "layout": "blur",
    "transkript": "auch, mach mal rein, der ist sogar gebannt Schwanz, macht den rein den Peach.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Ich hab ganix gemakt 😂\n🎥 mertabimula live auf twitch.tv/mertabimula\n#mertabimula #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ich hab ganix gemakt | mertabimula #shorts",
    "broadcaster_name": "mertabimula",
@@ -17414,6 +17416,13 @@
    "ts": 1798814228.7186835,
    "ok": true,
    "id": "6b37ba145871fb99d573f5c2"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CuteSpunkyMilkM4xHeh-wDZKkL7u3m0yDPz3",
+   "ts": 1798819042.9303722,
+   "ok": true,
+   "id": "6b37cce1392b2fb2d3c44f89"
   }
  ],
  "hype": {},
