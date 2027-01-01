@@ -1,29 +1,5 @@
 {
  "clips": {
-  "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb": {
-   "id": "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb",
-   "seit": 1797549451.8193038,
-   "status": "gepostet",
-   "streamer": "xrohat",
-   "quelle": "fokus",
-   "titel": "Special Events clip at 2h8m58s",
-   "url": "https://www.twitch.tv/xrohat/clip/SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb",
-   "views": 135,
-   "score": 24.545454545454547,
-   "erstellt": "2026-12-16T18:35:02Z",
-   "aktualisiert": 1797574533.911279,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb.mp4",
-   "dauer": 30.016,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Special Events clip at 2h8m58s 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Special Events clip at 2h8m58s | xRohat #shorts",
-   "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb.mp4"
-  },
   "RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0": {
    "id": "RespectfulSuperCucumberArsonNoSexy-SD5HwguZUth-iux0",
    "seit": 1797549499.737615,
@@ -15049,7 +15025,7 @@
   "AffluentElegantNeanderthalTTours-hIbi4elTbNJY18HL": {
    "id": "AffluentElegantNeanderthalTTours-hIbi4elTbNJY18HL",
    "seit": 1798758129.3173056,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Letzter Stream des Jahres! Little Shit Farm! Super geiles Incremental Game!    !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
@@ -15057,12 +15033,14 @@
    "views": 151,
    "score": 25.166666666666668,
    "erstellt": "2026-12-31T16:41:10Z",
-   "aktualisiert": 1798758195.5910735,
+   "aktualisiert": 1798784153.5211031,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_AffluentElegantNeanderthalTTours-hIbi4elTbNJY18HL.mp4",
    "dauer": 60.01,
    "layout": "blur",
    "transkript": "Okay Leute, Scheiße jetzt auch schon nach 17 .30. Das war der letzte Stream des Jahres. Morgen Mittag geht es direkt weiter, 14 Uhr. Danke für den tollen Stream. Das tolle Jahr, super. Ich wünsche euch allen einen fantastischen Rutsch. Ich Kaffee Raiden. Danke auch für die Leute, die schreiben Rutsch. Danke euch auch, euch auch. Nur macht ein Silvester Stream. Das ist natürlich dann gut.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Letzter Stream des Jahres! Little Shit Farm! Super geiles Incremental Game! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Letzter Stream des Jahres! Little Shit Farm! Super geiles Incremental Game! !ES… | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15378,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SaltyArbitraryCurlewFunRun-v4Es3y3RuoudRwTb",
-   "ts": 1797574533.9112642,
-   "ok": true,
-   "id": "6b24cf7b87fe2d6a446fc3d7"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "PlayfulAbnegatePhonePogChamp-BCZIGR7bE1WRSBOd",
@@ -17414,6 +17385,13 @@
    "ts": 1798758261.945629,
    "ok": true,
    "id": "6b36df6b1ce30ac4b7ba0835"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "AffluentElegantNeanderthalTTours-hIbi4elTbNJY18HL",
+   "ts": 1798784153.5210862,
+   "ok": true,
+   "id": "6b37448f85d68a419c0c5c78"
   }
  ],
  "hype": {},
