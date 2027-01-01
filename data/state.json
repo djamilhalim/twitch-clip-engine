@@ -15401,7 +15401,7 @@
   "VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF": {
    "id": "VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF",
    "seit": 1798785565.1797025,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "dwwd",
@@ -15409,12 +15409,14 @@
    "views": 10,
    "score": 4.0,
    "erstellt": "2026-12-31T09:30:15Z",
-   "aktualisiert": 1798785611.698214,
+   "aktualisiert": 1798794117.4487712,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "kann man das nicht checken? bin nicht einmal sass, drei Leute wehen mich. Es ist sane. Es ist sane. Jussef, ey man, es ist sane. Nicht Ali, bitte. Will doch jetzt einfach, komm. schwöre, ich bin ein Uhrensohn. Anders geht das nicht. Ich schwöre auch alles. rechts, ich bin nicht einmal sass für irgend ein Ich machen gar nichts und die Hunde sagen wieder.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Niemand war bereit dafür 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Niemand war bereit dafür | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
@@ -17458,6 +17460,13 @@
    "ts": 1798789232.5953271,
    "ok": true,
    "id": "6b3758667dc5efb273190b00"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF",
+   "ts": 1798794117.4487357,
+   "ok": true,
+   "id": "6b376b7b7dc5efb27320ae5b"
   }
  ],
  "hype": {},
