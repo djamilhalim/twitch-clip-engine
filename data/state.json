@@ -301,30 +301,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/mertabimula_HyperFragileHorseradishCoolStoryBro-gFnxLOzubwj6c7dJ.mp4",
    "fehler": "zu alt"
   },
-  "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V": {
-   "id": "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V",
-   "seit": 1797620664.2434382,
-   "status": "gepostet",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "shirin",
-   "url": "https://www.twitch.tv/coachlim/clip/LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V",
-   "views": 56,
-   "score": 12.444444444444445,
-   "erstellt": "2026-12-17T18:48:15Z",
-   "aktualisiert": 1797620908.5761352,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "sollen sich unterschätzen, weil ich kann tumpen. Hey! Ohne Spaß, ich hoffe, dass irgendjemanden gibt, der auch so über meine Zitate regelt. la, von der Vogelweide geworden. Auch nachdem sie das gesagt hat, guck, wie sie sich zurücklehnt. Die hebt noch einen Tag.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Niemand war bereit dafür 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Niemand war bereit dafür | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V.mp4"
-  },
   "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm": {
    "id": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
    "seit": 1797620840.2701616,
@@ -15380,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V",
-   "ts": 1797620908.5761137,
-   "ok": true,
-   "id": "6b2584aa6fd6c774bcc33e9d"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AthleticFrigidPepperoniPJSugar-GedPOElHbejH6Xgm",
