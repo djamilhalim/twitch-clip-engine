@@ -1,28 +1,5 @@
 {
  "clips": {
-  "PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN": {
-   "id": "PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN",
-   "seit": 1797575826.6044345,
-   "status": "verworfen",
-   "streamer": "coachlim",
-   "quelle": "fokus",
-   "titel": "Gekackt 2",
-   "url": "https://www.twitch.tv/coachlim/clip/PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN",
-   "views": 42,
-   "score": 12.0,
-   "erstellt": "2026-12-18T00:34:18Z",
-   "aktualisiert": 1797619456.4089618,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN.mp4",
-   "dauer": 27.072,
-   "layout": "blur",
-   "transkript": "",
-   "gepostet_auf": [],
-   "caption": "Damit hat coachlim nicht gerechnet 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Damit hat coachlim nicht gerechnet | coachlim #shorts",
-   "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN.mp4",
-   "fehler": "zu alt"
-  },
   "PiercingTenderEyeballBibleThump-rTFhDy4JuRAmQbTJ": {
    "id": "PiercingTenderEyeballBibleThump-rTFhDy4JuRAmQbTJ",
    "seit": 1797595407.119931,
@@ -114,30 +91,6 @@
    "broadcaster_name": "Trymacs",
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/trymacs_CourteousBlightedHerbsHotPokket-xLgRHIlZ7B82BAfb.mp4",
    "fehler": "zu alt"
-  },
-  "OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw": {
-   "id": "OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw",
-   "seit": 1797599286.3046453,
-   "status": "gepostet",
-   "streamer": "papaplatte",
-   "quelle": "fokus",
-   "titel": "random shots auf zarbex",
-   "url": "https://www.twitch.tv/papaplatte/clip/OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw",
-   "views": 260,
-   "score": 10.0,
-   "erstellt": "2026-12-16T19:06:17Z",
-   "aktualisiert": 1797619459.8311775,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/papaplatte_OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw.mp4",
-   "dauer": 12.933333,
-   "layout": "blur",
-   "transkript": "Ihr seid wirklich aufhören wieder zu weil er so komisch ist. Das geht gar nicht. lieber, weil er immer noch so ein komisches Trusten hat. Wir machen alles davon, keine Sorge. Hier kommt hier jeder sein Fett weg. Außer",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Random shots auf zarbex 😂\n🎥 Papaplatte live auf twitch.tv/papaplatte\n#Papaplatte #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Random shots auf zarbex | Papaplatte #shorts",
-   "broadcaster_name": "Papaplatte",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/papaplatte_OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw.mp4"
   },
   "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k": {
    "id": "RacyTenaciousJellyfishAsianGlow-YxvqujhdbAKktH0k",
@@ -14785,7 +14738,7 @@
   "DelightfulFunEggplantOSsloth-Sml-FeCWklzP4ccQ": {
    "id": "DelightfulFunEggplantOSsloth-Sml-FeCWklzP4ccQ",
    "seit": 1798785479.5884945,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli kündigt Ski-Lineup an",
@@ -14793,7 +14746,7 @@
    "views": 28,
    "score": 4.3076923076923075,
    "erstellt": "2026-12-30T13:48:04Z",
-   "aktualisiert": 1798785565.1604156,
+   "aktualisiert": 1798829060.0753686,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_DelightfulFunEggplantOSsloth-Sml-FeCWklzP4ccQ.mp4",
    "dauer": 60.01,
    "layout": "blur",
@@ -14802,7 +14755,8 @@
    "caption": "Marli kündigt Ski-Lineup an 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli kündigt Ski-Lineup an | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DelightfulFunEggplantOSsloth-Sml-FeCWklzP4ccQ.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_DelightfulFunEggplantOSsloth-Sml-FeCWklzP4ccQ.mp4",
+   "fehler": "zu alt"
   },
   "VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF": {
    "id": "VictoriousFilthyTireStoneLightning-S6JnHy7WlbCIEFgF",
@@ -15357,7 +15311,7 @@
   "ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI": {
    "id": "ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI",
    "seit": 1798827658.3400564,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "sidneyeweka",
    "quelle": "fokus",
    "titel": "vtdwa",
@@ -15365,12 +15319,14 @@
    "views": 9,
    "score": 3.6,
    "erstellt": "2027-01-01T16:44:28Z",
-   "aktualisiert": 1798827712.7912905,
+   "aktualisiert": 1798829071.930761,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/sidneyeweka_ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI.mp4",
    "dauer": 31.207007,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Damit hat SidneyEweka nicht gerechnet 😂\n🎥 SidneyEweka live auf twitch.tv/sidneyeweka\n#SidneyEweka #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Damit hat SidneyEweka nicht gerechnet | SidneyEweka #shorts",
    "broadcaster_name": "SidneyEweka",
@@ -15400,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "OpenNiceChamoisResidentSleeper-nl8dYWg5s9RPlDNw",
-   "ts": 1797619459.8311534,
-   "ok": true,
-   "id": "6b257f026fd6c774bcc13a73"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "LazyThankfulLeopardKappaWealth-hOJTbPoNat3KDS8V",
@@ -17436,6 +17385,13 @@
    "ts": 1798826454.0603597,
    "ok": true,
    "id": "6b37e9d3bb0f54f22d907b46"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "ArtsyLittlePeafowlDAESuppy-mY2VRHHGZSVEDtdI",
+   "ts": 1798829071.9307446,
+   "ok": true,
+   "id": "6b37f405392b2fb2d3d9364c"
   }
  ],
  "hype": {},
