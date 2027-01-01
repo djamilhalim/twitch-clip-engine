@@ -345,30 +345,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN.mp4",
    "fehler": "zu alt"
   },
-  "InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM": {
-   "id": "InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM",
-   "seit": 1797575855.4334464,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Ich bin Berliner",
-   "url": "https://www.twitch.tv/alibumayetv/clip/InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM",
-   "views": 29,
-   "score": 11.6,
-   "erstellt": "2026-12-17T22:47:11Z",
-   "aktualisiert": 1797590350.7662203,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM.mp4",
-   "dauer": 32.042,
-   "layout": "blur",
-   "transkript": "Schiebt ihn ab.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Ich bin Berliner 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Ich bin Berliner | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM.mp4"
-  },
   "UglyKathishMochaBibleThump-e2GNvfjQCln7aHIx": {
    "id": "UglyKathishMochaBibleThump-e2GNvfjQCln7aHIx",
    "seit": 1797592848.2259097,
@@ -15309,7 +15285,7 @@
   "DeliciousNastyParrotFloof-MWZIRxMJcUEQMr0Z": {
    "id": "DeliciousNastyParrotFloof-MWZIRxMJcUEQMr0Z",
    "seit": 1798785357.7605112,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "trymacs",
    "quelle": "fokus",
    "titel": "Der 27-Stunden-Tag",
@@ -15317,12 +15293,14 @@
    "views": 35,
    "score": 5.833333333333333,
    "erstellt": "2026-12-31T18:50:18Z",
-   "aktualisiert": 1798785429.985813,
+   "aktualisiert": 1798800140.7841694,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/trymacs_DeliciousNastyParrotFloof-MWZIRxMJcUEQMr0Z.mp4",
    "dauer": 45.056,
    "layout": "blur",
    "transkript": "war heute Baumarkt und IKEA und hab gedacht, ja, zwei Stunden. Ja. Ist nicht zwei Stunden. Ist nicht zwei Stunden. Ist zwei Stunden, ist immer mehr. Inhalt wurde untergelegt. Gab's ein Abdeck. zum Beispiel, wenn ich um 14 Uhr live sein will, spätestens, plan ich eigentlich so, dass ich um 13 Uhr mit allem fertig bin. Ja, ja. So mach ich's immer. Ich sag mir, ich verarsche mich dann selber. sag dann, okay, ich muss heute 13 Uhr live. schaff ich 13 Uhr eh nicht. Ja, ja, ja. So. Boah, hab ich jetzt auf das Game. Die Kombination aus, man ist geisteskreibung im Stress. Aber dann ist man in einem tollen Game super. Dann hat man's geschafft.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Der 27-Stunden-Tag 😂\n🎥 Trymacs live auf twitch.tv/trymacs\n#Trymacs #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der 27-Stunden-Tag | Trymacs #shorts",
    "broadcaster_name": "Trymacs",
@@ -15400,13 +15378,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "InquisitiveAggressiveIcecreamBrokeBack-viNKr-feF5LNkrAM",
-   "ts": 1797590350.7662055,
-   "ok": true,
-   "id": "6b250d442bc32512faea2ac1"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "DelightfulElegantDiamondKappaPride-YORvYd_OqpL8_81r",
@@ -17436,6 +17407,13 @@
    "ts": 1798794117.4487357,
    "ok": true,
    "id": "6b376b7b7dc5efb27320ae5b"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "DeliciousNastyParrotFloof-MWZIRxMJcUEQMr0Z",
+   "ts": 1798800140.7841556,
+   "ok": true,
+   "id": "6b3783027dc5efb2732a0abf"
   }
  ],
  "hype": {},
