@@ -326,30 +326,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_GiantSuspiciousAnacondaVoteNay-3-qAH934urpC3KgA.mp4",
    "fehler": "zu alt"
   },
-  "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD": {
-   "id": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
-   "seit": 1797610731.6687796,
-   "status": "gepostet",
-   "streamer": "eliasn97",
-   "quelle": "fokus",
-   "titel": "clip",
-   "url": "https://www.twitch.tv/eliasn97/clip/RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
-   "views": 115,
-   "score": 7.419354838709677,
-   "erstellt": "2026-12-17T12:55:12Z",
-   "aktualisiert": 1797613346.3580115,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD.mp4",
-   "dauer": 60.01,
-   "layout": "blur",
-   "transkript": "Ton ist okay, oder? heute bekommen, riecht es krass, Eli hätte ich nicht gedacht. Ich sage ganz selbstbewusst, die Liora perfumes sind von der Qualität her mit 100 %ige Überzeugung sage ich, kann richtig verbrannt werden. Deswegen würde ich das niemals sagen. Ist unter 100 Euro das mit das beste perfüm, was ich jemals gerochen habe und das sage ich nicht, weil es von mir ist. Rein qualitätstechnisch her. Wie es hergestellt wird, wo es hergestellt wird, was wir dafür Sachen reinmachen, wie das Ganze auch aufgebaut ist, das Packaging alleine. wirklich so. Also in dieser Nischenwelt. Du kannst dir auch Designer -Düfte holen, die sind auch nicht schlecht, aber die riechen nicht so. Da wirst du sowas nicht bekommen. Jeder, der schon viele Düfte hat, der wird das Beschädigen, der sowas hat, finde ich persönlich.",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "eliasn97 rastet komplett aus 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "eliasn97 rastet komplett aus | eliasn97 #shorts",
-   "broadcaster_name": "eliasn97",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/eliasn97_RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD.mp4"
-  },
   "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV": {
    "id": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
    "seit": 1797610807.3868532,
@@ -15357,7 +15333,7 @@
   "BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM": {
    "id": "BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM",
    "seit": 1798820246.5935621,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "clip",
@@ -15365,12 +15341,14 @@
    "views": 76,
    "score": 4.903225806451613,
    "erstellt": "2026-12-30T18:06:05Z",
-   "aktualisiert": 1798820301.404283,
+   "aktualisiert": 1798823920.57879,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM.mp4",
    "dauer": 30.016,
    "layout": "blur",
    "transkript": "Community Sauer. Versteht ihr das? Ganz einfaches Konstrukt. Hab geklippt. Und das passiert mit allem, was du sagst. Stimmt aber. Also, aber ich hab einen Satz gesagt, in dem ich den Burger gelobt habe, aber darauf hingewiesen hab, dass ich Pizza besser finde. Aber es wird dann geklippt. Pizza ist besser als Burger. Und das wird hochgeladen, weil das funktioniert besser.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Das war knapp… 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Das war knapp… | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -15378,13 +15356,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "RacyRudeKeyboardStrawBeary-KWUf_WgFTvS2zIQD",
-   "ts": 1797613346.3579974,
-   "ok": true,
-   "id": "6b256717b0080467bdba2664"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AbrasiveKathishFishSoBayed-xiykRVLk_qaNpglV",
@@ -17414,6 +17385,13 @@
    "ts": 1798819042.9303722,
    "ok": true,
    "id": "6b37cce1392b2fb2d3c44f89"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "BoldTrustworthySmoothieBrokeBack-yVfayP4rVcm_6kMM",
+   "ts": 1798823920.5787742,
+   "ok": true,
+   "id": "6b37dfe65491fab35040f5a7"
   }
  ],
  "hype": {},
