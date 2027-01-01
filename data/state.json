@@ -23,30 +23,6 @@
    "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_PluckyResourcefulQueleaOneHand-YlpUWA2fs0UezmqN.mp4",
    "fehler": "zu alt"
   },
-  "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK": {
-   "id": "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
-   "seit": 1797592904.3040311,
-   "status": "gepostet",
-   "streamer": "alibumayetv",
-   "quelle": "fokus",
-   "titel": "Wir sind alle gleich",
-   "url": "https://www.twitch.tv/alibumayetv/clip/SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
-   "views": 44,
-   "score": 17.6,
-   "erstellt": "2026-12-17T22:45:50Z",
-   "aktualisiert": 1797604710.3718505,
-   "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK.mp4",
-   "dauer": 14.101,
-   "layout": "blur",
-   "transkript": "gut jude, ob araber, ob deutscher, ob österreicher, moslem, hindu, inder scheisse wir sind alle gleich, was sollte man ansprechen und nicht der der hat ein der ist syrer, der ist kriminell, der ist dies, fickt alles",
-   "gepostet_auf": [
-    "buffer_tiktok"
-   ],
-   "caption": "Wir sind alle gleich 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
-   "yt_titel": "Wir sind alle gleich | AliBumayeTV #shorts",
-   "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK.mp4"
-  },
   "PiercingTenderEyeballBibleThump-rTFhDy4JuRAmQbTJ": {
    "id": "PiercingTenderEyeballBibleThump-rTFhDy4JuRAmQbTJ",
    "seit": 1797595407.119931,
@@ -15402,13 +15378,6 @@
   }
  },
  "posts": [
-  {
-   "ziel": "buffer_tiktok",
-   "clip": "SmoothInventivePorpoiseFutureMan-Laq9cMfJ3-dKaKWK",
-   "ts": 1797604710.3718364,
-   "ok": true,
-   "id": "6b25455c2967ee21eeee0f36"
-  },
   {
    "ziel": "buffer_tiktok",
    "clip": "AmericanCarefulDragonBIRB-0ewlc22l5cdqVobZ",
