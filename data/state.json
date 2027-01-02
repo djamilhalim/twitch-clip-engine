@@ -14807,7 +14807,7 @@
   "RefinedWrongAlfalfaBlargNaut-3BtKmNSYWOHIW0wD": {
    "id": "RefinedWrongAlfalfaBlargNaut-3BtKmNSYWOHIW0wD",
    "seit": 1798805148.6280391,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "PC + Wohnung explodiert",
@@ -14815,7 +14815,7 @@
    "views": 38,
    "score": 4.222222222222222,
    "erstellt": "2026-12-31T18:51:31Z",
-   "aktualisiert": 1798805195.784884,
+   "aktualisiert": 1798849069.603508,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_RefinedWrongAlfalfaBlargNaut-3BtKmNSYWOHIW0wD.mp4",
    "dauer": 40.023317,
    "layout": "blur",
@@ -14824,12 +14824,13 @@
    "caption": "PC + Wohnung explodiert 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "PC + Wohnung explodiert | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RefinedWrongAlfalfaBlargNaut-3BtKmNSYWOHIW0wD.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_RefinedWrongAlfalfaBlargNaut-3BtKmNSYWOHIW0wD.mp4",
+   "fehler": "zu alt"
   },
   "BovineArbitraryDinosaurTebowing-axOHytpNExBYDGiE": {
    "id": "BovineArbitraryDinosaurTebowing-axOHytpNExBYDGiE",
    "seit": 1798805195.798817,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "xrohat",
    "quelle": "fokus",
    "titel": "ahaa",
@@ -14837,7 +14838,7 @@
    "views": 35,
    "score": 3.888888888888889,
    "erstellt": "2026-12-31T20:33:56Z",
-   "aktualisiert": 1798805253.7084363,
+   "aktualisiert": 1798849069.6035125,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/xrohat_BovineArbitraryDinosaurTebowing-axOHytpNExBYDGiE.mp4",
    "dauer": 50.05,
    "layout": "blur",
@@ -14846,7 +14847,8 @@
    "caption": "xRohat rastet komplett aus 😂\n🎥 xRohat live auf twitch.tv/xrohat\n#xRohat #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "xRohat rastet komplett aus | xRohat #shorts",
    "broadcaster_name": "xRohat",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BovineArbitraryDinosaurTebowing-axOHytpNExBYDGiE.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/xrohat_BovineArbitraryDinosaurTebowing-axOHytpNExBYDGiE.mp4",
+   "fehler": "zu alt"
   },
   "TriumphantBusyMinkFunRun-xVVgbvbLfiOTLv9N": {
    "id": "TriumphantBusyMinkFunRun-xVVgbvbLfiOTLv9N",
