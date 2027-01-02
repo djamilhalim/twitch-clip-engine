@@ -15071,7 +15071,7 @@
   "VenomousHyperKangarooPeteZarollTie-NK7sO-5p1BdvKoFl": {
    "id": "VenomousHyperKangarooPeteZarollTie-NK7sO-5p1BdvKoFl",
    "seit": 1798845071.887459,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "eliasn97",
    "quelle": "fokus",
    "titel": "Melina legt Rohat Schlafen",
@@ -15079,12 +15079,14 @@
    "views": 467,
    "score": 58.375,
    "erstellt": "2027-01-01T22:45:46Z",
-   "aktualisiert": 1798845109.3283107,
+   "aktualisiert": 1798870035.1138158,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/eliasn97_VenomousHyperKangarooPeteZarollTie-NK7sO-5p1BdvKoFl.mp4",
    "dauer": 20.736,
    "layout": "blur",
    "transkript": "Hier ist Rohat. Rohat hat so einen Mitarbeiter. Der ist Und hier ist Rohat.",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "Melina legt Rohat Schlafen 😂\n🎥 eliasn97 live auf twitch.tv/eliasn97\n#eliasn97 #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Melina legt Rohat Schlafen | eliasn97 #shorts",
    "broadcaster_name": "eliasn97",
@@ -17414,6 +17416,13 @@
    "ts": 1798845171.1505382,
    "ok": true,
    "id": "6b3832e87dc5efb2737e765e"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "VenomousHyperKangarooPeteZarollTie-NK7sO-5p1BdvKoFl",
+   "ts": 1798870035.1137986,
+   "ok": true,
+   "id": "6b3894104ded4d9c915b0f55"
   }
  ],
  "hype": {},
