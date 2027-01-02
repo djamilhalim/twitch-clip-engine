@@ -14855,7 +14855,7 @@
   "SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa": {
    "id": "SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa",
    "seit": 1798810269.2930312,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali",
@@ -14863,7 +14863,7 @@
    "views": 8,
    "score": 3.2,
    "erstellt": "2026-12-31T14:44:40Z",
-   "aktualisiert": 1798810305.7693522,
+   "aktualisiert": 1798854193.3443875,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14872,12 +14872,13 @@
    "caption": "AliBumayeTV rastet komplett aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "AliBumayeTV rastet komplett aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa.mp4",
+   "fehler": "zu alt"
   },
   "PricklyVibrantScorpionCoolStoryBro-8m0kEq3xC4MPrR2p": {
    "id": "PricklyVibrantScorpionCoolStoryBro-8m0kEq3xC4MPrR2p",
    "seit": 1798810305.7835124,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "Vape bumaye",
@@ -14885,7 +14886,7 @@
    "views": 7,
    "score": 2.8,
    "erstellt": "2026-12-30T19:35:12Z",
-   "aktualisiert": 1798810331.5252397,
+   "aktualisiert": 1798854193.3443909,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_PricklyVibrantScorpionCoolStoryBro-8m0kEq3xC4MPrR2p.mp4",
    "dauer": 21.504,
    "layout": "blur",
@@ -14894,12 +14895,13 @@
    "caption": "Vape bumaye 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Vape bumaye | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PricklyVibrantScorpionCoolStoryBro-8m0kEq3xC4MPrR2p.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_PricklyVibrantScorpionCoolStoryBro-8m0kEq3xC4MPrR2p.mp4",
+   "fehler": "zu alt"
   },
   "SmellySuavePheasantNinjaGrumpy--U2AqVQ4rN73T_iw": {
    "id": "SmellySuavePheasantNinjaGrumpy--U2AqVQ4rN73T_iw",
    "seit": 1798810331.5396063,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "alibumayetv",
    "quelle": "fokus",
    "titel": "ali rastet aus",
@@ -14907,7 +14909,7 @@
    "views": 5,
    "score": 2.0,
    "erstellt": "2026-12-30T20:26:23Z",
-   "aktualisiert": 1798810363.2328386,
+   "aktualisiert": 1798854193.344393,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/alibumayetv_SmellySuavePheasantNinjaGrumpy--U2AqVQ4rN73T_iw.mp4",
    "dauer": 30.0,
    "layout": "blur",
@@ -14916,12 +14918,13 @@
    "caption": "Ali rastet aus 😂\n🎥 AliBumayeTV live auf twitch.tv/alibumayetv\n#AliBumayeTV #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Ali rastet aus | AliBumayeTV #shorts",
    "broadcaster_name": "AliBumayeTV",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmellySuavePheasantNinjaGrumpy--U2AqVQ4rN73T_iw.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/alibumayetv_SmellySuavePheasantNinjaGrumpy--U2AqVQ4rN73T_iw.mp4",
+   "fehler": "zu alt"
   },
   "OilySmallEggplantBigBrother-U0BTQqyf3Nk0LMNV": {
    "id": "OilySmallEggplantBigBrother-U0BTQqyf3Nk0LMNV",
    "seit": 1798810363.2468648,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "marli",
    "quelle": "fokus",
    "titel": "Marli_Cheerleading",
@@ -14929,7 +14932,7 @@
    "views": 11,
    "score": 2.0,
    "erstellt": "2026-12-31T18:38:39Z",
-   "aktualisiert": 1798810404.3046422,
+   "aktualisiert": 1798854193.344394,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/marli_OilySmallEggplantBigBrother-U0BTQqyf3Nk0LMNV.mp4",
    "dauer": 30.016,
    "layout": "blur",
@@ -14938,7 +14941,8 @@
    "caption": "Marli_Cheerleading 😂\n🎥 marli live auf twitch.tv/marli\n#marli #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Marli_Cheerleading | marli #shorts",
    "broadcaster_name": "marli",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OilySmallEggplantBigBrother-U0BTQqyf3Nk0LMNV.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/marli_OilySmallEggplantBigBrother-U0BTQqyf3Nk0LMNV.mp4",
+   "fehler": "zu alt"
   },
   "CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3": {
    "id": "CulturedAmazonianGrassBrokeBack-IndZRPtzdMlkcTj3",
