@@ -15357,7 +15357,7 @@
   "CrazyCarelessShieldWoofer-5CooLgFDxvGAZOBk": {
    "id": "CrazyCarelessShieldWoofer-5CooLgFDxvGAZOBk",
    "seit": 1798871238.893331,
-   "status": "warteschlange",
+   "status": "gepostet",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "transform",
@@ -15365,12 +15365,14 @@
    "views": 47,
    "score": 8.545454545454545,
    "erstellt": "2027-01-01T20:29:26Z",
-   "aktualisiert": 1798871297.3048146,
+   "aktualisiert": 1798875039.3853822,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_CrazyCarelessShieldWoofer-5CooLgFDxvGAZOBk.mp4",
    "dauer": 29.996633,
    "layout": "blur",
    "transkript": "",
-   "gepostet_auf": [],
+   "gepostet_auf": [
+    "buffer_tiktok"
+   ],
    "caption": "coachlim kann nicht mehr 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "coachlim kann nicht mehr | coachlim #shorts",
    "broadcaster_name": "coachlim",
@@ -17480,6 +17482,13 @@
    "ts": 1798870035.1137986,
    "ok": true,
    "id": "6b3894104ded4d9c915b0f55"
+  },
+  {
+   "ziel": "buffer_tiktok",
+   "clip": "CrazyCarelessShieldWoofer-5CooLgFDxvGAZOBk",
+   "ts": 1798875039.3853674,
+   "ok": true,
+   "id": "6b38a7946f411e80c7eacd8a"
   }
  ],
  "hype": {},
