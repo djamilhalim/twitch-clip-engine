@@ -14809,7 +14809,7 @@
   "ClearAmorphousStarTheThing-jtwdm_IAl7ALnY_K": {
    "id": "ClearAmorphousStarTheThing-jtwdm_IAl7ALnY_K",
    "seit": 1798808987.3626046,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "willy eingepisst",
@@ -14817,7 +14817,7 @@
    "views": 96,
    "score": 5.1891891891891895,
    "erstellt": "2026-12-31T02:16:47Z",
-   "aktualisiert": 1798809018.6644807,
+   "aktualisiert": 1798852950.6812592,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_ClearAmorphousStarTheThing-jtwdm_IAl7ALnY_K.mp4",
    "dauer": 11.76175,
    "layout": "blur",
@@ -14826,12 +14826,13 @@
    "caption": "Willy eingepisst 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Willy eingepisst | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ClearAmorphousStarTheThing-jtwdm_IAl7ALnY_K.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_ClearAmorphousStarTheThing-jtwdm_IAl7ALnY_K.mp4",
+   "fehler": "zu alt"
   },
   "WittyMuddyRutabagaBIRB-ozy9PPBaWUshqXpP": {
    "id": "WittyMuddyRutabagaBIRB-ozy9PPBaWUshqXpP",
    "seit": 1798809018.678427,
-   "status": "warteschlange",
+   "status": "verworfen",
    "streamer": "coachlim",
    "quelle": "fokus",
    "titel": "top",
@@ -14839,7 +14840,7 @@
    "views": 95,
    "score": 5.135135135135135,
    "erstellt": "2026-12-30T19:46:38Z",
-   "aktualisiert": 1798809053.233603,
+   "aktualisiert": 1798852950.681266,
    "datei": "/home/runner/work/twitch-clip-engine/twitch-clip-engine/data/fertig/coachlim_WittyMuddyRutabagaBIRB-ozy9PPBaWUshqXpP.mp4",
    "dauer": 29.996633,
    "layout": "blur",
@@ -14848,7 +14849,8 @@
    "caption": "Der Chat ist tot 💀 😂\n🎥 coachlim live auf twitch.tv/coachlim\n#coachlim #twitch #twitchde #streamer #clips #fyp #deutsch",
    "yt_titel": "Der Chat ist tot 💀 | coachlim #shorts",
    "broadcaster_name": "coachlim",
-   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_WittyMuddyRutabagaBIRB-ozy9PPBaWUshqXpP.mp4"
+   "public_url": "https://kolhumouwctfvlqrbguc.supabase.co/storage/v1/object/public/clips/coachlim_WittyMuddyRutabagaBIRB-ozy9PPBaWUshqXpP.mp4",
+   "fehler": "zu alt"
   },
   "SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa": {
    "id": "SmokyCloudyLattePJSalt-uMAvWJo53chaOzAa",
